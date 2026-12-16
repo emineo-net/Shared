@@ -1,0 +1,38 @@
+# RclShared (Razor Class Library)
+
+Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Website in Blazor WebAssembly genutzt
+(`SupportedPlatform browser`). Jede Änderung wirkt sofort in allen drei Lösungen.
+
+## Regeln
+
+- **Plattformneutral bleiben:** keine Referenz auf `NetAi.LetterLoom*` oder `SmartMediaOrganizer*`, WPF/Windows-APIs, EF Core,
+  Dateisystem- oder Prozesszugriffe. Erlaubt sind nur `LocalizationCatalog` und
+  `Microsoft.AspNetCore.Components.Web` / `Microsoft.Extensions.Localization*`.
+- **Hostspezifisches Verhalten** über Interfaces in `Services/` abbilden, die jeder Host selbst implementiert
+  und registriert. Vorbild ist `IContactFormService`: Desktop nutzt `MailtoContactFormService`, Web nutzt
+  `HttpContactFormService`.
+- **`Localization/Resources*.resx` ist die einzige Textquelle der Blazor-UI aller drei Anwendungen.** Keys sind der
+  englische Quelltext. Ein neuer Key muss in `Resources.resx` und in jeder Sprachdatei angelegt werden, dabei
+  keine doppelten `<data name>`-Einträge erzeugen (prüfen mit `scripts/find-duplicates.ps1` im App-Projekt).
+- **Keine Escape-Sequenzen in resx-Dateien** (`&amp;`, `&gt;`, `&lt;`, `&quot;`, `&#...;`), weder im Key noch im
+  Wert, auch nicht in `WpfResources*.resx`. Die Zeichen `&`, `<`, `>` deshalb gar nicht verwenden, auch nicht
+  per CDATA, denn Visual Studio schreibt sie beim Speichern wieder als Escape. Stattdessen umformulieren:
+  `&` als "and"/"und", Menüpfade mit `→` ("Setup → Personal data"), `> 3 GB` als "over 3 GB", Platzhalter als
+  `[YourProject]`. In Keys einfache statt doppelte Anführungszeichen (`'{0}'`); in Werten ist `"` erlaubt.
+  Key und `Loc["..."]`-Aufruf müssen zeichengenau gleich sein.
+- **Keine Rechtstexte hier:** Impressum, Datenschutz, AGB und Widerruf liegen nur in der Website
+  (`NetAi.LetterLoom.Web/Components/Pages/Legal`). Die Apps verlinken über `LegalLinks` dorthin.
+- **Sprachen** sind in allen Anwendungen gleich (`AppLocales.SupportedLanguages`).
+- **Formulare** nutzen `LocalizedDataAnnotationsValidator`; die `ErrorMessage` der Attribute ist der englische Loc-Key.
+- **Neue Sprache:** resx-Datei anlegen, `AppLocales.SupportedLanguages` erweitern, `EmbeddedResource`-Zeile in
+  `RclShared.csproj` ergänzen (siehe `ADDNEWRESX.md`). Der Locale-Vorrat liegt in `LocalizationCatalog`
+  und wird dort nicht für App-Auswahl gepflegt.
+- `Resources.Designer.cs` wird von `PublicResXFileCodeGenerator` (Visual Studio) erzeugt und nicht von Hand
+  editiert. Die Komponenten nutzen ohnehin `IStringLocalizer<Resources>` mit String-Keys.
+
+## Bekannte Ausnahmen
+
+- Der Key `Free` ist in allen `Resources*.resx` doppelt (MSB3568-Warnung).
+- `Resources.it.resx` fehlt hier, obwohl `WpfResources` it hat.
+  `AppLocales.SupportedLanguagesXXXXXXXXXXXXX` ist eine geparkte Liste und nicht in Gebrauch.
+- Bei `Components/Auth/*` und `Components/User/*` ist der API-Aufruf nur simuliert (`Task.Delay`).

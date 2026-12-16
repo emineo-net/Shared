@@ -1,0 +1,66 @@
+@using System.ComponentModel.DataAnnotations
+@implements IDisposable
+
+@* Ersatz für DataAnnotationsValidator: Die ErrorMessage der Attribute ist ein englischer Loc-Key und wird hier
+   übersetzt. ValidationSummary und ValidationMessage funktionieren unverändert. *@
+
+@code {
+    private ValidationMessageStore _messages = null!;
+    private EditContext _context = null!;
+
+    [CascadingParameter] private EditContext? CurrentEditContext { get; set; }
+
+    protected override void OnInitialized()
+    {
+        _context = CurrentEditContext ?? throw new InvalidOperationException($"{nameof(LocalizedDataAnnotationsValidator)} must be used inside an EditForm.");
+        _messages = new ValidationMessageStore(_context);
+        _context.OnFieldChanged += OnFieldChanged;
+        _context.OnValidationRequested += OnValidationRequested;
+    }
+
+    private void OnFieldChanged(object? sender, FieldChangedEventArgs e)
+    {
+        _messages.Clear(e.FieldIdentifier);
+        foreach (var result in Validate().Where(r => r.MemberNames.Contains(e.FieldIdentifier.FieldName)))
+        {
+            Add(e.FieldIdentifier, result);
+        }
+
+        _context.NotifyValidationStateChanged();
+    }
+
+    private void OnValidationRequested(object? sender, ValidationRequestedEventArgs e)
+    {
+        _messages.Clear();
+        foreach (var result in Validate())
+        {
+            foreach (var member in result.MemberNames.DefaultIfEmpty(string.Empty))
+            {
+                Add(_context.Field(member), result);
+            }
+        }
+
+        _context.NotifyValidationStateChanged();
+    }
+
+    private List<ValidationResult> Validate()
+    {
+        var results = new List<ValidationResult>();
+        Validator.TryValidateObject(_context.Model, new ValidationContext(_context.Model), results, validateAllProperties: true);
+        return results;
+    }
+
+    private void Add(FieldIdentifier field, ValidationResult result)
+    {
+        if (!string.IsNullOrEmpty(result.ErrorMessage))
+        {
+            _messages.Add(field, Loc[result.ErrorMessage]);
+        }
+    }
+
+    public void Dispose()
+    {
+        _context.OnFieldChanged -= OnFieldChanged;
+        _context.OnValidationRequested -= OnValidationRequested;
+    }
+}

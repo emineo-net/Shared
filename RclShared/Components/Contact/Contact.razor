@@ -1,0 +1,124 @@
+﻿@page "/contact"
+@using RclShared.Services
+@inject IContactFormService ContactService
+
+<PageTitle>@Loc["Contact"]</PageTitle>
+
+<section class="web-section">
+    <div class="web-container web-narrow">
+
+        <h1 class="web-page-title">@Loc["Contact"]</h1>
+        <p class="web-lead">
+            @Loc["Questions, feedback, or a problem? Write to us - we usually respond within 1-2 business days."]
+        </p>
+
+        @if (sent)
+        {
+            <div class="alert alert-success" role="status">
+                <i class="bi bi-check-circle"></i>
+                @Loc["Thank you! Your message has been sent."]
+            </div>
+        }
+        else
+        {
+            <EditForm Model="@model" OnValidSubmit="SubmitAsync" FormName="contact">
+                <LocalizedDataAnnotationsValidator/>
+                <ValidationSummary/>
+
+                @* Honeypot - für Menschen unsichtbar, Bots füllen es aus *@
+                <div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;"
+                     aria-hidden="true">
+                    <label for="website">@Loc["Website (please leave empty)"]</label>
+                    <InputText id="website" @bind-Value="model.Website"
+                               tabindex="-1" autocomplete="off"/>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="name">@Loc["Name"]</label>
+                    <InputText id="name" class="form-control"
+                               @bind-Value="model.Name" autocomplete="name"/>
+                    <ValidationMessage For="@(() => model.Name)"/>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="email">@Loc["Email"]</label>
+                    <InputText id="email" type="email" class="form-control"
+                               @bind-Value="model.Email" autocomplete="email"/>
+                    <ValidationMessage For="@(() => model.Email)"/>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="subject">@Loc["Subject"]</label>
+                    <InputText id="subject" class="form-control" @bind-Value="model.Subject"/>
+                    <ValidationMessage For="@(() => model.Subject)"/>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label" for="message">@Loc["Message"]</label>
+                    <InputTextArea id="message" class="form-control" rows="6"
+                                   @bind-Value="model.Message"/>
+                    <ValidationMessage For="@(() => model.Message)"/>
+                </div>
+
+                @if (!string.IsNullOrWhiteSpace(error))
+                {
+                    <div class="alert alert-danger" role="alert">
+                        <i class="bi bi-exclamation-triangle"></i>
+                        @error
+                    </div>
+                }
+
+                <button type="submit" class="btn btn-primary btn-icon" disabled="@busy">
+                    <i class="bi bi-envelope-paper"></i>
+                    <span>@(busy ? Loc["Sending..."] : Loc["Send message"])</span>
+                </button>
+            </EditForm>
+        }
+    </div>
+</section>
+
+@code {
+    private readonly ContactRequest model = new();
+    private bool busy;
+    private bool sent;
+    private string? error;
+
+    private async Task SubmitAsync()
+    {
+        error = null;
+
+        // Honeypot gefüllt -> Bot. Stillschweigend „Erfolg" zurückgeben,
+        // damit der Bot nicht merkt, dass er gefiltert wurde.
+        if (!string.IsNullOrWhiteSpace(model.Website))
+        {
+            sent = true;
+            return;
+        }
+
+        // Zeitprüfung: Absenden < 3 s nach Öffnen ist praktisch immer ein Bot.
+        if (DateTimeOffset.UtcNow - model.OpenedAt < TimeSpan.FromSeconds(3))
+        {
+            error = Loc["Please wait a moment and try again."];
+            return;
+        }
+
+        busy = true;
+        try
+        {
+            var result = await ContactService.SendAsync(model);
+            if (result.Success)
+                sent = true;
+            else
+                error = result.ErrorMessage ?? Loc["The message could not be sent."].Value;
+        }
+        catch (Exception ex)
+        {
+            error = Loc["The message could not be sent: {0}", ex.Message];
+        }
+        finally
+        {
+            busy = false;
+        }
+    }
+
+}
