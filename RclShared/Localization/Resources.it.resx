@@ -98,7 +98,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="[yes] is enough for certificates and tools. For experience questions, details such as project, company, and year help.">
-    <value>[yes] è sufficiente per certificati e strumenti. Per le domande sull'esperienza, dettagli come progetto, azienda e anno sono utili.</value>
+    <value>[sì] è sufficiente per certificati e strumenti. Per le domande sull'esperienza, dettagli come progetto, azienda e anno aiutano.</value>
   </data>
   <data name="{0} answered - {1} irrelevant">
     <value>{0} risposte - {1} irrilevanti</value>
@@ -110,13 +110,13 @@
     <value>Impossibile copiare {0}.</value>
   </data>
   <data name="{0} line(s) changed">
-    <value>{0} righe modificate</value>
+    <value>{0} riga/e modificata/e</value>
   </data>
   <data name="{0} open question(s) found ({1} redundant filtered).">
-    <value>Trovate {0} domande aperte ({1} ridondanti filtrate).</value>
+    <value>Trovate {0} domanda/e aperta/e ({1} ridondanti filtrate).</value>
   </data>
   <data name="{0} open question(s) found.">
-    <value>Trovate {0} domande aperte.</value>
+    <value>Trovate {0} domanda/e aperta/e.</value>
   </data>
   <data name="{0} ready">
     <value>{0} pronto</value>
@@ -125,7 +125,7 @@
     <value>{0} tag confermati, di cui {1} salvati/aggiornati nella tabella delle competenze.</value>
   </data>
   <data name="{0} URL(s) added.">
-    <value>{0} URL aggiunti.</value>
+    <value>Aggiunti {0} URL.</value>
   </data>
   <data name="{0}x API - {1} Tokens">
     <value>{0}x API - {1} Token</value>
@@ -143,7 +143,7 @@
     <value>Aggiungi nuovi URL</value>
   </data>
   <data name="Add new job ads below.">
-    <value>Aggiungi nuove offerte di lavoro qui sotto.</value>
+    <value>Aggiungi nuovi annunci di lavoro qui sotto.</value>
   </data>
   <data name="Add URLs">
     <value>Aggiungi URL</value>
@@ -155,13 +155,13 @@
     <value>Tutti i tag rimanenti verranno scritti nella tabella delle competenze quando fai clic su OK.</value>
   </data>
   <data name="Analysis failed: {0}">
-    <value>Analisi fallita: {0}</value>
+    <value>Analisi non riuscita: {0}</value>
   </data>
   <data name="Analysis finished - {0} OK, {1} skipped.">
-    <value>Analisi terminata - {0} OK, {1} saltate.</value>
+    <value>Analisi completata - {0} OK, {1} saltati.</value>
   </data>
   <data name="Analyze (Coder, all)">
-    <value>Analizza (Coder, tutto)</value>
+    <value>Analizza (Coder, tutti)</value>
   </data>
   <data name="Analyzing">
     <value>Analisi in corso</value>
@@ -176,7 +176,7 @@
     <value>Si è verificato un errore durante la generazione:</value>
   </data>
   <data name="Analyzing CV against job ad...">
-    <value>Analisi del CV rispetto all'offerta di lavoro...</value>
+    <value>Analisi del CV rispetto all'annuncio di lavoro...</value>
   </data>
   <data name="ApiUrl is missing.">
     <value>ApiUrl mancante.</value>
@@ -191,13 +191,13 @@
     <value>Applica al CV</value>
   </data>
   <data name="Automatically filtered ({0})">
-    <value>Filtrato automaticamente ({0})</value>
+    <value>Filtrati automaticamente ({0})</value>
   </data>
   <data name="Automatically tailor your CV to job ads.">
-    <value>Adatta automaticamente il tuo CV alle offerte di lavoro.</value>
+    <value>Adatta automaticamente il tuo CV agli annunci di lavoro.</value>
   </data>
   <data name="Browser will open with the job ad...">
-    <value>Il browser si aprirà con l'offerta di lavoro...</value>
+    <value>Il browser si aprirà con l'annuncio di lavoro...</value>
   </data>
   <data name="Cancel">
     <value>Annulla</value>
@@ -239,7 +239,7 @@
     <value>Creazione lettera di presentazione</value>
   </data>
   <data name="Current job ad">
-    <value>Offerta di lavoro corrente</value>
+    <value>Annuncio di lavoro corrente</value>
   </data>
   <data name="CV">
     <value>CV</value>
@@ -260,7 +260,7 @@
     <value>Eliminalo prima (se necessario) per rigenerarlo.</value>
   </data>
   <data name="Details see Setup → API usage">
-    <value>Per i dettagli vedi Configurazione → Utilizzo API</value>
+    <value>Dettagli in Configurazione → Utilizzo API</value>
   </data>
   <data name="Discard">
     <value>Scarta</value>
@@ -278,7 +278,7 @@
     <value>Estendi CV con le risposte</value>
   </data>
   <data name="Extend failed: {0}">
-    <value>Estensione fallita: {0}</value>
+    <value>Estensione non riuscita: {0}</value>
   </data>
   <data name="Extract">
     <value>Estrai</value>
@@ -290,10 +290,10 @@
     <value>Estrazione in corso</value>
   </data>
   <data name="Extracting job ad...">
-    <value>Estrazione offerta di lavoro...</value>
+    <value>Estrazione annuncio di lavoro...</value>
   </data>
   <data name="Extraction failed: {0}">
-    <value>Estrazione fallita: {0}</value>
+    <value>Estrazione non riuscita: {0}</value>
   </data>
   <data name="Extended CV">
     <value>CV esteso</value>
@@ -302,10 +302,10 @@
     <value>CV esteso applicato e salvato.</value>
   </data>
   <data name="Extending CV...">
-    <value>Estensione CV in corso...</value>
+    <value>Estensione del CV...</value>
   </data>
   <data name="Extended CV created - review and apply.">
-    <value>CV esteso creato - rivedi e applica.</value>
+    <value>CV esteso creato - controlla e applica.</value>
   </data>
   <data name="Final Letter">
     <value>Lettera finale</value>
@@ -323,37 +323,37 @@
     <value>Inserisci</value>
   </data>
   <data name="Insert failed: {0}">
-    <value>Inserimento fallito: {0}</value>
+    <value>Inserimento non riuscito: {0}</value>
   </data>
   <data name="Insufficient match between CV and job ad.">
-    <value>Corrispondenza insufficiente tra CV e offerta di lavoro.</value>
+    <value>Corrispondenza insufficiente tra CV e annuncio di lavoro.</value>
   </data>
   <data name="Job ad">
-    <value>Offerta di lavoro</value>
+    <value>Annuncio di lavoro</value>
   </data>
   <data name="Job ad (DB)">
-    <value>Offerta di lavoro (DB)</value>
+    <value>Annuncio di lavoro (DB)</value>
   </data>
   <data name="Job ad added.">
-    <value>Offerta di lavoro aggiunta.</value>
+    <value>Annuncio di lavoro aggiunto.</value>
   </data>
   <data name="Job ad does not match the profile.">
-    <value>L'offerta di lavoro non corrisponde al profilo.</value>
+    <value>L'annuncio di lavoro non corrisponde al profilo.</value>
   </data>
   <data name="Job ad extracted.">
-    <value>Offerta di lavoro estratta.</value>
+    <value>Annuncio di lavoro estratto.</value>
   </data>
   <data name="Job ad is empty.">
-    <value>L'offerta di lavoro è vuota.</value>
+    <value>L'annuncio di lavoro è vuoto.</value>
   </data>
   <data name="No Windows ZIP found in llama-server release.">
-    <value>Nessun ZIP per Windows trovato nella release di llama-server.</value>
+    <value>Nessun ZIP Windows trovato nella release di llama-server.</value>
   </data>
   <data name="LanguageDescription">
     <value>Scegli la lingua utilizzata per l'interfaccia dell'app.</value>
   </data>
   <data name="LanguageRestartHint">
-    <value>Riavvia l'app per applicare la modifica della lingua.</value>
+    <value>Riavvia l'app per applicare il cambio di lingua.</value>
   </data>
   <data name="LanguageTitle">
     <value>Lingua</value>
@@ -365,7 +365,7 @@
     <value>Lettera</value>
   </data>
   <data name="Letters finished - {0} OK, {1} errors.">
-    <value>Lettere terminate - {0} OK, {1} errori.</value>
+    <value>Lettere completate - {0} OK, {1} errori.</value>
   </data>
   <data name="LLM server is not running. Please start it in the sidebar.">
     <value>Il server LLM non è in esecuzione. Avvialo dalla barra laterale.</value>
@@ -389,7 +389,7 @@
     <value>Segnato come irrilevante - ignorato durante l'estensione.</value>
   </data>
   <data name="Match your CV against job ads and extend it in a targeted way.">
-    <value>Confronta il tuo CV con le offerte di lavoro ed estendilo in modo mirato.</value>
+    <value>Confronta il tuo CV con gli annunci di lavoro ed estendilo in modo mirato.</value>
   </data>
   <data name="Missing skills - confirm">
     <value>Competenze mancanti - conferma</value>
@@ -434,7 +434,7 @@
     <value>Non verrà generata alcuna lettera di presentazione.</value>
   </data>
   <data name="No cover letter yet. Please generate one first.">
-    <value>Nessuna lettera di presentazione ancora. Generane una prima.</value>
+    <value>Ancora nessuna lettera di presentazione. Generane una prima.</value>
   </data>
   <data name="No entries with a Phase 2 prompt.">
     <value>Nessuna voce con un prompt di Fase 2.</value>
@@ -452,7 +452,7 @@
     <value>Nessuna voce in sospeso per l'analisi.</value>
   </data>
   <data name="No questions will be asked - adapting the CV is not useful here.">
-    <value>Non verranno poste domande - adattare il CV non è utile in questo caso.</value>
+    <value>Non verranno poste domande - adattare il CV non è utile qui.</value>
   </data>
   <data name="No substantive changes - the topics are already in the CV.">
     <value>Nessuna modifica sostanziale - gli argomenti sono già nel CV.</value>
@@ -461,7 +461,7 @@
     <value>Nessun testo estratto.</value>
   </data>
   <data name="No URLs in the queue yet.">
-    <value>Nessun URL ancora in coda.</value>
+    <value>Ancora nessun URL in coda.</value>
   </data>
   <data name="Not configured">
     <value>Non configurato</value>
@@ -485,10 +485,10 @@
     <value>Operazione annullata.</value>
   </data>
   <data name="Operation cancelled. No cover letter was created.">
-    <value>Operazione annullata. Nessuna lettera di presentazione è stata creata.</value>
+    <value>Operazione annullata. Nessuna lettera di presentazione creata.</value>
   </data>
   <data name="Or paste the job ad here...">
-    <value>Oppure incolla qui l'offerta di lavoro...</value>
+    <value>Oppure incolla l'annuncio di lavoro qui...</value>
   </data>
   <data name="Page not found.">
     <value>Pagina non trovata.</value>
@@ -497,19 +497,19 @@
     <value>Corrispondenza parziale.</value>
   </data>
   <data name="Paste a job ad. It will be saved as a separate queue entry.">
-    <value>Incolla un'offerta di lavoro. Verrà salvata come voce separata nella coda.</value>
+    <value>Incolla un annuncio di lavoro. Verrà salvato come voce separata in coda.</value>
   </data>
   <data name="Paste job ad">
-    <value>Incolla offerta di lavoro</value>
+    <value>Incolla annuncio di lavoro</value>
   </data>
   <data name="Paste job ad here...">
-    <value>Incolla qui l'offerta di lavoro...</value>
+    <value>Incolla annuncio di lavoro qui...</value>
   </data>
   <data name="Pasted job ad - no link available.">
-    <value>Offerta di lavoro incollata - nessun link disponibile.</value>
+    <value>Annuncio di lavoro incollato - nessun link disponibile.</value>
   </data>
   <data name="Phase 0 - Match check">
-    <value>Fase 0 - Controllo corrispondenza</value>
+    <value>Fase 0 - Verifica corrispondenza</value>
   </data>
   <data name="Phase 0 incorrectly reported the following skills as missing:">
     <value>La Fase 0 ha segnalato erroneamente le seguenti competenze come mancanti:</value>
@@ -524,7 +524,7 @@
     <value>Fase 1 - Analisi</value>
   </data>
   <data name="Phase 1 finished - {0} OK, {1} skipped.">
-    <value>Fase 1 terminata - {0} OK, {1} saltate.</value>
+    <value>Fase 1 completata - {0} OK, {1} saltati.</value>
   </data>
   <data name="Phase 2">
     <value>Fase 2</value>
@@ -533,7 +533,7 @@
     <value>Fase 2 - Prompt</value>
   </data>
   <data name="Please answer at least one relevant question.">
-    <value>Rispondi ad almeno una domanda rilevante.</value>
+    <value>Rispondi ad almeno una domanda pertinente.</value>
   </data>
   <data name="Please enter at least one URL.">
     <value>Inserisci almeno un URL.</value>
@@ -542,10 +542,10 @@
     <value>Inserisci un URL.</value>
   </data>
   <data name="Please enter or extract a job ad first.">
-    <value>Inserisci o estrai prima un'offerta di lavoro.</value>
+    <value>Inserisci o estrai prima un annuncio di lavoro.</value>
   </data>
   <data name="Please paste a job ad.">
-    <value>Incolla un'offerta di lavoro.</value>
+    <value>Incolla un annuncio di lavoro.</value>
   </data>
   <data name="Press Ctrl+V to paste into the application form.">
     <value>Premi Ctrl+V per incollare nel modulo di candidatura.</value>
@@ -578,19 +578,19 @@
     <value>Salva</value>
   </data>
   <data name="Save failed: {0}">
-    <value>Salvataggio fallito: {0}</value>
+    <value>Salvataggio non riuscito: {0}</value>
   </data>
   <data name="ScrapeLabelBlocked">
     <value>Bloccato da WAF</value>
   </data>
   <data name="ScrapeLabelCaptcha">
-    <value>Sfida Captcha</value>
+    <value>Sfida captcha</value>
   </data>
   <data name="ScrapeLabelEmpty">
     <value>Contenuto vuoto o breve</value>
   </data>
   <data name="ScrapeLabelGeo">
-    <value>Blocco geografico</value>
+    <value>Bloccato geograficamente</value>
   </data>
   <data name="ScrapeLabelJsRequired">
     <value>JavaScript richiesto</value>
@@ -599,7 +599,7 @@
     <value>Errore di rete</value>
   </data>
   <data name="ScrapeLabelRateLimited">
-    <value>Limite di richieste raggiunto</value>
+    <value>Limite di richieste</value>
   </data>
   <data name="ScrapeLabelUnknown">
     <value>Errore sconosciuto</value>
@@ -608,7 +608,7 @@
     <value>Lavoro selezionato</value>
   </data>
   <data name="Server terminated (ExitCode {0}).">
-    <value>Server terminato (CodiceUscita {0}).</value>
+    <value>Server terminato (ExitCode {0}).</value>
   </data>
   <data name="Setup">
     <value>Configurazione</value>
@@ -617,7 +617,7 @@
     <value>Configurazione</value>
   </data>
   <data name="SetupSubtitle">
-    <value>Configura la lingua, i modelli e l'utilizzo delle API.</value>
+    <value>Configura lingua, modelli e utilizzo API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
     <value>Configurazione incompleta. Configura prima llama-server e i modelli.</value>
@@ -629,7 +629,7 @@
     <value>Avvia</value>
   </data>
   <data name="Start failed: {0}">
-    <value>Avvio fallito: {0}</value>
+    <value>Avvio non riuscito: {0}</value>
   </data>
   <data name="Start gap analysis">
     <value>Avvia analisi delle lacune</value>
@@ -638,7 +638,7 @@
     <value>Avvio di {0}... (1-5 minuti)</value>
   </data>
   <data name="Starting {0} model... (may take 1-2 minutes)">
-    <value>Avvio del modello {0}... (potrebbe richiedere 1-2 minuti)</value>
+    <value>Avvio del modello {0}... (può richiedere 1-2 minuti)</value>
   </data>
   <data name="Starting {0}...">
     <value>Avvio di {0}...</value>
@@ -647,22 +647,22 @@
     <value>Avvio del server LLM...</value>
   </data>
   <data name="Starting...">
-    <value>Avvio in corso...</value>
+    <value>Avvio...</value>
   </data>
   <data name="Stop">
-    <value>Interrompi</value>
+    <value>Ferma</value>
   </data>
   <data name="Stopped">
-    <value>Interrotto</value>
+    <value>Fermato</value>
   </data>
   <data name="Stopping...">
-    <value>Interruzione in corso...</value>
+    <value>Arresto...</value>
   </data>
   <data name="Studio">
     <value>Studio</value>
   </data>
   <data name="Switch failed: {0}">
-    <value>Cambio fallito: {0}</value>
+    <value>Cambio non riuscito: {0}</value>
   </data>
   <data name="Switching to {0}...">
     <value>Passaggio a {0}...</value>
@@ -674,10 +674,10 @@
     <value>Le risposte non hanno aggiunto nuove informazioni. Questo accade quando gli argomenti sono già nel CV. Il CV originale rimane invariato.</value>
   </data>
   <data name="The CV only partially matches the job ad.">
-    <value>Il CV corrisponde solo parzialmente all'offerta di lavoro.</value>
+    <value>Il CV corrisponde solo parzialmente all'annuncio di lavoro.</value>
   </data>
   <data name="The job ad is too short ({0} words, at least {1} required).">
-    <value>L'offerta di lavoro è troppo breve ({0} parole, ne sono richieste almeno {1}).</value>
+    <value>L'annuncio di lavoro è troppo breve ({0} parole, ne servono almeno {1}).</value>
   </data>
   <data name="These questions were discarded because the skills they contain are already in the CV.">
     <value>Queste domande sono state scartate perché le competenze che contengono sono già nel CV.</value>
@@ -686,16 +686,16 @@
     <value>Timeout durante l'avvio.</value>
   </data>
   <data name="Tip: Open the ad in your browser, copy the text, and paste it via [Paste job ad].">
-    <value>Suggerimento: Apri l'annuncio nel browser, copia il testo e incollalo tramite [Incolla offerta di lavoro].</value>
+    <value>Suggerimento: apri l'annuncio nel browser, copia il testo e incollalo tramite [Incolla annuncio di lavoro].</value>
   </data>
   <data name="Unknown match level: {0}">
     <value>Livello di corrispondenza sconosciuto: {0}</value>
   </data>
   <data name="Use [Add URLs] or [Job ad] above.">
-    <value>Usa [Aggiungi URL] o [Offerta di lavoro] sopra.</value>
+    <value>Usa [Aggiungi URL] o [Annuncio di lavoro] sopra.</value>
   </data>
   <data name="Vacancies">
-    <value>Offerte di lavoro</value>
+    <value>Posizioni</value>
   </data>
   <data name="WpfTree">
     <value>WpfTree</value>
@@ -707,7 +707,7 @@
     <value>Il tuo CV copre tutti i requisiti.</value>
   </data>
   <data name="Your CV does not match the job ad">
-    <value>Il tuo CV non corrisponde all'offerta di lavoro</value>
+    <value>Il tuo CV non corrisponde all'annuncio di lavoro</value>
   </data>
   <data name="Your answer... (any language is fine)">
     <value>La tua risposta... (qualsiasi lingua va bene)</value>
@@ -716,7 +716,7 @@
     <value>(nessun URL)</value>
   </data>
   <data name="(pasted job ad)">
-    <value>(offerta di lavoro incollata)</value>
+    <value>(annuncio di lavoro incollato)</value>
   </data>
   <data name="A cover letter already exists for this entry.">
     <value>Esiste già una lettera di presentazione per questa voce.</value>
@@ -728,7 +728,7 @@
     <value>Già nel CV: {0}</value>
   </data>
   <data name="DownloadFailed">
-    <value>Download fallito</value>
+    <value>Download non riuscito</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtra per categoria (devi aver taggato le tue pagine per farlo)</value>
@@ -737,13 +737,13 @@
     <value>Modello generale</value>
   </data>
   <data name="GeneralModelDescription">
-    <value>Configura il modello generico utilizzato per l'analisi e la scrittura.</value>
+    <value>Configura il modello general-purpose utilizzato per analisi e scrittura.</value>
   </data>
   <data name="CoderModelTitle">
     <value>Modello Coder</value>
   </data>
   <data name="CoderModelDescription">
-    <value>Configura il modello di coding.</value>
+    <value>Configura il modello di programmazione.</value>
   </data>
   <data name="LlamaServerTitle">
     <value>llama-server</value>
@@ -779,7 +779,7 @@
     <value>Scarica modello predefinito ({0})</value>
   </data>
   <data name="PickOwnGguf">
-    <value>Seleziona proprio modello GGUF</value>
+    <value>Seleziona modello GGUF personale</value>
   </data>
   <data name="ApiBaseUrl">
     <value>URL base API</value>
@@ -794,19 +794,19 @@
     <value>Privacy:</value>
   </data>
   <data name="PrivacyWarningApi">
-    <value>Le richieste di ricerca, i nomi dei file e i metadati vengono inviati a {0}. Consulta l'informativa sulla privacy di quel provider.</value>
+    <value>Richieste di ricerca, nomi di file e metadati vengono inviati a {0}. Consulta l'informativa sulla privacy di quel fornitore.</value>
   </data>
   <data name="PrivacyProviderFallback">
-    <value>il provider API configurato</value>
+    <value>il fornitore API configurato</value>
   </data>
   <data name="ModelsDirectoryTitle">
-    <value>Percorso di archiviazione dei modelli</value>
+    <value>Posizione di archiviazione dei modelli</value>
   </data>
   <data name="Change">
-    <value>Modifica</value>
+    <value>Cambia</value>
   </data>
   <data name="ModelsDirectoryCustom">
-    <value>Cartella modelli personalizzata</value>
+    <value>Directory modelli personalizzata</value>
   </data>
   <data name="ResetToDefault">
     <value>Ripristina predefinito</value>
@@ -821,7 +821,7 @@
     <value>Reimposta</value>
   </data>
   <data name="ApiUsageDescription">
-    <value>Utilizzo dei token registrato per le richieste al modello API.</value>
+    <value>Utilizzo di token registrato per le richieste al modello API.</value>
   </data>
   <data name="ApiUsageModel">
     <value>Modello</value>
@@ -833,7 +833,7 @@
     <value>Token prompt</value>
   </data>
   <data name="ApiUsageCompletion">
-    <value>Token completion</value>
+    <value>Token completamento</value>
   </data>
   <data name="ApiUsageTotal">
     <value>Token totali</value>
@@ -857,28 +857,28 @@
     <value>Percorso modello salvato.</value>
   </data>
   <data name="ModelsDirectoryChanged">
-    <value>Cartella modelli modificata in {0}.</value>
+    <value>Directory modelli cambiata in {0}.</value>
   </data>
   <data name="ModelsDirectoryReset">
-    <value>Cartella modelli ripristinata ai valori predefiniti.</value>
+    <value>Directory modelli ripristinata al predefinito.</value>
   </data>
   <data name="ApiUsageReset">
     <value>Utilizzo API reimpostato.</value>
   </data>
   <data name="Restart failed: {0}">
-    <value>Riavvio fallito: {0}</value>
+    <value>Riavvio non riuscito: {0}</value>
   </data>
   <data name="LanguageChanged">
-    <value>Lingua modificata. Riavvia l'app per applicarla.</value>
+    <value>Lingua cambiata. Riavvia l'app per applicarla.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
-    <value>Nessuna lacuna rilevante - {0} domande ridondanti filtrate automaticamente.</value>
+    <value>Nessuna lacuna pertinente - {0} domanda/e ridondante/i filtrata/e automaticamente.</value>
   </data>
   <data name="Pricing">
     <value>Prezzi</value>
   </data>
   <data name="Help and Info">
-    <value>Aiuto e Info</value>
+    <value>Aiuto e informazioni</value>
   </data>
   <data name="Processes">
     <value>Processi</value>
@@ -926,7 +926,7 @@
     <value>RAM</value>
   </data>
   <data name="free">
-    <value>libera</value>
+    <value>liberi</value>
   </data>
   <data name="VRAM">
     <value>VRAM</value>
@@ -941,13 +941,13 @@
     <value>Nessuna unità rilevata.</value>
   </data>
   <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Il tuo hardware soddisfa i requisiti di Qwen3 30B (32+ GB RAM, 40+ GB spazio libero). Raccomandazione: Locale - Qwen3 30B.</value>
+    <value>Il tuo hardware soddisfa i requisiti di Qwen3 30B (32+ GB RAM, 40+ GB di spazio libero). Consiglio: Locale - Qwen3 30B.</value>
   </data>
   <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B è troppo grande, ma Qwen2.5 14B è compatibile (16+ GB RAM, 18+ GB spazio libero). Raccomandazione: Locale - Qwen2.5 14B.</value>
+    <value>Qwen3 30B è troppo grande, ma Qwen2.5 14B è adatto (16+ GB RAM, 18+ GB di spazio libero). Consiglio: Locale - Qwen2.5 14B.</value>
   </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
-    <value>I modelli locali mancano di RAM o spazio libero. Raccomandazione: Modello API personale.</value>
+    <value>I modelli locali mancano di RAM o spazio libero. Consiglio: Modello API personale.</value>
   </data>
   <data name="Quick start">
     <value>Avvio rapido</value>
@@ -968,7 +968,7 @@
     <value>Qualità migliore, più RAM/VRAM. Consigliato per hardware potente.</value>
   </data>
   <data name="Best local results - no token costs - privacy">
-    <value>Migliori risultati locali - nessun costo per token - privacy</value>
+    <value>Migliori risultati locali - nessun costo token - privacy</value>
   </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB disco - 32+ GB RAM - più lento dell'API</value>
@@ -992,10 +992,10 @@
     <value>Più veloce, meno memoria. Consigliato per hardware di fascia media.</value>
   </data>
   <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Come Qwen3 locale - nessun costo per token - privacy - più piccolo e veloce</value>
+    <value>Come Qwen3 locale - nessun costo token - privacy - più piccolo e veloce</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
-    <value>Lettere di presentazione non perfette quanto quelle di Qwen3 - 18 GB disco - 16+ GB RAM</value>
+    <value>Lettere di presentazione non perfette - 18 GB disco - 16+ GB RAM</value>
   </data>
   <data name="Own API model">
     <value>Modello API personale</value>
@@ -1004,13 +1004,13 @@
     <value>Porta il tuo: endpoint compatibile con OpenAI.</value>
   </data>
   <data name="No download - key + URL required">
-    <value>Nessun download - chiave + URL richiesti</value>
+    <value>Nessun download - richiesti chiave + URL</value>
   </data>
   <data name="Fastest responses - no download - no local hardware required">
     <value>Risposte più veloci - nessun download - nessun hardware locale richiesto</value>
   </data>
   <data name="No privacy - costs money - internet/API key required">
-    <value>Nessuna privacy - costa denaro - internet/chiave API richiesti</value>
+    <value>Nessuna privacy - costa denaro - richiesti internet/chiave API</value>
   </data>
   <data name="Always available">
     <value>Sempre disponibile</value>
@@ -1028,13 +1028,13 @@
     <value>Come vuoi eseguire il tuo LLM?</value>
   </data>
   <data name="Local means: models run on this PC. API means: an external provider performs the calculation.">
-    <value>Locale significa: i modelli girano su questo PC. API significa: un provider esterno esegue il calcolo.</value>
+    <value>Locale significa: i modelli girano su questo PC. API significa: un fornitore esterno esegue il calcolo.</value>
   </data>
   <data name="Local">
     <value>Locale</value>
   </data>
   <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>I modelli girano sul tuo PC. Privacy totale. Richiede hardware potente.</value>
+    <value>I modelli girano sul tuo PC. Privacy completa. Richiede hardware potente.</value>
   </data>
   <data name="Bring your own API">
     <value>Porta la tua API</value>
@@ -1082,7 +1082,7 @@
     <value>Privacy:</value>
   </data>
   <data name="CV and job ad content are sent to the specified provider.">
-    <value>Il contenuto del CV e dell'offerta di lavoro viene inviato al provider specificato.</value>
+    <value>Il contenuto di CV e annuncio di lavoro viene inviato al fornitore specificato.</value>
   </data>
   <data name="Summary">
     <value>Riepilogo</value>
@@ -1103,7 +1103,7 @@
     <value>Posizione di archiviazione</value>
   </data>
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Il download può essere di 20-40 GB a seconda del modello e potrebbe richiedere diversi minuti. Nel frattempo puoi continuare a usare l'app.</value>
+    <value>Il download può essere di 20-40 GB a seconda del modello e può richiedere diversi minuti. Puoi continuare a usare l'app nel frattempo.</value>
   </data>
   <data name="API configuration">
     <value>Configurazione API</value>
@@ -1121,7 +1121,7 @@
     <value>Configurazione in corso...</value>
   </data>
   <data name="You can close the window - the download continues in the background and resumes when reopened.">
-    <value>Puoi chiudere la finestra - il download continua in background e riprende quando riapri.</value>
+    <value>Puoi chiudere la finestra - il download continua in background e riprende alla riapertura.</value>
   </data>
   <data name="Done!">
     <value>Fatto!</value>
@@ -1148,13 +1148,13 @@
     <value>Continua in background</value>
   </data>
   <data name="Done">
-    <value>Fine</value>
+    <value>Fatto</value>
   </data>
   <data name="Preparing...">
-    <value>Preparazione in corso...</value>
+    <value>Preparazione...</value>
   </data>
   <data name="Setup failed: {0}">
-    <value>Configurazione fallita: {0}</value>
+    <value>Configurazione non riuscita: {0}</value>
   </data>
   <data name="Downloading llama-server...">
     <value>Download di llama-server...</value>
@@ -1163,7 +1163,7 @@
     <value>Download del modello generale...</value>
   </data>
   <data name="Downloading coder model...">
-    <value>Download del modello coder...</value>
+    <value>Download del modello Coder...</value>
   </data>
   <data name="Testing API endpoint...">
     <value>Test dell'endpoint API...</value>
@@ -1178,7 +1178,7 @@
     <value>Informazioni su LetterLoom</value>
   </data>
   <data name="Cover letters that convince. One-time EUR 39, no subscription trap.">
-    <value>Lettere di presentazione convincenti. Pagamento unico di 39 EUR, nessun abbonamento.</value>
+    <value>Lettere di presentazione che convincono. EUR 39 una tantum, nessuna trappola di abbonamento.</value>
   </data>
   <data name="Product">
     <value>Prodotto</value>
@@ -1193,25 +1193,25 @@
     <value>Modulo di contatto</value>
   </data>
   <data name="Toggle light / dark">
-    <value>Alterna chiaro / scuro</value>
+    <value>Attiva/disattiva chiaro / scuro</value>
   </data>
   <data name="Switch color scheme">
     <value>Cambia schema colori</value>
   </data>
   <data name="LetterLoom is a Windows application that creates cover letters that really match the job ad - without cliches, without copy-paste, without monthly costs.">
-    <value>LetterLoom è un'applicazione Windows che crea lettere di presentazione che corrispondono davvero all'offerta di lavoro - senza cliché, senza copia-incolla, senza costi mensili.</value>
+    <value>LetterLoom è un'applicazione Windows che crea lettere di presentazione che corrispondono davvero all'annuncio di lavoro - senza cliché, senza copia-incolla, senza costi mensili.</value>
   </data>
   <data name="Who is LetterLoom for?">
     <value>A chi è rivolto LetterLoom?</value>
   </data>
   <data name="For applicants who don't want to spend their time writing the same cover letters over and over. LetterLoom compares the job ad with your CV, identifies missing qualifications, and formulates an individual cover letter.">
-    <value>Per i candidati che non vogliono perdere tempo a scrivere sempre le stesse lettere di presentazione. LetterLoom confronta l'offerta di lavoro con il tuo CV, identifica le qualifiche mancanti e formula una lettera di presentazione individuale.</value>
+    <value>Per candidati che non vogliono passare il tempo a scrivere le stesse lettere di presentazione ancora e ancora. LetterLoom confronta l'annuncio di lavoro con il tuo CV, identifica le qualifiche mancanti e formula una lettera di presentazione individuale.</value>
   </data>
   <data name="Local or API - you decide">
     <value>Locale o API - decidi tu</value>
   </data>
   <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom può funzionare interamente in locale con modelli come Qwen3 30B o Qwen2.5 14B sul tuo computer - senza che i dati dell'applicazione lascino il dispositivo. In alternativa, puoi connettere qualsiasi endpoint compatibile con OpenAI.</value>
+    <value>LetterLoom può funzionare interamente in locale con modelli come Qwen3 30B o Qwen2.5 14B sul tuo computer - senza che i dati dell'applicazione lascino il dispositivo. In alternativa, puoi collegare qualsiasi endpoint compatibile con OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Tecnologia</value>
@@ -1220,10 +1220,10 @@
     <value>LLM locali tramite llama.cpp (llama-server)</value>
   </data>
   <data name="SQLite for local data">
-    <value>SQLite per i dati locali</value>
+    <value>SQLite per dati locali</value>
   </data>
   <data name="Questions, feedback, or a problem? Write to us at">
-    <value>Domande, feedback o problemi? Scrivici a</value>
+    <value>Domande, feedback o un problema? Scrivici a</value>
   </data>
   <data name="Page not found - LetterLoom">
     <value>Pagina non trovata - LetterLoom</value>
@@ -1235,37 +1235,37 @@
     <value>Torna alla home</value>
   </data>
   <data name="cover letters that really fit">
-    <value>lettere di presentazione che calzano a pennello</value>
+    <value>lettere di presentazione che si adattano davvero</value>
   </data>
   <data name="AI-powered applications">
-    <value>Applicazioni basate sull'IA</value>
+    <value>Applicazioni basate su AI</value>
   </data>
   <data name="Cover letters that">
     <value>Lettere di presentazione che</value>
   </data>
   <data name="really fit">
-    <value>calzano a pennello</value>
+    <value>si adattano davvero</value>
   </data>
   <data name="LetterLoom analyzes the job ad, compares it with your CV, and creates an individual, professional cover letter - locally on your PC or via your own API.">
-    <value>LetterLoom analizza l'offerta di lavoro, la confronta con il tuo CV e crea una lettera di presentazione individuale e professionale - localmente sul tuo PC o tramite la tua API.</value>
+    <value>LetterLoom analizza l'annuncio di lavoro, lo confronta con il tuo CV e crea una lettera di presentazione individuale e professionale - localmente sul tuo PC o tramite la tua API.</value>
   </data>
   <data name="Download for free">
-    <value>Scarica gratuitamente</value>
+    <value>Scarica gratis</value>
   </data>
   <data name="View price - EUR 39">
-    <value>Vedi prezzo - 39 EUR</value>
+    <value>Vedi prezzo - EUR 39</value>
   </data>
   <data name="Windows 10/11 - try 5 cover letters for free - no registration required">
     <value>Windows 10/11 - prova 5 lettere di presentazione gratis - nessuna registrazione richiesta</value>
   </data>
   <data name="Watch demo video">
-    <value>Guarda il video demo</value>
+    <value>Guarda il video dimostrativo</value>
   </data>
   <data name="Sample cover letter">
     <value>Esempio di lettera di presentazione</value>
   </data>
   <data name="Watch demo">
-    <value>Guarda demo</value>
+    <value>Guarda la demo</value>
   </data>
   <data name="LetterLoom at a glance">
     <value>LetterLoom in breve</value>
@@ -1277,13 +1277,13 @@
     <value>lunghezza completa, nessuna restrizione</value>
   </data>
   <data name="EUR 39 one-time">
-    <value>39 EUR una tantum</value>
+    <value>EUR 39 una tantum</value>
   </data>
   <data name="no subscription, no hidden costs">
     <value>nessun abbonamento, nessun costo nascosto</value>
   </data>
   <data name="8 GB VRAM is enough">
-    <value>8 GB di VRAM sono sufficienti</value>
+    <value>8 GB VRAM sono sufficienti</value>
   </data>
   <data name="or even without a GPU">
     <value>o anche senza GPU</value>
@@ -1292,7 +1292,7 @@
     <value>4 lingue</value>
   </data>
   <data name="Cover letters in the job's language">
-    <value>Lettere di presentazione nella lingua dell'offerta</value>
+    <value>Lettere di presentazione nella lingua del lavoro</value>
   </data>
   <data name="Page navigation">
     <value>Navigazione pagina</value>
@@ -1313,13 +1313,13 @@
     <value>Locale vs. API</value>
   </data>
   <data name="Everything you need for a convincing application">
-    <value>Tutto ciò di cui hai bisogno per una candidatura convincente</value>
+    <value>Tutto il necessario per una candidatura convincente</value>
   </data>
   <data name="No more copy-paste. LetterLoom does the matching and writes the cover letter.">
-    <value>Basta copia-incolla. LetterLoom fa il confronto e scrive la lettera di presentazione.</value>
+    <value>Basta copia-incolla. LetterLoom fa il matching e scrive la lettera di presentazione.</value>
   </data>
   <data name="Insert job ad">
-    <value>Inserisci offerta di lavoro</value>
+    <value>Inserisci annuncio di lavoro</value>
   </data>
   <data name="Paste a URL or the ad text - LetterLoom automatically extracts the requirements.">
     <value>Incolla un URL o il testo dell'annuncio - LetterLoom estrae automaticamente i requisiti.</value>
@@ -1328,43 +1328,43 @@
     <value>Confronta CV</value>
   </data>
   <data name="The CV is checked against the job. Missing skills are identified and can be added.">
-    <value>Il CV viene controllato rispetto al lavoro. Le competenze mancanti vengono identificate e possono essere aggiunte.</value>
+    <value>Il CV viene verificato rispetto al lavoro. Le competenze mancanti vengono identificate e possono essere aggiunte.</value>
   </data>
   <data name="Generate cover letter">
     <value>Genera lettera di presentazione</value>
   </data>
   <data name="In the language of the job ad, without cliches, with the most relevant projects.">
-    <value>Nella lingua dell'offerta di lavoro, senza cliché, con i progetti più rilevanti.</value>
+    <value>Nella lingua dell'annuncio di lavoro, senza cliché, con i progetti più pertinenti.</value>
   </data>
   <data name="Local or API">
     <value>Locale o API</value>
   </data>
   <data name="Full control: local models on your PC or your own OpenAI-compatible endpoint.">
-    <value>Controllo totale: modelli locali sul tuo PC o il tuo endpoint compatibile con OpenAI.</value>
+    <value>Controllo completo: modelli locali sul tuo PC o il tuo endpoint compatibile con OpenAI.</value>
   </data>
   <data name="Try first, then decide">
     <value>Prova prima, poi decidi</value>
   </data>
   <data name="Download LetterLoom and create your first">
-    <value>Scarica LetterLoom e crea la tua prima</value>
+    <value>Scarica LetterLoom e crea le tue prime</value>
   </data>
   <data name="5 cover letters for free and in full length">
-    <value>5 lettere di presentazione gratis e complete</value>
+    <value>5 lettere di presentazione gratis e a lunghezza completa</value>
   </data>
   <data name="The app remains fully usable afterwards - from the 6th cover letter onwards, the result is only displayed as a">
-    <value>L'app rimane completamente utilizzabile - dalla 6ª lettera di presentazione in poi, il risultato viene visualizzato solo come</value>
+    <value>L'app rimane completamente utilizzabile in seguito - dalla 6a lettera di presentazione in poi, il risultato viene mostrato solo come</value>
   </data>
   <data name="shortened preview image with watermark">
     <value>immagine di anteprima ridotta con filigrana</value>
   </data>
   <data name="This way you can see at your leisure what LetterLoom can do and then decide whether you want to unlock the full version for a one-time EUR 39.">
-    <value>In questo modo puoi vedere con calma cosa può fare LetterLoom e poi decidere se sbloccare la versione completa per 39 EUR una tantum.</value>
+    <value>Così puoi vedere con calma cosa può fare LetterLoom e poi decidere se vuoi sbloccare la versione completa per EUR 39 una tantum.</value>
   </data>
   <data name="Download now">
     <value>Scarica ora</value>
   </data>
   <data name="From job ad to finished cover letter - in under a minute.">
-    <value>Dall'offerta di lavoro alla lettera di presentazione finita - in meno di un minuto.</value>
+    <value>Dall'annuncio di lavoro alla lettera di presentazione finita - in meno di un minuto.</value>
   </data>
   <data name="Your browser cannot play this video.">
     <value>Il tuo browser non può riprodurre questo video.</value>
@@ -1376,31 +1376,31 @@
     <value>Video breve senza audio. Nomi e dati di esempio sono fittizi, i tempi di attesa sono abbreviati.</value>
   </data>
   <data name="Paste a URL or ad text. LetterLoom extracts the relevant content.">
-    <value>Incolla un URL o il testo dell'annuncio. LetterLoom estrae il contenuto rilevante.</value>
+    <value>Incolla un URL o il testo dell'annuncio. LetterLoom estrae il contenuto pertinente.</value>
   </data>
   <data name="LetterLoom checks which requirements your CV meets - and which are missing.">
-    <value>LetterLoom verifica quali requisiti il tuo CV soddisfa - e quali mancano.</value>
+    <value>LetterLoom verifica quali requisiti soddisfa il tuo CV - e quali mancano.</value>
   </data>
   <data name="Get cover letter">
     <value>Ottieni lettera di presentazione</value>
   </data>
   <data name="In the language of the job, with your strongest projects - copyable directly into the application form.">
-    <value>Nella lingua del lavoro, con i tuoi progetti migliori - copiabile direttamente nel modulo di candidatura.</value>
+    <value>Nella lingua del lavoro, con i tuoi progetti più forti - copiabile direttamente nel modulo di candidatura.</value>
   </data>
   <data name="A look into the app">
-    <value>Uno sguardo all'app</value>
+    <value>Uno sguardo nell'app</value>
   </data>
   <data name="This is what the workflow in LetterLoom looks like - from job ad to finished cover letter.">
-    <value>Questo è l'aspetto del flusso di lavoro in LetterLoom - dall'offerta di lavoro alla lettera di presentazione finita.</value>
+    <value>Ecco come appare il flusso di lavoro in LetterLoom - dall'annuncio di lavoro alla lettera di presentazione finita.</value>
   </data>
   <data name="Vacancy view">
-    <value>Vista offerta</value>
+    <value>Vista posizione</value>
   </data>
   <data name="Vacancy view with job ad, phases 1 and 2, and generated cover letter">
-    <value>Vista offerta con annuncio di lavoro, fasi 1 e 2, e lettera di presentazione generata</value>
+    <value>Vista posizione con annuncio di lavoro, fasi 1 e 2 e lettera di presentazione generata</value>
   </data>
   <data name="Job ad and cover letter">
-    <value>Offerta di lavoro e lettera di presentazione</value>
+    <value>Annuncio di lavoro e lettera di presentazione</value>
   </data>
   <data name="Paste a URL or ad text - LetterLoom detects phases and generates the cover letter.">
     <value>Incolla un URL o il testo dell'annuncio - LetterLoom rileva le fasi e genera la lettera di presentazione.</value>
@@ -1412,7 +1412,7 @@
     <value>Analisi delle lacune del CV con competenze mancanti e domande aperte</value>
   </data>
   <data name="CV matching with open questions">
-    <value>Confronto CV con domande aperte</value>
+    <value>Matching del CV con domande aperte</value>
   </data>
   <data name="Missing skills are identified and can be added in one step.">
     <value>Le competenze mancanti vengono identificate e possono essere aggiunte in un solo passaggio.</value>
@@ -1427,25 +1427,25 @@
     <value>Gli screenshot sono della versione 1.0 e mostrano dati di esempio fittizi.</value>
   </data>
   <data name="Local AI or your own API - you decide">
-    <value>IA locale o la tua API - decidi tu</value>
+    <value>AI locale o la tua API - decidi tu</value>
   </data>
   <data name="LetterLoom supports both paths. Both have strengths and weaknesses - the setup wizard helps you make the right choice.">
     <value>LetterLoom supporta entrambi i percorsi. Entrambi hanno punti di forza e debolezze - la procedura guidata ti aiuta a fare la scelta giusta.</value>
   </data>
   <data name="Local AI">
-    <value>IA locale</value>
+    <value>AI locale</value>
   </data>
   <data name="Models run directly on your PC. Full privacy.">
-    <value>I modelli girano direttamente sul tuo PC. Privacy totale.</value>
+    <value>I modelli girano direttamente sul tuo PC. Privacy completa.</value>
   </data>
   <data name="Maximum privacy">
     <value>Massima privacy</value>
   </data>
   <data name="Your CV and job ad never leave your computer. No data transfer to third parties.">
-    <value>Il tuo CV e l'offerta di lavoro non lasciano mai il tuo computer. Nessun trasferimento di dati a terzi.</value>
+    <value>Il tuo CV e l'annuncio di lavoro non lasciano mai il tuo computer. Nessun trasferimento di dati a terzi.</value>
   </data>
   <data name="No ongoing costs">
-    <value>Nessun costo ricorrente</value>
+    <value>Nessun costo continuativo</value>
   </data>
   <data name="No token fees. Unlimited use after purchase.">
     <value>Nessun costo per token. Uso illimitato dopo l'acquisto.</value>
@@ -1454,13 +1454,13 @@
     <value>Funziona offline</value>
   </data>
   <data name="No internet, no API key, no sign-up required.">
-    <value>Niente internet, niente chiave API, nessuna registrazione richiesta.</value>
+    <value>Nessun internet, nessuna chiave API, nessuna registrazione richiesta.</value>
   </data>
   <data name="Some hardware required">
     <value>Hardware richiesto</value>
   </data>
   <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>I modelli locali girano fluidamente con soli 8 GB di VRAM e 16 GB di RAM - funziona anche senza GPU, solo più lentamente.</value>
+    <value>I modelli locali girano senza problemi con soli 8 GB VRAM e 16 GB RAM - funziona anche senza GPU, solo più lentamente.</value>
   </data>
   <data name="Slower">
     <value>Più lento</value>
@@ -1484,46 +1484,46 @@
     <value>Nessun hardware richiesto</value>
   </data>
   <data name="Runs on any PC with an internet connection.">
-    <value>Gira su qualsiasi PC con connessione internet.</value>
+    <value>Funziona su qualsiasi PC con connessione internet.</value>
   </data>
   <data name="Highest quality possible">
-    <value>Qualità massima possibile</value>
+    <value>Massima qualità possibile</value>
   </data>
   <data name="GPT-4, Claude, or other strong models.">
     <value>GPT-4, Claude o altri modelli potenti.</value>
   </data>
   <data name="Token costs">
-    <value>Costi per token</value>
+    <value>Costi token</value>
   </data>
   <data name="Depending on the provider, cents to euros per cover letter.">
-    <value>A seconda del provider, da centesimi a euro per lettera di presentazione.</value>
+    <value>A seconda del fornitore, da centesimi a euro per lettera di presentazione.</value>
   </data>
   <data name="Data goes to provider">
-    <value>I dati vanno al provider</value>
+    <value>I dati vanno al fornitore</value>
   </data>
   <data name="CV and ad are sent to the API endpoint.">
     <value>CV e annuncio vengono inviati all'endpoint API.</value>
   </data>
   <data name="Internet + API key required">
-    <value>Internet + chiave API richiesti</value>
+    <value>Richiesti internet + chiave API</value>
   </data>
   <data name="No connection, no generation.">
     <value>Nessuna connessione, nessuna generazione.</value>
   </data>
   <data name="Our recommendation:">
-    <value>La nostra raccomandazione:</value>
+    <value>Il nostro consiglio:</value>
   </data>
   <data name="Local AI runs with just">
-    <value>L'IA locale gira con soli</value>
+    <value>L'AI locale funziona con soli</value>
   </data>
   <data name="(or even without a GPU, just slower) and">
-    <value>(o anche senza GPU, solo più lenta) e</value>
+    <value>(o anche senza GPU, solo più lentamente) e</value>
   </data>
   <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Chi ha 32 GB di RAM e 20 GB di spazio libero può usare il più grande Qwen3 30B e ottenere lettere di presentazione ancora migliori. Per la massima velocità senza hardware proprio, un endpoint API è adatto (es. OpenAI, OpenRouter, Azure OpenAI o un Ollama locale). La procedura guidata rileva automaticamente il tuo hardware e suggerisce il preset giusto.</value>
+    <value>Chi ha 32 GB RAM e 20 GB di spazio libero può usare il più grande Qwen3 30B e ottenere lettere di presentazione ancora migliori. Per la massima velocità senza hardware proprio, è adatto un endpoint API (es. OpenAI, OpenRouter, Azure OpenAI o un Ollama locale). La procedura guidata di configurazione rileva automaticamente il tuo hardware e suggerisce il preset giusto.</value>
   </data>
   <data name="Why not just ChatGPT?">
-    <value>Perché non semplicemente ChatGPT?</value>
+    <value>Perché non solo ChatGPT?</value>
   </data>
   <data name="Writing manually, using ChatGPT, or LetterLoom - an honest comparison.">
     <value>Scrivere manualmente, usare ChatGPT o LetterLoom - un confronto onesto.</value>
@@ -1544,10 +1544,10 @@
     <value>1-3 min</value>
   </data>
   <data name="Automatic CV matching">
-    <value>Confronto automatico CV</value>
+    <value>Matching automatico del CV</value>
   </data>
   <data name="Detection of missing skills">
-    <value>Rilevamento competenze mancanti</value>
+    <value>Rilevamento delle competenze mancanti</value>
   </data>
   <data name="Cover letters without cliches">
     <value>Lettere di presentazione senza cliché</value>
@@ -1571,37 +1571,37 @@
     <value>Costi</value>
   </data>
   <data name="EUR 0">
-    <value>0 EUR</value>
+    <value>EUR 0</value>
   </data>
   <data name="EUR 0-20/month">
-    <value>0-20 EUR/mese</value>
+    <value>EUR 0-20/mese</value>
   </data>
   <data name="Try before">
     <value>Prova prima</value>
   </data>
   <data name="Build the prompt yourself">
-    <value>Costruisci tu il prompt</value>
+    <value>Crea il prompt da solo</value>
   </data>
   <data name="ChatGPT can deliver good cover letters - if you write the right prompts. LetterLoom handles the entire workflow: insert ad, match CV, write cover letter. Fully local if desired, without your data ever hitting a server.">
-    <value>ChatGPT può fornire buone lettere di presentazione - se scrivi i prompt giusti. LetterLoom gestisce l'intero flusso di lavoro: inserisci annuncio, confronta CV, scrivi lettera. Completamente locale se desideri, senza che i tuoi dati tocchino mai un server.</value>
+    <value>ChatGPT può fornire buone lettere di presentazione - se scrivi i prompt giusti. LetterLoom gestisce l'intero flusso di lavoro: inserisci annuncio, confronta CV, scrivi lettera di presentazione. Completamente locale se lo desideri, senza che i tuoi dati tocchino mai un server.</value>
   </data>
   <data name="Installation and setup">
     <value>Installazione e configurazione</value>
   </data>
   <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Pronto all'uso in pochi minuti. Gira con soli 8 GB di VRAM (o senza GPU). La procedura guidata ti guida passo passo nella configurazione - inclusi controllo hardware e download del modello.</value>
+    <value>Pronto all'uso in pochi minuti. Funziona con soli 8 GB VRAM (o senza GPU). La procedura guidata ti guida passo dopo passo nella configurazione - incluso controllo hardware e download del modello.</value>
   </data>
   <data name="Download and start">
     <value>Scarica e avvia</value>
   </data>
   <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Esegui l'installer di Windows. LetterLoom richiede .NET 11 (installato automaticamente se necessario).</value>
+    <value>Esegui l'installer Windows. LetterLoom richiede .NET 11 (installato automaticamente se necessario).</value>
   </data>
   <data name="Run setup wizard">
-    <value>Esegui procedura guidata</value>
+    <value>Esegui procedura guidata di configurazione</value>
   </data>
   <data name="The wizard detects your hardware (CPU, RAM, VRAM, storage) and suggests the right preset.">
-    <value>La procedura guidata rileva il tuo hardware (CPU, RAM, VRAM, spazio) e suggerisce il preset giusto.</value>
+    <value>La procedura guidata rileva il tuo hardware (CPU, RAM, VRAM, archiviazione) e suggerisce il preset giusto.</value>
   </data>
   <data name="Configure models">
     <value>Configura modelli</value>
@@ -1613,22 +1613,22 @@
     <value>Inizia</value>
   </data>
   <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Inserisci CV, inserisci offerta di lavoro, genera lettera di presentazione. Fatto.</value>
+    <value>Inserisci CV, inserisci annuncio di lavoro, genera lettera di presentazione. Fatto.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Consigliato per PC potenti</value>
   </data>
   <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Migliore qualità locale. Gira anche con 8 GB di VRAM - più lento, ma pienamente funzionale.</value>
+    <value>Migliore qualità locale. Funziona anche con 8 GB VRAM - più lentamente, ma completamente funzionale.</value>
   </data>
   <data name="For mid-range hardware">
     <value>Per hardware di fascia media</value>
   </data>
   <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Più veloce e meno esigente. Buona qualità per la maggior parte delle applicazioni.</value>
+    <value>Più veloce e meno esigente. Buona qualità per la maggior parte delle candidature.</value>
   </data>
   <data name="For weaker PCs">
-    <value>Per PC meno potenti</value>
+    <value>Per PC più deboli</value>
   </data>
   <data name="Bring your own: OpenAI-compatible endpoint. No local hardware required.">
     <value>Porta il tuo: endpoint compatibile con OpenAI. Nessun hardware locale richiesto.</value>
@@ -1655,7 +1655,7 @@
     <value>4 core CPU</value>
   </data>
   <data name="10 GB free disk space">
-    <value>10 GB di spazio libero su disco</value>
+    <value>10 GB di spazio disco libero</value>
   </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (per download e modalità API)</value>
@@ -1667,16 +1667,16 @@
     <value>8+ core CPU</value>
   </data>
   <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB di spazio libero su disco (per Qwen3 30B)</value>
+    <value>20 GB di spazio disco libero (per Qwen3 30B)</value>
   </data>
   <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 viene installato automaticamente se necessario. Senza una GPU dedicata, i modelli locali girano comunque - solo più lentamente. Per la massima velocità, un endpoint API funziona anche su hardware meno potente.</value>
+    <value>.NET 11 viene installato automaticamente se necessario. Senza GPU dedicata, anche i modelli locali funzionano - solo più lentamente. Per la massima velocità, un endpoint API funziona anche su hardware più debole.</value>
   </data>
   <data name="Local storage">
     <value>Archiviazione locale</value>
   </data>
   <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Tutti i dati (CV, lettere di presentazione, impostazioni) sono archiviati in un database SQLite locale sul tuo PC.</value>
+    <value>Tutti i dati (CV, lettere di presentazione, impostazioni) sono memorizzati in un database SQLite locale sul tuo PC.</value>
   </data>
   <data name="Switch anytime">
     <value>Cambia in qualsiasi momento</value>
@@ -1691,7 +1691,7 @@
     <value>Tutto ciò che vuoi sapere prima di acquistare.</value>
   </data>
   <data name="Is LetterLoom really free to try?">
-    <value>LetterLoom è davvero gratuito da provare?</value>
+    <value>LetterLoom è davvero gratis da provare?</value>
   </data>
   <data name="Yes. You can download LetterLoom and create the first">
     <value>Sì. Puoi scaricare LetterLoom e creare le prime</value>
@@ -1700,19 +1700,19 @@
     <value>completamente e senza restrizioni</value>
   </data>
   <data name=". From the 6th cover letter onwards, the result is displayed as a shortened preview image with watermark - but the app remains fully usable. This way you can calmly check whether LetterLoom is right for you.">
-    <value>. Dalla 6ª lettera di presentazione in poi, il risultato viene visualizzato come un'immagine di anteprima ridotta con filigrana - ma l'app rimane completamente utilizzabile. In questo modo puoi verificare con calma se LetterLoom fa al caso tuo.</value>
+    <value>. Dalla 6a lettera di presentazione in poi, il risultato viene mostrato come immagine di anteprima ridotta con filigrana - ma l'app rimane completamente utilizzabile. Così puoi verificare con calma se LetterLoom fa per te.</value>
   </data>
   <data name="Do I need a strong graphics card?">
-    <value>Ho bisogno di una scheda grafica potente?</value>
+    <value>Serve una scheda grafica potente?</value>
   </data>
   <data name="No. The local models run smoothly with">
-    <value>No. I modelli locali girano fluidamente con</value>
+    <value>No. I modelli locali funzionano senza problemi con</value>
   </data>
   <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Funziona anche completamente senza una GPU dedicata - in quel caso una lettera di presentazione richiede un po' più di tempo. Se vuoi la massima velocità, puoi connettere la tua API (OpenAI, OpenRouter, Ollama ...) e non hai bisogno di alcuna potenza di calcolo locale.</value>
+    <value>. Funziona anche interamente senza GPU dedicata - allora una lettera di presentazione richiede un po' più di tempo. Se vuoi la massima velocità, puoi collegare la tua API (OpenAI, OpenRouter, Ollama ...) e non hai affatto bisogno di potenza di calcolo locale.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
-    <value>Dove finiscono i miei dati (CV, offerta di lavoro, lettera di presentazione)?</value>
+    <value>Dove vanno i miei dati (CV, annuncio di lavoro, lettera di presentazione)?</value>
   </data>
   <data name="With local use, your data">
     <value>Con l'uso locale, i tuoi dati</value>
@@ -1730,7 +1730,7 @@
     <value>costruito specificamente per le candidature</value>
   </data>
   <data name=": It automatically compares your CV with the job ad, identifies missing qualifications, filters out redundant skills, and formulates the cover letter according to fixed anti-cliche rules. With ChatGPT, you have to orchestrate these steps yourself each time and write the prompt yourself. LetterLoom does this in one workflow - and optionally locally, without data transfer. A direct comparison can be found in the section above.">
-    <value>: Confronta automaticamente il tuo CV con l'offerta di lavoro, identifica le qualifiche mancanti, filtra le competenze ridondanti e formula la lettera di presentazione secondo regole fisse anti-cliché. Con ChatGPT, devi orchestrare questi passaggi tu stesso ogni volta e scrivere il prompt. LetterLoom lo fa in un unico flusso di lavoro - e opzionalmente in locale, senza trasferimento di dati. Un confronto diretto si trova nella sezione sopra.</value>
+    <value>: confronta automaticamente il tuo CV con l'annuncio di lavoro, identifica le qualifiche mancanti, filtra le competenze ridondanti e formula la lettera di presentazione secondo regole anti-cliché fisse. Con ChatGPT, devi orchestrare questi passaggi da solo ogni volta e scrivere il prompt da solo. LetterLoom lo fa in un unico flusso di lavoro - e opzionalmente in locale, senza trasferimento di dati. Un confronto diretto si trova nella sezione sopra.</value>
   </data>
   <data name="In which languages does LetterLoom work?">
     <value>In quali lingue funziona LetterLoom?</value>
@@ -1739,7 +1739,7 @@
     <value>L'interfaccia utente è disponibile in</value>
   </data>
   <data name=". The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set.">
-    <value>. La lettera di presentazione generata usa automaticamente la lingua dell'offerta di lavoro - indipendentemente dalla lingua dell'interfaccia impostata.</value>
+    <value>. La lettera di presentazione generata utilizza automaticamente la lingua dell'annuncio di lavoro - indipendentemente dalla lingua dell'interfaccia impostata.</value>
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Posso usare la licenza su più PC?</value>
@@ -1757,28 +1757,28 @@
     <value>- ti aiuteremo con il trasferimento.</value>
   </data>
   <data name="Is there a refund?">
-    <value>C'è un rimborso?</value>
+    <value>È previsto un rimborso?</value>
   </data>
   <data name="The purchase is processed via Paddle (Merchant of Record). Statutory withdrawal rules apply - details can be found in our">
-    <value>L'acquisto viene elaborato tramite Paddle (Merchant of Record). Si applicano le norme legali sul diritto di recesso - i dettagli si trovano nella nostra</value>
+    <value>L'acquisto è gestito tramite Paddle (Merchant of Record). Si applicano le norme legali di recesso - i dettagli sono nella nostra</value>
   </data>
   <data name="withdrawal policy">
     <value>politica di recesso</value>
   </data>
   <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom with 5 cover letters for free beforehand, we recommend using the trial before purchasing.">
-    <value>. Per i consumatori, si applica il diritto di recesso di 14 giorni. Poiché puoi testare LetterLoom con 5 lettere di presentazione gratis beforehand, consigliamo di usare la prova prima di acquistare.</value>
+    <value>. Per i consumatori si applica il diritto di recesso di 14 giorni. Poiché puoi testare LetterLoom con 5 lettere di presentazione gratis in anticipo, consigliamo di utilizzare la prova prima dell'acquisto.</value>
   </data>
   <data name="Do I get updates for free?">
-    <value>Ricevo gli aggiornamenti gratis?</value>
+    <value>Ricevo aggiornamenti gratis?</value>
   </data>
   <data name="Yes. Updates within the current major version (1.x) are">
-    <value>Sì. Gli aggiornamenti entro la versione principale attuale (1.x) sono</value>
+    <value>Sì. Gli aggiornamenti all'interno della versione principale corrente (1.x) sono</value>
   </data>
   <data name="Free">
     <value>Gratuiti</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
-    <value>. Dovesse mai apparire una nuova versione principale, ti informeremo in anticipo via email.</value>
+    <value>. Se dovesse mai apparire una nuova versione principale, ti informeremo in anticipo via email.</value>
   </data>
   <data name="Your question isn't listed?">
     <value>La tua domanda non è elencata?</value>
@@ -1787,13 +1787,13 @@
     <value>- di solito rispondiamo entro 1-2 giorni lavorativi.</value>
   </data>
   <data name="One-time EUR 39. No subscription.">
-    <value>39 EUR una tantum. Nessun abbonamento.</value>
+    <value>EUR 39 una tantum. Nessun abbonamento.</value>
   </data>
   <data name="After the first 5 free cover letters, you can unlock LetterLoom at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment.">
-    <value>Dopo le prime 5 lettere di presentazione gratis, puoi sbloccare LetterLoom in qualsiasi momento con un pagamento una tantum - inclusi tutti gli aggiornamenti entro la versione principale. Nessun costo mensile, nessun vincolo contrattuale.</value>
+    <value>Dopo le prime 5 lettere di presentazione gratuite, puoi sbloccare LetterLoom in qualsiasi momento con un pagamento una tantum - inclusi tutti gli aggiornamenti all'interno della versione principale. Nessun costo mensile, nessun impegno contrattuale.</value>
   </data>
   <data name="Price details">
-    <value>Dettagli prezzo</value>
+    <value>Dettagli del prezzo</value>
   </data>
   <data name="Ready to try it out?">
     <value>Pronto a provarlo?</value>
@@ -1805,7 +1805,7 @@
     <value>Beta gratuita (cloud)</value>
   </data>
   <data name="Free during the beta: hosted AI model, no API key needed.">
-    <value>Gratuito durante la beta: modello IA ospitato, nessuna chiave API necessaria.</value>
+    <value>Gratis durante la beta: modello AI ospitato, nessuna chiave API necessaria.</value>
   </data>
   <data name="No download - no API key - no setup">
     <value>Nessun download - nessuna chiave API - nessuna configurazione</value>
@@ -1814,7 +1814,7 @@
     <value>Gratis - un clic - nessun hardware locale richiesto</value>
   </data>
   <data name="No privacy - free model, may be slow or rate-limited - internet required">
-    <value>Nessuna privacy - modello gratuito, potrebbe essere lento o limitato - internet richiesto</value>
+    <value>Nessuna privacy - modello gratuito, può essere lento o con limite di richieste - internet richiesto</value>
   </data>
   <data name="Free beta model activated.">
     <value>Modello beta gratuito attivato.</value>
@@ -1829,7 +1829,7 @@
     <value>Chiudi</value>
   </data>
   <data name="No messages yet.">
-    <value>Nessun messaggio ancora.</value>
+    <value>Ancora nessun messaggio.</value>
   </data>
   <data name="The connection to the model was interrupted. Please try again.">
     <value>La connessione al modello è stata interrotta. Riprova.</value>
@@ -1844,7 +1844,7 @@
     <value>Il modello ha restituito un errore: {0}</value>
   </data>
   <data name="The model returned no text (finish_reason: {0}, model: {1}). Please try again.">
-    <value>Il modello non ha restituito testo (finish_reason: {0}, modello: {1}). Riprova.</value>
+    <value>Il modello non ha restituito testo (finish_reason: {0}, model: {1}). Riprova.</value>
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>La porta {0} è già in uso da un altro programma. Chiudilo e riprova.</value>
@@ -1862,40 +1862,40 @@
     <value>Impossibile leggere la risposta del modello.</value>
   </data>
   <data name="No questions could be extracted. Please run the analysis again; the raw response is shown below.">
-    <value>Impossibile estrarre domande. Esegui di nuovo l'analisi; la risposta grezza è mostrata sotto.</value>
+    <value>Non è stato possibile estrarre domande. Esegui di nuovo l'analisi; la risposta grezza è mostrata sotto.</value>
   </data>
   <data name="The model response could not be read. Please run the analysis again (raw response below).">
     <value>Impossibile leggere la risposta del modello. Esegui di nuovo l'analisi (risposta grezza sotto).</value>
   </data>
   <data name="{0} line(s) added, {1} removed">
-    <value>{0} righe aggiunte, {1} rimosse</value>
+    <value>{0} riga/e aggiunta/e, {1} rimossa/e</value>
   </data>
   <data name="The model output was cut off (token limit). The extended CV is probably incomplete.">
-    <value>L'output del modello è stato interrotto (limite token). Il CV esteso è probabilmente incompleto.</value>
+    <value>L'output del modello è stato troncato (limite di token). Il CV esteso è probabilmente incompleto.</value>
   </data>
   <data name="The extended CV removes or changes {0} line(s) of your CV or is noticeably shorter. Content may be missing - please review before applying.">
-    <value>Il CV esteso rimuove o modifica {0} righe del tuo CV o è notevolmente più corto. Potrebbero mancare contenuti - rivedi prima di applicare.</value>
+    <value>Il CV esteso rimuove o modifica {0} riga/e del tuo CV o è sensibilmente più corto. Potrebbero mancare contenuti - controlla prima di applicare.</value>
   </data>
   <data name="I have reviewed the extended CV and want to apply it anyway.">
-    <value>Ho rivisto il CV esteso e voglio applicarlo comunque.</value>
+    <value>Ho controllato il CV esteso e voglio applicarlo comunque.</value>
   </data>
   <data name="Please confirm that content may be missing before applying.">
     <value>Conferma che potrebbero mancare contenuti prima di applicare.</value>
   </data>
   <data name="Move back to open questions">
-    <value>Sposta di nuovo alle domande aperte</value>
+    <value>Riporta alle domande aperte</value>
   </data>
   <data name="Restore">
     <value>Ripristina</value>
   </data>
   <data name="{0} line(s) are not valid http(s) URLs and were not added:">
-    <value>{0} righe non sono URL http(s) validi e non sono state aggiunte:</value>
+    <value>{0} riga/e non sono URL http(s) validi e non sono stati aggiunti:</value>
   </data>
   <data name="Job ad text saved for this entry. You can now create the cover letter.">
-    <value>Testo dell'offerta di lavoro salvato per questa voce. Ora puoi creare la lettera di presentazione.</value>
+    <value>Testo dell'annuncio di lavoro salvato per questa voce. Ora puoi creare la lettera di presentazione.</value>
   </data>
   <data name="Batch cancelled - {0} OK, {1} skipped, {2} not processed.">
-    <value>Batch annullato - {0} OK, {1} saltate, {2} non elaborate.</value>
+    <value>Batch annullato - {0} OK, {1} saltati, {2} non elaborati.</value>
   </data>
   <data name="Cancelling...">
     <value>Annullamento...</value>
@@ -1904,22 +1904,22 @@
     <value>Impossibile copiare la lettera di presentazione negli appunti.</value>
   </data>
   <data name="Please copy the cover letter manually from the list.">
-    <value>Copia manualmente la lettera di presentazione dall'elenco.</value>
+    <value>Copia manualmente la lettera di presentazione dalla lista.</value>
   </data>
   <data name="All of them are already in your skills table.">
-    <value>Sono tutte già nella tua tabella delle competenze.</value>
+    <value>Sono tutti già nella tua tabella delle competenze.</value>
   </data>
   <data name="Stop after the current step">
     <value>Ferma dopo il passaggio corrente</value>
   </data>
   <data name="Paste job ad text">
-    <value>Incolla testo offerta di lavoro</value>
+    <value>Incolla testo annuncio di lavoro</value>
   </data>
   <data name="Paste the job ad text copied from your browser. It will be stored for the selected entry.">
-    <value>Incolla il testo dell'offerta di lavoro copiato dal browser. Verrà memorizzato per la voce selezionata.</value>
+    <value>Incolla il testo dell'annuncio di lavoro copiato dal browser. Verrà memorizzato per la voce selezionata.</value>
   </data>
   <data name="Full cover letter only with a license.">
-    <value>Lettera di presentazione completa solo con una licenza.</value>
+    <value>Lettera di presentazione completa solo con licenza.</value>
   </data>
   <data name="Without a license key, only a partially redacted preview is shown.">
     <value>Senza una chiave di licenza, viene mostrata solo un'anteprima parzialmente oscurata.</value>
@@ -1931,61 +1931,61 @@
     <value>Inserisci chiave di licenza</value>
   </data>
   <data name="Copying the cover letter requires a license. You can buy one online.">
-    <value>Copiare la lettera di presentazione richiede una licenza. Puoi acquistarne una online.</value>
+    <value>La copia della lettera di presentazione richiede una licenza. Puoi acquistarne una online.</value>
   </data>
   <data name="Browser could not be opened: {0}">
     <value>Impossibile aprire il browser: {0}</value>
   </data>
   <data name="Create cover letter via cloud ({0} of {1} left today)">
-    <value>Crea lettera di presentazione via cloud ({0} di {1} rimaste oggi)</value>
+    <value>Crea lettera di presentazione tramite cloud ({0} di {1} rimaste oggi)</value>
   </data>
   <data name="Without a license you can create {0} cover letters per day via the cloud.">
-    <value>Senza licenza puoi creare {0} lettere di presentazione al giorno via cloud.</value>
+    <value>Senza licenza puoi creare {0} lettere di presentazione al giorno tramite il cloud.</value>
   </data>
   <data name="Until you set up your own model in Setup, you can create {0} cover letters per day via the cloud.">
-    <value>Finché non configuri il tuo modello in Configurazione, puoi creare {0} lettere di presentazione al giorno via cloud.</value>
+    <value>Finché non configuri il tuo modello in Configurazione, puoi creare {0} lettere di presentazione al giorno tramite il cloud.</value>
   </data>
   <data name="You have used today's {0} cloud cover letters. Try again tomorrow or buy a license.">
-    <value>Hai usato le {0} lettere di presentazione cloud di oggi. Riprova domani o acquista una licenza.</value>
+    <value>Hai esaurito le {0} lettere di presentazione cloud di oggi. Riprova domani o acquista una licenza.</value>
   </data>
   <data name="Creating cover letter via cloud...">
-    <value>Creazione lettera di presentazione via cloud...</value>
+    <value>Creazione lettera di presentazione tramite cloud...</value>
   </data>
   <data name="Cover letter created via cloud. {0} of {1} left today.">
-    <value>Lettera di presentazione creata via cloud. {0} di {1} rimaste oggi.</value>
+    <value>Lettera di presentazione creata tramite cloud. {0} di {1} rimaste oggi.</value>
   </data>
   <data name="Free trial">
     <value>Prova gratuita</value>
   </data>
   <data name="{0} free cover letters every day">
-    <value>{0} lettere di presentazione gratis ogni giorno</value>
+    <value>{0} lettere di presentazione gratuite ogni giorno</value>
   </data>
   <data name="Click [Free trial] next to a job ad.">
-    <value>Fai clic su [Prova gratuita] accanto a un'offerta di lavoro.</value>
+    <value>Fai clic su [Prova gratuita] accanto a un annuncio di lavoro.</value>
   </data>
   <data name="{0} of {1} left today">
     <value>{0} di {1} rimaste oggi</value>
   </data>
   <data name="Free trial via the cloud">
-    <value>Prova gratuita via cloud</value>
+    <value>Prova gratuita tramite il cloud</value>
   </data>
   <data name="The free trial is not reliable.">
     <value>La prova gratuita non è affidabile.</value>
   </data>
   <data name="It uses a free AI model (openrouter/free). OpenRouter decides which model answers, so quality varies from run to run.">
-    <value>Usa un modello IA gratuito (openrouter/free). OpenRouter decide quale modello risponde, quindi la qualità varia da esecuzione a esecuzione.</value>
+    <value>Utilizza un modello AI gratuito (openrouter/free). OpenRouter decide quale modello risponde, quindi la qualità varia da esecuzione a esecuzione.</value>
   </data>
   <data name="The model may be slow, overloaded or not respond at all.">
-    <value>Il modello potrebbe essere lento, sovraccarico o non rispondere affatto.</value>
+    <value>Il modello può essere lento, sovraccarico o non rispondere affatto.</value>
   </data>
   <data name="Your job ad and CV are sent to the cloud for processing.">
-    <value>La tua offerta di lavoro e il CV vengono inviati al cloud per l'elaborazione.</value>
+    <value>Il tuo annuncio di lavoro e il CV vengono inviati al cloud per l'elaborazione.</value>
   </data>
   <data name="A trial only counts if a cover letter is actually created.">
     <value>Una prova conta solo se viene effettivamente creata una lettera di presentazione.</value>
   </data>
   <data name="For reliable results, use a license with your own local model or API key.">
-    <value>Per risultati affidabili, usa una licenza con il tuo modello locale o chiave API.</value>
+    <value>Per risultati affidabili, usa una licenza con il tuo modello locale o la tua chiave API.</value>
   </data>
   <data name="Start anyway ({0} of {1} left today)">
     <value>Avvia comunque ({0} di {1} rimaste oggi)</value>
@@ -1997,13 +1997,13 @@
     <value>Il modello non è configurato.</value>
   </data>
   <data name="The model is not configured. Please set it up under Setup.">
-    <value>Il modello non è configurato. Configuralo sotto Configurazione.</value>
+    <value>Il modello non è configurato. Configuralo in Configurazione.</value>
   </data>
   <data name="Language model">
     <value>Modello linguistico</value>
   </data>
   <data name="One model is used for both the job ad analysis and the cover letter.">
-    <value>Un solo modello viene usato sia per l'analisi dell'offerta di lavoro che per la lettera di presentazione.</value>
+    <value>Un solo modello viene usato sia per l'analisi dell'annuncio di lavoro che per la lettera di presentazione.</value>
   </data>
   <data name="Model downloaded.">
     <value>Modello scaricato.</value>
@@ -2012,7 +2012,7 @@
     <value>20 GB disco - 32+ GB RAM - più lento dell'API</value>
   </data>
   <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Lettere di presentazione non perfette quanto quelle di Qwen3 - 10 GB disco - 16+ GB RAM</value>
+    <value>Lettere di presentazione non perfette - 10 GB disco - 16+ GB RAM</value>
   </data>
   <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
     <value>Qualità migliore. Richiede circa 20 GB di spazio, 32+ GB RAM.</value>
@@ -2021,10 +2021,10 @@
     <value>Più veloce, meno memoria. Richiede circa 10 GB di spazio, 16+ GB RAM.</value>
   </data>
   <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Il download può essere di 10-20 GB a seconda del modello e potrebbe richiedere diversi minuti. Nel frattempo puoi continuare a usare l'app.</value>
+    <value>Il download può essere di 10-20 GB a seconda del modello e può richiedere diversi minuti. Puoi continuare a usare l'app nel frattempo.</value>
   </data>
   <data name="Downloading model...">
-    <value>Download modello...</value>
+    <value>Download del modello...</value>
   </data>
   <data name="Use Phase 1 and Phase 2 to create your cover letter.">
     <value>Usa Fase 1 e Fase 2 per creare la tua lettera di presentazione.</value>
@@ -2036,10 +2036,10 @@
     <value>Nessuna voce aperta senza lettera di presentazione.</value>
   </data>
   <data name="Cover letters finished - {0} created, {1} skipped.">
-    <value>Lettere di presentazione terminate - {0} create, {1} saltate.</value>
+    <value>Lettere di presentazione completate - {0} create, {1} saltate.</value>
   </data>
   <data name="Practical AI tools for Windows and .NET. Fair one-time prices and open source under MIT." xml:space="preserve">
-		<value>Strumenti IA pratici per Windows e .NET. Prezzi equi una tantum e open source sotto licenza MIT.</value>
+		<value>Strumenti AI pratici per Windows e .NET. Prezzi equi una tantum e open source sotto MIT.</value>
 	</data>
   <data name="Apps" xml:space="preserve">
 		<value>App</value>
@@ -2072,16 +2072,16 @@
 		<value>Scarica</value>
 	</data>
   <data name="Practical AI tools for Windows and .NET" xml:space="preserve">
-		<value>Strumenti IA pratici per Windows e .NET</value>
+		<value>Strumenti AI pratici per Windows e .NET</value>
 	</data>
   <data name="Practical AI tools that" xml:space="preserve">
-		<value>Strumenti IA pratici che</value>
+		<value>Strumenti AI pratici che</value>
 	</data>
   <data name="run on your terms" xml:space="preserve">
 		<value>funzionano alle tue condizioni</value>
 	</data>
   <data name="Desktop apps for everyday tasks and open-source tools for .NET developers. Local AI where possible, your own API where you prefer - and fair prices without subscriptions." xml:space="preserve">
-		<value>App desktop per compiti quotidiani e strumenti open source per sviluppatori .NET. IA locale dove possibile, la tua API dove preferisci - e prezzi equi senza abbonamenti.</value>
+		<value>App desktop per attività quotidiane e strumenti open source per sviluppatori .NET. AI locale dove possibile, la tua API dove preferisci - e prezzi equi senza abbonamenti.</value>
 	</data>
   <data name="Explore the apps" xml:space="preserve">
 		<value>Esplora le app</value>
@@ -2093,7 +2093,7 @@
 		<value>Open source per sviluppatori .NET</value>
 	</data>
   <data name="Build tools under the MIT license. Free to use, free to change, available on NuGet and GitHub." xml:space="preserve">
-		<value>Strumenti di build sotto licenza MIT. Gratuiti da usare, gratuiti da modificare, disponibili su NuGet e GitHub.</value>
+		<value>Strumenti di build sotto licenza MIT. Liberi di usare, liberi di modificare, disponibili su NuGet e GitHub.</value>
 	</data>
   <data name="How NetAi builds software" xml:space="preserve">
 		<value>Come NetAi costruisce software</value>
@@ -2102,7 +2102,7 @@
 		<value>Locale prima di tutto</value>
 	</data>
   <data name="Every AI tool can run against a local model, so your data can stay on your machine." xml:space="preserve">
-		<value>Ogni strumento IA può funzionare con un modello locale, così i tuoi dati possono restare sulla tua macchina.</value>
+		<value>Ogni strumento AI può funzionare con un modello locale, così i tuoi dati possono restare sulla tua macchina.</value>
 	</data>
   <data name="Any OpenAI-compatible endpoint" xml:space="preserve">
 		<value>Qualsiasi endpoint compatibile con OpenAI</value>
@@ -2114,10 +2114,10 @@
 		<value>Nessun abbonamento</value>
 	</data>
   <data name="Paid apps are a one-time purchase. Try them first, pay only if they help you." xml:space="preserve">
-		<value>Le app a pagamento sono un acquisto una tantum. Provale prima, paga solo se ti aiutano.</value>
+		<value>Le app a pagamento sono un acquisto una tantum. Provalo prima, paga solo se ti aiutano.</value>
 	</data>
   <data name="Built with .NET" xml:space="preserve">
-		<value>Costruito con .NET</value>
+		<value>Realizzato con .NET</value>
 	</data>
   <data name="Questions or ideas?" xml:space="preserve">
 		<value>Domande o idee?</value>
@@ -2138,13 +2138,13 @@
 		<value>Dopo l'acquisto, Paddle invia la chiave via email. Assomiglia a questo:</value>
 	</data>
   <data name="Open the license dialog" xml:space="preserve">
-		<value>Apri la finestra della licenza</value>
+		<value>Apri la finestra di licenza</value>
 	</data>
   <data name="Start LetterLoom and choose" xml:space="preserve">
 		<value>Avvia LetterLoom e scegli</value>
 	</data>
   <data name="Help → Enter license" xml:space="preserve">
-		<value>Guida → Inserisci licenza</value>
+		<value>Aiuto → Inserisci licenza</value>
 	</data>
   <data name="from the menu." xml:space="preserve">
 		<value>dal menu.</value>
@@ -2153,7 +2153,7 @@
 		<value>Incolla e conferma</value>
 	</data>
   <data name="Paste the key, click 'Activate' - and all features are unlocked immediately. No internet connection required for activation." xml:space="preserve">
-		<value>Incolla la chiave, fai clic su 'Attiva' - e tutte le funzionalità vengono sbloccate immediatamente. Nessuna connessione internet richiesta per l'attivazione.</value>
+		<value>Incolla la chiave, fai clic su 'Attiva' - e tutte le funzionalità sono sbloccate immediatamente. Nessuna connessione internet richiesta per l'attivazione.</value>
 	</data>
   <data name="Tip:" xml:space="preserve">
 		<value>Suggerimento:</value>
@@ -2162,16 +2162,16 @@
 		<value>Puoi usare la licenza su un PC. Se vuoi spostarla su un nuovo computer, contattaci tramite il</value>
 	</data>
   <data name="Troubleshooting" xml:space="preserve">
-		<value>Risoluzione problemi</value>
+		<value>Risoluzione dei problemi</value>
 	</data>
   <data name="'Invalid license' - check for typos, the key contains no spaces." xml:space="preserve">
-		<value>'Licenza non valida' - controlla gli errori di battitura, la chiave non contiene spazi.</value>
+		<value>'Licenza non valida' - controlla errori di battitura, la chiave non contiene spazi.</value>
 	</data>
   <data name="No email received? Check the spam folder or contact us." xml:space="preserve">
 		<value>Nessuna email ricevuta? Controlla la cartella spam o contattaci.</value>
 	</data>
   <data name="License lost? Write to us - we'll resend it." xml:space="preserve">
-		<value>Licenza persa? Scrivici - te la rispediamo.</value>
+		<value>Licenza persa? Scrivici - te la invieremo di nuovo.</value>
 	</data>
   <data name="Or download the portable version (no installation required)" xml:space="preserve">
 		<value>Oppure scarica la versione portatile (nessuna installazione richiesta)</value>
@@ -2180,13 +2180,13 @@
 		<value>Versione portatile</value>
 	</data>
   <data name="EUR0" xml:space="preserve">
-		<value>0 EUR</value>
+		<value>EUR0</value>
 	</data>
   <data name="EUR0-20/month" xml:space="preserve">
-		<value>0-20 EUR/mese</value>
+		<value>EUR0-20/mese</value>
 	</data>
   <data name="The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set." xml:space="preserve">
-		<value>La lettera di presentazione generata usa automaticamente la lingua dell'offerta di lavoro - indipendentemente dalla lingua dell'interfaccia impostata.</value>
+		<value>La lettera di presentazione generata utilizza automaticamente la lingua dell'annuncio di lavoro - indipendentemente dalla lingua dell'interfaccia impostata.</value>
 	</data>
   <data name="5 cover letters for free" xml:space="preserve">
 		<value>5 lettere di presentazione gratis</value>
@@ -2195,7 +2195,7 @@
 		<value>Prezzi - LetterLoom</value>
 	</data>
   <data name="Unlock LetterLoom forever - including all updates within version 1.x." xml:space="preserve">
-		<value>Sblocca LetterLoom per sempre - inclusi tutti gli aggiornamenti entro la versione 1.x.</value>
+		<value>Sblocca LetterLoom per sempre - inclusi tutti gli aggiornamenti all'interno della versione 1.x.</value>
 	</data>
   <data name="Full version" xml:space="preserve">
 		<value>Versione completa</value>
@@ -2210,10 +2210,10 @@
 		<value>Lettere di presentazione illimitate</value>
 	</data>
   <data name="All updates within version 1.x" xml:space="preserve">
-		<value>Tutti gli aggiornamenti entro la versione 1.x</value>
+		<value>Tutti gli aggiornamenti all'interno della versione 1.x</value>
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
-		<value>IA locale o la tua API</value>
+		<value>AI locale o la tua API</value>
 	</data>
   <data name="License for one PC" xml:space="preserve">
 		<value>Licenza per un PC</value>
@@ -2222,7 +2222,7 @@
 		<value>Diritto di recesso di 14 giorni</value>
 	</data>
   <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Acquista ora per 39 EUR</value>
+		<value>Acquista ora per EUR 39</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Il checkout non è ancora configurato.</value>
@@ -2231,7 +2231,7 @@
 		<value>Pagamento sicuro tramite Paddle. La chiave di licenza viene inviata via email immediatamente dopo l'acquisto.</value>
 	</data>
   <data name="Not sure yet? Download LetterLoom and create 5 cover letters for free before you decide." xml:space="preserve">
-		<value>Non sei ancora sicuro? Scarica LetterLoom e crea 5 lettere di presentazione gratis prima di decidere.</value>
+		<value>Ancora non sicuro? Scarica LetterLoom e crea 5 lettere di presentazione gratis prima di decidere.</value>
 	</data>
   <data name="Page not found - NetAi" xml:space="preserve">
 		<value>Pagina non trovata - NetAi</value>
@@ -2261,10 +2261,10 @@
 		<value>Scopri di più</value>
 	</data>
   <data name="Coming soon" xml:space="preserve">
-		<value>In arrivo</value>
+		<value>Prossimamente</value>
 	</data>
   <data name="Pricing will be announced at launch." xml:space="preserve">
-		<value>I prezzi saranno annunciati al lancio.</value>
+		<value>Il prezzo sarà annunciato al lancio.</value>
 	</data>
   <data name="Secure payment via Paddle (Merchant of Record). The license key is sent by email immediately after purchase." xml:space="preserve">
 		<value>Pagamento sicuro tramite Paddle (Merchant of Record). La chiave di licenza viene inviata via email immediatamente dopo l'acquisto.</value>
@@ -2279,7 +2279,7 @@
 		<value>Grazie per il tuo acquisto!</value>
 	</data>
   <data name="Your license key is on its way. Paddle will send it to the email address you provided during checkout - usually within a few minutes." xml:space="preserve">
-		<value>La tua chiave di licenza è in arrivo. Paddle la invierà all'indirizzo email fornito durante il checkout - solitamente entro pochi minuti.</value>
+		<value>La tua chiave di licenza è in arrivo. Paddle la invierà all'indirizzo email fornito durante il checkout - di solito entro pochi minuti.</value>
 	</data>
   <data name="Download LetterLoom" xml:space="preserve">
 		<value>Scarica LetterLoom</value>
@@ -2294,10 +2294,10 @@
 		<value>Controlla la tua casella di posta per un'email da Paddle con la tua chiave di licenza.</value>
 	</data>
   <data name="Open LetterLoom and go to Help → Enter license." xml:space="preserve">
-		<value>Apri LetterLoom e vai su Guida → Inserisci licenza.</value>
+		<value>Apri LetterLoom e vai su Aiuto → Inserisci licenza.</value>
 	</data>
   <data name="Paste the key and confirm - all features are unlocked immediately." xml:space="preserve">
-		<value>Incolla la chiave e conferma - tutte le funzionalità vengono sbloccate immediatamente.</value>
+		<value>Incolla la chiave e conferma - tutte le funzionalità sono sbloccate immediatamente.</value>
 	</data>
   <data name="No email received? Check your spam folder or contact us via" xml:space="preserve">
 		<value>Nessuna email ricevuta? Controlla la cartella spam o contattaci tramite</value>
@@ -2306,7 +2306,7 @@
 		<value>Il problema</value>
 	</data>
   <data name="You add a new string to Resources.resx, and from then on Resources.de.resx and Resources.fr.resx are out of date. Nobody notices until a user sees English text in the middle of a German screen. Translating by hand, or copying strings into a chat window, is slow and easy to forget." xml:space="preserve">
-		<value>Aggiungi una nuova stringa a Resources.resx e da allora in poi Resources.de.resx e Resources.fr.resx sono obsoleti. Nessuno se ne accorge finché un utente non vede testo inglese in mezzo a una schermata tedesca. Tradurre a mano o copiare stringhe in una finestra di chat è lento e facile da dimenticare.</value>
+		<value>Aggiungi una nuova stringa a Resources.resx, e da quel momento Resources.de.resx e Resources.fr.resx sono obsoleti. Nessuno se ne accorge finché un utente non vede testo inglese nel mezzo di una schermata tedesca. Tradurre a mano, o copiare stringhe in una finestra di chat, è lento e facile da dimenticare.</value>
 	</data>
   <data name="What it does" xml:space="preserve">
 		<value>Cosa fa</value>
@@ -2321,13 +2321,13 @@
 		<value>Riempie solo le lacune:</value>
 	</data>
   <data name="empty or missing entries. Existing translations are never sent and never overwritten." xml:space="preserve">
-		<value>voci vuote o mancanti. Le traduzioni esistenti non vengono mai inviate né sovrascritte.</value>
+		<value>voci vuote o mancanti. Le traduzioni esistenti non vengono mai inviate e mai sovrascritte.</value>
 	</data>
   <data name="Keeps placeholders intact:" xml:space="preserve">
 		<value>Mantiene i segnaposto intatti:</value>
 	</data>
   <data name="a translation whose {0}, {name} or %s differs from the source is discarded and retried on the next build." xml:space="preserve">
-		<value>una traduzione il cui {0}, {name} o %s differisce dalla sorgente viene scartata e ritentata alla prossima build.</value>
+		<value>una traduzione il cui {0}, {name} o %s differisce dall'originale viene scartata e ritentata alla build successiva.</value>
 	</data>
   <data name="Translates in context:" xml:space="preserve">
 		<value>Traduce nel contesto:</value>
@@ -2348,19 +2348,19 @@
 		<value>Il tuo Resources.resx neutro contiene Save e Total: {0}, e le tue impostazioni elencano il tedesco come lingua di destinazione. Esegui dotnet build:</value>
 	</data>
   <data name="Resources.de.resx now exists and contains, for example, Speichern and Gesamt: {0}. The new file is embedded in the same build." xml:space="preserve">
-		<value>Resources.de.resx ora esiste e contiene, ad esempio, Speichern e Gesamt: {0}. Il nuovo file è incorporato nella stessa build.</value>
+		<value>Resources.de.resx ora esiste e contiene, per esempio, Speichern e Gesamt: {0}. Il nuovo file è incorporato nella stessa build.</value>
 	</data>
   <data name="Add the package to the project that owns the .resx files:" xml:space="preserve">
 		<value>Aggiungi il pacchetto al progetto che possiede i file .resx:</value>
 	</data>
   <data name="Build once. This creates aitranssettings.json and its JSON schema in the project folder." xml:space="preserve">
-		<value>Esegui la build una volta. Questo crea aitranssettings.json e il suo schema JSON nella cartella del progetto.</value>
+		<value>Compila una volta. Questo crea aitranssettings.json e il suo schema JSON nella cartella del progetto.</value>
 	</data>
   <data name="Set your languages and endpoint in aitranssettings.json, for example for a local Ollama server:" xml:space="preserve">
-		<value>Imposta le tue lingue e l'endpoint in aitranssettings.json, ad esempio per un server Ollama locale:</value>
+		<value>Imposta le tue lingue e l'endpoint in aitranssettings.json, per esempio per un server Ollama locale:</value>
 	</data>
   <data name="Make sure the model server is running, then build again." xml:space="preserve">
-		<value>Assicurati che il server del modello sia in esecuzione, poi esegui di nuovo la build.</value>
+		<value>Assicurati che il server del modello sia in esecuzione, poi compila di nuovo.</value>
 	</data>
   <data name="Privacy and limitations" xml:space="preserve">
 		<value>Privacy e limitazioni</value>
@@ -2372,19 +2372,19 @@
 		<value>Se mancano traduzioni e l'endpoint non è raggiungibile, la build fallisce. Per saltarla per una build, imposta la proprietà MSBuild ResxTranslatorEnabled su false.</value>
 	</data>
   <data name="Machine translations can be wrong. Review the changes before you commit them." xml:space="preserve">
-		<value>Le traduzioni automatiche possono essere errate. Rivedi le modifiche prima di eseguirne il commit.</value>
+		<value>Le traduzioni automatiche possono essere sbagliate. Rivedi le modifiche prima di commetterle.</value>
 	</data>
   <data name="Full documentation and configuration reference in the README on GitHub." xml:space="preserve">
-		<value>Documentazione completa e riferimento alla configurazione nel README su GitHub.</value>
+		<value>Documentazione completa e riferimento di configurazione nel README su GitHub.</value>
 	</data>
   <data name="You know which methods need tests, but writing them keeps losing to other work. Template generators produce tests that assert nothing. If you ask an LLM directly, you get invented types, wrong usings and code that does not build. NetAI.TestGenerator gives the model a fixed test skeleton and only keeps tests that compile." xml:space="preserve">
-		<value>Sai quali metodi necessitano di test, ma scriverli perde sempre contro altri lavori. I generatori di template producono test che non asseriscono nulla. Se chiedi direttamente a un LLM, ottieni tipi inventati, using sbagliati e codice che non compila. NetAI.TestGenerator fornisce al modello uno scheletro di test fisso e mantiene solo i test che compilano.</value>
+		<value>Sai quali metodi hanno bisogno di test, ma scriverli perde sempre contro altro lavoro. I generatori di template producono test che non asseriscono nulla. Se chiedi direttamente a un LLM, ottieni tipi inventati, using sbagliati e codice che non compila. NetAI.TestGenerator fornisce al modello uno scheletro di test fisso e mantiene solo i test che compilano.</value>
 	</data>
   <data name="Checks every method" xml:space="preserve">
 		<value>Controlla ogni metodo</value>
 	</data>
   <data name="and tells you if it can be tested directly, only through reflection, or needs refactoring first, and why." xml:space="preserve">
-		<value>e ti dice se può essere testato direttamente, solo tramite reflection, o necessita di refactoring prima, e perché.</value>
+		<value>e ti dice se può essere testato direttamente, solo tramite reflection, o se necessita prima di refactoring, e perché.</value>
 	</data>
   <data name="Writes tests" xml:space="preserve">
 		<value>Scrive test</value>
@@ -2396,7 +2396,7 @@
 		<value>Mantiene solo i test che compilano:</value>
 	</data>
   <data name="build errors go back to the model for repair, and anything still broken is discarded." xml:space="preserve">
-		<value>gli errori di build tornano al modello per la riparazione e tutto ciò che è ancora rotto viene scartato.</value>
+		<value>gli errori di build tornano al modello per la riparazione, e qualsiasi cosa ancora rotta viene scartata.</value>
 	</data>
   <data name="Skips methods that already have tests," xml:space="preserve">
 		<value>Salta i metodi che hanno già test,</value>
@@ -2405,10 +2405,10 @@
 		<value>così puoi eseguirlo di nuovo in qualsiasi momento.</value>
 	</data>
   <data name="Runs on every build" xml:space="preserve">
-		<value>Gira ad ogni build</value>
+		<value>Funziona a ogni build</value>
 	</data>
   <data name="if you want it to (NuGet package) or on demand (netai command line)." xml:space="preserve">
-		<value>se lo desideri (pacchetto NuGet) o su richiesta (riga di comando netai).</value>
+		<value>se lo vuoi (pacchetto NuGet) o su richiesta (riga di comando netai).</value>
 	</data>
   <data name="For a Calculator class with a Divide method, you run:" xml:space="preserve">
 		<value>Per una classe Calculator con un metodo Divide, esegui:</value>
@@ -2417,31 +2417,31 @@
 		<value>Ottieni tests/UnitTests/MyApp.Tests/CalculatorTests.cs, già compilato rispetto al tuo codice. Un risultato tipico; il contenuto esatto dipende dal tuo modello:</value>
 	</data>
   <data name="You need the .NET 11 SDK, a .sln or .slnx file above your project, and an OpenAI-compatible LLM endpoint." xml:space="preserve">
-		<value>Hai bisogno dell'SDK .NET 11, di un file .sln o .slnx sopra il tuo progetto e di un endpoint LLM compatibile con OpenAI.</value>
+		<value>Ti servono l'SDK .NET 11, un file .sln o .slnx sopra il tuo progetto e un endpoint LLM compatibile con OpenAI.</value>
 	</data>
   <data name="Add the package to the project you want tests for:" xml:space="preserve">
 		<value>Aggiungi il pacchetto al progetto per cui vuoi i test:</value>
 	</data>
   <data name="Build once. This creates aisettings.json next to your project." xml:space="preserve">
-		<value>Esegui la build una volta. Questo crea aisettings.json accanto al tuo progetto.</value>
+		<value>Compila una volta. Questo crea aisettings.json accanto al tuo progetto.</value>
 	</data>
   <data name="Point aiConfiguration in aisettings.json at your model, for example a local Ollama server:" xml:space="preserve">
-		<value>Indirizza aiConfiguration in aisettings.json al tuo modello, ad esempio un server Ollama locale:</value>
+		<value>Punta aiConfiguration in aisettings.json al tuo modello, per esempio un server Ollama locale:</value>
 	</data>
   <data name="Build again. New tests appear in tests/UnitTests/[YourProject].Tests." xml:space="preserve">
-		<value>Esegui di nuovo la build. I nuovi test appaiono in tests/UnitTests/[YourProject].Tests.</value>
+		<value>Compila di nuovo. Nuovi test appaiono in tests/UnitTests/[YourProject].Tests.</value>
 	</data>
   <data name="The source code of each method under test is sent to the configured endpoint. With a local server, nothing leaves your machine." xml:space="preserve">
-		<value>Il codice sorgente di ogni metodo sotto test viene inviato all'endpoint configurato. Con un server locale, nulla lascia la tua macchina.</value>
+		<value>Il codice sorgente di ogni metodo in test viene inviato all'endpoint configurato. Con un server locale, nulla lascia la tua macchina.</value>
 	</data>
   <data name="C# only. Your project needs a .sln or .slnx file in a parent folder." xml:space="preserve">
-		<value>Solo C#. Il tuo progetto ha bisogno di un file .sln o .slnx in una cartella padre.</value>
+		<value>Solo C#. Il tuo progetto necessita di un file .sln o .slnx in una cartella superiore.</value>
 	</data>
   <data name="Test quality depends on the model. Read the generated tests before you rely on them." xml:space="preserve">
-		<value>La qualità dei test dipende dal modello. Leggi i test generati prima di fidarti di loro.</value>
+		<value>La qualità dei test dipende dal modello. Leggi i test generati prima di affidarti a loro.</value>
 	</data>
   <data name="Full documentation, CLI options and configuration reference in the README on GitHub." xml:space="preserve">
-		<value>Documentazione completa, opzioni CLI e riferimento alla configurazione nel README su GitHub.</value>
+		<value>Documentazione completa, opzioni CLI e riferimento di configurazione nel README su GitHub.</value>
 	</data>
   <data name="View on GitHub" xml:space="preserve">
 		<value>Vedi su GitHub</value>
@@ -2450,43 +2450,43 @@
 		<value>Non ancora disponibile.</value>
 	</data>
   <data name="Tailored cover letters from a job ad and your CV." xml:space="preserve">
-		<value>Lettere di presentazione su misura da un'offerta di lavoro e dal tuo CV.</value>
+		<value>Lettere di presentazione su misura da un annuncio di lavoro e il tuo CV.</value>
 	</data>
   <data name="LetterLoom compares the job ad with your CV, shows missing skills and writes a cover letter for that specific role - with local AI on your PC or your own API." xml:space="preserve">
-		<value>LetterLoom confronta l'offerta di lavoro con il tuo CV, mostra le competenze mancanti e scrive una lettera di presentazione per quel ruolo specifico - con IA locale sul tuo PC o la tua API.</value>
+		<value>LetterLoom confronta l'annuncio di lavoro con il tuo CV, mostra le competenze mancanti e scrive una lettera di presentazione per quel ruolo specifico - con AI locale sul tuo PC o la tua API.</value>
 	</data>
   <data name="Fills in the missing translations of your .resx files every time you build." xml:space="preserve">
-		<value>Compila le traduzioni mancanti dei tuoi file .resx ogni volta che esegui la build.</value>
+		<value>Riempie le traduzioni mancanti dei tuoi file .resx ogni volta che compili.</value>
 	</data>
   <data name="An MSBuild task that creates missing language files and translates only the gaps with any OpenAI-compatible LLM - placeholders stay intact, existing translations are never touched." xml:space="preserve">
-		<value>Un'attività MSBuild che crea file di lingua mancanti e traduce solo le lacune con qualsiasi LLM compatibile con OpenAI - i segnaposto restano intatti, le traduzioni esistenti non vengono mai toccate.</value>
+		<value>Un task MSBuild che crea i file di lingua mancanti e traduce solo le lacune con qualsiasi LLM compatibile con OpenAI - i segnaposto restano intatti, le traduzioni esistenti non vengono mai toccate.</value>
 	</data>
   <data name="Unit tests for your C# code that already compile, written by an LLM." xml:space="preserve">
-		<value>Test unitari per il tuo codice C# che già compilano, scritti da un LLM.</value>
+		<value>Unit test per il tuo codice C# che già compilano, scritti da un LLM.</value>
 	</data>
   <data name="Analyses your code with the C# compiler, gives the model a fixed test skeleton and keeps only tests that build - from your build (NuGet) or from the netai command line." xml:space="preserve">
 		<value>Analizza il tuo codice con il compilatore C#, fornisce al modello uno scheletro di test fisso e mantiene solo i test che compilano - dalla tua build (NuGet) o dalla riga di comando netai.</value>
 	</data>
   <data name="Fit check and missing skills before you write" xml:space="preserve">
-		<value>Controllo di idoneità e competenze mancanti prima di scrivere</value>
+		<value>Verifica di idoneità e competenze mancanti prima di scrivere</value>
 	</data>
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Le domande sulle lacune estendono il tuo CV</value>
 	</data>
   <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>IA locale, cloud beta gratuito o la tua API</value>
+		<value>AI locale, cloud beta gratuito o la tua API</value>
 	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
-		<value>5 lettere di presentazione gratis, poi 39 EUR una tantum</value>
+		<value>5 lettere di presentazione gratis, poi EUR 39 una tantum</value>
 	</data>
   <data name="Creates missing satellite .resx files" xml:space="preserve">
-		<value>Crea file .resx satellite mancanti</value>
+		<value>Crea i file satellite .resx mancanti</value>
 	</data>
   <data name="Translates only empty or missing entries" xml:space="preserve">
-		<value>Traduce solo voci vuote o mancanti</value>
+		<value>Traduce solo le voci vuote o mancanti</value>
 	</data>
   <data name="Discards translations with broken placeholders" xml:space="preserve">
-		<value>Scarta traduzioni con segnaposto rotti</value>
+		<value>Scarta le traduzioni con segnaposto rotti</value>
 	</data>
   <data name="Local server or hosted API" xml:space="preserve">
 		<value>Server locale o API ospitata</value>
@@ -2501,7 +2501,7 @@
 		<value>Salta i metodi che hanno già test</value>
 	</data>
   <data name="Runs on every build or on demand" xml:space="preserve">
-		<value>Gira ad ogni build o su richiesta</value>
+		<value>Funziona a ogni build o su richiesta</value>
 	</data>
   <data name="Windows 10/11 - try it for free - no registration required" xml:space="preserve">
 		<value>Windows 10/11 - provalo gratis - nessuna registrazione richiesta</value>
@@ -2510,7 +2510,7 @@
 		<value>2 lettere di presentazione cloud al giorno incluse</value>
 	</data>
   <data name="Download LetterLoom and use it without a license for as long as you like. Without a license, every cover letter is shown as a" xml:space="preserve">
-		<value>Scarica LetterLoom e usalo senza licenza finché vuoi. Senza licenza, ogni lettera di presentazione viene mostrata come</value>
+		<value>Scarica LetterLoom e usalo senza licenza per tutto il tempo che vuoi. Senza licenza, ogni lettera di presentazione viene mostrata come</value>
 	</data>
   <data name="partially redacted preview image with watermark" xml:space="preserve">
 		<value>immagine di anteprima parzialmente oscurata con filigrana</value>
@@ -2519,52 +2519,52 @@
 		<value>Inoltre, puoi creare</value>
 	</data>
   <data name="2 cover letters per day via the free cloud" xml:space="preserve">
-		<value>2 lettere di presentazione al giorno via cloud gratuito</value>
+		<value>2 lettere di presentazione al giorno tramite il cloud gratuito</value>
 	</data>
   <data name="- no API key, no local model needed. This way you can see what LetterLoom can do and then decide whether you want to unlock the full text for a one-time EUR 39." xml:space="preserve">
-		<value>- nessuna chiave API, nessun modello locale necessario. In questo modo puoi vedere cosa può fare LetterLoom e poi decidere se sbloccare il testo completo per 39 EUR una tantum.</value>
+		<value>- nessuna chiave API, nessun modello locale necessario. Così puoi vedere cosa può fare LetterLoom e poi decidere se vuoi sbloccare il testo completo per EUR 39 una tantum.</value>
 	</data>
   <data name="Free preview, no time limit" xml:space="preserve">
-		<value>Anteprima gratuita, nessun limite di tempo</value>
+		<value>Anteprima gratuita, senza limite di tempo</value>
 	</data>
   <data name="Yes. You can download LetterLoom and use it without a time limit. Without a license, cover letters are shown as a" xml:space="preserve">
-		<value>Sì. Puoi scaricare LetterLoom e usarlo senza limiti di tempo. Senza licenza, le lettere di presentazione sono mostrate come</value>
+		<value>Sì. Puoi scaricare LetterLoom e usarlo senza limite di tempo. Senza licenza, le lettere di presentazione vengono mostrate come</value>
 	</data>
   <data name="partially redacted preview with watermark" xml:space="preserve">
 		<value>anteprima parzialmente oscurata con filigrana</value>
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
-		<value>, e copiare il testo completo è bloccato. Il cloud gratuito ti permette di creare 2 lettere di presentazione al giorno senza il tuo modello. Usa modelli ospitati gratuiti, quindi velocità e qualità possono variare. Con una licenza per 39 EUR, ottieni il testo completo.</value>
+		<value>, e la copia del testo completo è bloccata. Il cloud gratuito ti permette di creare 2 lettere di presentazione al giorno senza il tuo modello. Utilizza modelli ospitati gratuiti, quindi velocità e qualità possono variare. Con una licenza da EUR 39, ottieni il testo completo.</value>
 	</data>
   <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. Per i consumatori, si applica il diritto di recesso di 14 giorni. Poiché puoi testare LetterLoom gratis beforehand, consigliamo di usare la prova prima di acquistare.</value>
+		<value>. Per i consumatori si applica il diritto di recesso di 14 giorni. Poiché puoi testare LetterLoom gratis in anticipo, consigliamo di utilizzare la prova prima dell'acquisto.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
-		<value>Prova LetterLoom finché vuoi e sblocca le lettere di presentazione complete in qualsiasi momento con un pagamento una tantum - inclusi tutti gli aggiornamenti entro la versione principale. Nessun costo mensile, nessun vincolo contrattuale.</value>
+		<value>Testa LetterLoom per tutto il tempo che vuoi e sblocca le lettere di presentazione complete in qualsiasi momento con un pagamento una tantum - inclusi tutti gli aggiornamenti all'interno della versione principale. Nessun costo mensile, nessun impegno contrattuale.</value>
 	</data>
   <data name="Download LetterLoom and try it for free - no registration, no time limit." xml:space="preserve">
 		<value>Scarica LetterLoom e provalo gratis - nessuna registrazione, nessun limite di tempo.</value>
 	</data>
   <data name="Not sure yet? Download LetterLoom and try it for free before you decide: a redacted preview of every cover letter and 2 cloud cover letters per day." xml:space="preserve">
-		<value>Non sei ancora sicuro? Scarica LetterLoom e provalo gratis prima di decidere: un'anteprima oscurata di ogni lettera di presentazione e 2 lettere di presentazione cloud al giorno.</value>
+		<value>Ancora non sicuro? Scarica LetterLoom e provalo gratis prima di decidere: un'anteprima oscurata di ogni lettera di presentazione e 2 lettere di presentazione cloud al giorno.</value>
 	</data>
   <data name="Free to try, full text for EUR 39 one-time" xml:space="preserve">
-		<value>Gratis da provare, testo completo per 39 EUR una tantum</value>
+		<value>Prova gratuita, testo completo per EUR 39 una tantum</value>
 	</data>
   <data name="find any photo or video" xml:space="preserve">
 		<value>trova qualsiasi foto o video</value>
 	</data>
   <data name="Find your photos and videos" xml:space="preserve">
-		<value>Trova le tue foto e video</value>
+		<value>Trova le tue foto e i tuoi video</value>
 	</data>
   <data name="the way you remember them" xml:space="preserve">
-		<value>come li ricordi</value>
+		<value>nel modo in cui li ricordi</value>
 	</data>
   <data name="Find any photo or video by who is in it, when and where it was taken, and what it shows." xml:space="preserve">
-		<value>Trova qualsiasi foto o video da chi c'è dentro, quando e dove è stata scattata, e cosa mostra.</value>
+		<value>Trova qualsiasi foto o video in base a chi c'è, quando e dove è stato scattato e cosa mostra.</value>
 	</data>
   <data name="Search your photos and videos the way you would describe them. Faces, content and places are analyzed on your PC; an AI model is optional." xml:space="preserve">
-		<value>Cerca le tue foto e video come li descriveresti. Volti, contenuti e luoghi vengono analizzati sul tuo PC; un modello IA è opzionale.</value>
+		<value>Cerca le tue foto e i tuoi video come li descriveresti. Volti, contenuti e luoghi vengono analizzati sul tuo PC; un modello AI è opzionale.</value>
 	</data>
   <data name="Search by person, place, date and content" xml:space="preserve">
 		<value>Cerca per persona, luogo, data e contenuto</value>
@@ -2576,7 +2576,7 @@
 		<value>Ordina video, riconosce serie e film</value>
 	</data>
   <data name="Free for up to 500 files, unlimited for EUR 39 one-time" xml:space="preserve">
-		<value>Gratis fino a 500 file, illimitato per 39 EUR una tantum</value>
+		<value>Gratis fino a 500 file, illimitato per EUR 39 una tantum</value>
 	</data>
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>Il download sarà disponibile qui a breve.</value>
@@ -2591,84 +2591,1476 @@
 		<value>Sabine in vacanza estiva</value>
 	</data>
   <data name="Once you have named Sabine's face, the app shows what it understood: the person, the summer months and the content. Below that, it lists the matching photos and videos. If nothing fits well, it tells you and offers the closest items." xml:space="preserve">
-		<value>Una volta che hai nominato il volto di Sabine, l'app mostra cosa ha capito: la persona, i mesi estivi e il contenuto. Sotto, elenca le foto e i video corrispondenti. Se nulla corrisponde bene, te lo dice e offre gli elementi più vicini.</value>
+		<value>Dopo aver nominato il volto di Sabine, l'app mostra cosa ha compreso: la persona, i mesi estivi e il contenuto. Sotto, elenca le foto e i video corrispondenti. Se nulla si adatta bene, te lo dice e offre gli elementi più vicini.</value>
 	</data>
   <data name="Finds content" xml:space="preserve">
 		<value>Trova contenuti</value>
 	</data>
   <data name="Type what you want to see, such as 'snow 2021', in your own language." xml:space="preserve">
-		<value>Digita cosa vuoi vedere, come 'neve 2021', nella tua lingua.</value>
+		<value>Digita ciò che vuoi vedere, come 'neve 2021', nella tua lingua.</value>
 	</data>
   <data name="Finds people" xml:space="preserve">
 		<value>Trova persone</value>
 	</data>
   <data name="Similar faces are grouped. You name a group and confirm further suggestions." xml:space="preserve">
-		<value>I volti simili vengono raggruppati. Dai un nome a un gruppo e confermi ulteriori suggerimenti.</value>
+		<value>I volti simili vengono raggruppati. Nomini un gruppo e confermi ulteriori suggerimenti.</value>
 	</data>
   <data name="Finds places" xml:space="preserve">
 		<value>Trova luoghi</value>
 	</data>
   <data name="The GPS position stored in a file becomes a place name, so 'Rome' finds your Rome photos." xml:space="preserve">
-		<value>La posizione GPS memorizzata in un file diventa un nome di luogo, quindi 'Roma' trova le tue foto di Roma.</value>
+		<value>La posizione GPS memorizzata in un file diventa un nome di luogo, così 'Roma' trova le tue foto di Roma.</value>
 	</data>
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Ordina i tuoi video</value>
 	</data>
   <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Episodi, film, video brevi, documentari e le tue registrazioni sono tenuti separati.</value>
+		<value>Episodi, film, video brevi, documentari e le tue registrazioni vengono tenuti separati.</value>
 	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Riconosce serie e film</value>
 	</data>
   <data name="Adds the title, season and episode. This works best with an AI model." xml:space="preserve">
-		<value>Aggiunge titolo, stagione ed episodio. Funziona meglio con un modello IA.</value>
+		<value>Aggiunge titolo, stagione ed episodio. Funziona meglio con un modello AI.</value>
 	</data>
   <data name="Download and run the installer or the portable version." xml:space="preserve">
 		<value>Scarica ed esegui l'installer o la versione portatile.</value>
 	</data>
   <data name="On the Images page, click 'Download AI components'. This is a one-time download of roughly half a gigabyte." xml:space="preserve">
-		<value>Nella pagina Immagini, fai clic su 'Scarica componenti IA'. È un download una tantum di circa mezzo gigabyte.</value>
+		<value>Nella pagina Immagini, fai clic su 'Scarica componenti AI'. Questo è un download una tantum di circa mezzo gigabyte.</value>
 	</data>
   <data name="Drag a folder onto the window or add it under Collections. Subfolders are included." xml:space="preserve">
-		<value>Trascina una cartella sulla finestra o aggiungila sotto Raccolte. Le sottocartelle sono incluse.</value>
+		<value>Trascina una cartella sulla finestra o aggiungila in Collezioni. Le sottocartelle sono incluse.</value>
 	</data>
   <data name="When the analysis is done, open the People tab and name a few faces." xml:space="preserve">
-		<value>Quando l'analisi è finita, apri la scheda Persone e nomina alcuni volti.</value>
+		<value>Quando l'analisi è completa, apri la scheda Persone e nomina alcuni volti.</value>
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Premi Ctrl+K e cerca.</value>
 	</data>
   <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Opzionale: scegli un modello IA in Configurazione. L'app capisce così ricerche più complesse e riconosce più video. La ricerca funziona anche senza.</value>
+		<value>Opzionale: scegli un modello AI in Configurazione. L'app comprende allora ricerche più complesse e riconosce più video. La ricerca funziona senza.</value>
 	</data>
   <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Niente internet su quel PC? Estrai il pacchetto offline accanto al file di setup prima di eseguirlo.</value>
+		<value>Nessun internet su quel PC? Estrai il pacchetto offline accanto al file di setup prima di eseguirlo.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Scarica pacchetto offline</value>
 	</data>
   <data name="When you reach the free limit, everything already in your library stays available." xml:space="preserve">
-		<value>Quando raggiungi il limite gratuito, tutto ciò che è già nella tua libreria resta disponibile.</value>
+		<value>Quando raggiungi il limite gratuito, tutto ciò che è già nella tua libreria rimane disponibile.</value>
 	</data>
   <data name="Free version" xml:space="preserve">
 		<value>Versione gratuita</value>
 	</data>
   <data name="Up to 2 collections (folders you add)" xml:space="preserve">
-		<value>Fino a 2 raccolte (cartelle che aggiungi)</value>
+		<value>Fino a 2 collezioni (cartelle che aggiungi)</value>
 	</data>
   <data name="500 photos and videos in total" xml:space="preserve">
 		<value>500 foto e video in totale</value>
 	</data>
   <data name="Unlimited collections, photos and videos" xml:space="preserve">
-		<value>Raccolte, foto e video illimitati</value>
+		<value>Collezioni, foto e video illimitati</value>
 	</data>
   <data name="Lifetime license for one user" xml:space="preserve">
 		<value>Licenza a vita per un utente</value>
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
-		<value>Tutti gli aggiornamenti entro la stessa versione principale</value>
+		<value>Tutti gli aggiornamenti all'interno della stessa versione principale</value>
 	</data>
   <data name="Your files stay untouched." xml:space="preserve">
 		<value>I tuoi file restano intatti.</value>
+	</data>
+  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
+		<value>L'app non li sposta, rinomina o modifica; mantiene la propria libreria.</value>
+	</data>
+  <data name="Local by default." xml:space="preserve">
+		<value>Locale per impostazione predefinita.</value>
+	</data>
+  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
+		<value>Riconoscimento facciale, ricerca di contenuti e nomi di luoghi girano sul tuo PC.</value>
+	</data>
+  <data name="Online AI model, only if you set one up:" xml:space="preserve">
+		<value>Modello AI online, solo se ne configuri uno:</value>
+	</data>
+  <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
+		<value>Il fornitore riceve il tuo testo di ricerca e, per riconoscere i file, dettagli come nomi di file e cartelle, didascalie e l'inizio dei sottotitoli. I nuovi video vengono inviati automaticamente dopo ogni scansione; puoi disattivarlo in Impostazioni. I fotogrammi fissi vengono inviati solo se lo attivi.</value>
+	</data>
+  <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
+		<value>Ricerca web, solo con la tua chiave Brave Search o Tavily:</value>
+	</data>
+  <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
+		<value>Il servizio riceve termini di ricerca costruiti da titoli, nomi di interpreti, didascalie e parole chiave.</value>
+	</data>
+  <data name="Names of people:" xml:space="preserve">
+		<value>Nomi di persone:</value>
+	</data>
+  <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
+		<value>La tua lista di persone private non viene inviata a servizi online. Un nome può comunque essere inviato se lo digiti in una ricerca con un modello online, o se appare in un nome di file, nome di cartella o didascalia. Per le persone contrassegnate come pubbliche, l'app può cercare la data di nascita su Wikidata.</value>
+	</data>
+  <data name="Hardware:" xml:space="preserve">
+		<value>Hardware:</value>
+	</data>
+  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
+		<value>Un modello AI locale richiede almeno 16 GB di memoria e 10-20 GB di spazio disco libero. Alcuni richiedono anche una scheda grafica adatta e l'app Strata separata. La configurazione controlla il tuo PC e mostra cosa è adatto.</value>
+	</data>
+  <data name="Recognition makes mistakes." xml:space="preserve">
+		<value>Il riconoscimento commette errori.</value>
+	</data>
+  <data name="You can correct names, titles and video types by hand." xml:space="preserve">
+		<value>Puoi correggere nomi, titoli e tipi di video a mano.</value>
+	</data>
+  <data name="Interface languages:" xml:space="preserve">
+		<value>Lingue dell'interfaccia:</value>
+	</data>
+  <data name="Local - Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>Locale - Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Runs with the separate Strata app. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>Funziona con l'app Strata separata. Usa la scheda grafica, il resto gira dalla RAM.</value>
+	</data>
+  <data name="NVIDIA RTX or recent AMD card, 4+ GB VRAM (12 GB recommended)" xml:space="preserve">
+		<value>Scheda NVIDIA RTX o AMD recente, 4+ GB VRAM (12 GB consigliati)</value>
+	</data>
+  <data name="For RTX and recent AMD cards" xml:space="preserve">
+		<value>Per schede RTX e AMD recenti</value>
+	</data>
+  <data name="Coming with the next update" xml:space="preserve">
+		<value>In arrivo con il prossimo aggiornamento</value>
+	</data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+		<value>. CV, annunci di lavoro e lettere di presentazione sono memorizzati in un database SQLite locale sul tuo disco rigido. Nessuna registrazione e nessuna telemetria. Se usi il cloud gratuito o colleghi la tua API, il CV e l'annuncio di lavoro vengono inviati a quel fornitore AI.</value>
+	</data>
+  <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
+		<value>Inglese, russo, arabo e cinese tradizionale</value>
+	</data>
+  <data name="The four setup variants" xml:space="preserve">
+		<value>Le quattro varianti di configurazione</value>
+	</data>
+  <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
+		<value>App desktop e librerie scritte in C#, con WPF e Blazor.</value>
+	</data>
+  <data name="Forgot password" xml:space="preserve">
+		<value>Password dimenticata</value>
+	</data>
+  <data name="Forgot password?" xml:space="preserve">
+		<value>Password dimenticata?</value>
+	</data>
+  <data name="Reset password" xml:space="preserve">
+		<value>Reimposta password</value>
+	</data>
+  <data name="If the email address exists, a reset link has been sent." xml:space="preserve">
+		<value>Se l'indirizzo email esiste, è stato inviato un link di reimpostazione.</value>
+	</data>
+  <data name="Email address" xml:space="preserve">
+		<value>Indirizzo email</value>
+	</data>
+  <data name="Request link" xml:space="preserve">
+		<value>Richiedi link</value>
+	</data>
+  <data name="Back to sign in" xml:space="preserve">
+		<value>Torna al login</value>
+	</data>
+  <data name="Sign in" xml:space="preserve">
+		<value>Accedi</value>
+	</data>
+  <data name="Sign in here" xml:space="preserve">
+		<value>Accedi qui</value>
+	</data>
+  <data name="Password" xml:space="preserve">
+		<value>Password</value>
+	</data>
+  <data name="Stay signed in" xml:space="preserve">
+		<value>Resta connesso</value>
+	</data>
+  <data name="Don't have an account yet?" xml:space="preserve">
+		<value>Non hai ancora un account?</value>
+	</data>
+  <data name="Register now" xml:space="preserve">
+		<value>Registrati ora</value>
+	</data>
+  <data name="Register" xml:space="preserve">
+		<value>Registrati</value>
+	</data>
+  <data name="Create account" xml:space="preserve">
+		<value>Crea account</value>
+	</data>
+  <data name="Confirm password" xml:space="preserve">
+		<value>Conferma password</value>
+	</data>
+  <data name="Already have an account?" xml:space="preserve">
+		<value>Hai già un account?</value>
+	</data>
+  <data name="Set new password" xml:space="preserve">
+		<value>Imposta nuova password</value>
+	</data>
+  <data name="Create new password" xml:space="preserve">
+		<value>Crea nuova password</value>
+	</data>
+  <data name="New password" xml:space="preserve">
+		<value>Nuova password</value>
+	</data>
+  <data name="Change password" xml:space="preserve">
+		<value>Cambia password</value>
+	</data>
+  <data name="Password changed. Redirecting..." xml:space="preserve">
+		<value>Password cambiata. Reindirizzamento...</value>
+	</data>
+  <data name="Current password" xml:space="preserve">
+		<value>Password attuale</value>
+	</data>
+  <data name="Confirm new password" xml:space="preserve">
+		<value>Conferma nuova password</value>
+	</data>
+  <data name="Update" xml:space="preserve">
+		<value>Aggiorna</value>
+	</data>
+  <data name="My profile" xml:space="preserve">
+		<value>Il mio profilo</value>
+	</data>
+  <data name="Edit profile" xml:space="preserve">
+		<value>Modifica profilo</value>
+	</data>
+  <data name="Profile updated!" xml:space="preserve">
+		<value>Profilo aggiornato!</value>
+	</data>
+  <data name="First name" xml:space="preserve">
+		<value>Nome</value>
+	</data>
+  <data name="Last name" xml:space="preserve">
+		<value>Cognome</value>
+	</data>
+  <data name="Questions, feedback, or a problem? Write to us - we usually respond within 1-2 business days." xml:space="preserve">
+		<value>Domande, feedback o un problema? Scrivici - di solito rispondiamo entro 1-2 giorni lavorativi.</value>
+	</data>
+  <data name="Thank you! Your message has been sent." xml:space="preserve">
+		<value>Grazie! Il tuo messaggio è stato inviato.</value>
+	</data>
+  <data name="Website (please leave empty)" xml:space="preserve">
+		<value>Sito web (lascia vuoto)</value>
+	</data>
+  <data name="Name" xml:space="preserve">
+		<value>Nome</value>
+	</data>
+  <data name="Email" xml:space="preserve">
+		<value>Email</value>
+	</data>
+  <data name="Subject" xml:space="preserve">
+		<value>Oggetto</value>
+	</data>
+  <data name="Message" xml:space="preserve">
+		<value>Messaggio</value>
+	</data>
+  <data name="Sending..." xml:space="preserve">
+		<value>Invio...</value>
+	</data>
+  <data name="Send message" xml:space="preserve">
+		<value>Invia messaggio</value>
+	</data>
+  <data name="Please wait a moment and try again." xml:space="preserve">
+		<value>Attendi un momento e riprova.</value>
+	</data>
+  <data name="The message could not be sent." xml:space="preserve">
+		<value>Impossibile inviare il messaggio.</value>
+	</data>
+  <data name="The message could not be sent: {0}" xml:space="preserve">
+		<value>Impossibile inviare il messaggio: {0}</value>
+	</data>
+  <data name="Server error: {0}" xml:space="preserve">
+		<value>Errore del server: {0}</value>
+	</data>
+  <data name="Please enter your name." xml:space="preserve">
+		<value>Inserisci il tuo nome.</value>
+	</data>
+  <data name="The name must be 2-100 characters long." xml:space="preserve">
+		<value>Il nome deve essere di 2-100 caratteri.</value>
+	</data>
+  <data name="Please enter your email address." xml:space="preserve">
+		<value>Inserisci il tuo indirizzo email.</value>
+	</data>
+  <data name="Please enter a valid email address." xml:space="preserve">
+		<value>Inserisci un indirizzo email valido.</value>
+	</data>
+  <data name="The email address must not exceed 200 characters." xml:space="preserve">
+		<value>L'indirizzo email non deve superare i 200 caratteri.</value>
+	</data>
+  <data name="Please enter a subject." xml:space="preserve">
+		<value>Inserisci un oggetto.</value>
+	</data>
+  <data name="The subject must not exceed 150 characters." xml:space="preserve">
+		<value>L'oggetto non deve superare i 150 caratteri.</value>
+	</data>
+  <data name="Please enter a message." xml:space="preserve">
+		<value>Inserisci un messaggio.</value>
+	</data>
+  <data name="The message must be 10-4000 characters long." xml:space="preserve">
+		<value>Il messaggio deve essere di 10-4000 caratteri.</value>
+	</data>
+  <data name="Please enter a password." xml:space="preserve">
+		<value>Inserisci una password.</value>
+	</data>
+  <data name="The password must be at least 6 characters long." xml:space="preserve">
+		<value>La password deve essere di almeno 6 caratteri.</value>
+	</data>
+  <data name="Please confirm your password." xml:space="preserve">
+		<value>Conferma la tua password.</value>
+	</data>
+  <data name="The passwords do not match." xml:space="preserve">
+		<value>Le password non corrispondono.</value>
+	</data>
+  <data name="The Paddle checkout could not be loaded. Please check your internet connection." xml:space="preserve">
+		<value>Impossibile caricare il checkout Paddle. Controlla la tua connessione internet.</value>
+	</data>
+  <data name="Purchasing is not available yet. Please try again later." xml:space="preserve">
+		<value>L'acquisto non è ancora disponibile. Riprova più tardi.</value>
+	</data>
+  <data name="The checkout could not be opened. Please try again later." xml:space="preserve">
+		<value>Impossibile aprire il checkout. Riprova più tardi.</value>
+	</data>
+  <data name="Made with .NET 11 and Blazor WASM" xml:space="preserve">
+		<value>Realizzato con .NET 11 e Blazor WASM</value>
+	</data>
+  <data name="FAQ" xml:space="preserve">
+		<value>FAQ</value>
+	</data>
+  <data name="e.g." xml:space="preserve">
+		<value>es.</value>
+	</data>
+  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
+    <value>Chi ha 32 GB RAM e 44 GB di spazio libero può usare il più grande Qwen3 30B e ottenere lettere di presentazione ancora migliori. Per la massima velocità senza hardware proprio, è adatto un endpoint API (es. OpenAI, OpenRouter, Azure OpenAI o un Ollama locale). La procedura guidata di configurazione rileva automaticamente il tuo hardware e suggerisce il preset giusto.</value>
+  </data>
+  <data name="The three setup variants">
+    <value>Le tre varianti di configurazione</value>
+  </data>
+  <data name="18 GB free disk space">
+    <value>18 GB di spazio disco libero</value>
+  </data>
+  <data name="44 GB free disk space (for Qwen3 30B)">
+    <value>44 GB di spazio disco libero (per Qwen3 30B)</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
+    <value>. CV, annunci di lavoro e lettere di presentazione sono memorizzati in un database SQLite locale sul tuo disco rigido. Nessuna connessione cloud, nessuna registrazione e nessuna telemetria. Solo se colleghi volontariamente un'API i contenuti vengono inviati all'endpoint di tua scelta.</value>
+  </data>
+  <data name="German, English, Italian, and Russian">
+    <value>Tedesco, inglese, italiano e russo</value>
+  </data>
+  <data name="Desktop apps and libraries written in C# on .NET 11, with WPF and Blazor." xml:space="preserve">
+		<value>App desktop e librerie scritte in C# su .NET 11, con WPF e Blazor.</value>
+	</data>
+  <data name="Sort photos and videos by the people in them." xml:space="preserve">
+		<value>Ordina foto e video in base alle persone che contengono.</value>
+	</data>
+  <data name="Face recognition for your photo and video collection, processed locally on your PC." xml:space="preserve">
+		<value>Riconoscimento facciale per la tua collezione di foto e video, elaborato localmente sul tuo PC.</value>
+	</data>
+  <data name="License" xml:space="preserve">
+		<value>Licenza</value>
+	</data>
+  <data name="Homepage" xml:space="preserve">
+		<value>Homepage</value>
+	</data>
+  <data name="Documentation, feedback, changelog and legal." xml:space="preserve">
+		<value>Documentazione, feedback, changelog e note legali.</value>
+	</data>
+  <data name="Getting started" xml:space="preserve">
+		<value>Per iniziare</value>
+	</data>
+  <data name="Open Setup and choose a preset (Local Large, Local Small or Your own API)." xml:space="preserve">
+		<value>Apri Configurazione e scegli un preset (Locale Grande, Locale Piccolo o La tua API).</value>
+	</data>
+  <data name="Wait until both models show a green checkmark." xml:space="preserve">
+		<value>Attendi finché entrambi i modelli mostrano un segno di spunta verde.</value>
+	</data>
+  <data name="Start the LLM engine in the sidebar." xml:space="preserve">
+		<value>Avvia il motore LLM nella barra laterale.</value>
+	</data>
+  <data name="On Vacancies, add a URL or paste a job ad." xml:space="preserve">
+		<value>In Posizioni, aggiungi un URL o incolla un annuncio di lavoro.</value>
+	</data>
+  <data name="Open Setup" xml:space="preserve">
+		<value>Apri Configurazione</value>
+	</data>
+  <data name="Feedback and error reporting" xml:space="preserve">
+		<value>Feedback e segnalazione errori</value>
+	</data>
+  <data name="Found a bug? Missing a feature? Please send us a short message." xml:space="preserve">
+		<value>Trovato un bug? Manca una funzionalità? Inviaci un breve messaggio.</value>
+	</data>
+  <data name="Send email" xml:space="preserve">
+		<value>Invia email</value>
+	</data>
+  <data name="Copy diagnostics" xml:space="preserve">
+		<value>Copia diagnostica</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines - no CV or job-ad data." xml:space="preserve">
+		<value>La diagnostica contiene versione, sistema operativo, stato del modello e le ultime righe di log - nessun dato di CV o annunci di lavoro.</value>
+	</data>
+  <data name="Changelog" xml:space="preserve">
+		<value>Changelog</value>
+	</data>
+  <data name="First release." xml:space="preserve">
+		<value>Prima release.</value>
+	</data>
+  <data name="Full changelog" xml:space="preserve">
+		<value>Changelog completo</value>
+	</data>
+  <data name="Privacy Policy" xml:space="preserve">
+		<value>Informativa sulla privacy</value>
+	</data>
+  <data name="Diagnostic copied to clipboard." xml:space="preserve">
+		<value>Diagnostica copiata negli appunti.</value>
+	</data>
+  <data name="Import CV from file" xml:space="preserve">
+		<value>Importa CV da file</value>
+	</data>
+  <data name="Paste your CV here or use [Import CV from file] to load a PDF/DOCX/TXT." xml:space="preserve">
+		<value>Incolla il tuo CV qui o usa [Importa CV da file] per caricare un PDF/DOCX/TXT.</value>
+	</data>
+  <data name="Choose a file (.txt, .pdf, .docx) with your existing CV. The text will be extracted, then optionally structured by the AI into the standard markdown format." xml:space="preserve">
+		<value>Scegli un file (.txt, .pdf, .docx) con il tuo CV esistente. Il testo verrà estratto, poi opzionalmente strutturato dall'AI nel formato markdown standard.</value>
+	</data>
+  <data name="Browse..." xml:space="preserve">
+		<value>Sfoglia...</value>
+	</data>
+  <data name="Raw text extracted ({0} chars). Click [Structure with AI] to convert it into the standard markdown format." xml:space="preserve">
+		<value>Testo grezzo estratto ({0} caratteri). Fai clic su [Struttura con AI] per convertirlo nel formato markdown standard.</value>
+	</data>
+  <data name="Review the structured CV below, then click [Apply to CV] to save it." xml:space="preserve">
+		<value>Controlla il CV strutturato qui sotto, poi fai clic su [Applica al CV] per salvarlo.</value>
+	</data>
+  <data name="Structure with AI" xml:space="preserve">
+		<value>Struttura con AI</value>
+	</data>
+  <data name="No text extracted from the file." xml:space="preserve">
+		<value>Nessun testo estratto dal file.</value>
+	</data>
+  <data name="Read failed: {0}" xml:space="preserve">
+		<value>Lettura non riuscita: {0}</value>
+	</data>
+  <data name="Structuring failed - no output." xml:space="preserve">
+		<value>Strutturazione non riuscita - nessun output.</value>
+	</data>
+  <data name="Structuring failed: {0}" xml:space="preserve">
+		<value>Strutturazione non riuscita: {0}</value>
+	</data>
+  <data name="Imported CV applied and saved." xml:space="preserve">
+		<value>CV importato applicato e salvato.</value>
+	</data>
+  <data name="The extracted text is too short ({0} words, at least {1} required)." xml:space="preserve">
+		<value>Il testo estratto è troppo breve ({0} parole, ne servono almeno {1}).</value>
+	</data>
+  <data name="Activate the full version of LetterLoom." xml:space="preserve">
+		<value>Attiva la versione completa di LetterLoom.</value>
+	</data>
+  <data name="Pro license active" xml:space="preserve">
+		<value>Licenza Pro attiva</value>
+	</data>
+  <data name="All features are unlocked on this PC." xml:space="preserve">
+		<value>Tutte le funzionalità sono sbloccate su questo PC.</value>
+	</data>
+  <data name="License ID" xml:space="preserve">
+		<value>ID licenza</value>
+	</data>
+  <data name="Customer" xml:space="preserve">
+		<value>Cliente</value>
+	</data>
+  <data name="Tier" xml:space="preserve">
+		<value>Livello</value>
+	</data>
+  <data name="Issued" xml:space="preserve">
+		<value>Emessa</value>
+	</data>
+  <data name="Expires" xml:space="preserve">
+		<value>Scade</value>
+	</data>
+  <data name="Never" xml:space="preserve">
+		<value>Mai</value>
+	</data>
+  <data name="Actions" xml:space="preserve">
+		<value>Azioni</value>
+	</data>
+  <data name="Deactivating removes the license from this PC. You can activate it again at any time." xml:space="preserve">
+		<value>La disattivazione rimuove la licenza da questo PC. Puoi attivarla di nuovo in qualsiasi momento.</value>
+	</data>
+  <data name="Deactivate on this PC" xml:space="preserve">
+		<value>Disattiva su questo PC</value>
+	</data>
+  <data name="Paste your license key here. You can find it in the email you received after purchase." xml:space="preserve">
+		<value>Incolla qui la tua chiave di licenza. La trovi nell'email ricevuta dopo l'acquisto.</value>
+	</data>
+  <data name="Activate" xml:space="preserve">
+		<value>Attiva</value>
+	</data>
+  <data name="Buy license" xml:space="preserve">
+		<value>Acquista licenza</value>
+	</data>
+  <data name="Where do I get a license?" xml:space="preserve">
+		<value>Dove trovo una licenza?</value>
+	</data>
+  <data name="Open the pricing page and complete the purchase via Paddle." xml:space="preserve">
+		<value>Apri la pagina dei prezzi e completa l'acquisto tramite Paddle.</value>
+	</data>
+  <data name="You will receive an email with your license key (usually within a few minutes)." xml:space="preserve">
+		<value>Riceverai un'email con la tua chiave di licenza (di solito entro pochi minuti).</value>
+	</data>
+  <data name="Copy the key and paste it in the field above." xml:space="preserve">
+		<value>Copia la chiave e incollala nel campo sopra.</value>
+	</data>
+  <data name="Click 'Activate' – done." xml:space="preserve">
+		<value>Fai clic su 'Attiva' – fatto.</value>
+	</data>
+  <data name="License activated successfully." xml:space="preserve">
+		<value>Licenza attivata con successo.</value>
+	</data>
+  <data name="Activation failed." xml:space="preserve">
+		<value>Attivazione non riuscita.</value>
+	</data>
+  <data name="Deactivate the license on this PC?" xml:space="preserve">
+		<value>Disattivare la licenza su questo PC?</value>
+	</data>
+  <data name="License deactivated." xml:space="preserve">
+		<value>Licenza disattivata.</value>
+	</data>
+  <data name="The license key format is invalid. Please check for typos." xml:space="preserve">
+		<value>Il formato della chiave di licenza non è valido. Controlla errori di battitura.</value>
+	</data>
+  <data name="The license key is invalid or has been tampered with." xml:space="preserve">
+		<value>La chiave di licenza non è valida o è stata manomessa.</value>
+	</data>
+  <data name="This license is for a different product." xml:space="preserve">
+		<value>Questa licenza è per un prodotto diverso.</value>
+	</data>
+  <data name="This license has expired." xml:space="preserve">
+		<value>Questa licenza è scaduta.</value>
+	</data>
+  <data name="An error occurred while verifying the license." xml:space="preserve">
+		<value>Si è verificato un errore durante la verifica della licenza.</value>
+	</data>
+  <data name="Unknown error." xml:space="preserve">
+		<value>Errore sconosciuto.</value>
+	</data>
+  <data name="One-time payment. No subscription. No hidden costs." xml:space="preserve">
+		<value>Pagamento una tantum. Nessun abbonamento. Nessun costo nascosto.</value>
+	</data>
+  <data name="One-time payment, incl. VAT" xml:space="preserve">
+		<value>Pagamento una tantum, IVA inclusa</value>
+	</data>
+  <data name="Buy now in browser" xml:space="preserve">
+		<value>Acquista ora nel browser</value>
+	</data>
+  <data name="The checkout opens in your default browser. After purchase you will receive the license key by email." xml:space="preserve">
+		<value>Il checkout si apre nel tuo browser predefinito. Dopo l'acquisto riceverai la chiave di licenza via email.</value>
+	</data>
+  <data name="What you get" xml:space="preserve">
+		<value>Cosa ottieni</value>
+	</data>
+  <data name="Local LLM support (no API costs)" xml:space="preserve">
+		<value>Supporto LLM locale (nessun costo API)</value>
+	</data>
+  <data name="Bring your own API keys" xml:space="preserve">
+		<value>Porta le tue chiavi API</value>
+	</data>
+  <data name="German, English, Italian, Russian UI" xml:space="preserve">
+		<value>Interfaccia in tedesco, inglese, italiano, russo</value>
+	</data>
+  <data name="Already have a license?" xml:space="preserve">
+		<value>Hai già una licenza?</value>
+	</data>
+  <data name="Open the license dialog to activate the full version." xml:space="preserve">
+		<value>Apri la finestra di licenza per attivare la versione completa.</value>
+	</data>
+  <data name="Runs with the Strata engine. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>Funziona con il motore Strata. Usa la scheda grafica, il resto gira dalla RAM.</value>
+	</data>
+  <data name="No token costs - privacy - fast on 12 GB graphics cards" xml:space="preserve">
+		<value>Nessun costo token - privacy - veloce su schede grafiche da 12 GB</value>
+	</data>
+  <data name="Strata must be installed - 11 GB disk - NVIDIA RTX or recent AMD card" xml:space="preserve">
+		<value>Strata deve essere installato - 11 GB disco - NVIDIA RTX o scheda AMD recente</value>
+	</data>
+  <data name="Personal data" xml:space="preserve">
+		<value>Dati personali</value>
+	</data>
+  <data name="Used in the signature of every generated cover letter. These values belong to you as the user, not to the app vendor." xml:space="preserve">
+		<value>Usati nella firma di ogni lettera di presentazione generata. Questi valori appartengono a te come utente, non al fornitore dell'app.</value>
+	</data>
+  <data name="Please fill in all three fields - otherwise cover letters will have an empty signature." xml:space="preserve">
+		<value>Compila tutti e tre i campi - altrimenti le lettere di presentazione avranno una firma vuota.</value>
+	</data>
+  <data name="Your full name" xml:space="preserve">
+		<value>Il tuo nome completo</value>
+	</data>
+  <data name="City" xml:space="preserve">
+		<value>Città</value>
+	</data>
+  <data name="City (no street)" xml:space="preserve">
+		<value>Città (senza via)</value>
+	</data>
+  <data name="Strata engine" xml:space="preserve">
+		<value>Motore Strata</value>
+	</data>
+  <data name="Strata runs .strata models such as Inkling 2 Mini. Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe or control\bin\strata.cmd from the Strata folder. On the first start Strata downloads its engine package, which can take several minutes." xml:space="preserve">
+		<value>Strata esegue modelli .strata come Inkling 2 Mini. Installa prima l'app Strata; viene rilevata automaticamente. Altrimenti seleziona strata-desktop.exe o control\bin\strata.cmd dalla cartella Strata. Al primo avvio Strata scarica il suo pacchetto motore, che può richiedere diversi minuti.</value>
+	</data>
+  <data name="Select Strata" xml:space="preserve">
+		<value>Seleziona Strata</value>
+	</data>
+  <data name="Local (Strata)" xml:space="preserve">
+		<value>Locale (Strata)</value>
+	</data>
+  <data name="Download Inkling 2 Mini SQ-10 ({0})" xml:space="preserve">
+		<value>Scarica Inkling 2 Mini SQ-10 ({0})</value>
+	</data>
+  <data name="Select own .strata file" xml:space="preserve">
+		<value>Seleziona file .strata personale</value>
+	</data>
+  <data name="Path to Strata saved." xml:space="preserve">
+		<value>Percorso di Strata salvato.</value>
+	</data>
+  <data name="Strata model|*.strata" xml:space="preserve">
+		<value>Modello Strata|*.strata</value>
+	</data>
+  <data name="Show as image with watermark" xml:space="preserve">
+		<value>Mostra come immagine con filigrana</value>
+	</data>
+  <data name="Preview" xml:space="preserve">
+		<value>Anteprima</value>
+	</data>
+  <data name="Preview with watermark" xml:space="preserve">
+		<value>Anteprima con filigrana</value>
+	</data>
+  <data name="Download image" xml:space="preserve">
+		<value>Scarica immagine</value>
+	</data>
+  <data name="Cover letter preview" xml:space="preserve">
+		<value>Anteprima lettera di presentazione</value>
+	</data>
+  <data name="Image could not be created." xml:space="preserve">
+		<value>Impossibile creare l'immagine.</value>
+	</data>
+  <data name="Image could not be created: {0}" xml:space="preserve">
+		<value>Impossibile creare l'immagine: {0}</value>
+	</data>
+  <data name="Image downloaded." xml:space="preserve">
+		<value>Immagine scaricata.</value>
+	</data>
+  <data name="Your personal data (name, email, city) is not set. Please fill it in under Setup → Personal data." xml:space="preserve">
+		<value>I tuoi dati personali (nome, email, città) non sono impostati. Compilali in Configurazione → Dati personali.</value>
+	</data>
+  <data name="Your CV is empty. Please fill it in on the CV page or import an existing CV first." xml:space="preserve">
+		<value>Il tuo CV è vuoto. Compilalo nella pagina CV o importa prima un CV esistente.</value>
+	</data>
+  <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
+		<value>Richiede il motore Strata. Circa 11 GB di spazio, 12 GB VRAM consigliati (da 4 GB con RAM).</value>
+	</data>
+  <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
+		<value>Installa prima l'app Strata; viene rilevata automaticamente. Altrimenti seleziona strata-desktop.exe. Al primo avvio Strata scarica il suo pacchetto motore.</value>
+	</data>
+  <data name="llama-server" xml:space="preserve">
+		<value>llama-server</value>
+	</data>
+  <data name="({0} chars)" xml:space="preserve">
+		<value>({0} caratteri)</value>
+	</data>
+  <data name="CV files" xml:space="preserve">
+		<value>File CV</value>
+	</data>
+  <data name="Text files" xml:space="preserve">
+		<value>File di testo</value>
+	</data>
+  <data name="PDF files" xml:space="preserve">
+		<value>File PDF</value>
+	</data>
+  <data name="Word files" xml:space="preserve">
+		<value>File Word</value>
+	</data>
+  <data name="File path is empty." xml:space="preserve">
+		<value>Il percorso del file è vuoto.</value>
+	</data>
+  <data name="File not found: {0}" xml:space="preserve">
+		<value>File non trovato: {0}</value>
+	</data>
+  <data name="The legacy .doc format is not supported. Please open the file in Word and save it as .docx first." xml:space="preserve">
+		<value>Il formato legacy .doc non è supportato. Apri il file in Word e salvalo prima come .docx.</value>
+	</data>
+  <data name="File type '{0}' is not supported. Supported: .txt, .pdf, .docx" xml:space="preserve">
+		<value>Tipo di file '{0}' non supportato. Supportati: .txt, .pdf, .docx</value>
+	</data>
+  <data name="Disk" xml:space="preserve">
+		<value>Disco</value>
+	</data>
+  <data name="API URL is missing." xml:space="preserve">
+		<value>URL API mancante.</value>
+	</data>
+  <data name="From:" xml:space="preserve">
+		<value>Da:</value>
+	</data>
+  <data name="API endpoint unreachable or configuration invalid." xml:space="preserve">
+		<value>Endpoint API non raggiungibile o configurazione non valida.</value>
+	</data>
+  <data name="Out-of-memory fallback also failed: {0}" xml:space="preserve">
+		<value>Anche il fallback out-of-memory non è riuscito: {0}</value>
+	</data>
+  <data name="Strata engine not configured." xml:space="preserve">
+		<value>Motore Strata non configurato.</value>
+	</data>
+  <data name="Strata could not be started (exit code {0})." xml:space="preserve">
+		<value>Impossibile avviare Strata (codice di uscita {0}).</value>
+	</data>
+  <data name="If the email exists, a reset link has been sent." xml:space="preserve">
+		<value>Se l'email esiste, è stato inviato un link di reimpostazione.</value>
+	</data>
+  <data name="Back to login" xml:space="preserve">
+		<value>Torna al login</value>
+	</data>
+  <data name="Email is required." xml:space="preserve">
+		<value>Email obbligatoria.</value>
+	</data>
+  <data name="Invalid email address." xml:space="preserve">
+		<value>Indirizzo email non valido.</value>
+	</data>
+  <data name="Login" xml:space="preserve">
+		<value>Login</value>
+	</data>
+  <data name="Log in" xml:space="preserve">
+		<value>Accedi</value>
+	</data>
+  <data name="No account yet?" xml:space="preserve">
+		<value>Ancora nessun account?</value>
+	</data>
+  <data name="Password is required." xml:space="preserve">
+		<value>Password obbligatoria.</value>
+	</data>
+  <data name="Log in here" xml:space="preserve">
+		<value>Accedi qui</value>
+	</data>
+  <data name="Please confirm the password." xml:space="preserve">
+		<value>Conferma la password.</value>
+	</data>
+  <data name="Passwords do not match." xml:space="preserve">
+		<value>Le password non corrispondono.</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
+		<value>Domande, feedback o un problema? Scrivici - di solito rispondiamo entro 1-2 giorni lavorativi.</value>
+	</data>
+  <data name="Thank you! Your message has been submitted." xml:space="preserve">
+		<value>Grazie! Il tuo messaggio è stato inviato.</value>
+	</data>
+  <data name="Sending ..." xml:space="preserve">
+		<value>Invio ...</value>
+	</data>
+  <data name="Please choose a subject." xml:space="preserve">
+		<value>Scegli un oggetto.</value>
+	</data>
+  <data name="ScrapeHintRateLimited" xml:space="preserve">
+		<value>Il sito sta limitando le richieste (HTTP 429). Attendi un po' e riprova.</value>
+	</data>
+  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+		<value>LinkedIn blocca l'accesso automatizzato. Apri l'annuncio nel browser e incolla il suo testo.</value>
+	</data>
+  <data name="ScrapeHintCaptcha" xml:space="preserve">
+		<value>Il sito richiede un captcha. Apri l'annuncio nel browser e incolla il suo testo.</value>
+	</data>
+  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+		<value>Il sito è protetto da {0} e blocca l'accesso automatizzato. Apri l'annuncio nel browser e incolla il suo testo.</value>
+	</data>
+  <data name="ScrapeHintForbidden" xml:space="preserve">
+		<value>Il sito ha negato l'accesso (HTTP 403). Apri l'annuncio nel browser e incolla il suo testo.</value>
+	</data>
+  <data name="ScrapeHintJsRequired" xml:space="preserve">
+		<value>La pagina funziona solo con JavaScript e non può essere letta automaticamente. Apri l'annuncio nel browser e incolla il suo testo.</value>
+	</data>
+  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+		<value>La pagina contiene troppo poco testo. Controlla l'URL o incolla manualmente il testo dell'annuncio.</value>
+	</data>
+  <data name="ScrapeHintHttpError" xml:space="preserve">
+		<value>Il sito ha restituito un errore (HTTP {0}). Controlla l'URL o riprova più tardi.</value>
+	</data>
+  <data name="ScrapeHintNetworkError" xml:space="preserve">
+		<value>Impossibile caricare la pagina: {0}</value>
+	</data>
+  <data name="ScrapeHintParseError" xml:space="preserve">
+		<value>Impossibile leggere il contenuto della pagina: {0}</value>
+	</data>
+  <data name="Please enter your current password." xml:space="preserve">
+		<value>Inserisci la tua password attuale.</value>
+	</data>
+  <data name="Please enter a new password." xml:space="preserve">
+		<value>Inserisci una nuova password.</value>
+	</data>
+  <data name="Please enter your first name." xml:space="preserve">
+		<value>Inserisci il tuo nome.</value>
+	</data>
+  <data name="Please enter your last name." xml:space="preserve">
+		<value>Inserisci il tuo cognome.</value>
+	</data>
+  <data name="Distributor">
+    <value>Distributore</value>
+  </data>
+  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
+    <value>Il tuo hardware soddisfa i requisiti di Qwen3 30B (32+ GB RAM, 20+ GB di spazio libero). Consiglio: Locale - Qwen3 30B.</value>
+  </data>
+  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
+    <value>Qwen3 30B è troppo grande, ma Qwen2.5 14B è adatto (16+ GB RAM, 10+ GB di spazio libero). Consiglio: Locale - Qwen2.5 14B.</value>
+  </data>
+  <data name="Download cancelled." xml:space="preserve">
+		<value>Download annullato.</value>
+	</data>
+  <data name="The download stopped receiving data. Start it again to resume." xml:space="preserve">
+		<value>Il download ha smesso di ricevere dati. Avvialo di nuovo per riprendere.</value>
+	</data>
+  <data name="Settings" xml:space="preserve">
+		<value>Impostazioni</value>
+	</data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the Setup page." xml:space="preserve">
+		<value>Opzioni che cambiano il comportamento dell'app. Installazione, modelli e chiavi sono nella pagina Configurazione.</value>
+	</data>
+  <data name="Faces and persons" xml:space="preserve">
+		<value>Volti e persone</value>
+	</data>
+  <data name="Use performers from the web search for face suggestions" xml:space="preserve">
+		<value>Usa interpreti dalla ricerca web per suggerimenti sui volti</value>
+	</data>
+  <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
+		<value>I nomi degli interpreti contano come suggerimenti di nome come le didascalie. Se un video ha esattamente una persona sconosciuta ed esattamente un interprete non è ancora una persona, quella persona viene creata e suggerita. Una persona che elimini non viene creata di nuovo.</value>
+	</data>
+  <data name="Recompute face suggestions after a web search" xml:space="preserve">
+		<value>Ricalcola i suggerimenti sui volti dopo una ricerca web</value>
+	</data>
+  <data name="A few seconds after a web search result was saved, the face suggestions are computed again." xml:space="preserve">
+		<value>Qualche secondo dopo che un risultato di ricerca web è stato salvato, i suggerimenti sui volti vengono ricalcolati.</value>
+	</data>
+  <data name="Average a person's face over all frames of a video" xml:space="preserve">
+		<value>Media del volto di una persona su tutti i fotogrammi di un video</value>
+	</data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+		<value>Altrimenti viene usato il miglior singolo fotogramma. Si applica ai video analizzati da ora in poi; usa 'Analizza di nuovo i volti in tutti i video' nella pagina Configurazione per i video esistenti.</value>
+	</data>
+  <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
+		<value>Un'API locale (es. llama-server, Ollama o LM Studio su questo PC) di solito non richiede chiave API.</value>
+	</data>
+  <data name="Search" xml:space="preserve">
+		<value>Cerca</value>
+	</data>
+  <data name="Search photos and videos, e.g. 'Sabine on summer vacation' or 'birthday Tom 2021'" xml:space="preserve">
+		<value>Cerca foto e video, es. 'Sabine in vacanza estiva' o 'compleanno Tom 2021'</value>
+	</data>
+  <data name="Finds photos and videos by people, time, place and content." xml:space="preserve">
+		<value>Trova foto e video per persone, tempo, luogo e contenuto.</value>
+	</data>
+  <data name="Searching…" xml:space="preserve">
+		<value>Ricerca…</value>
+	</data>
+  <data name="No clear match." xml:space="preserve">
+		<value>Nessuna corrispondenza chiara.</value>
+	</data>
+  <data name="Show the closest items" xml:space="preserve">
+		<value>Mostra gli elementi più vicini</value>
+	</data>
+  <data name="The app is optimized for {0}. Other models work too, but results and speed may vary." xml:space="preserve">
+		<value>L'app è ottimizzata per {0}. Anche altri modelli funzionano, ma risultati e velocità possono variare.</value>
+	</data>
+  <data name="Country names: Unicode CLDR (unicode.org), Unicode License V3." xml:space="preserve">
+		<value>Nomi di paesi: Unicode CLDR (unicode.org), Unicode License V3.</value>
+	</data>
+  <data name="Collections" xml:space="preserve">
+		<value>Collezioni</value>
+	</data>
+  <data name="All your collections in one place. Each one adds its images and videos to the library." xml:space="preserve">
+		<value>Tutte le tue collezioni in un unico posto. Ognuna aggiunge le sue immagini e i suoi video alla libreria.</value>
+	</data>
+  <data name="Category for new collections" xml:space="preserve">
+		<value>Categoria per nuove collezioni</value>
+	</data>
+  <data name="Uncategorized" xml:space="preserve">
+		<value>Senza categoria</value>
+	</data>
+  <data name="Add collection" xml:space="preserve">
+		<value>Aggiungi collezione</value>
+	</data>
+  <data name="Checking..." xml:space="preserve">
+		<value>Verifica...</value>
+	</data>
+  <data name="{0} collections" xml:space="preserve">
+		<value>{0} collezioni</value>
+	</data>
+  <data name="Show categories" xml:space="preserve">
+		<value>Mostra categorie</value>
+	</data>
+  <data name="Rename" xml:space="preserve">
+		<value>Rinomina</value>
+	</data>
+  <data name="Delete category" xml:space="preserve">
+		<value>Elimina categoria</value>
+	</data>
+  <data name="New category" xml:space="preserve">
+		<value>Nuova categoria</value>
+	</data>
+  <data name="Add a collection to start. Subfolders are included." xml:space="preserve">
+		<value>Aggiungi una collezione per iniziare. Le sottocartelle sono incluse.</value>
+	</data>
+  <data name="No collections in this category." xml:space="preserve">
+		<value>Nessuna collezione in questa categoria.</value>
+	</data>
+  <data name="Folder not found" xml:space="preserve">
+		<value>Cartella non trovata</value>
+	</data>
+  <data name="Category" xml:space="preserve">
+		<value>Categoria</value>
+	</data>
+  <data name="All categories are hidden by the filter." xml:space="preserve">
+		<value>Tutte le categorie sono nascoste dal filtro.</value>
+	</data>
+  <data name="Collection added. Its images and videos are being indexed." xml:space="preserve">
+		<value>Collezione aggiunta. Le sue immagini e i suoi video sono in fase di indicizzazione.</value>
+	</data>
+  <data name="Rescanning '{0}'..." xml:space="preserve">
+		<value>Nuova scansione di "{0}"...</value>
+	</data>
+  <data name="A category with this name already exists." xml:space="preserve">
+		<value>Una categoria con questo nome esiste già.</value>
+	</data>
+  <data name="Delete the category '{0}'? Its collections stay and become uncategorized." xml:space="preserve">
+		<value>Eliminare la categoria "{0}"? Le sue collezioni restano e diventano senza categoria.</value>
+	</data>
+  <data name="Last check: {0}" xml:space="preserve">
+		<value>Ultimo controllo: {0}</value>
+	</data>
+  <data name="Not checked yet" xml:space="preserve">
+		<value>Non ancora controllato</value>
+	</data>
+  <data name="Change the category filter on the Collections page" xml:space="preserve">
+		<value>Cambia il filtro di categoria nella pagina Collezioni</value>
+	</data>
+  <data name="{0} hidden by the collection filter" xml:space="preserve">
+		<value>{0} nascosti dal filtro collezione</value>
+	</data>
+  <data name="All folders are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Tutte le cartelle sono nascoste dal filtro di categoria nella pagina Collezioni.</value>
+	</data>
+  <data name="Open Collections" xml:space="preserve">
+		<value>Apri Collezioni</value>
+	</data>
+  <data name="Free version limit reached" xml:space="preserve">
+		<value>Limite versione gratuita raggiunto</value>
+	</data>
+  <data name="The free version holds up to {0} collections with {1} images and videos in total." xml:space="preserve">
+		<value>La versione gratuita contiene fino a {0} collezioni con {1} immagini e video in totale.</value>
+	</data>
+  <data name="Everything already in your library stays available." xml:space="preserve">
+		<value>Tutto ciò che è già nella tua libreria rimane disponibile.</value>
+	</data>
+  <data name="Unlimited collections, images and videos" xml:space="preserve">
+		<value>Collezioni, immagini e video illimitati</value>
+	</data>
+  <data name="Not now" xml:space="preserve">
+		<value>Non ora</value>
+	</data>
+  <data name="Get the full version" xml:space="preserve">
+		<value>Ottieni la versione completa</value>
+	</data>
+  <data name="Free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>Versione gratuita: {0} di {1} collezioni, {2} di {3} file.</value>
+	</data>
+  <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
+		<value>Limite versione gratuita raggiunto: {0} file non sono stati aggiunti.</value>
+	</data>
+  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0} file e {1} persone organizzati. Ti piace SmartMediaOrganizer?</value>
+	</data>
+  <data name="The full version has no limits and supports further development." xml:space="preserve">
+		<value>La versione completa non ha limiti e supporta ulteriori sviluppi.</value>
+	</data>
+  <data name="You are using the free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>Stai usando la versione gratuita: {0} di {1} collezioni, {2} di {3} file.</value>
+	</data>
+  <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
+		<value>La versione completa rimuove questi limiti. Tutto ciò che è già nella tua libreria rimane disponibile in ogni caso.</value>
+	</data>
+  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+		<value>Interfaccia in inglese, tedesco, russo, arabo e cinese (tradizionale)</value>
+	</data>
+  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0} file organizzati. Ti piace SmartMediaOrganizer?</value>
+	</data>
+  <data name="Search photos and videos" xml:space="preserve">
+		<value>Cerca foto e video</value>
+	</data>
+  <data name="Indexing" xml:space="preserve">
+		<value>Indicizzazione</value>
+	</data>
+  <data name="Minimize" xml:space="preserve">
+		<value>Riduci a icona</value>
+	</data>
+  <data name="Maximize" xml:space="preserve">
+		<value>Ingrandisci</value>
+	</data>
+  <data name="Expand sidebar" xml:space="preserve">
+		<value>Espandi barra laterale</value>
+	</data>
+  <data name="Collapse sidebar" xml:space="preserve">
+		<value>Comprimi barra laterale</value>
+	</data>
+  <data name="{0} of {1} done" xml:space="preserve">
+		<value>{0} di {1} completati</value>
+	</data>
+  <data name="Hide until the next start" xml:space="preserve">
+		<value>Nascondi fino al prossimo avvio</value>
+	</data>
+  <data name="Optional (badge)" xml:space="preserve">
+		<value>Opzionale</value>
+	</data>
+  <data name="Download the AI components" xml:space="preserve">
+		<value>Scarica i componenti AI</value>
+	</data>
+  <data name="Face recognition, content search and video tools. Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>Riconoscimento facciale, ricerca di contenuti e strumenti video. Tutto gira localmente su questo PC. Download una tantum di circa {0} MB.</value>
+	</data>
+  <data name="Add your first collection" xml:space="preserve">
+		<value>Aggiungi la tua prima collezione</value>
+	</data>
+  <data name="Pick a folder: its images and videos are added automatically, subfolders included." xml:space="preserve">
+		<value>Scegli una cartella: le sue immagini e i suoi video vengono aggiunti automaticamente, sottocartelle incluse.</value>
+	</data>
+  <data name="Add a web search key" xml:space="preserve">
+		<value>Aggiungi una chiave di ricerca web</value>
+	</data>
+  <data name="Add a TMDb key" xml:space="preserve">
+		<value>Aggiungi una chiave TMDb</value>
+	</data>
+  <data name="Set up an AI model" xml:space="preserve">
+		<value>Configura un modello AI</value>
+	</data>
+  <data name="or drop a folder onto the window" xml:space="preserve">
+		<value>oppure trascina una cartella sulla finestra</value>
+	</data>
+  <data name="Previous" xml:space="preserve">
+		<value>Precedente</value>
+	</data>
+  <data name="Drop a folder to add it as a collection." xml:space="preserve">
+		<value>Trascina una cartella per aggiungerla come collezione.</value>
+	</data>
+  <data name="{0} collections added. Their images and videos are being indexed." xml:space="preserve">
+		<value>{0} collezioni aggiunte. Le loro immagini e i loro video sono in fase di indicizzazione.</value>
+	</data>
+  <data name="AI status" xml:space="preserve">
+		<value>Stato AI</value>
+	</data>
+  <data name="AI error" xml:space="preserve">
+		<value>Errore AI</value>
+	</data>
+  <data name="AI not set up" xml:space="preserve">
+		<value>AI non configurata</value>
+	</data>
+  <data name="AI ready" xml:space="preserve">
+		<value>AI pronta</value>
+	</data>
+  <data name="AI stopped" xml:space="preserve">
+		<value>AI ferma</value>
+	</data>
+  <data name="Keyboard shortcuts" xml:space="preserve">
+		<value>Scorciatoie da tastiera</value>
+	</data>
+  <data name="Shortcuts" xml:space="preserve">
+		<value>Scorciatoie</value>
+	</data>
+  <data name="Collapse or expand the sidebar" xml:space="preserve">
+		<value>Comprimi o espandi la barra laterale</value>
+	</data>
+  <data name="Previous / next file in the detail view" xml:space="preserve">
+		<value>File precedente / successivo nella vista dettaglio</value>
+	</data>
+  <data name="Close dialog" xml:space="preserve">
+		<value>Chiudi finestra</value>
+	</data>
+  <data name="Design: {0} (click to change)" xml:space="preserve">
+		<value>Design: {0} (clic per cambiare)</value>
+	</data>
+  <data name="Light" xml:space="preserve">
+		<value>Chiaro</value>
+	</data>
+  <data name="Dark" xml:space="preserve">
+		<value>Scuro</value>
+	</data>
+  <data name="Like Windows" xml:space="preserve">
+		<value>Come Windows</value>
+	</data>
+  <data name="Appearance" xml:space="preserve">
+		<value>Aspetto</value>
+	</data>
+  <data name="Design" xml:space="preserve">
+		<value>Design</value>
+	</data>
+  <data name="Also in the title bar. Like Windows follows the light or dark mode set in Windows." xml:space="preserve">
+		<value>Anche nella barra del titolo. Come Windows segue la modalità chiara o scura impostata in Windows.</value>
+	</data>
+  <data name="This folder overlaps with the collection {0}. Collections cannot be nested." xml:space="preserve">
+		<value>Questa cartella si sovrappone alla collezione {0}. Le collezioni non possono essere annidate.</value>
+	</data>
+  <data name="Another model download is already running." xml:space="preserve">
+		<value>Un altro download di modello è già in corso.</value>
+	</data>
+  <data name="Ignore {0} faces? They will no longer be suggested." xml:space="preserve">
+		<value>Ignorare {0} volti? Non verranno più suggeriti.</value>
+	</data>
+  <data name="AI components: {0} ({1} of {2})" xml:space="preserve">
+		<value>Componenti AI: {0} ({1} di {2})</value>
+	</data>
+  <data name="AI components" xml:space="preserve">
+		<value>Componenti AI</value>
+	</data>
+  <data name="AI engine (llama-server)" xml:space="preserve">
+		<value>Motore AI (llama-server)</value>
+	</data>
+  <data name="AI model: {0}" xml:space="preserve">
+		<value>Modello AI: {0}</value>
+	</data>
+  <data name="Downloading (click for Setup):" xml:space="preserve">
+		<value>Download in corso (clic per Configurazione):</value>
+	</data>
+  <data name="From the folder {0}" xml:space="preserve">
+		<value>Dalla cartella {0}</value>
+	</data>
+  <data name="Set by hand" xml:space="preserve">
+		<value>Impostato a mano</value>
+	</data>
+  <data name="Confidence: {0:P0}" xml:space="preserve">
+		<value>Confidenza: {0:P0}</value>
+	</data>
+  <data name="Episode" xml:space="preserve">
+		<value>Episodio</value>
+	</data>
+  <data name="Movie" xml:space="preserve">
+		<value>Film</value>
+	</data>
+  <data name="Short video" xml:space="preserve">
+		<value>Video breve</value>
+	</data>
+  <data name="Own recording" xml:space="preserve">
+		<value>Registrazione personale</value>
+	</data>
+  <data name="Documentary" xml:space="preserve">
+		<value>Documentario</value>
+	</data>
+  <data name="Animation" xml:space="preserve">
+		<value>Animazione</value>
+	</data>
+  <data name="Adult" xml:space="preserve">
+		<value>Adulto</value>
+	</data>
+  <data name="No people" xml:space="preserve">
+		<value>Nessuna persona</value>
+	</data>
+  <data name="Classification" xml:space="preserve">
+		<value>Classificazione</value>
+	</data>
+  <data name="The automatic classification leaves the values set by hand alone." xml:space="preserve">
+		<value>La classificazione automatica lascia invariati i valori impostati a mano.</value>
+	</data>
+  <data name="Not classified yet. This happens in the background after indexing." xml:space="preserve">
+		<value>Non ancora classificato. Avviene in background dopo l'indicizzazione.</value>
+	</data>
+  <data name="Probably {0}" xml:space="preserve">
+		<value>Probabilmente {0}</value>
+	</data>
+  <data name="Open" xml:space="preserve">
+		<value>Apri</value>
+	</data>
+  <data name="Why?" xml:space="preserve">
+		<value>Perché?</value>
+	</data>
+  <data name="Edit" xml:space="preserve">
+		<value>Modifica</value>
+	</data>
+  <data name="Forget the values set by hand and classify this video again in the background." xml:space="preserve">
+		<value>Dimentica i valori impostati a mano e classifica di nuovo questo video in background.</value>
+	</data>
+  <data name="Back to automatic" xml:space="preserve">
+		<value>Torna ad automatico</value>
+	</data>
+  <data name="Classify again" xml:space="preserve">
+		<value>Classifica di nuovo</value>
+	</data>
+  <data name="Type" xml:space="preserve">
+		<value>Tipo</value>
+	</data>
+  <data name="Real people visible" xml:space="preserve">
+		<value>Persone reali visibili</value>
+	</data>
+  <data name="Projection" xml:space="preserve">
+		<value>Proiezione</value>
+	</data>
+  <data name="Stereo" xml:space="preserve">
+		<value>Stereo</value>
+	</data>
+  <data name="2D" xml:space="preserve">
+		<value>2D</value>
+	</data>
+  <data name="Mono" xml:space="preserve">
+		<value>Mono</value>
+	</data>
+  <data name="Side by side" xml:space="preserve">
+		<value>Affiancato</value>
+	</data>
+  <data name="Top-bottom" xml:space="preserve">
+		<value>Sopra-sotto</value>
+	</data>
+  <data name="Yes" xml:space="preserve">
+		<value>Sì</value>
+	</data>
+  <data name="No" xml:space="preserve">
+		<value>No</value>
+	</data>
+  <data name="taken from the folder {0}" xml:space="preserve">
+		<value>preso dalla cartella {0}</value>
+	</data>
+  <data name="entered manually" xml:space="preserve">
+		<value>inserito manualmente</value>
+	</data>
+  <data name="file name" xml:space="preserve">
+		<value>nome file</value>
+	</data>
+  <data name="folder names" xml:space="preserve">
+		<value>nomi di cartelle</value>
+	</data>
+  <data name="video metadata" xml:space="preserve">
+		<value>metadati video</value>
+	</data>
+  <data name="library data" xml:space="preserve">
+		<value>dati della libreria</value>
+	</data>
+  <data name="image analysis" xml:space="preserve">
+		<value>analisi delle immagini</value>
+	</data>
+  <data name="AI" xml:space="preserve">
+		<value>AI</value>
+	</data>
+  <data name="Show only videos of this type" xml:space="preserve">
+		<value>Mostra solo video di questo tipo</value>
+	</data>
+  <data name="All types" xml:space="preserve">
+		<value>Tutti i tipi</value>
+	</data>
+  <data name="Episodes" xml:space="preserve">
+		<value>Episodi</value>
+	</data>
+  <data name="Movies" xml:space="preserve">
+		<value>Film</value>
+	</data>
+  <data name="Short videos" xml:space="preserve">
+		<value>Video brevi</value>
+	</data>
+  <data name="Own recordings" xml:space="preserve">
+		<value>Registrazioni personali</value>
+	</data>
+  <data name="Documentaries" xml:space="preserve">
+		<value>Documentari</value>
+	</data>
+  <data name="Not adult" xml:space="preserve">
+		<value>Non adulto</value>
+	</data>
+  <data name="Not classified" xml:space="preserve">
+		<value>Non classificato</value>
+	</data>
+  <data name="Classifying: {0} / {1}" xml:space="preserve">
+		<value>Classificazione: {0} / {1}</value>
+	</data>
+  <data name="Folders in which all classified videos agree" xml:space="preserve">
+		<value>Cartelle in cui tutti i video classificati concordano</value>
+	</data>
+  <data name="All videos" xml:space="preserve">
+		<value>Tutti i video</value>
+	</data>
+  <data name="and {0} more folders" xml:space="preserve">
+		<value>e altre {0} cartelle</value>
+	</data>
+  <data name="Classify the videos again" xml:space="preserve">
+		<value>Classifica di nuovo i video</value>
+	</data>
+  <data name="The videos of '{0}' are classified again in the background." xml:space="preserve">
+		<value>I video di "{0}" vengono classificati di nuovo in background.</value>
+	</data>
+  <data name="Video classification" xml:space="preserve">
+		<value>Classificazione video</value>
+	</data>
+  <data name="Videos are sorted by type (episode, movie, short video, own recording), documentary, animation, adult, real people and 2D/VR. File and folder names, video metadata and what the library already knows are used." xml:space="preserve">
+		<value>I video sono ordinati per tipo (episodio, film, video breve, registrazione personale), documentario, animazione, adulto, persone reali e 2D/VR. Vengono usati nomi di file e cartelle, metadati video e ciò che la libreria già conosce.</value>
+	</data>
+  <data name="Folder verdict from this many matching videos" xml:space="preserve">
+		<value>Verdetto cartella da questo numero di video corrispondenti</value>
+	</data>
+  <data name="When this many classified videos below a folder all agree (e.g. all movies) and none disagrees, the folder's other videos get the same value. Recommended: 7 to 10." xml:space="preserve">
+		<value>Quando questo numero di video classificati sotto una cartella concordano tutti (es. tutti film) e nessuno è in disaccordo, gli altri video della cartella ricevono lo stesso valore. Consigliato: da 7 a 10.</value>
+	</data>
+  <data name="Own terms (studios, folder names): file {0}, same format as the built-in list." xml:space="preserve">
+		<value>Termini personali (studi, nomi di cartelle): file {0}, stesso formato della lista integrata.</value>
+	</data>
+  <data name="Classify all videos again" xml:space="preserve">
+		<value>Classifica di nuovo tutti i video</value>
+	</data>
+  <data name="{0} videos are classified again in the background." xml:space="preserve">
+		<value>{0} video vengono classificati di nuovo in background.</value>
+	</data>
+  <data name="Videos skipped because the folder verdict already covers them: {0}" xml:space="preserve">
+		<value>Video saltati perché il verdetto cartella li copre già: {0}</value>
+	</data>
+  <data name="Analyzing frames: {0} videos ({1} skipped)" xml:space="preserve">
+		<value>Analisi fotogrammi: {0} video ({1} saltati)</value>
+	</data>
+  <data name="Looks at 8 frames of every video whose type is still open (people, animation, adult, VR). Stops early in a folder once enough videos agree." xml:space="preserve">
+		<value>Esamina 8 fotogrammi di ogni video il cui tipo è ancora aperto (persone, animazione, adulto, VR). Si ferma presto in una cartella una volta che abbastanza video concordano.</value>
+	</data>
+  <data name="Analyze frames" xml:space="preserve">
+		<value>Analizza fotogrammi</value>
+	</data>
+  <data name="Analyze frames automatically after indexing" xml:space="preserve">
+		<value>Analizza fotogrammi automaticamente dopo l'indicizzazione</value>
+	</data>
+  <data name="Otherwise start it with 'Analyze frames' on the Videos page. It takes a few seconds per video; everything stays on this PC." xml:space="preserve">
+		<value>Altrimenti avvialo con 'Analizza fotogrammi' nella pagina Video. Richiede alcuni secondi per video; tutto resta su questo PC.</value>
+	</data>
+  <data name="Adult content detection (optional)" xml:space="preserve">
+		<value>Rilevamento contenuti adulti (opzionale)</value>
+	</data>
+  <data name="Improves the adult classification of videos. Without it, the content search model (CLIP) is used." xml:space="preserve">
+		<value>Migliora la classificazione adulti dei video. Senza, viene usato il modello di ricerca contenuti (CLIP).</value>
+	</data>
+  <data name="Download ({0} MB)" xml:space="preserve">
+		<value>Scarica ({0} MB)</value>
+	</data>
+  <data name="Adult content detection: Falconsai nsfw_image_detection (Apache-2.0)." xml:space="preserve">
+		<value>Rilevamento contenuti adulti: Falconsai nsfw_image_detection (Apache-2.0).</value>
+	</data>
+  <data name="Adult content detection installed. It is used the next time frames are analyzed." xml:space="preserve">
+		<value>Rilevamento contenuti adulti installato. Verrà usato la prossima volta che vengono analizzati i fotogrammi.</value>
+	</data>
+  <data name="Ask the AI model about videos that are still open" xml:space="preserve">
+		<value>Chiedi al modello AI dei video ancora aperti</value>
+	</data>
+  <data name="Runs with 'Analyze frames', only for what names, metadata and frames left open. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>Funziona con 'Analizza fotogrammi', solo per ciò che nomi, metadati e fotogrammi hanno lasciato aperto. Invia nome file, cartelle e fatti trovati come testo, nessuna immagine. Con un modello online, i nomi degli interpreti vengono omessi.</value>
+	</data>
+  <data name="Ignored - click to restore this face" xml:space="preserve">
+		<value>Ignorato - clic per ripristinare questo volto</value>
+	</data>
+  <data name="Face ignored." xml:space="preserve">
+		<value>Volto ignorato.</value>
+	</data>
+  <data name="Undo" xml:space="preserve">
+		<value>Annulla</value>
+	</data>
+  <data name="Ignored faces ({0})" xml:space="preserve">
+		<value>Volti ignorati ({0})</value>
+	</data>
+  <data name="Ignored" xml:space="preserve">
+		<value>Ignorato</value>
+	</data>
+  <data name="The face is unknown again and can be named." xml:space="preserve">
+		<value>Il volto è di nuovo sconosciuto e può essere nominato.</value>
+	</data>
+  <data name="double-click to show the person" xml:space="preserve">
+		<value>doppio clic per mostrare la persona</value>
+	</data>
+  <data name="Unknown error" xml:space="preserve">
+		<value>Errore sconosciuto</value>
+	</data>
+  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+		<value>Impossibile avviare il modello AI: {0} Controlla il modello nella pagina Configurazione.</value>
+	</data>
+  <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Tutte le collezioni sono nascoste dal filtro di categoria nella pagina Collezioni.</value>
+	</data>
+  <data name="Status" xml:space="preserve">
+		<value>Stato</value>
+	</data>
+  <data name="Analyzed: faces and content search computed on this PC. Recognized: title found by the AI and the web search." xml:space="preserve">
+		<value>Analizzato: volti e ricerca contenuti calcolati su questo PC. Riconosciuto: titolo trovato dall'AI e dalla ricerca web.</value>
+	</data>
+  <data name="Analyzed: faces and content search are ready" xml:space="preserve">
+		<value>Analizzato: volti e ricerca contenuti pronti</value>
+	</data>
+  <data name="Not analyzed yet" xml:space="preserve">
+		<value>Non ancora analizzato</value>
+	</data>
+  <data name="Recognized and confirmed" xml:space="preserve">
+		<value>Riconosciuto e confermato</value>
+	</data>
+  <data name="Recognized, not confirmed yet" xml:space="preserve">
+		<value>Riconosciuto, non ancora confermato</value>
+	</data>
+  <data name="Not recognized yet" xml:space="preserve">
+		<value>Non ancora riconosciuto</value>
+	</data>
+  <data name="AI (frames)" xml:space="preserve">
+		<value>AI (fotogrammi)</value>
+	</data>
+  <data name="Show frames of videos that are still open to the AI model" xml:space="preserve">
+		<value>Mostra i fotogrammi dei video ancora aperti al modello AI</value>
+	</data>
+  <data name="Last step of 'Analyze frames': 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>Ultimo passaggio di 'Analizza fotogrammi': 4 fotogrammi per video, solo con un modello su questo PC. Il modello parte quindi con input immagini e necessita di più memoria grafica.</value>
+	</data>
+  <data name="The configured AI model cannot read images." xml:space="preserve">
+		<value>Il modello AI configurato non può leggere immagini.</value>
+	</data>
+  <data name="Always" xml:space="preserve">
+		<value>Sempre</value>
+	</data>
+  <data name="Auto" xml:space="preserve">
+		<value>Auto</value>
+	</data>
+  <data name="Classify this video again in the background." xml:space="preserve">
+		<value>Classifica di nuovo questo video in background.</value>
+	</data>
+  <data name="Auto: the app decides. Anything else is set by hand; the other values stay automatic." xml:space="preserve">
+		<value>Auto: l'app decide. Qualsiasi altro valore è impostato a mano; gli altri valori restano automatici.</value>
+	</data>
+  <data name="Show the adult flag" xml:space="preserve">
+		<value>Mostra il flag adulto</value>
+	</data>
+  <data name="From 80 % likelihood" xml:space="preserve">
+		<value>Da 80 % di probabilità</value>
+	</data>
+  <data name="Only affects the display in the video details and badges. With 'From 80 % likelihood', a value you set by hand is always shown." xml:space="preserve">
+		<value>Influisce solo sulla visualizzazione nei dettagli video e nei badge. Con 'Da 80 % di probabilità', un valore impostato a mano viene sempre mostrato.</value>
+	</data>
+  <data name="Only with" xml:space="preserve">
+		<value>Solo con</value>
+	</data>
+  <data name="Show all" xml:space="preserve">
+		<value>Mostra tutto</value>
+	</data>
+  <data name="Only collections whose videos contain all chosen classifications" xml:space="preserve">
+		<value>Solo collezioni i cui video contengono tutte le classificazioni scelte</value>
+	</data>
+  <data name="No collection in the shown categories contains all chosen classifications." xml:space="preserve">
+		<value>Nessuna collezione nelle categorie mostrate contiene tutte le classificazioni scelte.</value>
+	</data>
+  <data name="Copy image" xml:space="preserve">
+		<value>Copia immagine</value>
+	</data>
+  <data name="Copy image to clipboard" xml:space="preserve">
+		<value>Copia immagine negli appunti</value>
+	</data>
+  <data name="Image copied to clipboard." xml:space="preserve">
+		<value>Immagine copiata negli appunti.</value>
+	</data>
+  <data name="The image could not be copied." xml:space="preserve">
+		<value>Impossibile copiare l'immagine.</value>
+	</data>
+  <data name="An error occurred: {0}" xml:space="preserve">
+		<value>Si è verificato un errore: {0}</value>
+	</data>
+  <data name="Details are in the error log:" xml:space="preserve">
+		<value>I dettagli sono nel registro errori:</value>
+	</data>
+  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer deve chiudersi a causa di un errore: {0}</value>
+	</data>
+  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>SmartMediaOrganizer non si è chiuso correttamente l'ultima volta (avviato {0}). Aprire il rapporto di errore?</value>
 	</data>
 </root>
