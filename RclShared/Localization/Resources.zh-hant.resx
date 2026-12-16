@@ -1000,6 +1000,9 @@
   <data name="Own API model">
     <value>自己的 API 模型</value>
   </data>
+  <data name="Bring your own: OpenAI-compatible endpoint." xml:space="preserve">
+    <value>自備：OpenAI 相容端點。</value>
+  </data>
   <data name="No download - key + URL required">
     <value>無需下載 - 需要金鑰 + URL</value>
   </data>
@@ -3340,6 +3343,9 @@
   <data name="Passwords do not match." xml:space="preserve">
 		<value>密碼不匹配。</value>
 	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
+    <value>有任何疑問、意見回饋或遇到問題？請寫信給我們 - 我們通常會在 1-2 個工作日內回覆。</value>
+  </data>
   <data name="Thank you! Your message has been submitted." xml:space="preserve">
 		<value>謝謝！您的訊息已提交。</value>
 	</data>
@@ -5218,6 +5224,63 @@
   <data name="Secure payment via Paddle (Merchant of Record). You receive the license key by email after purchase." xml:space="preserve">
 		<value>透過 Paddle（登記商家）安全支付。購買後您將透過電子郵件收到授權金鑰。</value>
 	</data>
+  <data name="Updates" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Installed version: {0}" xml:space="preserve">
+    <value>已安裝版本：{0}</value>
+  </data>
+  <data name="Check for updates automatically" xml:space="preserve">
+    <value>自動檢查更新</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. No data about you or your library is sent. Nothing is installed without your consent." xml:space="preserve">
+    <value>應用程式每天會向產品網站查詢一次最新版本。不會傳送任何關於您或您媒體庫的資料。未經您同意，不會安裝任何內容。</value>
+  </data>
+  <data name="Check for updates" xml:space="preserve">
+    <value>檢查更新</value>
+  </data>
+  <data name="You have the latest version." xml:space="preserve">
+    <value>您使用的已是最新版本。</value>
+  </data>
+  <data name="Version {0} is available." xml:space="preserve">
+    <value>版本 {0} 現已推出。</value>
+  </data>
+  <data name="Update now" xml:space="preserve">
+    <value>立即更新</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>稍後</value>
+  </data>
+  <data name="Open download page" xml:space="preserve">
+    <value>開啟下載頁面</value>
+  </data>
+  <data name="Downloading update: {0} %" xml:space="preserve">
+    <value>正在下載更新：{0} %</value>
+  </data>
+  <data name="The update is starting. Windows may ask for permission." xml:space="preserve">
+    <value>更新即將開始。Windows 可能會要求您授予權限。</value>
+  </data>
+  <data name="The app closes, installs the update and starts again." xml:space="preserve">
+    <value>應用程式將關閉、安裝更新並重新啟動。</value>
+  </data>
+  <data name="This copy was not installed with the setup. Please download the new version from the website." xml:space="preserve">
+    <value>此版本並非透過安裝程式安裝。請從網站下載新版本。</value>
+  </data>
+  <data name="Automatic updates are not set up in this build." xml:space="preserve">
+    <value>此組建未設定自動更新。</value>
+  </data>
+  <data name="The update check failed: {0}" xml:space="preserve">
+    <value>檢查更新失敗：{0}</value>
+  </data>
+  <data name="Update failed: {0}" xml:space="preserve">
+    <value>更新失敗：{0}</value>
+  </data>
+  <data name="The downloaded file is damaged or was changed." xml:space="preserve">
+    <value>下載的檔案已損毀或遭到變更。</value>
+  </data>
+  <data name="The update was canceled." xml:space="preserve">
+    <value>更新已取消。</value>
+  </data>
   <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
     <value>免費版的真實搜尋結果，未設定 AI 模型。</value>
   </data>
