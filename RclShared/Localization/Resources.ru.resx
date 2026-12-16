@@ -606,7 +606,7 @@ value   : The object must be serialized into a byte array
 <value>Настройка</value>
 </data>
 <data name="SetupSubtitle">
-<value>Настройте язык, модели и использование API для SmartMediaOrganizer.</value>
+<value>Настройте язык, модели и использование API.</value>
 </data>
 <data name="Setup incomplete. Please configure llama-server and models first.">
 <value>Настройка неполная. Пожалуйста, сначала настройте llama-server и модели.</value>
@@ -1361,8 +1361,8 @@ value   : The object must be serialized into a byte array
 <data name="Download video">
 <value>Скачать видео</value>
 </data>
-<data name="Click the video to see the complete process - including the practical [Open URL] feature that puts the cover letter directly into your clipboard.">
-<value>Нажмите на видео, чтобы увидеть полный процесс - включая полезную функцию «Открыть URL», которая помещает сопроводительное письмо прямо в буфер обмена.</value>
+<data name="Short video without sound. Names and sample data are fictional, waiting times are shortened.">
+<value>Короткое видео без звука. Имена и примеры данных вымышлены, время ожидания сокращено.</value>
 </data>
 <data name="Paste a URL or ad text. LetterLoom extracts the relevant content.">
 <value>Вставьте URL или текст вакансии. LetterLoom извлекает релевантный контент.</value>
@@ -1412,8 +1412,8 @@ value   : The object must be serialized into a byte array
 <data name="Hardware check, preset selection, and model download - in a guided process.">
 <value>Проверка оборудования, выбор presets и загрузка модели - вguided процессе.</value>
 </data>
-<data name="The screenshots are from the current version 1.0. Real images coming soon - until then, the tiles show placeholders.">
-<value>Скриншоты из текущей версии 1.0. Реальные изображения скоро появятся - пока что плитки показывают заполнители.</value>
+<data name="The screenshots are from version 1.0 and show fictional sample data.">
+<value>Скриншоты сделаны в версии 1.0 и показывают вымышленные данные.</value>
 </data>
 <data name="Local AI or your own API - you decide">
 <value>Локальный ИИ или ваш собственный API - вы решаете</value>
@@ -5270,4 +5270,43 @@ value   : The object must be serialized into a byte array
 	<data name="The update was canceled." xml:space="preserve">
 		<value>Обновление отменено.</value>
 	</data>
+  <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
+    <value>Настоящие результаты поиска в бесплатной версии, без настроенной модели ИИ.</value>
+  </data>
+  <data name="Search for people and places" xml:space="preserve">
+    <value>Поиск людей и мест</value>
+  </data>
+  <data name="Two names and a city are enough to find the photos of a trip." xml:space="preserve">
+    <value>Двух имён и города достаточно, чтобы найти фотографии из поездки.</value>
+  </data>
+  <data name="Search page with photos of two people in Istanbul" xml:space="preserve">
+    <value>Страница поиска с фотографиями двух людей в Стамбуле</value>
+  </data>
+  <data name="Search for what is in the picture" xml:space="preserve">
+    <value>Поиск по содержанию снимка</value>
+  </data>
+  <data name="The app recognizes the red tram in the photo. Nobody had to add tags." xml:space="preserve">
+    <value>Приложение распознаёт красный трамвай на фото. Никому не пришлось добавлять теги.</value>
+  </data>
+  <data name="Search page with photos of a red tram" xml:space="preserve">
+    <value>Страница поиска с фотографиями красного трамвая</value>
+  </data>
+  <data name="Name a face once" xml:space="preserve">
+    <value>Назовите лицо один раз</value>
+  </data>
+  <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
+    <value>Приложение объединяет похожие лица в группы. Дайте группе имя и смотрите все её фотографии.</value>
+  </data>
+  <data name="People tab with all photos of one person" xml:space="preserve">
+    <value>Вкладка «Люди» со всеми фотографиями одного человека</value>
+  </data>
+  <data name="The screenshots are from version 1.0. The names are fictional." xml:space="preserve">
+    <value>Скриншоты сделаны в версии 1.0. Имена вымышлены.</value>
+  </data>
+  <data name="Enlarge" xml:space="preserve">
+    <value>Увеличить</value>
+  </data>
+  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
+    <value>SmartMediaOrganizer за 20 секунд</value>
+  </data>
 </root>

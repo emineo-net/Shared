@@ -559,7 +559,7 @@
 		<value>الإعداد</value>
 	</data>
 	<data name="SetupSubtitle">
-		<value>هيئ اللغة والنماذج واستخدام API لتطبيق WpfTree Studio.</value>
+		<value>هيئ اللغة والنماذج واستخدام API.</value>
 	</data>
 	<data name="Setup incomplete. Please configure llama-server and models first.">
 		<value>الإعداد غير مكتمل. يرجى تهيئة llama-server والنماذج أولًا.</value>
@@ -1314,8 +1314,8 @@
 	<data name="Download video">
 		<value>تنزيل الفيديو</value>
 	</data>
-	<data name="Click the video to see the complete process - including the practical “Open URL” feature that puts the cover letter directly into your clipboard.">
-		<value>انقر على الفيديو لمشاهدة العملية الكاملة - بما في ذلك ميزة “فتح URL” العملية التي تضع خطاب التقديم مباشرة في الحافظة.</value>
+	<data name="Short video without sound. Names and sample data are fictional, waiting times are shortened.">
+		<value>فيديو قصير بدون صوت. الأسماء والبيانات النموذجية خيالية، وتم تقصير أوقات الانتظار.</value>
 	</data>
 	<data name="Paste a URL or ad text. LetterLoom extracts the relevant content.">
 		<value>الصق URL أو نص الإعلان. يستخرج LetterLoom المحتوى ذي الصلة.</value>
@@ -1365,8 +1365,8 @@
 	<data name="Hardware check, preset selection, and model download - in a guided process.">
 		<value>فحص الأجهزة واختيار الإعداد المسبق وتنزيل النموذج - في عملية موجهة.</value>
 	</data>
-	<data name="The screenshots are from the current version 1.0. Real images coming soon - until then, the tiles show placeholders.">
-		<value>لقطات الشاشة من الإصدار الحالي 1.0. الصور الحقيقية قادمة قريبًا - حتى ذلك الحين، تعرض البلاطات عناصر نائبة.</value>
+	<data name="The screenshots are from version 1.0 and show fictional sample data.">
+		<value>لقطات الشاشة من الإصدار 1.0 وتعرض بيانات نموذجية خيالية.</value>
 	</data>
 	<data name="Local AI or your own API - you decide">
 		<value>ذكاء اصطناعي محلي أو API خاص بك - القرار لك</value>
@@ -2379,4 +2379,46 @@
   <data name="Secure payment via Paddle (Merchant of Record). You receive the license key by email after purchase." xml:space="preserve">
 		<value>دفع آمن عبر Paddle (Merchant of Record). ستتلقى مفتاح الترخيص عبر البريد الإلكتروني بعد الشراء.</value>
 	</data>
+  <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
+    <value>نتائج بحث حقيقية من النسخة المجانية، من دون إعداد نموذج ذكاء اصطناعي.</value>
+  </data>
+  <data name="Search for people and places" xml:space="preserve">
+    <value>البحث عن الأشخاص والأماكن</value>
+  </data>
+  <data name="Two names and a city are enough to find the photos of a trip." xml:space="preserve">
+    <value>يكفي اسمان ومدينة للعثور على صور الرحلة.</value>
+  </data>
+  <data name="Search page with photos of two people in Istanbul" xml:space="preserve">
+    <value>صفحة البحث مع صور لشخصين في إسطنبول</value>
+  </data>
+  <data name="Search for what is in the picture" xml:space="preserve">
+    <value>البحث عن محتوى الصورة</value>
+  </data>
+  <data name="The app recognizes the red tram in the photo. Nobody had to add tags." xml:space="preserve">
+    <value>يتعرّف التطبيق على الترام الأحمر في الصورة. لم يحتج أحد إلى إضافة وسوم.</value>
+  </data>
+  <data name="Search page with photos of a red tram" xml:space="preserve">
+    <value>صفحة البحث مع صور لترام أحمر</value>
+  </data>
+  <data name="Name a face once" xml:space="preserve">
+    <value>سمِّ الوجه مرة واحدة</value>
+  </data>
+  <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
+    <value>يجمع التطبيق الوجوه المتشابهة. أعطِ المجموعة اسمًا وشاهد كل صورها.</value>
+  </data>
+  <data name="People tab with all photos of one person" xml:space="preserve">
+    <value>علامة تبويب الأشخاص مع كل صور شخص واحد</value>
+  </data>
+  <data name="The screenshots are from version 1.0. The names are fictional." xml:space="preserve">
+    <value>لقطات الشاشة من الإصدار 1.0. الأسماء خيالية.</value>
+  </data>
+  <data name="Enlarge" xml:space="preserve">
+    <value>تكبير</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>السابق</value>
+  </data>
+  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
+    <value>SmartMediaOrganizer في 20 ثانية</value>
+  </data>
 </root>

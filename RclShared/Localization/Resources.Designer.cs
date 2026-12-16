@@ -6649,11 +6649,11 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The screenshots are from the current version 1.0. Real images coming soon - until then, the tiles show placeholders..
+        ///   Looks up a localized string similar to The screenshots are from version 1.0 and show fictional sample data..
         /// </summary>
-        public static string The_screenshots_are_from_the_current_version_1_0__Real_images_coming_soon___until_then__the_tiles_show_placeholders_ {
+        public static string The_screenshots_are_from_version_1_0_and_show_fictional_sample_data_ {
             get {
-                return ResourceManager.GetString("The screenshots are from the current version 1.0. Real images coming soon - until then, the tiles show placeholders.", resourceCulture);
+                return ResourceManager.GetString("The screenshots are from version 1.0 and show fictional sample data.", resourceCulture);
             }
         }
         
