@@ -4063,4 +4063,1261 @@
   <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
 		<value>SmartMediaOrganizer non si è chiuso correttamente l'ultima volta (avviato {0}). Aprire il rapporto di errore?</value>
 	</data>
+  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
+		<value>La visualizzazione di SmartMediaOrganizer ha smesso di funzionare. Riavvia l'app.</value>
+	</data>
+  <data name="Are all videos adult?" xml:space="preserve">
+		<value>Tutti i video sono per adulti?</value>
+	</data>
+  <data name="Are all videos VR?" xml:space="preserve">
+		<value>Tutti i video sono VR?</value>
+	</data>
+  <data name="All videos adult" xml:space="preserve">
+		<value>Tutti i video per adulti</value>
+	</data>
+  <data name="All videos VR" xml:space="preserve">
+		<value>Tutti i video VR</value>
+	</data>
+  <data name="Forget this answer" xml:space="preserve">
+		<value>Dimentica questa risposta</value>
+	</data>
+  <data name="Your answer for this collection" xml:space="preserve">
+		<value>La tua risposta per questa collezione</value>
+	</data>
+  <data name="your answer for the collection" xml:space="preserve">
+		<value>la tua risposta per la collezione</value>
+	</data>
+  <data name="Your answer counts for every video of the collection, also for videos added later." xml:space="preserve">
+		<value>La tua risposta vale per tutti i video della collezione, anche per quelli aggiunti in seguito.</value>
+	</data>
+  <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
+		<value>Assegna un nome ai volti nella scheda Persone per trovare foto e video di una persona.</value>
+	</data>
+  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>Facoltativo: configura un modello AI in Configurazione. L'app comprenderà allora richieste di ricerca più lunghe e riconoscerà più video.</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
+		<value>La diagnostica contiene versione, sistema operativo, stato del modello e le ultime righe di log.</value>
+	</data>
+  <data name="The email address must not be longer than 200 characters." xml:space="preserve">
+		<value>L'indirizzo email non può superare i 200 caratteri.</value>
+	</data>
+  <data name="The subject must not be longer than 150 characters." xml:space="preserve">
+		<value>L'oggetto non può superare i 150 caratteri.</value>
+	</data>
+  <data name="Matching faces" xml:space="preserve">
+		<value>Confronto dei volti</value>
+	</data>
+  <data name="Reading metadata" xml:space="preserve">
+		<value>Lettura dei metadati</value>
+	</data>
+  <data name="Updating face recognition" xml:space="preserve">
+		<value>Aggiornamento del riconoscimento facciale</value>
+	</data>
+  <data name="Frames, AI model and web search" xml:space="preserve">
+		<value>Fotogrammi, modello AI e ricerca web</value>
+	</data>
+  <data name="Recognizing" xml:space="preserve">
+		<value>Riconoscimento in corso</value>
+	</data>
+  <data name="Starting" xml:space="preserve">
+		<value>Avvio in corso</value>
+	</data>
+  <data name="Classifying" xml:space="preserve">
+		<value>Classificazione in corso</value>
+	</data>
+  <data name="No frame" xml:space="preserve">
+		<value>Nessun fotogramma</value>
+	</data>
+  <data name="ffmpeg missing" xml:space="preserve">
+		<value>ffmpeg mancante</value>
+	</data>
+  <data name="No web results." xml:space="preserve">
+		<value>Nessun risultato web.</value>
+	</data>
+  <data name="The model gave no usable answer for the web results." xml:space="preserve">
+		<value>Il modello non ha fornito una risposta utilizzabile per i risultati web.</value>
+	</data>
+  <data name="Nothing to search for." xml:space="preserve">
+		<value>Niente da cercare.</value>
+	</data>
+  <data name="Face detection (YuNet)" xml:space="preserve">
+		<value>Rilevamento dei volti (YuNet)</value>
+	</data>
+  <data name="Face recognition (ArcFace)" xml:space="preserve">
+		<value>Riconoscimento facciale (ArcFace)</value>
+	</data>
+  <data name="Image search (CLIP image encoder)" xml:space="preserve">
+		<value>Ricerca immagini (codificatore di immagini CLIP)</value>
+	</data>
+  <data name="Image search (CLIP text encoder)" xml:space="preserve">
+		<value>Ricerca immagini (codificatore di testo CLIP)</value>
+	</data>
+  <data name="CLIP vocabulary" xml:space="preserve">
+		<value>Vocabolario CLIP</value>
+	</data>
+  <data name="CLIP merges" xml:space="preserve">
+		<value>Merge CLIP</value>
+	</data>
+  <data name="Search in any language (multilingual text encoder)" xml:space="preserve">
+		<value>Ricerca in qualsiasi lingua (codificatore di testo multilingue)</value>
+	</data>
+  <data name="Multilingual text projection" xml:space="preserve">
+		<value>Proiezione testuale multilingue</value>
+	</data>
+  <data name="Multilingual vocabulary" xml:space="preserve">
+		<value>Vocabolario multilingue</value>
+	</data>
+  <data name="Place names (GeoNames, places from 500 inhabitants)" xml:space="preserve">
+		<value>Nomi di luoghi (GeoNames, località da 500 abitanti)</value>
+	</data>
+  <data name="Region names (GeoNames)" xml:space="preserve">
+		<value>Nomi di regioni (GeoNames)</value>
+	</data>
+  <data name="Adult content detection (ViT)" xml:space="preserve">
+		<value>Rilevamento di contenuti per adulti (ViT)</value>
+	</data>
+  <data name="Own recording: nothing to look up on the web." xml:space="preserve">
+		<value>Registrazione personale: niente da cercare sul web.</value>
+	</data>
+  <data name="Episode with season and episode number: the AI model and TMDb know series, no web search needed." xml:space="preserve">
+		<value>Episodio con numero di stagione e di episodio: il modello AI e TMDb conoscono le serie, la ricerca web non serve.</value>
+	</data>
+  <data name="Not classified yet: the web search waits for the classification." xml:space="preserve">
+		<value>Non ancora classificato: la ricerca web attende la classificazione.</value>
+	</data>
+  <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
+		<value>Di questo video non si sa nulla che possa servire a una ricerca. Il solo nome del file non viene cercato.</value>
+	</data>
+  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
+		<value>Nessuna didascalia o parola chiave nel file. Il solo nome del file non viene cercato.</value>
+	</data>
+  <data name="({0} characters)" xml:space="preserve">
+		<value>({0} caratteri)</value>
+	</data>
+  <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
+		<value>Anche il nuovo tentativo con uso ridotto della memoria non è riuscito: {0}</value>
+	</data>
+  <data name="Folder not found: {0}" xml:space="preserve">
+		<value>Cartella non trovata: {0}</value>
+	</data>
+  <data name="Scanning {0}" xml:space="preserve">
+		<value>Scansione di {0}</value>
+	</data>
+  <data name="Reading {0}" xml:space="preserve">
+		<value>Lettura di {0}</value>
+	</data>
+  <data name="Analysis made no progress: {0}" xml:space="preserve">
+		<value>L'analisi non ha fatto progressi: {0}</value>
+	</data>
+  <data name="No {0} API key configured." xml:space="preserve">
+		<value>Nessuna chiave API {0} configurata.</value>
+	</data>
+  <data name="{0}: API key rejected." xml:space="preserve">
+		<value>{0}: chiave API rifiutata.</value>
+	</data>
+  <data name="Brave Search: rate limit or monthly quota reached." xml:space="preserve">
+		<value>Brave Search: limite di richieste o quota mensile raggiunti.</value>
+	</data>
+  <data name="Tavily: too many requests, please try again shortly." xml:space="preserve">
+		<value>Tavily: troppe richieste, riprova tra poco.</value>
+	</data>
+  <data name="Tavily: the plan's credit limit is reached." xml:space="preserve">
+		<value>Tavily: il limite di crediti del piano è stato raggiunto.</value>
+	</data>
+  <data name="{0} not reachable. With system proxy: {1} | Without proxy: {2}" xml:space="preserve">
+		<value>{0} non raggiungibile. Con proxy di sistema: {1} | Senza proxy: {2}</value>
+	</data>
+  <data name="{0}: no answer within {1:0} seconds." xml:space="preserve">
+		<value>{0}: nessuna risposta entro {1:0} secondi.</value>
+	</data>
+  <data name="ffmpeg.exe / ffprobe.exe not found in the downloaded archive." xml:space="preserve">
+		<value>ffmpeg.exe / ffprobe.exe non trovati nell'archivio scaricato.</value>
+	</data>
+  <data name="No Windows LGPL build of ffmpeg found." xml:space="preserve">
+		<value>Nessuna build LGPL di ffmpeg per Windows trovata.</value>
+	</data>
+  <data name="Camera file name - an own recording, not a film or series." xml:space="preserve">
+		<value>Nome file da fotocamera: una registrazione personale, non un film o una serie.</value>
+	</data>
+  <data name="No AI model configured: only the search results are shown." xml:space="preserve">
+		<value>Nessun modello AI configurato: vengono mostrati solo i risultati della ricerca.</value>
+	</data>
+  <data name="From the file name only (no model configured)." xml:space="preserve">
+		<value>Solo dal nome del file (nessun modello configurato).</value>
+	</data>
+  <data name="TMDb: series not found." xml:space="preserve">
+		<value>TMDb: serie non trovata.</value>
+	</data>
+  <data name="TMDb: episode S{0}E{1} not found." xml:space="preserve">
+		<value>TMDb: episodio S{0}E{1} non trovato.</value>
+	</data>
+  <data name="TMDb: movie not found." xml:space="preserve">
+		<value>TMDb: film non trovato.</value>
+	</data>
+  <data name="API key rejected" xml:space="preserve">
+		<value>Chiave API rifiutata</value>
+	</data>
+  <data name="The model gave no usable answer." xml:space="preserve">
+		<value>Il modello non ha fornito una risposta utilizzabile.</value>
+	</data>
+  <data name="Performer in {0}" xml:space="preserve">
+		<value>Interprete in {0}</value>
+	</data>
+  <data name="Caption: {0}" xml:space="preserve">
+		<value>Didascalia: {0}</value>
+	</data>
+  <data name="Back to sign-in" xml:space="preserve">
+		<value>Torna all'accesso</value>
+	</data>
+  <data name="Forgot your password?" xml:space="preserve">
+		<value>Hai dimenticato la password?</value>
+	</data>
+  <data name="Set a new password" xml:space="preserve">
+		<value>Imposta una nuova password</value>
+	</data>
+  <data name="Create a new password" xml:space="preserve">
+		<value>Crea una nuova password</value>
+	</data>
+  <data name="Profile updated." xml:space="preserve">
+		<value>Profilo aggiornato.</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 working days." xml:space="preserve">
+		<value>Domande, feedback o un problema? Scrivici - di solito rispondiamo entro 1-2 giorni lavorativi.</value>
+	</data>
+  <data name="Images" xml:space="preserve">
+		<value>Immagini</value>
+	</data>
+  <data name="Videos" xml:space="preserve">
+		<value>Video</value>
+	</data>
+  <data name="The web search then finds titles, performers and distributors from file names and metadata. Free plan at api-dashboard.search.brave.com. Alternatively Tavily (app.tavily.com)." xml:space="preserve">
+		<value>La ricerca web trova allora titoli, interpreti e distributori a partire da nomi di file e metadati. Piano gratuito su api-dashboard.search.brave.com. In alternativa Tavily (app.tavily.com).</value>
+	</data>
+  <data name="Recognize series and movies more reliably with a TMDb API key." xml:space="preserve">
+		<value>Riconosci serie e film in modo più affidabile con una chiave API TMDb.</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API)." xml:space="preserve">
+		<value>Chiave gratuita su themoviedb.org (Impostazioni - API).</value>
+	</data>
+  <data name="Your computer can run a local AI model - free, private and without an internet connection." xml:space="preserve">
+		<value>Il tuo computer può eseguire un modello AI locale - gratuito, privato e senza connessione a Internet.</value>
+	</data>
+  <data name="Recommended: Inkling 2 Mini via Strata. It uses your graphics card and improves search and video recognition." xml:space="preserve">
+		<value>Consigliato: Inkling 2 Mini tramite Strata. Usa la tua scheda grafica e migliora la ricerca e il riconoscimento dei video.</value>
+	</data>
+  <data name="Set up Inkling 2 Mini" xml:space="preserve">
+		<value>Configura Inkling 2 Mini</value>
+	</data>
+  <data name="Recommended: {0}. It improves search and video recognition." xml:space="preserve">
+		<value>Consigliato: {0}. Migliora la ricerca e il riconoscimento dei video.</value>
+	</data>
+  <data name="Set up {0}" xml:space="preserve">
+		<value>Configura {0}</value>
+	</data>
+  <data name="Search and video recognition then only use names and dates." xml:space="preserve">
+		<value>La ricerca e il riconoscimento dei video usano allora solo nomi e date.</value>
+	</data>
+  <data name="AI components for images and videos" xml:space="preserve">
+		<value>Componenti AI per immagini e video</value>
+	</data>
+  <data name="Face recognition" xml:space="preserve">
+		<value>Riconoscimento facciale</value>
+	</data>
+  <data name="Content search (CLIP)" xml:space="preserve">
+		<value>Ricerca di contenuti (CLIP)</value>
+	</data>
+  <data name="Video tools (ffmpeg)" xml:space="preserve">
+		<value>Strumenti video (ffmpeg)</value>
+	</data>
+  <data name="Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>Tutto gira localmente su questo PC. Download una tantum di circa {0} MB.</value>
+	</data>
+  <data name="Licenses: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL)." xml:space="preserve">
+		<value>Licenze: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL).</value>
+	</data>
+  <data name="Place names: GeoNames (geonames.org), CC BY 4.0." xml:space="preserve">
+		<value>Nomi di luoghi: GeoNames (geonames.org), CC BY 4.0.</value>
+	</data>
+  <data name="Download AI components" xml:space="preserve">
+		<value>Scarica i componenti AI</value>
+	</data>
+  <data name="AI components installed. Analysis starts now." xml:space="preserve">
+		<value>Componenti AI installati. L'analisi inizia ora.</value>
+	</data>
+  <data name="Play" xml:space="preserve">
+		<value>Riproduci</value>
+	</data>
+  <data name="Show in Explorer" xml:space="preserve">
+		<value>Mostra in Esplora file</value>
+	</data>
+  <data name="Map" xml:space="preserve">
+		<value>Mappa</value>
+	</data>
+  <data name="All metadata" xml:space="preserve">
+		<value>Tutti i metadati</value>
+	</data>
+  <data name="Reading metadata..." xml:space="preserve">
+		<value>Lettura dei metadati...</value>
+	</data>
+  <data name="No embedded metadata found." xml:space="preserve">
+		<value>Nessun metadato incorporato trovato.</value>
+	</data>
+  <data name="Filter..." xml:space="preserve">
+		<value>Filtra...</value>
+	</data>
+  <data name="Date" xml:space="preserve">
+		<value>Data</value>
+	</data>
+  <data name="File" xml:space="preserve">
+		<value>File</value>
+	</data>
+  <data name="Size" xml:space="preserve">
+		<value>Dimensione</value>
+	</data>
+  <data name="Camera" xml:space="preserve">
+		<value>Fotocamera</value>
+	</data>
+  <data name="Place" xml:space="preserve">
+		<value>Luogo</value>
+	</data>
+  <data name="Caption" xml:space="preserve">
+		<value>Didascalia</value>
+	</data>
+  <data name="Keywords" xml:space="preserve">
+		<value>Parole chiave</value>
+	</data>
+  <data name="Photographer" xml:space="preserve">
+		<value>Fotografo</value>
+	</data>
+  <data name="People" xml:space="preserve">
+		<value>Persone</value>
+	</data>
+  <data name="Not analyzed yet." xml:space="preserve">
+		<value>Non ancora analizzato.</value>
+	</data>
+  <data name="No faces found." xml:space="preserve">
+		<value>Nessun volto trovato.</value>
+	</data>
+  <data name="Analyzed before main characters were weighted." xml:space="preserve">
+		<value>Analizzato prima dell'introduzione della ponderazione dei personaggi principali.</value>
+	</data>
+  <data name="Same person listed several times?" xml:space="preserve">
+		<value>La stessa persona compare più volte?</value>
+	</data>
+  <data name="Analyze again" xml:space="preserve">
+		<value>Analizza di nuovo</value>
+	</data>
+  <data name="Is this {0}?" xml:space="preserve">
+		<value>È {0}?</value>
+	</data>
+  <data name="Names from the web search" xml:space="preserve">
+		<value>Nomi dalla ricerca web</value>
+	</data>
+  <data name="Accept" xml:space="preserve">
+		<value>Accetta</value>
+	</data>
+  <data name="Swap" xml:space="preserve">
+		<value>Scambia</value>
+	</data>
+  <data name="Suggestion from the caption" xml:space="preserve">
+		<value>Suggerimento dalla didascalia</value>
+	</data>
+  <data name="Suggestion ({0:P0})" xml:space="preserve">
+		<value>Suggerimento ({0:P0})</value>
+	</data>
+  <data name="Confirm" xml:space="preserve">
+		<value>Conferma</value>
+	</data>
+  <data name="This is someone else" xml:space="preserve">
+		<value>È qualcun altro</value>
+	</data>
+  <data name="Name..." xml:space="preserve">
+		<value>Nome...</value>
+	</data>
+  <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
+		<value>Nomi dalla didascalia e dalla ricerca web - fai clic per assegnare</value>
+	</data>
+  <data name="Not a face / ignore" xml:space="preserve">
+		<value>Non è un volto / ignora</value>
+	</data>
+  <data name="Show main characters only" xml:space="preserve">
+		<value>Mostra solo i personaggi principali</value>
+	</data>
+  <data name="Supporting roles, intro/credits and background faces" xml:space="preserve">
+		<value>Ruoli secondari, sigla/titoli e volti sullo sfondo</value>
+	</data>
+  <data name="{0} more people (minor roles, intro)" xml:space="preserve">
+		<value>Altre {0} persone (ruoli minori, sigla)</value>
+	</data>
+  <data name="Main character" xml:space="preserve">
+		<value>Personaggio principale</value>
+	</data>
+  <data name="in {0} scenes" xml:space="preserve">
+		<value>in {0} scene</value>
+	</data>
+  <data name="The video is analyzed again in the background; confirmed names are kept." xml:space="preserve">
+		<value>Il video viene analizzato di nuovo in background; i nomi confermati vengono mantenuti.</value>
+	</data>
+  <data name="Last scan: {0}" xml:space="preserve">
+		<value>Ultima scansione: {0}</value>
+	</data>
+  <data name="Not scanned yet" xml:space="preserve">
+		<value>Non ancora scansionata</value>
+	</data>
+  <data name="Rescan" xml:space="preserve">
+		<value>Ripeti scansione</value>
+	</data>
+  <data name="Remove from library" xml:space="preserve">
+		<value>Rimuovi dalla libreria</value>
+	</data>
+  <data name="Rescan all" xml:space="preserve">
+		<value>Ripeti scansione di tutte</value>
+	</data>
+  <data name="{0} files" xml:space="preserve">
+		<value>{0} file</value>
+	</data>
+  <data name="{0} to analyze" xml:space="preserve">
+		<value>{0} da analizzare</value>
+	</data>
+  <data name="Table" xml:space="preserve">
+		<value>Tabella</value>
+	</data>
+  <data name="Tiles" xml:space="preserve">
+		<value>Riquadri</value>
+	</data>
+  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
+		<value>Fase 1 di 2: analisi rapida</value>
+	</data>
+  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
+		<value>Fase 2 di 2: analisi approfondita</value>
+	</data>
+  <data name="{0} skipped" xml:space="preserve">
+		<value>{0} saltati</value>
+	</data>
+  <data name="Only unrecognized videos" xml:space="preserve">
+		<value>Solo video non riconosciuti</value>
+	</data>
+  <data name="Phase 2 for everything still open: the AI model recognizes and classifies each video in one request, with a web search built from what is already known; frames of older videos; also tries again videos that could not be recognized before. Keeps running while the window is closed to the tray." xml:space="preserve">
+		<value>Fase 2 per tutto ciò che è ancora aperto: il modello AI riconosce e classifica ogni video con un'unica richiesta, con una ricerca web basata su ciò che è già noto; fotogrammi dei video meno recenti; riprova anche i video che prima non era stato possibile riconoscere. Continua anche quando la finestra è chiusa nell'area di notifica.</value>
+	</data>
+  <data name="Start deep analysis" xml:space="preserve">
+		<value>Avvia analisi approfondita</value>
+	</data>
+  <data name="Recognized: {0} accepted, {1} unconfirmed, {2} failed" xml:space="preserve">
+		<value>Riconosciuti: {0} accettati, {1} non confermati, {2} non riusciti</value>
+	</data>
+  <data name="Last error: {0}" xml:space="preserve">
+		<value>Ultimo errore: {0}</value>
+	</data>
+  <data name="Nothing found." xml:space="preserve">
+		<value>Nessun risultato.</value>
+	</data>
+  <data name="Show more ({0} of {1})" xml:space="preserve">
+		<value>Mostra altri ({0} di {1})</value>
+	</data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces in these files are lost." xml:space="preserve">
+		<value>Rimuovere "{0}" dalla libreria? I file sul disco non vengono toccati; i nomi assegnati ai volti in questi file andranno persi.</value>
+	</data>
+  <data name="Images and videos" xml:space="preserve">
+		<value>Immagini e video</value>
+	</data>
+  <data name="Use the AI model to understand search requests" xml:space="preserve">
+		<value>Usa il modello AI per comprendere le richieste di ricerca</value>
+	</data>
+  <data name="TMDb API key (optional)" xml:space="preserve">
+		<value>Chiave API TMDb (facoltativa)</value>
+	</data>
+  <data name="How do I get a key?" xml:space="preserve">
+		<value>Come ottengo una chiave?</value>
+	</data>
+  <data name="TMDb language" xml:space="preserve">
+		<value>Lingua TMDb</value>
+	</data>
+  <data name="Automatic: {0}" xml:space="preserve">
+		<value>Automatico: {0}</value>
+	</data>
+  <data name="Empty = app language. Otherwise e.g. en-US, de-DE, ru-RU." xml:space="preserve">
+		<value>Vuoto = lingua dell'app. Altrimenti ad es. en-US, de-DE, ru-RU.</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API). This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>Chiave gratuita su themoviedb.org (Impostazioni - API). Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.</value>
+	</data>
+  <data name="Web search" xml:space="preserve">
+		<value>Ricerca web</value>
+	</data>
+  <data name="Tavily API key (optional)" xml:space="preserve">
+		<value>Chiave API Tavily (facoltativa)</value>
+	</data>
+  <data name="Brave Search API key (optional)" xml:space="preserve">
+		<value>Chiave API Brave Search (facoltativa)</value>
+	</data>
+  <data name="Safe search" xml:space="preserve">
+		<value>Ricerca sicura</value>
+	</data>
+  <data name="What is this?" xml:space="preserve">
+		<value>Che cos'è?</value>
+	</data>
+  <data name="Off" xml:space="preserve">
+		<value>Disattivata</value>
+	</data>
+  <data name="Moderate" xml:space="preserve">
+		<value>Moderata</value>
+	</data>
+  <data name="Strict" xml:space="preserve">
+		<value>Rigorosa</value>
+	</data>
+  <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
+		<value>Riconosci automaticamente (incl. ricerca web) quando un elemento aperto non ha ancora titolo, didascalia o riconoscimento</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
+		<value>Ricerca web di titolo, interpreti e distributore a partire dal nome del file e dai metadati. Usa la tua chiave da app.tavily.com (piano gratuito disponibile). Nomi di file e metadati vengono inviati a Tavily.</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Key at api-dashboard.search.brave.com (free plan available). File names and metadata are sent to Brave." xml:space="preserve">
+		<value>Ricerca web di titolo, interpreti e distributore a partire dal nome del file e dai metadati. Chiave su api-dashboard.search.brave.com (piano gratuito disponibile). Nomi di file e metadati vengono inviati a Brave.</value>
+	</data>
+  <data name="Also send 3 still frames to the model (only for vision-capable models, e.g. GPT-4o)" xml:space="preserve">
+		<value>Invia al modello anche 3 fotogrammi (solo per modelli in grado di leggere immagini, ad es. GPT-4o)</value>
+	</data>
+  <data name="In the background recognition only for the first {0} videos of a run, because frames make each request much slower." xml:space="preserve">
+		<value>Nel riconoscimento in background solo per i primi {0} video di un'esecuzione, perché i fotogrammi rallentano molto ogni richiesta.</value>
+	</data>
+  <data name="Recompute face suggestions" xml:space="preserve">
+		<value>Ricalcola i suggerimenti per i volti</value>
+	</data>
+  <data name="All videos are analyzed again (people grouping, main characters). Confirmed names are kept." xml:space="preserve">
+		<value>Tutti i video vengono analizzati di nuovo (raggruppamento delle persone, personaggi principali). I nomi confermati vengono mantenuti.</value>
+	</data>
+  <data name="Analyze faces in all videos again" xml:space="preserve">
+		<value>Analizza di nuovo i volti in tutti i video</value>
+	</data>
+  <data name="{0} videos are analyzed again in the background." xml:space="preserve">
+		<value>{0} video vengono analizzati di nuovo in background.</value>
+	</data>
+  <data name="Face suggestions updated." xml:space="preserve">
+		<value>Suggerimenti per i volti aggiornati.</value>
+	</data>
+  <data name="FileNameColumn" xml:space="preserve">
+		<value>Nome file</value>
+	</data>
+  <data name="Date created" xml:space="preserve">
+		<value>Data di creazione</value>
+	</data>
+  <data name="Title" xml:space="preserve">
+		<value>Titolo</value>
+	</data>
+  <data name="Duration" xml:space="preserve">
+		<value>Durata</value>
+	</data>
+  <data name="Folder" xml:space="preserve">
+		<value>Cartella</value>
+	</data>
+  <data name="Metadata" xml:space="preserve">
+		<value>Metadati</value>
+	</data>
+  <data name="Collapse" xml:space="preserve">
+		<value>Comprimi</value>
+	</data>
+  <data name="Show all metadata" xml:space="preserve">
+		<value>Mostra tutti i metadati</value>
+	</data>
+  <data name="Double-click to open the file" xml:space="preserve">
+		<value>Fai doppio clic per aprire il file</value>
+	</data>
+  <data name="Faces found, not named yet" xml:space="preserve">
+		<value>Volti trovati, non ancora nominati</value>
+	</data>
+  <data name="Unconfirmed" xml:space="preserve">
+		<value>Non confermato</value>
+	</data>
+  <data name="Path" xml:space="preserve">
+		<value>Percorso</value>
+	</data>
+  <data name="Resolution" xml:space="preserve">
+		<value>Risoluzione</value>
+	</data>
+  <data name="Photographer / credit" xml:space="preserve">
+		<value>Fotografo / crediti</value>
+	</data>
+  <data name="GPS" xml:space="preserve">
+		<value>GPS</value>
+	</data>
+  <data name="Recognized as" xml:space="preserve">
+		<value>Riconosciuto come</value>
+	</data>
+  <data name="Overview" xml:space="preserve">
+		<value>Panoramica</value>
+	</data>
+  <data name="Title (web)" xml:space="preserve">
+		<value>Titolo (web)</value>
+	</data>
+  <data name="Performers" xml:space="preserve">
+		<value>Interpreti</value>
+	</data>
+  <data name="Release date" xml:space="preserve">
+		<value>Data di uscita</value>
+	</data>
+  <data name="Description" xml:space="preserve">
+		<value>Descrizione</value>
+	</data>
+  <data name="Source" xml:space="preserve">
+		<value>Fonte</value>
+	</data>
+  <data name="Unknown faces" xml:space="preserve">
+		<value>Volti sconosciuti</value>
+	</data>
+  <data name="Public person" xml:space="preserve">
+		<value>Personaggio pubblico</value>
+	</data>
+  <data name="Confirmed / suggested" xml:space="preserve">
+		<value>Confermati / suggeriti</value>
+	</data>
+  <data name="No persons yet. Name a face group on the right." xml:space="preserve">
+		<value>Ancora nessuna persona. Assegna un nome a un gruppo di volti a destra.</value>
+	</data>
+  <data name="No unknown faces. New faces appear here after the analysis." xml:space="preserve">
+		<value>Nessun volto sconosciuto. I nuovi volti compaiono qui dopo l'analisi.</value>
+	</data>
+  <data name="{0} photos" xml:space="preserve">
+		<value>{0} foto</value>
+	</data>
+  <data name="Who is this?" xml:space="preserve">
+		<value>Chi è?</value>
+	</data>
+  <data name="Ignore these faces" xml:space="preserve">
+		<value>Ignora questi volti</value>
+	</data>
+  <data name="Not part of this group" xml:space="preserve">
+		<value>Non fa parte di questo gruppo</value>
+	</data>
+  <data name="Single faces" xml:space="preserve">
+		<value>Volti singoli</value>
+	</data>
+  <data name="Click a face to open the photo or video and name it." xml:space="preserve">
+		<value>Fai clic su un volto per aprire la foto o il video e assegnargli un nome.</value>
+	</data>
+  <data name="Birth date" xml:space="preserve">
+		<value>Data di nascita</value>
+	</data>
+  <data name="Merge into another person" xml:space="preserve">
+		<value>Unisci a un'altra persona</value>
+	</data>
+  <data name="Merge into..." xml:space="preserve">
+		<value>Unisci a...</value>
+	</data>
+  <data name="Delete person" xml:space="preserve">
+		<value>Elimina persona</value>
+	</data>
+  <data name="Birth date {0}." xml:space="preserve">
+		<value>Data di nascita: {0}.</value>
+	</data>
+  <data name="With a birth date, photos are sorted into life stages automatically and recognition compares faces of a similar age. Without one, set the age on single photos." xml:space="preserve">
+		<value>Con una data di nascita le foto vengono ordinate automaticamente per fasi della vita e il riconoscimento confronta volti di età simile. Senza, imposta l'età sulle singole foto.</value>
+	</data>
+  <data name="Private" xml:space="preserve">
+		<value>Privato</value>
+	</data>
+  <data name="Public" xml:space="preserve">
+		<value>Pubblico</value>
+	</data>
+  <data name="Because: {0}" xml:space="preserve">
+		<value>Motivo: {0}</value>
+	</data>
+  <data name="Looks the birth date up on Wikidata, then with the web search (if a key is set). A birth date you entered is never replaced." xml:space="preserve">
+		<value>Cerca la data di nascita su Wikidata, poi con la ricerca web (se è impostata una chiave). Una data di nascita inserita da te non viene mai sostituita.</value>
+	</data>
+  <data name="Look up birth date" xml:space="preserve">
+		<value>Cerca data di nascita</value>
+	</data>
+  <data name="Set by hand - the automatic check leaves this person alone." xml:space="preserve">
+		<value>Impostato a mano - il controllo automatico non modifica questa persona.</value>
+	</data>
+  <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
+		<value>Diventa pubblico automaticamente quando la persona è interprete in un video riconosciuto o quando una didascalia la nomina con un ruolo (ad es. 'Jensen Huang – NVIDIA'). I nomi delle persone private non vengono mai inviati da nessuna parte.</value>
+	</data>
+  <data name="Is this {0}? ({1})" xml:space="preserve">
+		<value>È {0}? ({1})</value>
+	</data>
+  <data name="Confirm all" xml:space="preserve">
+		<value>Conferma tutti</value>
+	</data>
+  <data name="Show more" xml:space="preserve">
+		<value>Mostra altro</value>
+	</data>
+  <data name="No photos from this age yet. Name faces of this age under 'Unknown faces' or in a photo." xml:space="preserve">
+		<value>Ancora nessuna foto di questa età. Assegna un nome ai volti di questa età in 'Volti sconosciuti' o in una foto.</value>
+	</data>
+  <data name="Open video" xml:space="preserve">
+		<value>Apri video</value>
+	</data>
+  <data name="Open photo" xml:space="preserve">
+		<value>Apri foto</value>
+	</data>
+  <data name="Use as profile picture" xml:space="preserve">
+		<value>Usa come immagine del profilo</value>
+	</data>
+  <data name="Age" xml:space="preserve">
+		<value>Età</value>
+	</data>
+  <data name="Not {0}" xml:space="preserve">
+		<value>Non è {0}</value>
+	</data>
+  <data name="{0} photos assigned to {1}. Searching for more..." xml:space="preserve">
+		<value>{0} foto assegnate a {1}. Ricerca di altre in corso...</value>
+	</data>
+  <data name="'{0}' exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. '{2}'." xml:space="preserve">
+		<value>"{0}" esiste già. Lo stesso nome indica la stessa persona - unire {1} a {0}? Altrimenti scegli un altro nome, ad es. "{2}".</value>
+	</data>
+  <data name="Saved." xml:space="preserve">
+		<value>Salvato.</value>
+	</data>
+  <data name="Merge {0} into {1}? All photos of {0} will belong to {1}." xml:space="preserve">
+		<value>Unire {0} a {1}? Tutte le foto di {0} apparterranno a {1}.</value>
+	</data>
+  <data name="Delete {0}? The faces become unknown again; the photos stay." xml:space="preserve">
+		<value>Eliminare {0}? I volti tornano sconosciuti; le foto restano.</value>
+	</data>
+  <data name="Removed from {0}." xml:space="preserve">
+		<value>Rimosso da {0}.</value>
+	</data>
+  <data name="Birth date found." xml:space="preserve">
+		<value>Data di nascita trovata.</value>
+	</data>
+  <data name="No birth date found." xml:space="preserve">
+		<value>Nessuna data di nascita trovata.</value>
+	</data>
+  <data name="Lookup failed: {0}" xml:space="preserve">
+		<value>Ricerca non riuscita: {0}</value>
+	</data>
+  <data name="from Wikidata" xml:space="preserve">
+		<value>da Wikidata</value>
+	</data>
+  <data name="from Wikidata, year only" xml:space="preserve">
+		<value>da Wikidata, solo l'anno</value>
+	</data>
+  <data name="from the web search" xml:space="preserve">
+		<value>dalla ricerca web</value>
+	</data>
+  <data name="from the web search, year only" xml:space="preserve">
+		<value>dalla ricerca web, solo l'anno</value>
+	</data>
+  <data name="Suggestion, not confirmed yet" xml:space="preserve">
+		<value>Suggerimento, non ancora confermato</value>
+	</data>
+  <data name="Videos with {0}" xml:space="preserve">
+		<value>Video con {0}</value>
+	</data>
+  <data name="Photos with {0}" xml:space="preserve">
+		<value>Foto con {0}</value>
+	</data>
+  <data name="No videos with {0} yet. Name faces from videos under 'Unknown faces' or open a video and name the face there." xml:space="preserve">
+		<value>Ancora nessun video con {0}. Assegna un nome ai volti dei video in 'Volti sconosciuti' oppure apri un video e assegna lì il nome al volto.</value>
+	</data>
+  <data name="No photos with {0} yet. Name faces under 'Unknown faces' or open a photo and name the face there." xml:space="preserve">
+		<value>Ancora nessuna foto con {0}. Assegna un nome ai volti in 'Volti sconosciuti' oppure apri una foto e assegna lì il nome al volto.</value>
+	</data>
+  <data name="Not {0} - remove from this person" xml:space="preserve">
+		<value>Non è {0} - rimuovi da questa persona</value>
+	</data>
+  <data name="Recognize video" xml:space="preserve">
+		<value>Riconosci video</value>
+	</data>
+  <data name="Recognize image" xml:space="preserve">
+		<value>Riconosci immagine</value>
+	</data>
+  <data name="Released" xml:space="preserve">
+		<value>Uscita</value>
+	</data>
+  <data name="Confirmed" xml:space="preserve">
+		<value>Confermato</value>
+	</data>
+  <data name="TV episode" xml:space="preserve">
+		<value>Episodio TV</value>
+	</data>
+  <data name="Other" xml:space="preserve">
+		<value>Altro</value>
+	</data>
+  <data name="Year" xml:space="preserve">
+		<value>Anno</value>
+	</data>
+  <data name="Season" xml:space="preserve">
+		<value>Stagione</value>
+	</data>
+  <data name="Episode title" xml:space="preserve">
+		<value>Titolo dell'episodio</value>
+	</data>
+  <data name="Performers (comma separated)" xml:space="preserve">
+		<value>Interpreti (separati da virgole)</value>
+	</data>
+  <data name="checked with TMDb" xml:space="preserve">
+		<value>verificato con TMDb</value>
+	</data>
+  <data name="Web: {0:P0}" xml:space="preserve">
+		<value>Web: {0:P0}</value>
+	</data>
+  <data name="Query: {0}" xml:space="preserve">
+		<value>Ricerca: {0}</value>
+	</data>
+  <data name="Search results ({0})" xml:space="preserve">
+		<value>Risultati della ricerca ({0})</value>
+	</data>
+  <data name="Use as source" xml:space="preserve">
+		<value>Usa come fonte</value>
+	</data>
+  <data name="Web search failed: {0}" xml:space="preserve">
+		<value>Ricerca web non riuscita: {0}</value>
+	</data>
+  <data name="Web search query" xml:space="preserve">
+		<value>Testo della ricerca web</value>
+	</data>
+  <data name="Recognize again" xml:space="preserve">
+		<value>Riconosci di nuovo</value>
+	</data>
+  <data name="Recognize" xml:space="preserve">
+		<value>Riconosci</value>
+	</data>
+  <data name="Tip: with your own Brave Search or Tavily API key (Settings below) performers, distributor and release date are found on the web as well." xml:space="preserve">
+		<value>Suggerimento: con una tua chiave API Brave Search o Tavily (Impostazioni qui sotto) anche interpreti, distributore e data di uscita vengono trovati sul web.</value>
+	</data>
+  <data name="Tip: with a TMDb API key (Settings below) titles and episodes are checked and completed." xml:space="preserve">
+		<value>Suggerimento: con una chiave API TMDb (Impostazioni qui sotto) titoli ed episodi vengono verificati e completati.</value>
+	</data>
+  <data name="Also searched: {0}" xml:space="preserve">
+		<value>Cercato anche: {0}</value>
+	</data>
+  <data name="Automatic recognition failed: {0}" xml:space="preserve">
+		<value>Riconoscimento automatico non riuscito: {0}</value>
+	</data>
+  <data name="Recognition failed: {0}" xml:space="preserve">
+		<value>Riconoscimento non riuscito: {0}</value>
+	</data>
+  <data name="No clear match - showing the closest items." xml:space="preserve">
+		<value>Nessuna corrispondenza chiara - vengono mostrati gli elementi più simili.</value>
+	</data>
+  <data name="From a video" xml:space="preserve">
+		<value>Da un video</value>
+	</data>
+  <data name="Credits" xml:space="preserve">
+		<value>Riconoscimenti</value>
+	</data>
+  <data name="This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB." xml:space="preserve">
+		<value>Questa applicazione utilizza TMDB e le API TMDB ma non è approvata, certificata o altrimenti autorizzata da TMDB.</value>
+	</data>
+  <data name="Your photos, indexed locally. Search by people, time and content." xml:space="preserve">
+		<value>Le tue foto, indicizzate localmente. Cerca per persone, tempo e contenuto.</value>
+	</data>
+  <data name="Library" xml:space="preserve">
+		<value>Libreria</value>
+	</data>
+  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
+		<value>Attiva la versione completa di SmartMediaOrganizer.</value>
+	</data>
+  <data name="Understood:" xml:space="preserve">
+		<value>Compreso:</value>
+	</data>
+  <data name="No person with this name yet" xml:space="preserve">
+		<value>Ancora nessuna persona con questo nome</value>
+	</data>
+  <data name="(AI)" xml:space="preserve">
+		<value>(AI)</value>
+	</data>
+  <data name="(simple)" xml:space="preserve">
+		<value>(semplice)</value>
+	</data>
+  <data name="Search failed: {0}" xml:space="preserve">
+		<value>Ricerca non riuscita: {0}</value>
+	</data>
+  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
+		<value>Avvia automaticamente l'analisi approfondita dopo l'analisi rapida</value>
+	</data>
+  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
+		<value>L'analisi rapida (nomi, metadati, fotogrammi, volti) viene sempre eseguita dopo una scansione, su questo PC. L'analisi approfondita chiede al modello AI ciò che è ancora aperto e riconosce i video, con una ricerca web basata su ciò che è già noto (usa la tua quota di ricerca) e TMDb. Altrimenti avviala con 'Avvia analisi approfondita' nella pagina Video.</value>
+	</data>
+  <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>Viene eseguita nell'analisi approfondita, solo per ciò che nomi, metadati e fotogrammi hanno lasciato aperto, nella stessa richiesta del riconoscimento. Invia nome del file, cartelle e dati trovati come testo, nessuna immagine. Con un modello online i nomi degli interpreti vengono omessi.</value>
+	</data>
+  <data name="Last step of the deep analysis: 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>Ultimo passaggio dell'analisi approfondita: 4 fotogrammi per video, solo con un modello su questo PC. Il modello si avvia allora con l'input di immagini e richiede più memoria grafica.</value>
+	</data>
+  <data name="Setup is not complete yet. Still missing:" xml:space="preserve">
+		<value>La configurazione non è ancora completa. Manca ancora:</value>
+	</data>
+  <data name="Setup is complete. You can still improve:" xml:space="preserve">
+		<value>La configurazione è completa. Puoi ancora migliorare:</value>
+	</data>
+  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
+		<value>Riconoscimento leggermente meno preciso - 10 GB su disco - 16+ GB di RAM</value>
+	</data>
+  <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
+		<value>Un solo modello viene usato per le richieste di ricerca e per il riconoscimento di immagini e video.</value>
+	</data>
+  <data name="Change model storage location?" xml:space="preserve">
+		<value>Cambiare la posizione di archiviazione dei modelli?</value>
+	</data>
+  <data name="Models that are already downloaded are not moved. New downloads go to the new folder. Each model takes 10-20 GB, so make sure that no model exists twice on this PC." xml:space="preserve">
+		<value>I modelli già scaricati non vengono spostati. I nuovi download vanno nella nuova cartella. Ogni modello occupa 10-20 GB, quindi assicurati che nessun modello sia presente due volte su questo PC.</value>
+	</data>
+  <data name="Current folder" xml:space="preserve">
+		<value>Cartella attuale</value>
+	</data>
+  <data name="New folder" xml:space="preserve">
+		<value>Nuova cartella</value>
+	</data>
+  <data name="These models exist in both folders:" xml:space="preserve">
+		<value>Questi modelli sono presenti in entrambe le cartelle:</value>
+	</data>
+  <data name="Delete one of the copies to free up space." xml:space="preserve">
+		<value>Elimina una delle copie per liberare spazio.</value>
+	</data>
+  <data name="The active model stays where it is: {0}. If you download it again into the new folder, it exists twice." xml:space="preserve">
+		<value>Il modello attivo resta dove si trova: {0}. Se lo scarichi di nuovo nella nuova cartella, sarà presente due volte.</value>
+	</data>
+  <data name="Also check other places, e.g. an older installation or other AI apps such as LM Studio or Ollama. To use a model that already exists, select it with Select own GGUF model / Select own .strata file instead of downloading it again." xml:space="preserve">
+		<value>Controlla anche altre posizioni, ad es. un'installazione precedente o altre app AI come LM Studio o Ollama. Per usare un modello già presente, selezionalo con Seleziona modello GGUF personale / Seleziona file .strata personale invece di scaricarlo di nuovo.</value>
+	</data>
+  <data name="I have checked that no model exists twice in other folders." xml:space="preserve">
+		<value>Ho controllato che nessun modello sia presente due volte in altre cartelle.</value>
+	</data>
+  <data name="Change folder" xml:space="preserve">
+		<value>Cambia cartella</value>
+	</data>
+  <data name="No language model is set up. Without it, search and video recognition only use names and dates." xml:space="preserve">
+		<value>Nessun modello linguistico è configurato. Senza, la ricerca e il riconoscimento dei video usano solo nomi e date.</value>
+	</data>
+  <data name="llama-server is missing. It runs the local GGUF model." xml:space="preserve">
+		<value>llama-server manca. Esegue il modello GGUF locale.</value>
+	</data>
+  <data name="Show" xml:space="preserve">
+		<value>Mostra</value>
+	</data>
+  <data name="The Strata engine was not found. It runs the Inkling 2 Mini model." xml:space="preserve">
+		<value>Il motore Strata non è stato trovato. Esegue il modello Inkling 2 Mini.</value>
+	</data>
+  <data name="The AI components for images and videos (faces, content search, ffmpeg) are not downloaded yet." xml:space="preserve">
+		<value>I componenti AI per immagini e video (volti, ricerca di contenuti, ffmpeg) non sono ancora stati scaricati.</value>
+	</data>
+  <data name="No web search key: titles, performers and distributors are not looked up on the web." xml:space="preserve">
+		<value>Nessuna chiave per la ricerca web: titoli, interpreti e distributori non vengono cercati sul web.</value>
+	</data>
+  <data name="No TMDb key: series and movies are recognized less reliably." xml:space="preserve">
+		<value>Nessuna chiave TMDb: serie e film vengono riconosciuti in modo meno affidabile.</value>
+	</data>
+  <data name="This is already the model storage location." xml:space="preserve">
+		<value>Questa è già la posizione di archiviazione dei modelli.</value>
+	</data>
+  <data name="Find people in your videos and let the AI recognize series and movies." xml:space="preserve">
+		<value>Trova le persone nei tuoi video e lascia che l'AI riconosca serie e film.</value>
+	</data>
+  <data name="With a Brave Search API key the app searches the web for titles, performers and distributors of your images and videos." xml:space="preserve">
+		<value>Con una chiave API Brave Search l'app cerca sul web titoli, interpreti e distributori delle tue immagini e dei tuoi video.</value>
+	</data>
+  <data name="Open the Brave Search API dashboard:" xml:space="preserve">
+		<value>Apri la dashboard dell'API Brave Search:</value>
+	</data>
+  <data name="Click Sign up and register with your email address. Confirm the email you receive." xml:space="preserve">
+		<value>Fai clic su Sign up e registrati con il tuo indirizzo email. Conferma l'email che ricevi.</value>
+	</data>
+  <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
+		<value>In Subscriptions scegli un piano. È disponibile un piano gratuito; Brave può chiedere una carta di credito per verificare il tuo account.</value>
+	</data>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
+		<value>Apri API Keys e fai clic su Add API key. Inserisci un nome qualsiasi, ad es. SmartMediaOrganizer.</value>
+	</data>
+  <data name="Copy the key." xml:space="preserve">
+		<value>Copia la chiave.</value>
+	</data>
+  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>In Configurazione, sotto Immagini e video, seleziona Brave Search come ricerca web e incolla la chiave in Chiave API Brave Search.</value>
+	</data>
+  <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
+		<value>Nomi di file e metadati vengono inviati a Brave. Tratta la chiave come una password.</value>
+	</data>
+  <data name="Tavily is an alternative to Brave Search for the web lookup of your images and videos." xml:space="preserve">
+		<value>Tavily è un'alternativa a Brave Search per la ricerca web delle tue immagini e dei tuoi video.</value>
+	</data>
+  <data name="Open Tavily:" xml:space="preserve">
+		<value>Apri Tavily:</value>
+	</data>
+  <data name="Sign up with your email address or a Google/GitHub account. The free plan includes a monthly number of searches." xml:space="preserve">
+		<value>Registrati con il tuo indirizzo email o un account Google/GitHub. Il piano gratuito include un numero mensile di ricerche.</value>
+	</data>
+  <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
+		<value>Dopo l'accesso, la panoramica mostra la tua chiave API (inizia con tvly-). Copiala.</value>
+	</data>
+  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>In Configurazione, sotto Immagini e video, seleziona Tavily come ricerca web e incolla la chiave in Chiave API Tavily.</value>
+	</data>
+  <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
+		<value>Nomi di file e metadati vengono inviati a Tavily. Tratta la chiave come una password.</value>
+	</data>
+  <data name="With a TMDb key the app recognizes series and movies more reliably, including title, year and cast." xml:space="preserve">
+		<value>Con una chiave TMDb l'app riconosce serie e film in modo più affidabile, inclusi titolo, anno e cast.</value>
+	</data>
+  <data name="Create a free account at themoviedb.org:" xml:space="preserve">
+		<value>Crea un account gratuito su themoviedb.org:</value>
+	</data>
+  <data name="Confirm the email you receive and sign in." xml:space="preserve">
+		<value>Conferma l'email che ricevi e accedi.</value>
+	</data>
+  <data name="Open your profile, then Settings - API:" xml:space="preserve">
+		<value>Apri il tuo profilo, poi Impostazioni - API:</value>
+	</data>
+  <data name="Request an API key for personal use (Developer), accept the terms and fill in the short form." xml:space="preserve">
+		<value>Richiedi una chiave API per uso personale (Developer), accetta le condizioni e compila il breve modulo.</value>
+	</data>
+  <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
+		<value>Copia la API Key (v3) o l'API Read Access Token. Funzionano entrambi.</value>
+	</data>
+  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>In Configurazione, sotto Immagini e video, incollala in Chiave API TMDb.</value>
+	</data>
+  <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.</value>
+	</data>
+  <data name="An API model runs at an external provider. Any OpenAI-compatible endpoint works. Two examples:" xml:space="preserve">
+		<value>Un modello API gira presso un fornitore esterno. Funziona qualsiasi endpoint compatibile con OpenAI. Due esempi:</value>
+	</data>
+  <data name="Sign in at the OpenAI platform and add a payment method under Billing:" xml:space="preserve">
+		<value>Accedi alla piattaforma OpenAI e aggiungi un metodo di pagamento in Billing:</value>
+	</data>
+  <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
+		<value>Apri API keys e fai clic su Create new secret key. Copia subito la chiave - viene mostrata una sola volta.</value>
+	</data>
+  <data name="In Setup enter:" xml:space="preserve">
+		<value>In Configurazione inserisci:</value>
+	</data>
+  <data name="the key and a model name, e.g." xml:space="preserve">
+		<value>la chiave e un nome di modello, ad es.</value>
+	</data>
+  <data name="Sign in at OpenRouter and buy credits if the model you want is not free:" xml:space="preserve">
+		<value>Accedi a OpenRouter e acquista crediti se il modello che vuoi non è gratuito:</value>
+	</data>
+  <data name="Open Keys and click Create Key. Copy the key." xml:space="preserve">
+		<value>Apri Keys e fai clic su Create Key. Copia la chiave.</value>
+	</data>
+  <data name="the key and the model name as shown on OpenRouter, e.g." xml:space="preserve">
+		<value>la chiave e il nome del modello come indicato su OpenRouter, ad es.</value>
+	</data>
+  <data name="API requests cost money and leave your PC. For full privacy use a local model." xml:space="preserve">
+		<value>Le richieste API costano denaro e lasciano il tuo PC. Per la massima privacy usa un modello locale.</value>
+	</data>
+  <data name="Safe search filters adult content out of the web search results the app uses to recognize your images and videos. It does not change, hide or delete any of your files." xml:space="preserve">
+		<value>La ricerca sicura filtra i contenuti per adulti dai risultati della ricerca web che l'app usa per riconoscere le tue immagini e i tuoi video. Non modifica, nasconde o elimina nessuno dei tuoi file.</value>
+	</data>
+  <data name="No filter. All results are used." xml:space="preserve">
+		<value>Nessun filtro. Vengono usati tutti i risultati.</value>
+	</data>
+  <data name="Default. Explicit images and videos are filtered, other results stay." xml:space="preserve">
+		<value>Impostazione predefinita. Immagini e video espliciti vengono filtrati, gli altri risultati restano.</value>
+	</data>
+  <data name="All adult content is filtered." xml:space="preserve">
+		<value>Tutti i contenuti per adulti vengono filtrati.</value>
+	</data>
+  <data name="When should I change it?" xml:space="preserve">
+		<value>Quando dovrei cambiarla?</value>
+	</data>
+  <data name="Set it to Off if your collection contains adult content and its titles or performers are not found." xml:space="preserve">
+		<value>Impostala su Disattivata se la tua collezione contiene contenuti per adulti e i relativi titoli o interpreti non vengono trovati.</value>
+	</data>
+  <data name="Set it to Strict if children use this PC or you want to avoid adult results in any case." xml:space="preserve">
+		<value>Impostala su Rigorosa se dei bambini usano questo PC o se vuoi evitare in ogni caso risultati per adulti.</value>
+	</data>
+  <data name="Otherwise keep Moderate." xml:space="preserve">
+		<value>Altrimenti lascia Moderata.</value>
+	</data>
+  <data name="Tavily only knows on and off: Moderate and Strict both switch its filter on." xml:space="preserve">
+		<value>Tavily conosce solo attivato e disattivato: Moderata e Rigorosa attivano entrambe il suo filtro.</value>
+	</data>
+  <data name="How do I create a Brave Search API key?" xml:space="preserve">
+		<value>Come creo una chiave API Brave Search?</value>
+	</data>
+  <data name="How do I create a Tavily API key?" xml:space="preserve">
+		<value>Come creo una chiave API Tavily?</value>
+	</data>
+  <data name="How do I create a TMDb API key?" xml:space="preserve">
+		<value>Come creo una chiave API TMDb?</value>
+	</data>
+  <data name="How do I get an API key for an API model?" xml:space="preserve">
+		<value>Come ottengo una chiave API per un modello API?</value>
+	</data>
+  <data name="What is safe search and when should I change it?" xml:space="preserve">
+		<value>Che cos'è la ricerca sicura e quando dovrei cambiarla?</value>
+	</data>
+  <data name="Search requests, file names and metadata are sent to the specified provider." xml:space="preserve">
+		<value>Richieste di ricerca, nomi di file e metadati vengono inviati al fornitore indicato.</value>
+	</data>
+  <data name="Stop analysis" xml:space="preserve">
+		<value>Interrompi analisi</value>
+	</data>
+  <data name="Exit" xml:space="preserve">
+		<value>Esci</value>
+	</data>
+  <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+		<value>L'analisi continua in background. Fai doppio clic sull'icona per aprire la finestra.</value>
+	</data>
+  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - analisi rapida: {0}</value>
+	</data>
+  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - analisi approfondita: {0}</value>
+	</data>
+  <data name="Deep analysis finished" xml:space="preserve">
+		<value>Analisi approfondita completata</value>
+	</data>
+  <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
+		<value>{0} video: {1} accettati, {2} non confermati, {3} non riusciti.</value>
+	</data>
+  <data name="ApiUrl fehlt." xml:space="preserve">
+		<value>L'URL dell'API manca.</value>
+	</data>
+  <data name="The local model server could not be started." xml:space="preserve">
+		<value>Impossibile avviare il server del modello locale.</value>
+	</data>
+  <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
+		<value>Impossibile caricare {0}: nessuna fonte ha fornito un file con la dimensione e il checksum previsti.</value>
+	</data>
+  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
+		<value>Endpoint API non raggiungibile o configurazione non valida.</value>
+	</data>
+  <data name="Baby (0-2)" xml:space="preserve">
+		<value>Neonato (0-2)</value>
+	</data>
+  <data name="Child (3-12)" xml:space="preserve">
+		<value>Bambino (3-12)</value>
+	</data>
+  <data name="Teenager (13-17)" xml:space="preserve">
+		<value>Adolescente (13-17)</value>
+	</data>
+  <data name="Young adult (18-29)" xml:space="preserve">
+		<value>Giovane adulto (18-29)</value>
+	</data>
+  <data name="Adult (30-59)" xml:space="preserve">
+		<value>Adulto (30-59)</value>
+	</data>
+  <data name="Senior (60+)" xml:space="preserve">
+		<value>Anziano (60+)</value>
+	</data>
+  <data name="Age unknown" xml:space="preserve">
+		<value>Età sconosciuta</value>
+	</data>
+  <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
+		<value>Invieremo la tua chiave di licenza all'indirizzo email indicato al momento del pagamento.</value>
+	</data>
+  <data name="Download SmartMediaOrganizer" xml:space="preserve">
+		<value>Scarica SmartMediaOrganizer</value>
+	</data>
+  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
+		<value>Attiva SmartMediaOrganizer</value>
+	</data>
+  <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
+		<value>Dopo l'acquisto inviamo la chiave via email. È una lunga riga che inizia così:</value>
+	</data>
+  <data name="Open the license page" xml:space="preserve">
+		<value>Apri la pagina della licenza</value>
+	</data>
+  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
+		<value>Avvia SmartMediaOrganizer e scegli Licenza nella barra laterale.</value>
+	</data>
+  <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
+		<value>Chiave non accettata? Copiala per intero, da 'llv1' fino all'ultimo carattere.</value>
+	</data>
+  <data name="Secure payment via Paddle (Merchant of Record). You receive the license key by email after purchase." xml:space="preserve">
+		<value>Pagamento sicuro tramite Paddle (Merchant of Record). Ricevi la chiave di licenza via email dopo l'acquisto.</value>
+	</data>
+	<data name="Updates" xml:space="preserve">
+		<value>Aggiornamenti</value>
+	</data>
+	<data name="Installed version: {0}" xml:space="preserve">
+		<value>Versione installata: {0}</value>
+	</data>
+	<data name="Check for updates automatically" xml:space="preserve">
+		<value>Cerca aggiornamenti automaticamente</value>
+	</data>
+	<data name="Once a day, the app asks the product website for the latest version. No data about you or your library is sent. Nothing is installed without your consent." xml:space="preserve">
+		<value>Una volta al giorno l'app chiede al sito web del prodotto qual è l'ultima versione. Non vengono inviati dati su di te o sulla tua libreria. Nulla viene installato senza il tuo consenso.</value>
+	</data>
+	<data name="Check for updates" xml:space="preserve">
+		<value>Cerca aggiornamenti</value>
+	</data>
+	<data name="You have the latest version." xml:space="preserve">
+		<value>Hai l'ultima versione.</value>
+	</data>
+	<data name="Version {0} is available." xml:space="preserve">
+		<value>È disponibile la versione {0}.</value>
+	</data>
+	<data name="Update now" xml:space="preserve">
+		<value>Aggiorna ora</value>
+	</data>
+	<data name="Later" xml:space="preserve">
+		<value>Più tardi</value>
+	</data>
+	<data name="Open download page" xml:space="preserve">
+		<value>Apri pagina di download</value>
+	</data>
+	<data name="Downloading update: {0} %" xml:space="preserve">
+		<value>Download dell'aggiornamento: {0} %</value>
+	</data>
+	<data name="The update is starting. Windows may ask for permission." xml:space="preserve">
+		<value>L'aggiornamento si sta avviando. Windows potrebbe chiedere l'autorizzazione.</value>
+	</data>
+	<data name="The app closes, installs the update and starts again." xml:space="preserve">
+		<value>L'app si chiude, installa l'aggiornamento e si riavvia.</value>
+	</data>
+	<data name="This copy was not installed with the setup. Please download the new version from the website." xml:space="preserve">
+		<value>Questa copia non è stata installata con il programma di installazione. Scarica la nuova versione dal sito web.</value>
+	</data>
+	<data name="Automatic updates are not set up in this build." xml:space="preserve">
+		<value>Gli aggiornamenti automatici non sono configurati in questa build.</value>
+	</data>
+	<data name="The update check failed: {0}" xml:space="preserve">
+		<value>Ricerca di aggiornamenti non riuscita: {0}</value>
+	</data>
+	<data name="Update failed: {0}" xml:space="preserve">
+		<value>Aggiornamento non riuscito: {0}</value>
+	</data>
+	<data name="The downloaded file is damaged or was changed." xml:space="preserve">
+		<value>Il file scaricato è danneggiato o è stato modificato.</value>
+	</data>
+	<data name="The update was canceled." xml:space="preserve">
+		<value>L'aggiornamento è stato annullato.</value>
+	</data>
+  <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
+    <value>Risultati di ricerca reali dalla versione gratuita, senza un modello AI configurato.</value>
+  </data>
+  <data name="Search for people and places" xml:space="preserve">
+    <value>Cerca persone e luoghi</value>
+  </data>
+  <data name="Two names and a city are enough to find the photos of a trip." xml:space="preserve">
+    <value>Bastano due nomi e una città per trovare le foto di un viaggio.</value>
+  </data>
+  <data name="Search page with photos of two people in Istanbul" xml:space="preserve">
+    <value>Pagina di ricerca con foto di due persone a Istanbul</value>
+  </data>
+  <data name="Search for what is in the picture" xml:space="preserve">
+    <value>Cerca ciò che si vede nell'immagine</value>
+  </data>
+  <data name="The app recognizes the red tram in the photo. Nobody had to add tags." xml:space="preserve">
+    <value>L'app riconosce il tram rosso nella foto. Nessuno ha dovuto aggiungere tag.</value>
+  </data>
+  <data name="Search page with photos of a red tram" xml:space="preserve">
+    <value>Pagina di ricerca con foto di un tram rosso</value>
+  </data>
+  <data name="Name a face once" xml:space="preserve">
+    <value>Assegna un nome a un volto una sola volta</value>
+  </data>
+  <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
+    <value>L'app raggruppa i volti simili. Dai un nome a un gruppo e vedi tutte le sue foto.</value>
+  </data>
+  <data name="People tab with all photos of one person" xml:space="preserve">
+    <value>Scheda Persone con tutte le foto di una persona</value>
+  </data>
+  <data name="The screenshots are from version 1.0. The names are fictional." xml:space="preserve">
+    <value>Gli screenshot sono della versione 1.0. I nomi sono di fantasia.</value>
+  </data>
+  <data name="Enlarge" xml:space="preserve">
+    <value>Ingrandisci</value>
+  </data>
+  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
+    <value>SmartMediaOrganizer in 20 secondi</value>
+  </data>
 </root>
