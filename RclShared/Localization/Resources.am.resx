@@ -5284,23 +5284,23 @@
   <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
     <value>AI ሞዴል ሳይዋቀር ከነጻው ስሪት የተገኙ እውነተኛ የፍለጋ ውጤቶች።</value>
   </data>
-  <data name="Search for people and places" xml:space="preserve">
-    <value>ሰዎችንና ቦታዎችን ይፈልጉ</value>
+  <data name="Search for people and time" xml:space="preserve">
+    <value>በሰዎች እና በጊዜ ይፈልጉ</value>
   </data>
-  <data name="Two names and a city are enough to find the photos of a trip." xml:space="preserve">
-    <value>የአንድን ጉዞ ፎቶዎች ለማግኘት ሁለት ስሞችና አንድ ከተማ በቂ ናቸው።</value>
+  <data name="Two names and a month are enough. The app finds the photos that show both people." xml:space="preserve">
+    <value>ሁለት ስሞች እና አንድ ወር በቂ ናቸው። መተግበሪያው ሁለቱም ሰዎች የሚታዩባቸውን ፎቶዎች ያገኛል።</value>
   </data>
-  <data name="Search page with photos of two people in Istanbul" xml:space="preserve">
-    <value>በኢስታንቡል ያሉ የሁለት ሰዎች ፎቶዎችን የሚያሳይ የፍለጋ ገጽ</value>
+  <data name="Search page with photos of Mia and Ben in December" xml:space="preserve">
+    <value>በታህሳስ የተነሱ የሚያ እና የቤን ፎቶዎች ያሉት የፍለጋ ገጽ</value>
   </data>
   <data name="Search for what is in the picture" xml:space="preserve">
     <value>በምስሉ ውስጥ ያለውን ይፈልጉ</value>
   </data>
-  <data name="The app recognizes the red tram in the photo. Nobody had to add tags." xml:space="preserve">
-    <value>መተግበሪያው በፎቶው ውስጥ ያለውን ቀይ ትራም ይለያል። ማንም መለያዎችን ማከል አላስፈለገውም።</value>
+  <data name="The app recognizes the beach in the photo and reads the date. Nobody had to add tags." xml:space="preserve">
+    <value>መተግበሪያው በፎቶው ላይ ያለውን የባህር ዳርቻ ይለያል፣ ቀኑንም ያነባል። ማንም መለያ መጨመር አላስፈለገውም።</value>
   </data>
-  <data name="Search page with photos of a red tram" xml:space="preserve">
-    <value>የቀይ ትራም ፎቶዎችን የሚያሳይ የፍለጋ ገጽ</value>
+  <data name="Search page with beach photos from July" xml:space="preserve">
+    <value>በሐምሌ የተነሱ የባህር ዳርቻ ፎቶዎች ያሉት የፍለጋ ገጽ</value>
   </data>
   <data name="Name a face once" xml:space="preserve">
     <value>ፊትን አንድ ጊዜ ይሰይሙ</value>
@@ -5308,11 +5308,38 @@
   <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
     <value>መተግበሪያው ተመሳሳይ ፊቶችን ይመድባል። ለቡድን ስም ይስጡና ሁሉንም ፎቶዎቹን ይመልከቱ።</value>
   </data>
-  <data name="People tab with all photos of one person" xml:space="preserve">
-    <value>የአንድን ሰው ሁሉንም ፎቶዎች የሚያሳይ የሰዎች ትር</value>
+  <data name="People tab with groups of similar faces" xml:space="preserve">
+    <value>ተመሳሳይ ፊቶች በቡድን የተከፋፈሉበት የሰዎች ትር</value>
   </data>
-  <data name="The screenshots are from version 1.0. The names are fictional." xml:space="preserve">
-    <value>ስክሪንሾቶቹ ከስሪት 1.0 የተወሰዱ ናቸው። ስሞቹ ምናባዊ ናቸው።</value>
+  <data name="The screenshots are from version 1.0. Names, dates and the series are made up. Photos: Pexels." xml:space="preserve">
+    <value>ስክሪንሾቶቹ ከስሪት 1.0 የተወሰዱ ናቸው። ስሞቹ፣ ቀኖቹ እና ተከታታይ ፊልሙ ምናባዊ ናቸው። ፎቶዎች፦ Pexels።</value>
+  </data>
+  <data name="Photos and videos in one search" xml:space="preserve">
+    <value>ፎቶዎች እና ቪዲዮዎች በአንድ ፍለጋ</value>
+  </data>
+  <data name="'Snow and trees' finds the winter photos and the matching episode of a series." xml:space="preserve">
+    <value>"Snow and trees" የክረምት ፎቶዎችን እና ተዛማጁን የተከታታይ ፊልም ክፍል ያገኛል።</value>
+  </data>
+  <data name="Search page with winter photos and a video" xml:space="preserve">
+    <value>የክረምት ፎቶዎች እና ቪዲዮ ያሉት የፍለጋ ገጽ</value>
+  </data>
+  <data name="All episodes at a glance" xml:space="preserve">
+    <value>ሁሉም ክፍሎች በአንድ እይታ</value>
+  </data>
+  <data name="The app tells from the file name that these are episodes. Filter by type to see only your series." xml:space="preserve">
+    <value>መተግበሪያው እነዚህ ክፍሎች መሆናቸውን ከፋይሉ ስም ያውቃል። ተከታታይ ፊልሞችዎን ብቻ ለማየት በዓይነት ያጣሩ።</value>
+  </data>
+  <data name="Videos page with eight episodes of a series" xml:space="preserve">
+    <value>የአንድ ተከታታይ ፊልም ስምንት ክፍሎች ያሉት የቪዲዮዎች ገጽ</value>
+  </data>
+  <data name="File name and title side by side" xml:space="preserve">
+    <value>የፋይል ስም እና ርዕስ ጎን ለጎን</value>
+  </data>
+  <data name="The titles were entered by hand here. With an AI model, the app can suggest them." xml:space="preserve">
+    <value>እዚህ ርዕሶቹ በእጅ የገቡ ናቸው። በAI ሞዴል መተግበሪያው ሊጠቁማቸው ይችላል።</value>
+  </data>
+  <data name="Table with file name, title, duration and type of each episode" xml:space="preserve">
+    <value>የእያንዳንዱ ክፍል የፋይል ስም፣ ርዕስ፣ ርዝመት እና ዓይነት ያለው ሠንጠረዥ</value>
   </data>
   <data name="Enlarge" xml:space="preserve">
     <value>አሳድግ</value>

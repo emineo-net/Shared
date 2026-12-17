@@ -5273,23 +5273,23 @@ value   : The object must be serialized into a byte array
   <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
     <value>Настоящие результаты поиска в бесплатной версии, без настроенной модели ИИ.</value>
   </data>
-  <data name="Search for people and places" xml:space="preserve">
-    <value>Поиск людей и мест</value>
+  <data name="Search for people and time" xml:space="preserve">
+    <value>Поиск по людям и времени</value>
   </data>
-  <data name="Two names and a city are enough to find the photos of a trip." xml:space="preserve">
-    <value>Двух имён и города достаточно, чтобы найти фотографии из поездки.</value>
+  <data name="Two names and a month are enough. The app finds the photos that show both people." xml:space="preserve">
+    <value>Достаточно двух имён и месяца. Приложение находит фотографии, на которых видны оба человека.</value>
   </data>
-  <data name="Search page with photos of two people in Istanbul" xml:space="preserve">
-    <value>Страница поиска с фотографиями двух людей в Стамбуле</value>
+  <data name="Search page with photos of Mia and Ben in December" xml:space="preserve">
+    <value>Страница поиска с декабрьскими фотографиями Мии и Бена</value>
   </data>
   <data name="Search for what is in the picture" xml:space="preserve">
     <value>Поиск по содержанию снимка</value>
   </data>
-  <data name="The app recognizes the red tram in the photo. Nobody had to add tags." xml:space="preserve">
-    <value>Приложение распознаёт красный трамвай на фото. Никому не пришлось добавлять теги.</value>
+  <data name="The app recognizes the beach in the photo and reads the date. Nobody had to add tags." xml:space="preserve">
+    <value>Приложение узнаёт пляж на фотографии и считывает дату. Никому не пришлось добавлять метки.</value>
   </data>
-  <data name="Search page with photos of a red tram" xml:space="preserve">
-    <value>Страница поиска с фотографиями красного трамвая</value>
+  <data name="Search page with beach photos from July" xml:space="preserve">
+    <value>Страница поиска с июльскими фотографиями пляжа</value>
   </data>
   <data name="Name a face once" xml:space="preserve">
     <value>Назовите лицо один раз</value>
@@ -5297,11 +5297,38 @@ value   : The object must be serialized into a byte array
   <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
     <value>Приложение объединяет похожие лица в группы. Дайте группе имя и смотрите все её фотографии.</value>
   </data>
-  <data name="People tab with all photos of one person" xml:space="preserve">
-    <value>Вкладка «Люди» со всеми фотографиями одного человека</value>
+  <data name="People tab with groups of similar faces" xml:space="preserve">
+    <value>Вкладка «Люди» с группами похожих лиц</value>
   </data>
-  <data name="The screenshots are from version 1.0. The names are fictional." xml:space="preserve">
-    <value>Скриншоты сделаны в версии 1.0. Имена вымышлены.</value>
+  <data name="The screenshots are from version 1.0. Names, dates and the series are made up. Photos: Pexels." xml:space="preserve">
+    <value>Скриншоты сделаны в версии 1.0. Имена, даты и сериал вымышлены. Фотографии: Pexels.</value>
+  </data>
+  <data name="Photos and videos in one search" xml:space="preserve">
+    <value>Фотографии и видео в одном поиске</value>
+  </data>
+  <data name="'Snow and trees' finds the winter photos and the matching episode of a series." xml:space="preserve">
+    <value>Запрос «Snow and trees» находит зимние фотографии и подходящую серию сериала.</value>
+  </data>
+  <data name="Search page with winter photos and a video" xml:space="preserve">
+    <value>Страница поиска с зимними фотографиями и видео</value>
+  </data>
+  <data name="All episodes at a glance" xml:space="preserve">
+    <value>Все серии на одном экране</value>
+  </data>
+  <data name="The app tells from the file name that these are episodes. Filter by type to see only your series." xml:space="preserve">
+    <value>По имени файла приложение понимает, что это серии. Отфильтруйте по типу, чтобы видеть только сериалы.</value>
+  </data>
+  <data name="Videos page with eight episodes of a series" xml:space="preserve">
+    <value>Страница «Видео» с восемью сериями сериала</value>
+  </data>
+  <data name="File name and title side by side" xml:space="preserve">
+    <value>Имя файла и название рядом</value>
+  </data>
+  <data name="The titles were entered by hand here. With an AI model, the app can suggest them." xml:space="preserve">
+    <value>Здесь названия введены вручную. С моделью ИИ приложение может их предложить.</value>
+  </data>
+  <data name="Table with file name, title, duration and type of each episode" xml:space="preserve">
+    <value>Таблица с именем файла, названием, длительностью и типом каждой серии</value>
   </data>
   <data name="Enlarge" xml:space="preserve">
     <value>Увеличить</value>
