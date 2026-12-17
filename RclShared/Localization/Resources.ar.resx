@@ -5347,4 +5347,16 @@
   <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
     <value>SmartMediaOrganizer في 20 ثانية</value>
   </data>
+  <data name="Try failed files again" xml:space="preserve">
+    <value>إعادة محاولة الملفات الفاشلة</value>
+  </data>
+  <data name="Analyzes files again that could not be read, for example because a drive was disconnected." xml:space="preserve">
+    <value>يعيد تحليل الملفات التي تعذرت قراءتها، مثلاً بسبب فصل محرك الأقراص.</value>
+  </data>
+  <data name="{0} failed files are analyzed again in the background." xml:space="preserve">
+    <value>تتم إعادة تحليل {0} من الملفات الفاشلة في الخلفية.</value>
+  </data>
+  <data name="No failed files found." xml:space="preserve">
+    <value>لم يتم العثور على ملفات فاشلة.</value>
+  </data>
 </root>
