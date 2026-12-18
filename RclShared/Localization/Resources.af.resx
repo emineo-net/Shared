@@ -5359,4 +5359,37 @@
   <data name="No failed files found." xml:space="preserve">
     <value>Geen mislukte lêers gevind nie.</value>
   </data>
+  <data name="The download stopped: no data arrived for {0} seconds." xml:space="preserve">
+    <value>Die aflaai het gestop: geen data het vir {0} sekondes aangekom nie.</value>
+  </data>
+  <data name="The backup could not be restored: {0}" xml:space="preserve">
+    <value>Die rugsteun kon nie herstel word nie: {0}</value>
+  </data>
+  <data name="Library backups" xml:space="preserve">
+    <value>Biblioteek-rugsteune</value>
+  </data>
+  <data name="Once a day the app copies its library (names, corrections and analysis results). Restoring replaces the current library with the chosen copy at the next start; the current library is kept as {0}." xml:space="preserve">
+    <value>Een keer per dag kopieer die toep sy biblioteek (name, korreksies en ontledingsresultate). Herstel vervang die huidige biblioteek met die gekose kopie by die volgende begin; die huidige biblioteek word as {0} bewaar.</value>
+  </data>
+  <data name="The backup from {0} replaces the library at the next start." xml:space="preserve">
+    <value>Die rugsteun van {0} vervang die biblioteek by die volgende begin.</value>
+  </data>
+  <data name="Cancel restore" xml:space="preserve">
+    <value>Kanselleer herstel</value>
+  </data>
+  <data name="No backups yet." xml:space="preserve">
+    <value>Nog geen rugsteune nie.</value>
+  </data>
+  <data name="Replace the current library with the backup from {0}? This happens at the next start of the app." xml:space="preserve">
+    <value>Vervang die huidige biblioteek met die rugsteun van {0}? Dit gebeur by die volgende begin van die toep.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="Suggested" xml:space="preserve">
+    <value>Voorgestel</value>
+  </data>
+  <data name="All languages" xml:space="preserve">
+    <value>Alle tale</value>
+  </data>
 </root>

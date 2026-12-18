@@ -4060,4 +4060,1336 @@
   <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
 		<value>একটি ত্রুটির কারণে SmartMediaOrganizer বন্ধ হতে হবে: {0}</value>
 	</data>
+  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>SmartMediaOrganizer গতবার সঠিকভাবে বন্ধ হয়নি ({0}-এ শুরু হয়েছিল)। ত্রুটি রিপোর্ট খুলবেন?</value>
+	</data>
+  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
+		<value>SmartMediaOrganizer-এর প্রদর্শন কাজ করা বন্ধ করেছে। অনুগ্রহ করে অ্যাপটি পুনরায় চালু করুন।</value>
+	</data>
+  <data name="Are all videos adult?" xml:space="preserve">
+		<value>সব ভিডিও কি প্রাপ্তবয়স্কদের?</value>
+	</data>
+  <data name="Are all videos VR?" xml:space="preserve">
+		<value>সব ভিডিও কি VR?</value>
+	</data>
+  <data name="All videos adult" xml:space="preserve">
+		<value>সব ভিডিও প্রাপ্তবয়স্কদের</value>
+	</data>
+  <data name="All videos VR" xml:space="preserve">
+		<value>সব ভিডিও VR</value>
+	</data>
+  <data name="Forget this answer" xml:space="preserve">
+		<value>এই উত্তর ভুলে যান</value>
+	</data>
+  <data name="Your answer for this collection" xml:space="preserve">
+		<value>এই কালেকশনের জন্য আপনার উত্তর</value>
+	</data>
+  <data name="your answer for the collection" xml:space="preserve">
+		<value>কালেকশনের জন্য আপনার উত্তর</value>
+	</data>
+  <data name="Your answer counts for every video of the collection, also for videos added later." xml:space="preserve">
+		<value>আপনার উত্তর কালেকশনের প্রতিটি ভিডিওর জন্য প্রযোজ্য, পরে যোগ করা ভিডিওর জন্যও।</value>
+	</data>
+  <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
+		<value>কোনো ব্যক্তির ছবি ও ভিডিও খুঁজতে People ট্যাবে মুখের নাম দিন।</value>
+	</data>
+  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>ঐচ্ছিক: সেটআপে একটি AI মডেল সেট আপ করুন। তখন অ্যাপটি দীর্ঘ অনুসন্ধান অনুরোধ বোঝে এবং আরও বেশি ভিডিও শনাক্ত করে।</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
+		<value>ডায়াগনস্টিকসে সংস্করণ, OS, মডেলের অবস্থা এবং শেষ লগ লাইনগুলো থাকে।</value>
+	</data>
+  <data name="The email address must not be longer than 200 characters." xml:space="preserve">
+		<value>ইমেইল ঠিকানা 200 অক্ষরের বেশি হতে পারবে না।</value>
+	</data>
+  <data name="The subject must not be longer than 150 characters." xml:space="preserve">
+		<value>বিষয় 150 অক্ষরের বেশি হতে পারবে না।</value>
+	</data>
+  <data name="Matching faces" xml:space="preserve">
+		<value>মুখ মেলানো হচ্ছে</value>
+	</data>
+  <data name="Reading metadata" xml:space="preserve">
+		<value>মেটাডেটা পড়া হচ্ছে</value>
+	</data>
+  <data name="Updating face recognition" xml:space="preserve">
+		<value>মুখ শনাক্তকরণ হালনাগাদ করা হচ্ছে</value>
+	</data>
+  <data name="Frames, AI model and web search" xml:space="preserve">
+		<value>ফ্রেম, AI মডেল এবং ওয়েব অনুসন্ধান</value>
+	</data>
+  <data name="Recognizing" xml:space="preserve">
+		<value>শনাক্ত করা হচ্ছে</value>
+	</data>
+  <data name="Starting" xml:space="preserve">
+		<value>শুরু হচ্ছে</value>
+	</data>
+  <data name="Classifying" xml:space="preserve">
+		<value>শ্রেণীবদ্ধ করা হচ্ছে</value>
+	</data>
+  <data name="No frame" xml:space="preserve">
+		<value>কোনো ফ্রেম নেই</value>
+	</data>
+  <data name="ffmpeg missing" xml:space="preserve">
+		<value>ffmpeg নেই</value>
+	</data>
+  <data name="No web results." xml:space="preserve">
+		<value>কোনো ওয়েব ফলাফল নেই।</value>
+	</data>
+  <data name="The model gave no usable answer for the web results." xml:space="preserve">
+		<value>মডেল ওয়েব ফলাফলের জন্য কোনো ব্যবহারযোগ্য উত্তর দেয়নি।</value>
+	</data>
+  <data name="Nothing to search for." xml:space="preserve">
+		<value>অনুসন্ধান করার মতো কিছু নেই।</value>
+	</data>
+  <data name="Face detection (YuNet)" xml:space="preserve">
+		<value>মুখ সনাক্তকরণ (YuNet)</value>
+	</data>
+  <data name="Face recognition (ArcFace)" xml:space="preserve">
+		<value>মুখ শনাক্তকরণ (ArcFace)</value>
+	</data>
+  <data name="Image search (CLIP image encoder)" xml:space="preserve">
+		<value>ছবি অনুসন্ধান (CLIP ইমেজ এনকোডার)</value>
+	</data>
+  <data name="Image search (CLIP text encoder)" xml:space="preserve">
+		<value>ছবি অনুসন্ধান (CLIP টেক্সট এনকোডার)</value>
+	</data>
+  <data name="CLIP vocabulary" xml:space="preserve">
+		<value>CLIP শব্দভাণ্ডার</value>
+	</data>
+  <data name="CLIP merges" xml:space="preserve">
+		<value>CLIP merges</value>
+	</data>
+  <data name="Search in any language (multilingual text encoder)" xml:space="preserve">
+		<value>যেকোনো ভাষায় অনুসন্ধান (বহুভাষিক টেক্সট এনকোডার)</value>
+	</data>
+  <data name="Multilingual text projection" xml:space="preserve">
+		<value>বহুভাষিক টেক্সট প্রজেকশন</value>
+	</data>
+  <data name="Multilingual vocabulary" xml:space="preserve">
+		<value>বহুভাষিক শব্দভাণ্ডার</value>
+	</data>
+  <data name="Place names (GeoNames, places from 500 inhabitants)" xml:space="preserve">
+		<value>স্থানের নাম (GeoNames, 500 জন বাসিন্দা থেকে স্থান)</value>
+	</data>
+  <data name="Region names (GeoNames)" xml:space="preserve">
+		<value>অঞ্চলের নাম (GeoNames)</value>
+	</data>
+  <data name="Adult content detection (ViT)" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক কনটেন্ট শনাক্তকরণ (ViT)</value>
+	</data>
+  <data name="Own recording: nothing to look up on the web." xml:space="preserve">
+		<value>নিজের রেকর্ডিং: ওয়েবে খোঁজার কিছু নেই।</value>
+	</data>
+  <data name="Episode with season and episode number: the AI model and TMDb know series, no web search needed." xml:space="preserve">
+		<value>সিজন ও এপিসোড নম্বরসহ এপিসোড: AI মডেল এবং TMDb সিরিজ চেনে, ওয়েব অনুসন্ধানের প্রয়োজন নেই।</value>
+	</data>
+  <data name="Not classified yet: the web search waits for the classification." xml:space="preserve">
+		<value>এখনও শ্রেণীবদ্ধ হয়নি: ওয়েব অনুসন্ধান শ্রেণীবিভাগের জন্য অপেক্ষা করছে।</value>
+	</data>
+  <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
+		<value>এই ভিডিও সম্পর্কে এমন কিছু জানা নেই যা অনুসন্ধানে ব্যবহার করা যায়। শুধু ফাইলের নাম দিয়ে অনুসন্ধান করা হয় না।</value>
+	</data>
+  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
+		<value>ফাইলে কোনো ক্যাপশন বা কীওয়ার্ড নেই। শুধু ফাইলের নাম দিয়ে অনুসন্ধান করা হয় না।</value>
+	</data>
+  <data name="({0} characters)" xml:space="preserve">
+		<value>({0} অক্ষর)</value>
+	</data>
+  <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
+		<value>কম মেমরি ব্যবহার করে পুনরায় চেষ্টাও ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Folder not found: {0}" xml:space="preserve">
+		<value>ফোল্ডার পাওয়া যায়নি: {0}</value>
+	</data>
+  <data name="Scanning {0}" xml:space="preserve">
+		<value>{0} স্ক্যান করা হচ্ছে</value>
+	</data>
+  <data name="Reading {0}" xml:space="preserve">
+		<value>{0} পড়া হচ্ছে</value>
+	</data>
+  <data name="Analysis made no progress: {0}" xml:space="preserve">
+		<value>বিশ্লেষণে কোনো অগ্রগতি হয়নি: {0}</value>
+	</data>
+  <data name="No {0} API key configured." xml:space="preserve">
+		<value>কোনো {0} API কী কনফিগার করা নেই।</value>
+	</data>
+  <data name="{0}: API key rejected." xml:space="preserve">
+		<value>{0}: API কী প্রত্যাখ্যাত হয়েছে।</value>
+	</data>
+  <data name="Brave Search: rate limit or monthly quota reached." xml:space="preserve">
+		<value>Brave Search: রেট সীমা বা মাসিক কোটা পূর্ণ হয়েছে।</value>
+	</data>
+  <data name="Tavily: too many requests, please try again shortly." xml:space="preserve">
+		<value>Tavily: অনেক বেশি অনুরোধ, অনুগ্রহ করে একটু পরে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="Tavily: the plan's credit limit is reached." xml:space="preserve">
+		<value>Tavily: প্ল্যানের ক্রেডিট সীমা পূর্ণ হয়েছে।</value>
+	</data>
+  <data name="{0} not reachable. With system proxy: {1} | Without proxy: {2}" xml:space="preserve">
+		<value>{0} পৌঁছানো যাচ্ছে না। সিস্টেম প্রক্সি সহ: {1} | প্রক্সি ছাড়া: {2}</value>
+	</data>
+  <data name="{0}: no answer within {1:0} seconds." xml:space="preserve">
+		<value>{0}: {1:0} সেকেন্ডের মধ্যে কোনো উত্তর নেই।</value>
+	</data>
+  <data name="ffmpeg.exe / ffprobe.exe not found in the downloaded archive." xml:space="preserve">
+		<value>ডাউনলোড করা আর্কাইভে ffmpeg.exe / ffprobe.exe পাওয়া যায়নি।</value>
+	</data>
+  <data name="No Windows LGPL build of ffmpeg found." xml:space="preserve">
+		<value>ffmpeg-এর কোনো Windows LGPL বিল্ড পাওয়া যায়নি।</value>
+	</data>
+  <data name="Camera file name - an own recording, not a film or series." xml:space="preserve">
+		<value>ক্যামেরার ফাইলের নাম - নিজের রেকর্ডিং, কোনো সিনেমা বা সিরিজ নয়।</value>
+	</data>
+  <data name="No AI model configured: only the search results are shown." xml:space="preserve">
+		<value>কোনো AI মডেল কনফিগার করা নেই: শুধু অনুসন্ধানের ফলাফল দেখানো হচ্ছে।</value>
+	</data>
+  <data name="From the file name only (no model configured)." xml:space="preserve">
+		<value>শুধু ফাইলের নাম থেকে (কোনো মডেল কনফিগার করা নেই)।</value>
+	</data>
+  <data name="TMDb: series not found." xml:space="preserve">
+		<value>TMDb: সিরিজ পাওয়া যায়নি।</value>
+	</data>
+  <data name="TMDb: episode S{0}E{1} not found." xml:space="preserve">
+		<value>TMDb: এপিসোড S{0}E{1} পাওয়া যায়নি।</value>
+	</data>
+  <data name="TMDb: movie not found." xml:space="preserve">
+		<value>TMDb: সিনেমা পাওয়া যায়নি।</value>
+	</data>
+  <data name="API key rejected" xml:space="preserve">
+		<value>API কী প্রত্যাখ্যাত হয়েছে</value>
+	</data>
+  <data name="The model gave no usable answer." xml:space="preserve">
+		<value>মডেল কোনো ব্যবহারযোগ্য উত্তর দেয়নি।</value>
+	</data>
+  <data name="Performer in {0}" xml:space="preserve">
+		<value>{0}-এ পারফরমার</value>
+	</data>
+  <data name="Caption: {0}" xml:space="preserve">
+		<value>ক্যাপশন: {0}</value>
+	</data>
+  <data name="Back to sign-in" xml:space="preserve">
+		<value>সাইন-ইনে ফিরে যান</value>
+	</data>
+  <data name="Forgot your password?" xml:space="preserve">
+		<value>পাসওয়ার্ড ভুলে গেছেন?</value>
+	</data>
+  <data name="Set a new password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড সেট করুন</value>
+	</data>
+  <data name="Create a new password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড তৈরি করুন</value>
+	</data>
+  <data name="Profile updated." xml:space="preserve">
+		<value>প্রোফাইল হালনাগাদ হয়েছে।</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 working days." xml:space="preserve">
+		<value>প্রশ্ন, মতামত বা কোনো সমস্যা? আমাদের লিখুন - আমরা সাধারণত 1-2 কর্মদিবসের মধ্যে উত্তর দিই।</value>
+	</data>
+  <data name="Images" xml:space="preserve">
+		<value>ছবি</value>
+	</data>
+  <data name="Videos" xml:space="preserve">
+		<value>ভিডিও</value>
+	</data>
+  <data name="The web search then finds titles, performers and distributors from file names and metadata. Free plan at api-dashboard.search.brave.com. Alternatively Tavily (app.tavily.com)." xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান তখন ফাইলের নাম ও মেটাডেটা থেকে শিরোনাম, পারফরমার এবং বিতরণকারী খুঁজে বের করে। বিনামূল্যের প্ল্যান api-dashboard.search.brave.com-এ। বিকল্পভাবে Tavily (app.tavily.com)।</value>
+	</data>
+  <data name="Recognize series and movies more reliably with a TMDb API key." xml:space="preserve">
+		<value>একটি TMDb API কী দিয়ে সিরিজ ও সিনেমা আরও নির্ভরযোগ্যভাবে শনাক্ত করুন।</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API)." xml:space="preserve">
+		<value>themoviedb.org-এ বিনামূল্যে কী (Settings - API)।</value>
+	</data>
+  <data name="Your computer can run a local AI model - free, private and without an internet connection." xml:space="preserve">
+		<value>আপনার কম্পিউটার একটি স্থানীয় AI মডেল চালাতে পারে - বিনামূল্যে, ব্যক্তিগত এবং ইন্টারনেট সংযোগ ছাড়াই।</value>
+	</data>
+  <data name="Recommended: Inkling 2 Mini via Strata. It uses your graphics card and improves search and video recognition." xml:space="preserve">
+		<value>প্রস্তাবিত: Strata-এর মাধ্যমে Inkling 2 Mini। এটি আপনার গ্রাফিক্স কার্ড ব্যবহার করে এবং অনুসন্ধান ও ভিডিও শনাক্তকরণ উন্নত করে।</value>
+	</data>
+  <data name="Set up Inkling 2 Mini" xml:space="preserve">
+		<value>Inkling 2 Mini সেট আপ করুন</value>
+	</data>
+  <data name="Recommended: {0}. It improves search and video recognition." xml:space="preserve">
+		<value>প্রস্তাবিত: {0}। এটি অনুসন্ধান ও ভিডিও শনাক্তকরণ উন্নত করে।</value>
+	</data>
+  <data name="Set up {0}" xml:space="preserve">
+		<value>{0} সেট আপ করুন</value>
+	</data>
+  <data name="Search and video recognition then only use names and dates." xml:space="preserve">
+		<value>তখন অনুসন্ধান ও ভিডিও শনাক্তকরণ শুধু নাম ও তারিখ ব্যবহার করে।</value>
+	</data>
+  <data name="AI components for images and videos" xml:space="preserve">
+		<value>ছবি ও ভিডিওর জন্য AI উপাদান</value>
+	</data>
+  <data name="Face recognition" xml:space="preserve">
+		<value>মুখ শনাক্তকরণ</value>
+	</data>
+  <data name="Content search (CLIP)" xml:space="preserve">
+		<value>কনটেন্ট অনুসন্ধান (CLIP)</value>
+	</data>
+  <data name="Video tools (ffmpeg)" xml:space="preserve">
+		<value>ভিডিও টুল (ffmpeg)</value>
+	</data>
+  <data name="Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>সবকিছু এই PC-তে স্থানীয়ভাবে চলে। প্রায় {0} MB-এর এককালীন ডাউনলোড।</value>
+	</data>
+  <data name="Licenses: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL)." xml:space="preserve">
+		<value>লাইসেন্স: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL)।</value>
+	</data>
+  <data name="Place names: GeoNames (geonames.org), CC BY 4.0." xml:space="preserve">
+		<value>স্থানের নাম: GeoNames (geonames.org), CC BY 4.0।</value>
+	</data>
+  <data name="Download AI components" xml:space="preserve">
+		<value>AI উপাদান ডাউনলোড করুন</value>
+	</data>
+  <data name="AI components installed. Analysis starts now." xml:space="preserve">
+		<value>AI উপাদান ইনস্টল হয়েছে। বিশ্লেষণ এখন শুরু হচ্ছে।</value>
+	</data>
+  <data name="Play" xml:space="preserve">
+		<value>চালান</value>
+	</data>
+  <data name="Show in Explorer" xml:space="preserve">
+		<value>Explorer-এ দেখান</value>
+	</data>
+  <data name="Map" xml:space="preserve">
+		<value>মানচিত্র</value>
+	</data>
+  <data name="All metadata" xml:space="preserve">
+		<value>সব মেটাডেটা</value>
+	</data>
+  <data name="Reading metadata..." xml:space="preserve">
+		<value>মেটাডেটা পড়া হচ্ছে...</value>
+	</data>
+  <data name="No embedded metadata found." xml:space="preserve">
+		<value>কোনো এমবেডেড মেটাডেটা পাওয়া যায়নি।</value>
+	</data>
+  <data name="Filter..." xml:space="preserve">
+		<value>ফিল্টার...</value>
+	</data>
+  <data name="Date" xml:space="preserve">
+		<value>তারিখ</value>
+	</data>
+  <data name="File" xml:space="preserve">
+		<value>ফাইল</value>
+	</data>
+  <data name="Size" xml:space="preserve">
+		<value>আকার</value>
+	</data>
+  <data name="Camera" xml:space="preserve">
+		<value>ক্যামেরা</value>
+	</data>
+  <data name="Place" xml:space="preserve">
+		<value>স্থান</value>
+	</data>
+  <data name="Caption" xml:space="preserve">
+		<value>ক্যাপশন</value>
+	</data>
+  <data name="Keywords" xml:space="preserve">
+		<value>কীওয়ার্ড</value>
+	</data>
+  <data name="Photographer" xml:space="preserve">
+		<value>ফটোগ্রাফার</value>
+	</data>
+  <data name="People" xml:space="preserve">
+		<value>মানুষ</value>
+	</data>
+  <data name="Not analyzed yet." xml:space="preserve">
+		<value>এখনও বিশ্লেষণ করা হয়নি।</value>
+	</data>
+  <data name="No faces found." xml:space="preserve">
+		<value>কোনো মুখ পাওয়া যায়নি।</value>
+	</data>
+  <data name="Analyzed before main characters were weighted." xml:space="preserve">
+		<value>প্রধান চরিত্রের ওজন নির্ধারণের আগে বিশ্লেষণ করা হয়েছে।</value>
+	</data>
+  <data name="Same person listed several times?" xml:space="preserve">
+		<value>একই ব্যক্তি একাধিকবার তালিকাভুক্ত?</value>
+	</data>
+  <data name="Analyze again" xml:space="preserve">
+		<value>আবার বিশ্লেষণ করুন</value>
+	</data>
+  <data name="Is this {0}?" xml:space="preserve">
+		<value>ইনি কি {0}?</value>
+	</data>
+  <data name="Names from the web search" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান থেকে নাম</value>
+	</data>
+  <data name="Accept" xml:space="preserve">
+		<value>গ্রহণ করুন</value>
+	</data>
+  <data name="Swap" xml:space="preserve">
+		<value>অদলবদল করুন</value>
+	</data>
+  <data name="Suggestion from the caption" xml:space="preserve">
+		<value>ক্যাপশন থেকে প্রস্তাব</value>
+	</data>
+  <data name="Suggestion ({0:P0})" xml:space="preserve">
+		<value>প্রস্তাব ({0:P0})</value>
+	</data>
+  <data name="Confirm" xml:space="preserve">
+		<value>নিশ্চিত করুন</value>
+	</data>
+  <data name="This is someone else" xml:space="preserve">
+		<value>ইনি অন্য কেউ</value>
+	</data>
+  <data name="Name..." xml:space="preserve">
+		<value>নাম...</value>
+	</data>
+  <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
+		<value>ক্যাপশন ও ওয়েব অনুসন্ধান থেকে নাম - নির্ধারণ করতে ক্লিক করুন</value>
+	</data>
+  <data name="Not a face / ignore" xml:space="preserve">
+		<value>মুখ নয় / উপেক্ষা করুন</value>
+	</data>
+  <data name="Show main characters only" xml:space="preserve">
+		<value>শুধু প্রধান চরিত্র দেখান</value>
+	</data>
+  <data name="Supporting roles, intro/credits and background faces" xml:space="preserve">
+		<value>পার্শ্ব চরিত্র, ইন্ট্রো/ক্রেডিট এবং পটভূমির মুখ</value>
+	</data>
+  <data name="{0} more people (minor roles, intro)" xml:space="preserve">
+		<value>আরও {0} জন মানুষ (ছোট ভূমিকা, ইন্ট্রো)</value>
+	</data>
+  <data name="Main character" xml:space="preserve">
+		<value>প্রধান চরিত্র</value>
+	</data>
+  <data name="in {0} scenes" xml:space="preserve">
+		<value>{0}টি দৃশ্যে</value>
+	</data>
+  <data name="The video is analyzed again in the background; confirmed names are kept." xml:space="preserve">
+		<value>ভিডিওটি পটভূমিতে আবার বিশ্লেষণ করা হচ্ছে; নিশ্চিত নামগুলো রাখা হবে।</value>
+	</data>
+  <data name="Last scan: {0}" xml:space="preserve">
+		<value>শেষ স্ক্যান: {0}</value>
+	</data>
+  <data name="Not scanned yet" xml:space="preserve">
+		<value>এখনও স্ক্যান করা হয়নি</value>
+	</data>
+  <data name="Rescan" xml:space="preserve">
+		<value>পুনঃস্ক্যান করুন</value>
+	</data>
+  <data name="Remove from library" xml:space="preserve">
+		<value>লাইব্রেরি থেকে সরান</value>
+	</data>
+  <data name="Rescan all" xml:space="preserve">
+		<value>সব পুনঃস্ক্যান করুন</value>
+	</data>
+  <data name="{0} files" xml:space="preserve">
+		<value>{0}টি ফাইল</value>
+	</data>
+  <data name="{0} to analyze" xml:space="preserve">
+		<value>বিশ্লেষণের জন্য {0}টি</value>
+	</data>
+  <data name="Table" xml:space="preserve">
+		<value>টেবিল</value>
+	</data>
+  <data name="Tiles" xml:space="preserve">
+		<value>টাইল</value>
+	</data>
+  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
+		<value>ধাপ 2-এর 1: দ্রুত বিশ্লেষণ</value>
+	</data>
+  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
+		<value>ধাপ 2-এর 2: গভীর বিশ্লেষণ</value>
+	</data>
+  <data name="{0} skipped" xml:space="preserve">
+		<value>{0}টি বাদ দেওয়া হয়েছে</value>
+	</data>
+  <data name="Only unrecognized videos" xml:space="preserve">
+		<value>শুধু অশনাক্ত ভিডিও</value>
+	</data>
+  <data name="Phase 2 for everything still open: the AI model recognizes and classifies each video in one request, with a web search built from what is already known; frames of older videos; also tries again videos that could not be recognized before. Keeps running while the window is closed to the tray." xml:space="preserve">
+		<value>এখনও খোলা সবকিছুর জন্য ধাপ 2: AI মডেল প্রতিটি ভিডিও একটি অনুরোধে শনাক্ত ও শ্রেণীবদ্ধ করে, ইতিমধ্যে জানা তথ্য থেকে তৈরি একটি ওয়েব অনুসন্ধানসহ; পুরনো ভিডিওর ফ্রেম; আগে শনাক্ত করা যায়নি এমন ভিডিওও আবার চেষ্টা করে। উইন্ডো ট্রেতে বন্ধ থাকলেও চলতে থাকে।</value>
+	</data>
+  <data name="Start deep analysis" xml:space="preserve">
+		<value>গভীর বিশ্লেষণ শুরু করুন</value>
+	</data>
+  <data name="Recognized: {0} accepted, {1} unconfirmed, {2} failed" xml:space="preserve">
+		<value>শনাক্ত: {0}টি গৃহীত, {1}টি অনিশ্চিত, {2}টি ব্যর্থ</value>
+	</data>
+  <data name="Last error: {0}" xml:space="preserve">
+		<value>শেষ ত্রুটি: {0}</value>
+	</data>
+  <data name="Nothing found." xml:space="preserve">
+		<value>কিছু পাওয়া যায়নি।</value>
+	</data>
+  <data name="Show more ({0} of {1})" xml:space="preserve">
+		<value>আরও দেখান ({1}-এর মধ্যে {0})</value>
+	</data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces in these files are lost." xml:space="preserve">
+		<value>লাইব্রেরি থেকে '{0}' সরাবেন? ডিস্কের ফাইলগুলো স্পর্শ করা হয় না; এই ফাইলগুলোর মুখে দেওয়া নামগুলো হারিয়ে যাবে।</value>
+	</data>
+  <data name="Images and videos" xml:space="preserve">
+		<value>ছবি ও ভিডিও</value>
+	</data>
+  <data name="Use the AI model to understand search requests" xml:space="preserve">
+		<value>অনুসন্ধান অনুরোধ বুঝতে AI মডেল ব্যবহার করুন</value>
+	</data>
+  <data name="TMDb API key (optional)" xml:space="preserve">
+		<value>TMDb API কী (ঐচ্ছিক)</value>
+	</data>
+  <data name="How do I get a key?" xml:space="preserve">
+		<value>আমি কীভাবে একটি কী পাব?</value>
+	</data>
+  <data name="TMDb language" xml:space="preserve">
+		<value>TMDb ভাষা</value>
+	</data>
+  <data name="Automatic: {0}" xml:space="preserve">
+		<value>স্বয়ংক্রিয়: {0}</value>
+	</data>
+  <data name="Empty = app language. Otherwise e.g. en-US, de-DE, ru-RU." xml:space="preserve">
+		<value>খালি = অ্যাপের ভাষা। অন্যথায় যেমন en-US, de-DE, ru-RU।</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API). This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>themoviedb.org-এ বিনামূল্যে কী (Settings - API)। এই পণ্যটি TMDB API ব্যবহার করে কিন্তু TMDB দ্বারা অনুমোদিত বা প্রত্যয়িত নয়।</value>
+	</data>
+  <data name="Web search" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান</value>
+	</data>
+  <data name="Tavily API key (optional)" xml:space="preserve">
+		<value>Tavily API কী (ঐচ্ছিক)</value>
+	</data>
+  <data name="Brave Search API key (optional)" xml:space="preserve">
+		<value>Brave Search API কী (ঐচ্ছিক)</value>
+	</data>
+  <data name="Safe search" xml:space="preserve">
+		<value>নিরাপদ অনুসন্ধান</value>
+	</data>
+  <data name="What is this?" xml:space="preserve">
+		<value>এটা কী?</value>
+	</data>
+  <data name="Off" xml:space="preserve">
+		<value>বন্ধ</value>
+	</data>
+  <data name="Moderate" xml:space="preserve">
+		<value>মাঝারি</value>
+	</data>
+  <data name="Strict" xml:space="preserve">
+		<value>কঠোর</value>
+	</data>
+  <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
+		<value>কোনো খোলা আইটেমের এখনও শিরোনাম, ক্যাপশন বা শনাক্তকরণ না থাকলে স্বয়ংক্রিয়ভাবে শনাক্ত করুন (ওয়েব অনুসন্ধানসহ)</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
+		<value>ফাইলের নাম ও মেটাডেটা থেকে শিরোনাম, পারফরমার এবং বিতরণকারীর জন্য ওয়েব অনুসন্ধান। app.tavily.com থেকে আপনার নিজের কী ব্যবহার করুন (বিনামূল্যের প্ল্যান উপলব্ধ)। ফাইলের নাম ও মেটাডেটা Tavily-তে পাঠানো হয়।</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Key at api-dashboard.search.brave.com (free plan available). File names and metadata are sent to Brave." xml:space="preserve">
+		<value>ফাইলের নাম ও মেটাডেটা থেকে শিরোনাম, পারফরমার এবং বিতরণকারীর জন্য ওয়েব অনুসন্ধান। কী api-dashboard.search.brave.com-এ (বিনামূল্যের প্ল্যান উপলব্ধ)। ফাইলের নাম ও মেটাডেটা Brave-এ পাঠানো হয়।</value>
+	</data>
+  <data name="Also send 3 still frames to the model (only for vision-capable models, e.g. GPT-4o)" xml:space="preserve">
+		<value>মডেলকে 3টি স্থির ফ্রেমও পাঠান (শুধু ছবি বুঝতে সক্ষম মডেলের জন্য, যেমন GPT-4o)</value>
+	</data>
+  <data name="In the background recognition only for the first {0} videos of a run, because frames make each request much slower." xml:space="preserve">
+		<value>পটভূমিতে শনাক্তকরণ প্রতি রানে শুধু প্রথম {0}টি ভিডিওর জন্য, কারণ ফ্রেম প্রতিটি অনুরোধকে অনেক ধীর করে।</value>
+	</data>
+  <data name="Recompute face suggestions" xml:space="preserve">
+		<value>মুখের প্রস্তাব পুনঃগণনা করুন</value>
+	</data>
+  <data name="All videos are analyzed again (people grouping, main characters). Confirmed names are kept." xml:space="preserve">
+		<value>সব ভিডিও আবার বিশ্লেষণ করা হয় (মানুষের গোষ্ঠীকরণ, প্রধান চরিত্র)। নিশ্চিত নামগুলো রাখা হয়।</value>
+	</data>
+  <data name="Analyze faces in all videos again" xml:space="preserve">
+		<value>সব ভিডিওতে মুখ আবার বিশ্লেষণ করুন</value>
+	</data>
+  <data name="{0} videos are analyzed again in the background." xml:space="preserve">
+		<value>{0}টি ভিডিও পটভূমিতে আবার বিশ্লেষণ করা হচ্ছে।</value>
+	</data>
+  <data name="Face suggestions updated." xml:space="preserve">
+		<value>মুখের প্রস্তাব হালনাগাদ হয়েছে।</value>
+	</data>
+  <data name="FileNameColumn" xml:space="preserve">
+		<value>ফাইলের নাম</value>
+	</data>
+  <data name="Date created" xml:space="preserve">
+		<value>তৈরির তারিখ</value>
+	</data>
+  <data name="Title" xml:space="preserve">
+		<value>শিরোনাম</value>
+	</data>
+  <data name="Duration" xml:space="preserve">
+		<value>সময়কাল</value>
+	</data>
+  <data name="Folder" xml:space="preserve">
+		<value>ফোল্ডার</value>
+	</data>
+  <data name="Metadata" xml:space="preserve">
+		<value>মেটাডেটা</value>
+	</data>
+  <data name="Collapse" xml:space="preserve">
+		<value>সংকুচিত করুন</value>
+	</data>
+  <data name="Show all metadata" xml:space="preserve">
+		<value>সব মেটাডেটা দেখান</value>
+	</data>
+  <data name="Double-click to open the file" xml:space="preserve">
+		<value>ফাইল খুলতে ডাবল-ক্লিক করুন</value>
+	</data>
+  <data name="Faces found, not named yet" xml:space="preserve">
+		<value>মুখ পাওয়া গেছে, এখনও নাম দেওয়া হয়নি</value>
+	</data>
+  <data name="Unconfirmed" xml:space="preserve">
+		<value>অনিশ্চিত</value>
+	</data>
+  <data name="Path" xml:space="preserve">
+		<value>পাথ</value>
+	</data>
+  <data name="Resolution" xml:space="preserve">
+		<value>রেজোলিউশন</value>
+	</data>
+  <data name="Photographer / credit" xml:space="preserve">
+		<value>ফটোগ্রাফার / ক্রেডিট</value>
+	</data>
+  <data name="GPS" xml:space="preserve">
+		<value>GPS</value>
+	</data>
+  <data name="Recognized as" xml:space="preserve">
+		<value>যা হিসেবে শনাক্ত</value>
+	</data>
+  <data name="Overview" xml:space="preserve">
+		<value>সারসংক্ষেপ</value>
+	</data>
+  <data name="Title (web)" xml:space="preserve">
+		<value>শিরোনাম (ওয়েব)</value>
+	</data>
+  <data name="Performers" xml:space="preserve">
+		<value>পারফরমার</value>
+	</data>
+  <data name="Release date" xml:space="preserve">
+		<value>মুক্তির তারিখ</value>
+	</data>
+  <data name="Description" xml:space="preserve">
+		<value>বিবরণ</value>
+	</data>
+  <data name="Source" xml:space="preserve">
+		<value>উৎস</value>
+	</data>
+  <data name="Unknown faces" xml:space="preserve">
+		<value>অজানা মুখ</value>
+	</data>
+  <data name="Public person" xml:space="preserve">
+		<value>পরিচিত ব্যক্তি</value>
+	</data>
+  <data name="Confirmed / suggested" xml:space="preserve">
+		<value>নিশ্চিত / প্রস্তাবিত</value>
+	</data>
+  <data name="No persons yet. Name a face group on the right." xml:space="preserve">
+		<value>এখনও কোনো ব্যক্তি নেই। ডানদিকে একটি মুখের গোষ্ঠীর নাম দিন।</value>
+	</data>
+  <data name="No unknown faces. New faces appear here after the analysis." xml:space="preserve">
+		<value>কোনো অজানা মুখ নেই। বিশ্লেষণের পরে নতুন মুখ এখানে দেখা যায়।</value>
+	</data>
+  <data name="{0} photos" xml:space="preserve">
+		<value>{0}টি ছবি</value>
+	</data>
+  <data name="Who is this?" xml:space="preserve">
+		<value>ইনি কে?</value>
+	</data>
+  <data name="Ignore these faces" xml:space="preserve">
+		<value>এই মুখগুলো উপেক্ষা করুন</value>
+	</data>
+  <data name="Not part of this group" xml:space="preserve">
+		<value>এই গোষ্ঠীর অংশ নয়</value>
+	</data>
+  <data name="Single faces" xml:space="preserve">
+		<value>একক মুখ</value>
+	</data>
+  <data name="Click a face to open the photo or video and name it." xml:space="preserve">
+		<value>ছবি বা ভিডিও খুলতে এবং নাম দিতে একটি মুখে ক্লিক করুন।</value>
+	</data>
+  <data name="Birth date" xml:space="preserve">
+		<value>জন্মতারিখ</value>
+	</data>
+  <data name="Merge into another person" xml:space="preserve">
+		<value>অন্য ব্যক্তির সাথে একত্রিত করুন</value>
+	</data>
+  <data name="Merge into..." xml:space="preserve">
+		<value>একত্রিত করুন...</value>
+	</data>
+  <data name="Delete person" xml:space="preserve">
+		<value>ব্যক্তি মুছুন</value>
+	</data>
+  <data name="Birth date {0}." xml:space="preserve">
+		<value>জন্মতারিখ {0}।</value>
+	</data>
+  <data name="With a birth date, photos are sorted into life stages automatically and recognition compares faces of a similar age. Without one, set the age on single photos." xml:space="preserve">
+		<value>জন্মতারিখ থাকলে ছবিগুলো স্বয়ংক্রিয়ভাবে জীবনের পর্যায় অনুযায়ী সাজানো হয় এবং শনাক্তকরণ একই বয়সের মুখ তুলনা করে। জন্মতারিখ না থাকলে একক ছবিতে বয়স নির্ধারণ করুন।</value>
+	</data>
+  <data name="Private" xml:space="preserve">
+		<value>ব্যক্তিগত</value>
+	</data>
+  <data name="Public" xml:space="preserve">
+		<value>পরিচিত</value>
+	</data>
+  <data name="Because: {0}" xml:space="preserve">
+		<value>কারণ: {0}</value>
+	</data>
+  <data name="Looks the birth date up on Wikidata, then with the web search (if a key is set). A birth date you entered is never replaced." xml:space="preserve">
+		<value>জন্মতারিখ Wikidata-তে খোঁজে, তারপর ওয়েব অনুসন্ধানে (কী সেট করা থাকলে)। আপনার দেওয়া জন্মতারিখ কখনও প্রতিস্থাপন করা হয় না।</value>
+	</data>
+  <data name="Look up birth date" xml:space="preserve">
+		<value>জন্মতারিখ খুঁজুন</value>
+	</data>
+  <data name="Set by hand - the automatic check leaves this person alone." xml:space="preserve">
+		<value>হাতে সেট করা - স্বয়ংক্রিয় যাচাই এই ব্যক্তিকে স্পর্শ করে না।</value>
+	</data>
+  <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
+		<value>ব্যক্তি কোনো শনাক্ত ভিডিওতে পারফরমার হলে বা কোনো ক্যাপশন তাকে একটি ভূমিকাসহ উল্লেখ করলে (যেমন 'Jensen Huang – NVIDIA') স্বয়ংক্রিয়ভাবে পরিচিত হয়ে যায়। ব্যক্তিগত ব্যক্তিদের নাম কখনও কোথাও পাঠানো হয় না।</value>
+	</data>
+  <data name="Is this {0}? ({1})" xml:space="preserve">
+		<value>ইনি কি {0}? ({1})</value>
+	</data>
+  <data name="Confirm all" xml:space="preserve">
+		<value>সব নিশ্চিত করুন</value>
+	</data>
+  <data name="Show more" xml:space="preserve">
+		<value>আরও দেখান</value>
+	</data>
+  <data name="No photos from this age yet. Name faces of this age under 'Unknown faces' or in a photo." xml:space="preserve">
+		<value>এই বয়সের এখনও কোনো ছবি নেই। এই বয়সের মুখের নাম 'অজানা মুখ'-এর অধীনে বা কোনো ছবিতে দিন।</value>
+	</data>
+  <data name="Open video" xml:space="preserve">
+		<value>ভিডিও খুলুন</value>
+	</data>
+  <data name="Open photo" xml:space="preserve">
+		<value>ছবি খুলুন</value>
+	</data>
+  <data name="Use as profile picture" xml:space="preserve">
+		<value>প্রোফাইল ছবি হিসেবে ব্যবহার করুন</value>
+	</data>
+  <data name="Age" xml:space="preserve">
+		<value>বয়স</value>
+	</data>
+  <data name="Not {0}" xml:space="preserve">
+		<value>{0} নয়</value>
+	</data>
+  <data name="{0} photos assigned to {1}. Searching for more..." xml:space="preserve">
+		<value>{0}টি ছবি {1}-কে নির্ধারণ করা হয়েছে। আরও খোঁজা হচ্ছে...</value>
+	</data>
+  <data name="'{0}' exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. '{2}'." xml:space="preserve">
+		<value>'{0}' ইতিমধ্যে আছে। একই নাম মানে একই ব্যক্তি - {1}-কে {0}-এর সাথে একত্রিত করবেন? অন্যথায় অন্য একটি নাম বেছে নিন, যেমন '{2}'।</value>
+	</data>
+  <data name="Saved." xml:space="preserve">
+		<value>সংরক্ষিত হয়েছে।</value>
+	</data>
+  <data name="Merge {0} into {1}? All photos of {0} will belong to {1}." xml:space="preserve">
+		<value>{0}-কে {1}-এর সাথে একত্রিত করবেন? {0}-এর সব ছবি {1}-এর হয়ে যাবে।</value>
+	</data>
+  <data name="Delete {0}? The faces become unknown again; the photos stay." xml:space="preserve">
+		<value>{0} মুছবেন? মুখগুলো আবার অজানা হয়ে যাবে; ছবিগুলো থেকে যাবে।</value>
+	</data>
+  <data name="Removed from {0}." xml:space="preserve">
+		<value>{0} থেকে সরানো হয়েছে।</value>
+	</data>
+  <data name="Birth date found." xml:space="preserve">
+		<value>জন্মতারিখ পাওয়া গেছে।</value>
+	</data>
+  <data name="No birth date found." xml:space="preserve">
+		<value>কোনো জন্মতারিখ পাওয়া যায়নি।</value>
+	</data>
+  <data name="Lookup failed: {0}" xml:space="preserve">
+		<value>খোঁজা ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="from Wikidata" xml:space="preserve">
+		<value>Wikidata থেকে</value>
+	</data>
+  <data name="from Wikidata, year only" xml:space="preserve">
+		<value>Wikidata থেকে, শুধু বছর</value>
+	</data>
+  <data name="from the web search" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান থেকে</value>
+	</data>
+  <data name="from the web search, year only" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান থেকে, শুধু বছর</value>
+	</data>
+  <data name="Suggestion, not confirmed yet" xml:space="preserve">
+		<value>প্রস্তাব, এখনও নিশ্চিত নয়</value>
+	</data>
+  <data name="Videos with {0}" xml:space="preserve">
+		<value>{0}-সহ ভিডিও</value>
+	</data>
+  <data name="Photos with {0}" xml:space="preserve">
+		<value>{0}-সহ ছবি</value>
+	</data>
+  <data name="No videos with {0} yet. Name faces from videos under 'Unknown faces' or open a video and name the face there." xml:space="preserve">
+		<value>এখনও {0}-সহ কোনো ভিডিও নেই। ভিডিওর মুখের নাম 'অজানা মুখ'-এর অধীনে দিন বা একটি ভিডিও খুলে সেখানে মুখের নাম দিন।</value>
+	</data>
+  <data name="No photos with {0} yet. Name faces under 'Unknown faces' or open a photo and name the face there." xml:space="preserve">
+		<value>এখনও {0}-সহ কোনো ছবি নেই। মুখের নাম 'অজানা মুখ'-এর অধীনে দিন বা একটি ছবি খুলে সেখানে মুখের নাম দিন।</value>
+	</data>
+  <data name="Not {0} - remove from this person" xml:space="preserve">
+		<value>{0} নয় - এই ব্যক্তি থেকে সরান</value>
+	</data>
+  <data name="Recognize video" xml:space="preserve">
+		<value>ভিডিও শনাক্ত করুন</value>
+	</data>
+  <data name="Recognize image" xml:space="preserve">
+		<value>ছবি শনাক্ত করুন</value>
+	</data>
+  <data name="Released" xml:space="preserve">
+		<value>মুক্তিপ্রাপ্ত</value>
+	</data>
+  <data name="Confirmed" xml:space="preserve">
+		<value>নিশ্চিত</value>
+	</data>
+  <data name="TV episode" xml:space="preserve">
+		<value>টিভি এপিসোড</value>
+	</data>
+  <data name="Other" xml:space="preserve">
+		<value>অন্যান্য</value>
+	</data>
+  <data name="Year" xml:space="preserve">
+		<value>বছর</value>
+	</data>
+  <data name="Season" xml:space="preserve">
+		<value>সিজন</value>
+	</data>
+  <data name="Episode title" xml:space="preserve">
+		<value>এপিসোডের শিরোনাম</value>
+	</data>
+  <data name="Performers (comma separated)" xml:space="preserve">
+		<value>পারফরমার (কমা দিয়ে আলাদা)</value>
+	</data>
+  <data name="checked with TMDb" xml:space="preserve">
+		<value>TMDb দিয়ে যাচাই করা</value>
+	</data>
+  <data name="Web: {0:P0}" xml:space="preserve">
+		<value>ওয়েব: {0:P0}</value>
+	</data>
+  <data name="Query: {0}" xml:space="preserve">
+		<value>কোয়েরি: {0}</value>
+	</data>
+  <data name="Search results ({0})" xml:space="preserve">
+		<value>অনুসন্ধানের ফলাফল ({0})</value>
+	</data>
+  <data name="Use as source" xml:space="preserve">
+		<value>উৎস হিসেবে ব্যবহার করুন</value>
+	</data>
+  <data name="Web search failed: {0}" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Web search query" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান কোয়েরি</value>
+	</data>
+  <data name="Recognize again" xml:space="preserve">
+		<value>আবার শনাক্ত করুন</value>
+	</data>
+  <data name="Recognize" xml:space="preserve">
+		<value>শনাক্ত করুন</value>
+	</data>
+  <data name="Tip: with your own Brave Search or Tavily API key (Settings below) performers, distributor and release date are found on the web as well." xml:space="preserve">
+		<value>টিপ: আপনার নিজের Brave Search বা Tavily API কী দিয়ে (নিচে সেটিংস) পারফরমার, বিতরণকারী এবং মুক্তির তারিখও ওয়েবে পাওয়া যায়।</value>
+	</data>
+  <data name="Tip: with a TMDb API key (Settings below) titles and episodes are checked and completed." xml:space="preserve">
+		<value>টিপ: একটি TMDb API কী দিয়ে (নিচে সেটিংস) শিরোনাম ও এপিসোড যাচাই ও সম্পূর্ণ করা হয়।</value>
+	</data>
+  <data name="Also searched: {0}" xml:space="preserve">
+		<value>আরও অনুসন্ধান করা হয়েছে: {0}</value>
+	</data>
+  <data name="Automatic recognition failed: {0}" xml:space="preserve">
+		<value>স্বয়ংক্রিয় শনাক্তকরণ ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Recognition failed: {0}" xml:space="preserve">
+		<value>শনাক্তকরণ ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="No clear match - showing the closest items." xml:space="preserve">
+		<value>কোনো স্পষ্ট মিল নেই - সবচেয়ে কাছের আইটেমগুলো দেখানো হচ্ছে।</value>
+	</data>
+  <data name="From a video" xml:space="preserve">
+		<value>একটি ভিডিও থেকে</value>
+	</data>
+  <data name="Credits" xml:space="preserve">
+		<value>ক্রেডিট</value>
+	</data>
+  <data name="This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB." xml:space="preserve">
+		<value>এই অ্যাপ্লিকেশনটি TMDB এবং TMDB API ব্যবহার করে কিন্তু TMDB দ্বারা অনুমোদিত, প্রত্যয়িত বা অন্য কোনোভাবে স্বীকৃত নয়।</value>
+	</data>
+  <data name="Your photos, indexed locally. Search by people, time and content." xml:space="preserve">
+		<value>আপনার ছবি, স্থানীয়ভাবে ইনডেক্স করা। মানুষ, সময় ও কনটেন্ট অনুযায়ী অনুসন্ধান করুন।</value>
+	</data>
+  <data name="Library" xml:space="preserve">
+		<value>লাইব্রেরি</value>
+	</data>
+  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
+		<value>SmartMediaOrganizer-এর পূর্ণ সংস্করণ সক্রিয় করুন।</value>
+	</data>
+  <data name="Understood:" xml:space="preserve">
+		<value>বোঝা গেছে:</value>
+	</data>
+  <data name="No person with this name yet" xml:space="preserve">
+		<value>এই নামে এখনও কোনো ব্যক্তি নেই</value>
+	</data>
+  <data name="(AI)" xml:space="preserve">
+		<value>(AI)</value>
+	</data>
+  <data name="(simple)" xml:space="preserve">
+		<value>(সাধারণ)</value>
+	</data>
+  <data name="Search failed: {0}" xml:space="preserve">
+		<value>অনুসন্ধান ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
+		<value>দ্রুত বিশ্লেষণের পরে স্বয়ংক্রিয়ভাবে গভীর বিশ্লেষণ শুরু করুন</value>
+	</data>
+  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
+		<value>দ্রুত বিশ্লেষণ (নাম, মেটাডেটা, ফ্রেম, মুখ) সবসময় স্ক্যানের পরে এই PC-তে চলে। গভীর বিশ্লেষণ এখনও খোলা বিষয়গুলো সম্পর্কে AI মডেলকে জিজ্ঞাসা করে এবং ভিডিওগুলো শনাক্ত করে, ইতিমধ্যে জানা তথ্য থেকে তৈরি একটি ওয়েব অনুসন্ধান (আপনার অনুসন্ধান কোটা ব্যবহার করে) এবং TMDb-সহ। অন্যথায় Videos পৃষ্ঠায় 'গভীর বিশ্লেষণ শুরু করুন' দিয়ে এটি শুরু করুন।</value>
+	</data>
+  <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>গভীর বিশ্লেষণে চলে, শুধু নাম, মেটাডেটা ও ফ্রেম যা খোলা রেখেছে তার জন্য, শনাক্তকরণের একই অনুরোধে। ফাইলের নাম, ফোল্ডার এবং পাওয়া তথ্য টেক্সট হিসেবে পাঠায়, কোনো ছবি নয়। অনলাইন মডেলের ক্ষেত্রে পারফরমারের নাম বাদ দেওয়া হয়।</value>
+	</data>
+  <data name="Last step of the deep analysis: 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>গভীর বিশ্লেষণের শেষ ধাপ: প্রতি ভিডিওতে 4টি ফ্রেম, শুধু এই PC-তে থাকা মডেলের সাথে। মডেলটি তখন ছবি ইনপুটসহ শুরু হয় এবং বেশি গ্রাফিক্স মেমরি প্রয়োজন।</value>
+	</data>
+  <data name="Setup is not complete yet. Still missing:" xml:space="preserve">
+		<value>সেটআপ এখনও সম্পূর্ণ হয়নি। এখনও বাকি:</value>
+	</data>
+  <data name="Setup is complete. You can still improve:" xml:space="preserve">
+		<value>সেটআপ সম্পূর্ণ। আপনি এখনও উন্নত করতে পারেন:</value>
+	</data>
+  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
+		<value>সামান্য কম নির্ভুল শনাক্তকরণ - 10 GB ডিস্ক - 16+ GB RAM</value>
+	</data>
+  <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
+		<value>অনুসন্ধান অনুরোধ এবং ছবি ও ভিডিও শনাক্তকরণের জন্য একটি মডেল ব্যবহার করা হয়।</value>
+	</data>
+  <data name="Change model storage location?" xml:space="preserve">
+		<value>মডেল সংরক্ষণের স্থান পরিবর্তন করবেন?</value>
+	</data>
+  <data name="Models that are already downloaded are not moved. New downloads go to the new folder. Each model takes 10-20 GB, so make sure that no model exists twice on this PC." xml:space="preserve">
+		<value>ইতিমধ্যে ডাউনলোড করা মডেলগুলো সরানো হয় না। নতুন ডাউনলোড নতুন ফোল্ডারে যায়। প্রতিটি মডেল 10-20 GB নেয়, তাই নিশ্চিত করুন যে এই PC-তে কোনো মডেল দুবার নেই।</value>
+	</data>
+  <data name="Current folder" xml:space="preserve">
+		<value>বর্তমান ফোল্ডার</value>
+	</data>
+  <data name="New folder" xml:space="preserve">
+		<value>নতুন ফোল্ডার</value>
+	</data>
+  <data name="These models exist in both folders:" xml:space="preserve">
+		<value>এই মডেলগুলো দুটি ফোল্ডারেই আছে:</value>
+	</data>
+  <data name="Delete one of the copies to free up space." xml:space="preserve">
+		<value>জায়গা খালি করতে একটি কপি মুছুন।</value>
+	</data>
+  <data name="The active model stays where it is: {0}. If you download it again into the new folder, it exists twice." xml:space="preserve">
+		<value>সক্রিয় মডেলটি যেখানে আছে সেখানেই থাকে: {0}। আপনি এটি নতুন ফোল্ডারে আবার ডাউনলোড করলে, এটি দুবার থাকবে।</value>
+	</data>
+  <data name="Also check other places, e.g. an older installation or other AI apps such as LM Studio or Ollama. To use a model that already exists, select it with Select own GGUF model / Select own .strata file instead of downloading it again." xml:space="preserve">
+		<value>অন্যান্য স্থানও দেখুন, যেমন পুরনো ইনস্টলেশন বা LM Studio বা Ollama-এর মতো অন্যান্য AI অ্যাপ। ইতিমধ্যে থাকা কোনো মডেল ব্যবহার করতে, আবার ডাউনলোড না করে নিজের GGUF মডেল নির্বাচন করুন / নিজের .strata ফাইল নির্বাচন করুন দিয়ে সেটি নির্বাচন করুন।</value>
+	</data>
+  <data name="I have checked that no model exists twice in other folders." xml:space="preserve">
+		<value>আমি যাচাই করেছি যে অন্য ফোল্ডারে কোনো মডেল দুবার নেই।</value>
+	</data>
+  <data name="Change folder" xml:space="preserve">
+		<value>ফোল্ডার পরিবর্তন করুন</value>
+	</data>
+  <data name="No language model is set up. Without it, search and video recognition only use names and dates." xml:space="preserve">
+		<value>কোনো ভাষা মডেল সেট আপ করা নেই। এটি ছাড়া অনুসন্ধান ও ভিডিও শনাক্তকরণ শুধু নাম ও তারিখ ব্যবহার করে।</value>
+	</data>
+  <data name="llama-server is missing. It runs the local GGUF model." xml:space="preserve">
+		<value>llama-server নেই। এটি স্থানীয় GGUF মডেল চালায়।</value>
+	</data>
+  <data name="Show" xml:space="preserve">
+		<value>দেখান</value>
+	</data>
+  <data name="The Strata engine was not found. It runs the Inkling 2 Mini model." xml:space="preserve">
+		<value>Strata ইঞ্জিন পাওয়া যায়নি। এটি Inkling 2 Mini মডেল চালায়।</value>
+	</data>
+  <data name="The AI components for images and videos (faces, content search, ffmpeg) are not downloaded yet." xml:space="preserve">
+		<value>ছবি ও ভিডিওর জন্য AI উপাদান (মুখ, কনটেন্ট অনুসন্ধান, ffmpeg) এখনও ডাউনলোড করা হয়নি।</value>
+	</data>
+  <data name="No web search key: titles, performers and distributors are not looked up on the web." xml:space="preserve">
+		<value>কোনো ওয়েব অনুসন্ধান কী নেই: শিরোনাম, পারফরমার এবং বিতরণকারী ওয়েবে খোঁজা হয় না।</value>
+	</data>
+  <data name="No TMDb key: series and movies are recognized less reliably." xml:space="preserve">
+		<value>কোনো TMDb কী নেই: সিরিজ ও সিনেমা কম নির্ভরযোগ্যভাবে শনাক্ত হয়।</value>
+	</data>
+  <data name="This is already the model storage location." xml:space="preserve">
+		<value>এটি ইতিমধ্যে মডেল সংরক্ষণের স্থান।</value>
+	</data>
+  <data name="Find people in your videos and let the AI recognize series and movies." xml:space="preserve">
+		<value>আপনার ভিডিওতে মানুষ খুঁজুন এবং AI-কে সিরিজ ও সিনেমা শনাক্ত করতে দিন।</value>
+	</data>
+  <data name="With a Brave Search API key the app searches the web for titles, performers and distributors of your images and videos." xml:space="preserve">
+		<value>একটি Brave Search API কী দিয়ে অ্যাপটি আপনার ছবি ও ভিডিওর শিরোনাম, পারফরমার এবং বিতরণকারীর জন্য ওয়েবে অনুসন্ধান করে।</value>
+	</data>
+  <data name="Open the Brave Search API dashboard:" xml:space="preserve">
+		<value>Brave Search API ড্যাশবোর্ড খুলুন:</value>
+	</data>
+  <data name="Click Sign up and register with your email address. Confirm the email you receive." xml:space="preserve">
+		<value>Sign up ক্লিক করুন এবং আপনার ইমেইল ঠিকানা দিয়ে নিবন্ধন করুন। প্রাপ্ত ইমেইলটি নিশ্চিত করুন।</value>
+	</data>
+  <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
+		<value>Subscriptions-এর অধীনে একটি প্ল্যান বেছে নিন। একটি বিনামূল্যের প্ল্যান উপলব্ধ; আপনার অ্যাকাউন্ট যাচাই করতে Brave ক্রেডিট কার্ড চাইতে পারে।</value>
+	</data>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
+		<value>API Keys খুলুন এবং Add API key ক্লিক করুন। যেকোনো নাম দিন, যেমন SmartMediaOrganizer।</value>
+	</data>
+  <data name="Copy the key." xml:space="preserve">
+		<value>কী কপি করুন।</value>
+	</data>
+  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Brave Search নির্বাচন করুন এবং কীটি Brave Search API কী-তে পেস্ট করুন।</value>
+	</data>
+  <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
+		<value>ফাইলের নাম ও মেটাডেটা Brave-এ পাঠানো হয়। কীটিকে পাসওয়ার্ডের মতো ব্যবহার করুন।</value>
+	</data>
+  <data name="Tavily is an alternative to Brave Search for the web lookup of your images and videos." xml:space="preserve">
+		<value>Tavily আপনার ছবি ও ভিডিওর ওয়েব অনুসন্ধানের জন্য Brave Search-এর একটি বিকল্প।</value>
+	</data>
+  <data name="Open Tavily:" xml:space="preserve">
+		<value>Tavily খুলুন:</value>
+	</data>
+  <data name="Sign up with your email address or a Google/GitHub account. The free plan includes a monthly number of searches." xml:space="preserve">
+		<value>আপনার ইমেইল ঠিকানা বা একটি Google/GitHub অ্যাকাউন্ট দিয়ে সাইন আপ করুন। বিনামূল্যের প্ল্যানে মাসিক নির্দিষ্ট সংখ্যক অনুসন্ধান অন্তর্ভুক্ত।</value>
+	</data>
+  <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
+		<value>সাইন ইন করার পরে, ওভারভিউ আপনার API কী দেখায় (এটি tvly- দিয়ে শুরু হয়)। এটি কপি করুন।</value>
+	</data>
+  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Tavily নির্বাচন করুন এবং কীটি Tavily API কী-তে পেস্ট করুন।</value>
+	</data>
+  <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
+		<value>ফাইলের নাম ও মেটাডেটা Tavily-তে পাঠানো হয়। কীটিকে পাসওয়ার্ডের মতো ব্যবহার করুন।</value>
+	</data>
+  <data name="With a TMDb key the app recognizes series and movies more reliably, including title, year and cast." xml:space="preserve">
+		<value>একটি TMDb কী দিয়ে অ্যাপটি শিরোনাম, বছর ও অভিনেতাসহ সিরিজ ও সিনেমা আরও নির্ভরযোগ্যভাবে শনাক্ত করে।</value>
+	</data>
+  <data name="Create a free account at themoviedb.org:" xml:space="preserve">
+		<value>themoviedb.org-এ একটি বিনামূল্যের অ্যাকাউন্ট তৈরি করুন:</value>
+	</data>
+  <data name="Confirm the email you receive and sign in." xml:space="preserve">
+		<value>প্রাপ্ত ইমেইলটি নিশ্চিত করুন এবং সাইন ইন করুন।</value>
+	</data>
+  <data name="Open your profile, then Settings - API:" xml:space="preserve">
+		<value>আপনার প্রোফাইল খুলুন, তারপর Settings - API:</value>
+	</data>
+  <data name="Request an API key for personal use (Developer), accept the terms and fill in the short form." xml:space="preserve">
+		<value>ব্যক্তিগত ব্যবহারের জন্য একটি API কী অনুরোধ করুন (Developer), শর্তাবলী গ্রহণ করুন এবং ছোট ফর্মটি পূরণ করুন।</value>
+	</data>
+  <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
+		<value>API Key (v3) বা API Read Access Token কপি করুন। দুটোই কাজ করে।</value>
+	</data>
+  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে এটি TMDb API কী-তে পেস্ট করুন।</value>
+	</data>
+  <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>এই পণ্যটি TMDB API ব্যবহার করে কিন্তু TMDB দ্বারা অনুমোদিত বা প্রত্যয়িত নয়।</value>
+	</data>
+  <data name="An API model runs at an external provider. Any OpenAI-compatible endpoint works. Two examples:" xml:space="preserve">
+		<value>একটি API মডেল একটি বাহ্যিক প্রদানকারীর কাছে চলে। যেকোনো OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট কাজ করে। দুটি উদাহরণ:</value>
+	</data>
+  <data name="Sign in at the OpenAI platform and add a payment method under Billing:" xml:space="preserve">
+		<value>OpenAI প্ল্যাটফর্মে সাইন ইন করুন এবং Billing-এর অধীনে একটি পেমেন্ট পদ্ধতি যোগ করুন:</value>
+	</data>
+  <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
+		<value>API keys খুলুন এবং Create new secret key ক্লিক করুন। কীটি সঙ্গে সঙ্গে কপি করুন - এটি শুধু একবার দেখানো হয়।</value>
+	</data>
+  <data name="In Setup enter:" xml:space="preserve">
+		<value>সেটআপে লিখুন:</value>
+	</data>
+  <data name="the key and a model name, e.g." xml:space="preserve">
+		<value>কী এবং একটি মডেলের নাম, যেমন</value>
+	</data>
+  <data name="Sign in at OpenRouter and buy credits if the model you want is not free:" xml:space="preserve">
+		<value>OpenRouter-এ সাইন ইন করুন এবং আপনার পছন্দের মডেল বিনামূল্যে না হলে ক্রেডিট কিনুন:</value>
+	</data>
+  <data name="Open Keys and click Create Key. Copy the key." xml:space="preserve">
+		<value>Keys খুলুন এবং Create Key ক্লিক করুন। কীটি কপি করুন।</value>
+	</data>
+  <data name="the key and the model name as shown on OpenRouter, e.g." xml:space="preserve">
+		<value>কী এবং OpenRouter-এ দেখানো মডেলের নাম, যেমন</value>
+	</data>
+  <data name="API requests cost money and leave your PC. For full privacy use a local model." xml:space="preserve">
+		<value>API অনুরোধে খরচ হয় এবং সেগুলো আপনার PC ছেড়ে যায়। সম্পূর্ণ গোপনীয়তার জন্য একটি স্থানীয় মডেল ব্যবহার করুন।</value>
+	</data>
+  <data name="Safe search filters adult content out of the web search results the app uses to recognize your images and videos. It does not change, hide or delete any of your files." xml:space="preserve">
+		<value>নিরাপদ অনুসন্ধান অ্যাপটি আপনার ছবি ও ভিডিও শনাক্ত করতে যে ওয়েব অনুসন্ধানের ফলাফল ব্যবহার করে তা থেকে প্রাপ্তবয়স্ক কনটেন্ট ফিল্টার করে। এটি আপনার কোনো ফাইল পরিবর্তন, লুকানো বা মুছে ফেলে না।</value>
+	</data>
+  <data name="No filter. All results are used." xml:space="preserve">
+		<value>কোনো ফিল্টার নেই। সব ফলাফল ব্যবহার করা হয়।</value>
+	</data>
+  <data name="Default. Explicit images and videos are filtered, other results stay." xml:space="preserve">
+		<value>ডিফল্ট। স্পষ্ট ছবি ও ভিডিও ফিল্টার করা হয়, অন্যান্য ফলাফল থেকে যায়।</value>
+	</data>
+  <data name="All adult content is filtered." xml:space="preserve">
+		<value>সব প্রাপ্তবয়স্ক কনটেন্ট ফিল্টার করা হয়।</value>
+	</data>
+  <data name="When should I change it?" xml:space="preserve">
+		<value>কখন আমার এটি পরিবর্তন করা উচিত?</value>
+	</data>
+  <data name="Set it to Off if your collection contains adult content and its titles or performers are not found." xml:space="preserve">
+		<value>আপনার কালেকশনে প্রাপ্তবয়স্ক কনটেন্ট থাকলে এবং এর শিরোনাম বা পারফরমার পাওয়া না গেলে এটি বন্ধ-এ সেট করুন।</value>
+	</data>
+  <data name="Set it to Strict if children use this PC or you want to avoid adult results in any case." xml:space="preserve">
+		<value>শিশুরা এই PC ব্যবহার করলে বা আপনি যেকোনো ক্ষেত্রে প্রাপ্তবয়স্ক ফলাফল এড়াতে চাইলে এটি কঠোর-এ সেট করুন।</value>
+	</data>
+  <data name="Otherwise keep Moderate." xml:space="preserve">
+		<value>অন্যথায় মাঝারি রাখুন।</value>
+	</data>
+  <data name="Tavily only knows on and off: Moderate and Strict both switch its filter on." xml:space="preserve">
+		<value>Tavily শুধু চালু ও বন্ধ জানে: মাঝারি ও কঠোর উভয়ই এর ফিল্টার চালু করে।</value>
+	</data>
+  <data name="How do I create a Brave Search API key?" xml:space="preserve">
+		<value>আমি কীভাবে একটি Brave Search API কী তৈরি করব?</value>
+	</data>
+  <data name="How do I create a Tavily API key?" xml:space="preserve">
+		<value>আমি কীভাবে একটি Tavily API কী তৈরি করব?</value>
+	</data>
+  <data name="How do I create a TMDb API key?" xml:space="preserve">
+		<value>আমি কীভাবে একটি TMDb API কী তৈরি করব?</value>
+	</data>
+  <data name="How do I get an API key for an API model?" xml:space="preserve">
+		<value>আমি কীভাবে একটি API মডেলের জন্য API কী পাব?</value>
+	</data>
+  <data name="What is safe search and when should I change it?" xml:space="preserve">
+		<value>নিরাপদ অনুসন্ধান কী এবং কখন আমার এটি পরিবর্তন করা উচিত?</value>
+	</data>
+  <data name="Search requests, file names and metadata are sent to the specified provider." xml:space="preserve">
+		<value>অনুসন্ধান অনুরোধ, ফাইলের নাম ও মেটাডেটা নির্দিষ্ট প্রদানকারীর কাছে পাঠানো হয়।</value>
+	</data>
+  <data name="Stop analysis" xml:space="preserve">
+		<value>বিশ্লেষণ থামান</value>
+	</data>
+  <data name="Exit" xml:space="preserve">
+		<value>প্রস্থান</value>
+	</data>
+  <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+		<value>বিশ্লেষণ পটভূমিতে চলতে থাকে। উইন্ডো খুলতে আইকনে ডাবল-ক্লিক করুন।</value>
+	</data>
+  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - দ্রুত বিশ্লেষণ: {0}</value>
+	</data>
+  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - গভীর বিশ্লেষণ: {0}</value>
+	</data>
+  <data name="Deep analysis finished" xml:space="preserve">
+		<value>গভীর বিশ্লেষণ সম্পন্ন</value>
+	</data>
+  <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
+		<value>{0}টি ভিডিও: {1}টি গৃহীত, {2}টি অনিশ্চিত, {3}টি ব্যর্থ।</value>
+	</data>
+  <data name="ApiUrl fehlt." xml:space="preserve">
+		<value>API URL নেই।</value>
+	</data>
+  <data name="The local model server could not be started." xml:space="preserve">
+		<value>স্থানীয় মডেল সার্ভার চালু করা যায়নি।</value>
+	</data>
+  <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
+		<value>{0} লোড করা যায়নি: কোনো উৎস প্রত্যাশিত আকার ও চেকসামসহ ফাইল সরবরাহ করেনি।</value>
+	</data>
+  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
+		<value>API এন্ডপয়েন্টে পৌঁছানো যাচ্ছে না বা কনফিগারেশন অবৈধ।</value>
+	</data>
+  <data name="Baby (0-2)" xml:space="preserve">
+		<value>শিশু (0-2)</value>
+	</data>
+  <data name="Child (3-12)" xml:space="preserve">
+		<value>বাচ্চা (3-12)</value>
+	</data>
+  <data name="Teenager (13-17)" xml:space="preserve">
+		<value>কিশোর (13-17)</value>
+	</data>
+  <data name="Young adult (18-29)" xml:space="preserve">
+		<value>তরুণ প্রাপ্তবয়স্ক (18-29)</value>
+	</data>
+  <data name="Adult (30-59)" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক (30-59)</value>
+	</data>
+  <data name="Senior (60+)" xml:space="preserve">
+		<value>প্রবীণ (60+)</value>
+	</data>
+  <data name="Age unknown" xml:space="preserve">
+		<value>বয়স অজানা</value>
+	</data>
+  <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
+		<value>চেকআউটের সময় আপনি যে ইমেইল ঠিকানা দিয়েছিলেন সেখানে আমরা আপনার লাইসেন্স কী পাঠাব।</value>
+	</data>
+  <data name="Download SmartMediaOrganizer" xml:space="preserve">
+		<value>SmartMediaOrganizer ডাউনলোড করুন</value>
+	</data>
+  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
+		<value>SmartMediaOrganizer সক্রিয় করুন</value>
+	</data>
+  <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
+		<value>আপনার কেনাকাটার পরে আমরা ইমেইলে কী পাঠাই। এটি একটি দীর্ঘ লাইন যা এভাবে শুরু হয়:</value>
+	</data>
+  <data name="Open the license page" xml:space="preserve">
+		<value>লাইসেন্স পৃষ্ঠা খুলুন</value>
+	</data>
+  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
+		<value>SmartMediaOrganizer চালু করুন এবং সাইডবারে License বেছে নিন।</value>
+	</data>
+  <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
+		<value>কী গৃহীত হয়নি? এটি সম্পূর্ণ কপি করুন, 'llv1' থেকে শেষ অক্ষর পর্যন্ত।</value>
+	</data>
+  <data name="Secure payment via Paddle (Merchant of Record). You receive the license key by email after purchase." xml:space="preserve">
+		<value>Paddle (Merchant of Record)-এর মাধ্যমে নিরাপদ পেমেন্ট। কেনাকাটার পরে আপনি ইমেইলে লাইসেন্স কী পাবেন।</value>
+	</data>
+  <data name="Updates" xml:space="preserve">
+		<value>আপডেট</value>
+	</data>
+  <data name="Installed version: {0}" xml:space="preserve">
+		<value>ইনস্টল করা সংস্করণ: {0}</value>
+	</data>
+  <data name="Check for updates automatically" xml:space="preserve">
+		<value>স্বয়ংক্রিয়ভাবে আপডেট পরীক্ষা করুন</value>
+	</data>
+  <data name="Once a day, the app asks the product website for the latest version. No data about you or your library is sent. Nothing is installed without your consent." xml:space="preserve">
+		<value>দিনে একবার, অ্যাপটি পণ্যের ওয়েবসাইট থেকে সর্বশেষ সংস্করণ জানতে চায়। আপনার বা আপনার লাইব্রেরি সম্পর্কে কোনো ডেটা পাঠানো হয় না। আপনার সম্মতি ছাড়া কিছু ইনস্টল করা হয় না।</value>
+	</data>
+  <data name="Check for updates" xml:space="preserve">
+		<value>আপডেট পরীক্ষা করুন</value>
+	</data>
+  <data name="You have the latest version." xml:space="preserve">
+		<value>আপনার কাছে সর্বশেষ সংস্করণ আছে।</value>
+	</data>
+  <data name="Version {0} is available." xml:space="preserve">
+		<value>সংস্করণ {0} উপলব্ধ।</value>
+	</data>
+  <data name="Update now" xml:space="preserve">
+		<value>এখনই আপডেট করুন</value>
+	</data>
+  <data name="Later" xml:space="preserve">
+		<value>পরে</value>
+	</data>
+  <data name="Open download page" xml:space="preserve">
+		<value>ডাউনলোড পৃষ্ঠা খুলুন</value>
+	</data>
+  <data name="Downloading update: {0} %" xml:space="preserve">
+		<value>আপডেট ডাউনলোড হচ্ছে: {0} %</value>
+	</data>
+  <data name="The update is starting. Windows may ask for permission." xml:space="preserve">
+		<value>আপডেট শুরু হচ্ছে। Windows অনুমতি চাইতে পারে।</value>
+	</data>
+  <data name="The app closes, installs the update and starts again." xml:space="preserve">
+		<value>অ্যাপটি বন্ধ হয়, আপডেট ইনস্টল করে এবং আবার চালু হয়।</value>
+	</data>
+  <data name="This copy was not installed with the setup. Please download the new version from the website." xml:space="preserve">
+		<value>এই কপিটি সেটআপ দিয়ে ইনস্টল করা হয়নি। অনুগ্রহ করে ওয়েবসাইট থেকে নতুন সংস্করণ ডাউনলোড করুন।</value>
+	</data>
+  <data name="Automatic updates are not set up in this build." xml:space="preserve">
+		<value>এই বিল্ডে স্বয়ংক্রিয় আপডেট সেট আপ করা নেই।</value>
+	</data>
+  <data name="The update check failed: {0}" xml:space="preserve">
+		<value>আপডেট পরীক্ষা ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Update failed: {0}" xml:space="preserve">
+		<value>আপডেট ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="The downloaded file is damaged or was changed." xml:space="preserve">
+		<value>ডাউনলোড করা ফাইলটি ক্ষতিগ্রস্ত বা পরিবর্তিত হয়েছে।</value>
+	</data>
+  <data name="The update was canceled." xml:space="preserve">
+		<value>আপডেট বাতিল করা হয়েছে।</value>
+	</data>
+  <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণ থেকে প্রকৃত অনুসন্ধানের ফলাফল, কোনো AI মডেল সেট আপ ছাড়াই।</value>
+	</data>
+  <data name="Search for people and time" xml:space="preserve">
+		<value>মানুষ ও সময় অনুযায়ী অনুসন্ধান</value>
+	</data>
+  <data name="Two names and a month are enough. The app finds the photos that show both people." xml:space="preserve">
+		<value>দুটি নাম ও একটি মাসই যথেষ্ট। অ্যাপটি সেই ছবিগুলো খুঁজে বের করে যেগুলোতে দুজনই আছেন।</value>
+	</data>
+  <data name="Search page with photos of Mia and Ben in December" xml:space="preserve">
+		<value>ডিসেম্বরে Mia ও Ben-এর ছবিসহ অনুসন্ধান পৃষ্ঠা</value>
+	</data>
+  <data name="Search for what is in the picture" xml:space="preserve">
+		<value>ছবিতে যা আছে তা দিয়ে অনুসন্ধান</value>
+	</data>
+  <data name="The app recognizes the beach in the photo and reads the date. Nobody had to add tags." xml:space="preserve">
+		<value>অ্যাপটি ছবিতে সমুদ্রসৈকত শনাক্ত করে এবং তারিখ পড়ে। কাউকে ট্যাগ যোগ করতে হয়নি।</value>
+	</data>
+  <data name="Search page with beach photos from July" xml:space="preserve">
+		<value>জুলাইয়ের সমুদ্রসৈকতের ছবিসহ অনুসন্ধান পৃষ্ঠা</value>
+	</data>
+  <data name="Name a face once" xml:space="preserve">
+		<value>একবার একটি মুখের নাম দিন</value>
+	</data>
+  <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
+		<value>অ্যাপটি একই রকম মুখগুলোকে গোষ্ঠীবদ্ধ করে। একটি গোষ্ঠীর নাম দিন এবং এর সব ছবি দেখুন।</value>
+	</data>
+  <data name="People tab with groups of similar faces" xml:space="preserve">
+		<value>একই রকম মুখের গোষ্ঠীসহ People ট্যাব</value>
+	</data>
+  <data name="The screenshots are from version 1.0. Names, dates and the series are made up. Photos: Pexels." xml:space="preserve">
+		<value>স্ক্রিনশটগুলো সংস্করণ 1.0 থেকে। নাম, তারিখ এবং সিরিজটি কাল্পনিক। ছবি: Pexels।</value>
+	</data>
+  <data name="Photos and videos in one search" xml:space="preserve">
+		<value>একটি অনুসন্ধানে ছবি ও ভিডিও</value>
+	</data>
+  <data name="'Snow and trees' finds the winter photos and the matching episode of a series." xml:space="preserve">
+		<value>'তুষার ও গাছ' শীতের ছবিগুলো এবং একটি সিরিজের মিলে যাওয়া এপিসোড খুঁজে বের করে।</value>
+	</data>
+  <data name="Search page with winter photos and a video" xml:space="preserve">
+		<value>শীতের ছবি ও একটি ভিডিওসহ অনুসন্ধান পৃষ্ঠা</value>
+	</data>
+  <data name="All episodes at a glance" xml:space="preserve">
+		<value>এক নজরে সব এপিসোড</value>
+	</data>
+  <data name="The app tells from the file name that these are episodes. Filter by type to see only your series." xml:space="preserve">
+		<value>অ্যাপটি ফাইলের নাম থেকে বুঝতে পারে যে এগুলো এপিসোড। শুধু আপনার সিরিজ দেখতে ধরন অনুযায়ী ফিল্টার করুন।</value>
+	</data>
+  <data name="Videos page with eight episodes of a series" xml:space="preserve">
+		<value>একটি সিরিজের আটটি এপিসোডসহ Videos পৃষ্ঠা</value>
+	</data>
+  <data name="File name and title side by side" xml:space="preserve">
+		<value>পাশাপাশি ফাইলের নাম ও শিরোনাম</value>
+	</data>
+  <data name="The titles were entered by hand here. With an AI model, the app can suggest them." xml:space="preserve">
+		<value>এখানে শিরোনামগুলো হাতে লেখা হয়েছে। একটি AI মডেলের সাথে অ্যাপটি সেগুলো প্রস্তাব করতে পারে।</value>
+	</data>
+  <data name="Table with file name, title, duration and type of each episode" xml:space="preserve">
+		<value>প্রতিটি এপিসোডের ফাইলের নাম, শিরোনাম, সময়কাল ও ধরনসহ টেবিল</value>
+	</data>
+  <data name="Enlarge" xml:space="preserve">
+		<value>বড় করুন</value>
+	</data>
+  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
+		<value>20 সেকেন্ডে SmartMediaOrganizer</value>
+	</data>
+  <data name="Try failed files again" xml:space="preserve">
+		<value>ব্যর্থ ফাইলগুলো আবার চেষ্টা করুন</value>
+	</data>
+  <data name="Analyzes files again that could not be read, for example because a drive was disconnected." xml:space="preserve">
+		<value>যে ফাইলগুলো পড়া যায়নি সেগুলো আবার বিশ্লেষণ করে, যেমন কোনো ড্রাইভ সংযোগ বিচ্ছিন্ন হওয়ার কারণে।</value>
+	</data>
+  <data name="{0} failed files are analyzed again in the background." xml:space="preserve">
+		<value>{0}টি ব্যর্থ ফাইল পটভূমিতে আবার বিশ্লেষণ করা হচ্ছে।</value>
+	</data>
+  <data name="No failed files found." xml:space="preserve">
+		<value>কোনো ব্যর্থ ফাইল পাওয়া যায়নি।</value>
+	</data>
+  <data name="The download stopped: no data arrived for {0} seconds." xml:space="preserve">
+    <value>ডাউনলোড থেমে গেছে: {0} সেকেন্ড ধরে কোনো ডেটা আসেনি।</value>
+  </data>
+  <data name="The backup could not be restored: {0}" xml:space="preserve">
+    <value>ব্যাকআপ পুনরুদ্ধার করা যায়নি: {0}</value>
+  </data>
+  <data name="Library backups" xml:space="preserve">
+    <value>লাইব্রেরির ব্যাকআপ</value>
+  </data>
+  <data name="Once a day the app copies its library (names, corrections and analysis results). Restoring replaces the current library with the chosen copy at the next start; the current library is kept as {0}." xml:space="preserve">
+    <value>দিনে একবার অ্যাপটি তার লাইব্রেরি (নাম, সংশোধন এবং বিশ্লেষণের ফলাফল) কপি করে। পুনরুদ্ধার করলে পরের বার চালুর সময় বর্তমান লাইব্রেরি বেছে নেওয়া কপি দিয়ে প্রতিস্থাপিত হয়; বর্তমান লাইব্রেরি {0} হিসেবে রাখা হয়।</value>
+  </data>
+  <data name="The backup from {0} replaces the library at the next start." xml:space="preserve">
+    <value>{0} তারিখের ব্যাকআপ পরের বার চালুর সময় লাইব্রেরি প্রতিস্থাপন করবে।</value>
+  </data>
+  <data name="Cancel restore" xml:space="preserve">
+    <value>পুনরুদ্ধার বাতিল করুন</value>
+  </data>
+  <data name="No backups yet." xml:space="preserve">
+    <value>এখনো কোনো ব্যাকআপ নেই।</value>
+  </data>
+  <data name="Replace the current library with the backup from {0}? This happens at the next start of the app." xml:space="preserve">
+    <value>বর্তমান লাইব্রেরিকে {0} তারিখের ব্যাকআপ দিয়ে প্রতিস্থাপন করবেন? এটি অ্যাপের পরের বার চালুর সময় হবে।</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>ভাষা</value>
+  </data>
+  <data name="Suggested" xml:space="preserve">
+    <value>প্রস্তাবিত</value>
+  </data>
+  <data name="All languages" xml:space="preserve">
+    <value>সব ভাষা</value>
+  </data>
 </root>

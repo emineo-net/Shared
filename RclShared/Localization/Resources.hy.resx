@@ -5305,4 +5305,37 @@
   <data name="No failed files found." xml:space="preserve">
     <value>Ձախողված ֆայլեր չեն գտնվել։</value>
   </data>
+  <data name="The download stopped: no data arrived for {0} seconds." xml:space="preserve">
+    <value>Ներբեռնումը դադարեց. {0} վայրկյան տվյալներ չեն ստացվել։</value>
+  </data>
+  <data name="The backup could not be restored: {0}" xml:space="preserve">
+    <value>Չհաջողվեց վերականգնել պահուստային պատճենը՝ {0}</value>
+  </data>
+  <data name="Library backups" xml:space="preserve">
+    <value>Գրադարանի պահուստային պատճեններ</value>
+  </data>
+  <data name="Once a day the app copies its library (names, corrections and analysis results). Restoring replaces the current library with the chosen copy at the next start; the current library is kept as {0}." xml:space="preserve">
+    <value>Օրը մեկ անգամ հավելվածը պատճենում է իր գրադարանը (անուններ, ուղղումներ և վերլուծության արդյունքներ)։ Վերականգնումը հաջորդ գործարկման ժամանակ ընթացիկ գրադարանը փոխարինում է ընտրված պատճենով, իսկ ընթացիկ գրադարանը պահվում է որպես {0}։</value>
+  </data>
+  <data name="The backup from {0} replaces the library at the next start." xml:space="preserve">
+    <value>{0}-ի պահուստային պատճենը հաջորդ գործարկման ժամանակ կփոխարինի գրադարանը։</value>
+  </data>
+  <data name="Cancel restore" xml:space="preserve">
+    <value>Չեղարկել վերականգնումը</value>
+  </data>
+  <data name="No backups yet." xml:space="preserve">
+    <value>Պահուստային պատճեններ դեռ չկան։</value>
+  </data>
+  <data name="Replace the current library with the backup from {0}? This happens at the next start of the app." xml:space="preserve">
+    <value>Փոխարինե՞լ ընթացիկ գրադարանը {0}-ի պահուստային պատճենով։ Դա տեղի կունենա հավելվածի հաջորդ գործարկման ժամանակ։</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Լեզու</value>
+  </data>
+  <data name="Suggested" xml:space="preserve">
+    <value>Առաջարկվող</value>
+  </data>
+  <data name="All languages" xml:space="preserve">
+    <value>Բոլոր լեզուները</value>
+  </data>
 </root>

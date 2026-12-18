@@ -5359,4 +5359,37 @@
   <data name="No failed files found." xml:space="preserve">
     <value>ምንም ያልተሳኩ ፋይሎች አልተገኙም።</value>
   </data>
+  <data name="The download stopped: no data arrived for {0} seconds." xml:space="preserve">
+    <value>ማውረዱ ቆሟል፦ ለ{0} ሰከንዶች ምንም ውሂብ አልደረሰም።</value>
+  </data>
+  <data name="The backup could not be restored: {0}" xml:space="preserve">
+    <value>ምትኬውን መመለስ አልተቻለም፦ {0}</value>
+  </data>
+  <data name="Library backups" xml:space="preserve">
+    <value>የቤተ መጻሕፍት ምትኬዎች</value>
+  </data>
+  <data name="Once a day the app copies its library (names, corrections and analysis results). Restoring replaces the current library with the chosen copy at the next start; the current library is kept as {0}." xml:space="preserve">
+    <value>መተግበሪያው በቀን አንድ ጊዜ ቤተ መጻሕፍቱን (ስሞች፣ እርማቶች እና የትንተና ውጤቶች) ይቀዳል። መመለስ በሚቀጥለው ጅምር የአሁኑን ቤተ መጻሕፍት በተመረጠው ቅጂ ይተካል፤ የአሁኑ ቤተ መጻሕፍት እንደ {0} ይቀመጣል።</value>
+  </data>
+  <data name="The backup from {0} replaces the library at the next start." xml:space="preserve">
+    <value>የ{0} ምትኬ በሚቀጥለው ጅምር ቤተ መጻሕፍቱን ይተካል።</value>
+  </data>
+  <data name="Cancel restore" xml:space="preserve">
+    <value>መመለስን ሰርዝ</value>
+  </data>
+  <data name="No backups yet." xml:space="preserve">
+    <value>እስካሁን ምንም ምትኬ የለም።</value>
+  </data>
+  <data name="Replace the current library with the backup from {0}? This happens at the next start of the app." xml:space="preserve">
+    <value>የአሁኑን ቤተ መጻሕፍት በ{0} ምትኬ ይተካ? ይህ የሚሆነው መተግበሪያው በሚቀጥለው ጊዜ ሲጀመር ነው።</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>ቋንቋ</value>
+  </data>
+  <data name="Suggested" xml:space="preserve">
+    <value>የተጠቆሙ</value>
+  </data>
+  <data name="All languages" xml:space="preserve">
+    <value>ሁሉም ቋንቋዎች</value>
+  </data>
 </root>
