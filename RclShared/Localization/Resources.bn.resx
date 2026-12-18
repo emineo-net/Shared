@@ -1,0 +1,4063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+		Microsoft ResX Schema
+
+		Version 1.3
+
+		The primary goals of this format is to allow a simple XML format 
+		that is mostly human readable. The generation and parsing of the 
+		various data types are done through the TypeConverter classes 
+		associated with the data types.
+
+		Example:
+
+		... ado.net/XML headers & schema ...
+		<resheader name="resmimetype">text/microsoft-resx</resheader>
+		<resheader name="version">1.3</resheader>
+		<resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+		<resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+		<data name="Name1">this is my long string</data>
+		<data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+		<data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+			[base64 mime encoded serialized .NET Framework object]
+		</data>
+		<data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+			[base64 mime encoded string representing a byte array form of the .NET Framework object]
+		</data>
+
+		There are any number of "resheader" rows that contain simple 
+		name/value pairs.
+
+		Each data row contains a name, and value. The row also contains a 
+		type or mimetype. Type corresponds to a .NET class that support 
+		text/value conversion through the TypeConverter architecture. 
+		Classes that don't support this are serialized and stored with the 
+		mimetype set.
+
+		The mimetype is used for serialized objects, and tells the 
+		ResXResourceReader how to depersist the object. This is currently not 
+		extensible. For a given mimetype the value must be set accordingly:
+
+		Note - application/x-microsoft.net.object.binary.base64 is the format 
+		that the ResXResourceWriter will generate, however the reader can 
+		read any of the formats listed below.
+
+		mimetype: application/x-microsoft.net.object.binary.base64
+		value   : The object must be serialized with 
+			: System.Serialization.Formatters.Binary.BinaryFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.soap.base64
+		value   : The object must be serialized with 
+			: System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.bytearray.base64
+		value   : The object must be serialized into a byte array 
+			: using a System.ComponentModel.TypeConverter
+			: and then encoded with base64 encoding.
+	-->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="[yes] is enough for certificates and tools. For experience questions, details such as project, company, and year help.">
+    <value>সার্টিফিকেট এবং টুলের জন্য [yes] যথেষ্ট। অভিজ্ঞতা সম্পর্কিত প্রশ্নের জন্য প্রকল্প, কোম্পানি এবং বছরের মতো বিস্তারিত তথ্য সহায়ক।</value>
+  </data>
+  <data name="{0} answered - {1} irrelevant">
+    <value>{0} উত্তর দেওয়া হয়েছে - {1} অপ্রাসঙ্গিক</value>
+  </data>
+  <data name="{0} copied to clipboard.">
+    <value>{0} ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="{0} could not be copied.">
+    <value>{0} কপি করা যায়নি।</value>
+  </data>
+  <data name="{0} line(s) changed">
+    <value>{0} লাইন পরিবর্তিত হয়েছে</value>
+  </data>
+  <data name="{0} open question(s) found ({1} redundant filtered).">
+    <value>{0}টি খোলা প্রশ্ন পাওয়া গেছে ({1}টি অপ্রয়োজনীয় ফিল্টার করা হয়েছে)।</value>
+  </data>
+  <data name="{0} open question(s) found.">
+    <value>{0}টি খোলা প্রশ্ন পাওয়া গেছে।</value>
+  </data>
+  <data name="{0} ready">
+    <value>{0} প্রস্তুত</value>
+  </data>
+  <data name="{0} tag(s) confirmed, of which {1} were saved/updated in the skills table.">
+    <value>{0}টি ট্যাগ নিশ্চিত করা হয়েছে, যার মধ্যে {1}টি দক্ষতা টেবিলে সংরক্ষিত/হালনাগাদ করা হয়েছে।</value>
+  </data>
+  <data name="{0} URL(s) added.">
+    <value>{0}টি URL যোগ করা হয়েছে।</value>
+  </data>
+  <data name="{0}x API - {1} Tokens">
+    <value>{0}x API - {1} টোকেন</value>
+  </data>
+  <data name="{0} is still empty.">
+    <value>{0} এখনও খালি।</value>
+  </data>
+  <data name="{0} ready.">
+    <value>{0} প্রস্তুত।</value>
+  </data>
+  <data name="Add">
+    <value>যোগ করুন</value>
+  </data>
+  <data name="Add new URLs">
+    <value>নতুন URL যোগ করুন</value>
+  </data>
+  <data name="Add new job ads below.">
+    <value>নিচে নতুন চাকরির বিজ্ঞাপন যোগ করুন।</value>
+  </data>
+  <data name="Add URLs">
+    <value>URL যোগ করুন</value>
+  </data>
+  <data name="All letters">
+    <value>সব চিঠি</value>
+  </data>
+  <data name="All remaining tags will be written to the skills table when you click OK.">
+    <value>OK ক্লিক করলে বাকি সব ট্যাগ দক্ষতা টেবিলে লেখা হবে।</value>
+  </data>
+  <data name="Analysis failed: {0}">
+    <value>বিশ্লেষণ ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Analysis finished - {0} OK, {1} skipped.">
+    <value>বিশ্লেষণ সম্পন্ন - {0} ঠিক আছে, {1} বাদ দেওয়া হয়েছে।</value>
+  </data>
+  <data name="Analyze (Coder, all)">
+    <value>বিশ্লেষণ করুন (কোডার, সব)</value>
+  </data>
+  <data name="Analyzing">
+    <value>বিশ্লেষণ চলছে</value>
+  </data>
+  <data name="All files|*.*">
+    <value>সব ফাইল|*.*</value>
+  </data>
+  <data name="All of them are present in KnownSkills or the skills table.">
+    <value>এগুলোর সবই KnownSkills বা দক্ষতা টেবিলে রয়েছে।</value>
+  </data>
+  <data name="An error occurred during generation:">
+    <value>তৈরি করার সময় একটি ত্রুটি ঘটেছে:</value>
+  </data>
+  <data name="Analyzing CV against job ad...">
+    <value>চাকরির বিজ্ঞাপনের সাথে CV বিশ্লেষণ করা হচ্ছে...</value>
+  </data>
+  <data name="ApiUrl is missing.">
+    <value>ApiUrl অনুপস্থিত।</value>
+  </data>
+  <data name="API endpoint not reachable or configuration invalid.">
+    <value>API এন্ডপয়েন্টে পৌঁছানো যাচ্ছে না বা কনফিগারেশন অবৈধ।</value>
+  </data>
+  <data name="API: {0} - {1}">
+    <value>API: {0} - {1}</value>
+  </data>
+  <data name="Apply to CV">
+    <value>CV-তে প্রয়োগ করুন</value>
+  </data>
+  <data name="Automatically filtered ({0})">
+    <value>স্বয়ংক্রিয়ভাবে ফিল্টার করা হয়েছে ({0})</value>
+  </data>
+  <data name="Automatically tailor your CV to job ads.">
+    <value>স্বয়ংক্রিয়ভাবে চাকরির বিজ্ঞাপনের সাথে আপনার CV মানানসই করুন।</value>
+  </data>
+  <data name="Browser will open with the job ad...">
+    <value>ব্রাউজার চাকরির বিজ্ঞাপন নিয়ে খুলবে...</value>
+  </data>
+  <data name="Cancel">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="Click [Start gap analysis].">
+    <value>[Start gap analysis] ক্লিক করুন।</value>
+  </data>
+  <data name="Click: copy letter">
+    <value>ক্লিক করুন: চিঠি কপি করুন</value>
+  </data>
+  <data name="Click: copy Phase 1 prompt">
+    <value>ক্লিক করুন: Phase 1 প্রম্পট কপি করুন</value>
+  </data>
+  <data name="Click: copy Phase 2 prompt">
+    <value>ক্লিক করুন: Phase 2 প্রম্পট কপি করুন</value>
+  </data>
+  <data name="Coder">
+    <value>কোডার</value>
+  </data>
+  <data name="Coder - {0}">
+    <value>কোডার - {0}</value>
+  </data>
+  <data name="Copy cover letter and open in browser">
+    <value>কভার লেটার কপি করুন এবং ব্রাউজারে খুলুন</value>
+  </data>
+  <data name="Cover letter">
+    <value>কভার লেটার</value>
+  </data>
+  <data name="Cover letter copied to clipboard.">
+    <value>কভার লেটার ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+  </data>
+  <data name="Cover letters (General, all)">
+    <value>কভার লেটার (সাধারণ, সব)</value>
+  </data>
+  <data name="Create cover letter">
+    <value>কভার লেটার তৈরি করুন</value>
+  </data>
+  <data name="Creating cover letter">
+    <value>কভার লেটার তৈরি হচ্ছে</value>
+  </data>
+  <data name="Current job ad">
+    <value>বর্তমান চাকরির বিজ্ঞাপন</value>
+  </data>
+  <data name="CV">
+    <value>CV</value>
+  </data>
+  <data name="CV extended successfully.">
+    <value>CV সফলভাবে সম্প্রসারিত হয়েছে।</value>
+  </data>
+  <data name="CV is empty.">
+    <value>CV খালি।</value>
+  </data>
+  <data name="CV saved.">
+    <value>CV সংরক্ষিত হয়েছে।</value>
+  </data>
+  <data name="Delete">
+    <value>মুছুন</value>
+  </data>
+  <data name="Delete it first (if necessary) to regenerate it.">
+    <value>পুনরায় তৈরি করতে প্রথমে এটি মুছুন (যদি প্রয়োজন হয়)।</value>
+  </data>
+  <data name="Details see Setup → API usage">
+    <value>বিস্তারিত দেখুন Setup → API usage</value>
+  </data>
+  <data name="Discard">
+    <value>বাতিল করুন</value>
+  </data>
+  <data name="Error">
+    <value>ত্রুটি</value>
+  </data>
+  <data name="Error while executing:">
+    <value>নির্বাহ করার সময় ত্রুটি:</value>
+  </data>
+  <data name="Extend CV">
+    <value>CV সম্প্রসারণ করুন</value>
+  </data>
+  <data name="Extend CV with answers">
+    <value>উত্তরসহ CV সম্প্রসারণ করুন</value>
+  </data>
+  <data name="Extend failed: {0}">
+    <value>সম্প্রসারণ ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Extract">
+    <value>নিষ্কাশন করুন</value>
+  </data>
+  <data name="Extracted text appears here.">
+    <value>নিষ্কাশিত টেক্সট এখানে দেখা যাবে।</value>
+  </data>
+  <data name="Extracting">
+    <value>নিষ্কাশন চলছে</value>
+  </data>
+  <data name="Extracting job ad...">
+    <value>চাকরির বিজ্ঞাপন নিষ্কাশন করা হচ্ছে...</value>
+  </data>
+  <data name="Extraction failed: {0}">
+    <value>নিষ্কাশন ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Extended CV">
+    <value>সম্প্রসারিত CV</value>
+  </data>
+  <data name="Extended CV applied and saved.">
+    <value>সম্প্রসারিত CV প্রয়োগ ও সংরক্ষণ করা হয়েছে।</value>
+  </data>
+  <data name="Extending CV...">
+    <value>CV সম্প্রসারণ করা হচ্ছে...</value>
+  </data>
+  <data name="Extended CV created - review and apply.">
+    <value>সম্প্রসারিত CV তৈরি হয়েছে - পর্যালোচনা করে প্রয়োগ করুন।</value>
+  </data>
+  <data name="Final Letter">
+    <value>চূড়ান্ত চিঠি</value>
+  </data>
+  <data name="GGUF model|*.gguf">
+    <value>GGUF মডেল|*.gguf</value>
+  </data>
+  <data name="General">
+    <value>সাধারণ</value>
+  </data>
+  <data name="General - {0}">
+    <value>সাধারণ - {0}</value>
+  </data>
+  <data name="Insert">
+    <value>প্রবেশ করান</value>
+  </data>
+  <data name="Insert failed: {0}">
+    <value>প্রবেশ করানো ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Insufficient match between CV and job ad.">
+    <value>CV এবং চাকরির বিজ্ঞাপনের মধ্যে যথেষ্ট মিল নেই।</value>
+  </data>
+  <data name="Job ad">
+    <value>চাকরির বিজ্ঞাপন</value>
+  </data>
+  <data name="Job ad (DB)">
+    <value>চাকরির বিজ্ঞাপন (DB)</value>
+  </data>
+  <data name="Job ad added.">
+    <value>চাকরির বিজ্ঞাপন যোগ করা হয়েছে।</value>
+  </data>
+  <data name="Job ad does not match the profile.">
+    <value>চাকরির বিজ্ঞাপন প্রোফাইলের সাথে মেলে না।</value>
+  </data>
+  <data name="Job ad extracted.">
+    <value>চাকরির বিজ্ঞাপন নিষ্কাশন করা হয়েছে।</value>
+  </data>
+  <data name="Job ad is empty.">
+    <value>চাকরির বিজ্ঞাপন খালি।</value>
+  </data>
+  <data name="No Windows ZIP found in llama-server release.">
+    <value>llama-server রিলিজে কোনো Windows ZIP পাওয়া যায়নি।</value>
+  </data>
+  <data name="LanguageDescription">
+    <value>অ্যাপ ইন্টারফেসের জন্য ব্যবহৃত ভাষা নির্বাচন করুন।</value>
+  </data>
+  <data name="LanguageRestartHint">
+    <value>ভাষা পরিবর্তন প্রয়োগ করতে অ্যাপটি পুনরায় চালু করুন।</value>
+  </data>
+  <data name="LanguageTitle">
+    <value>ভাষা</value>
+  </data>
+  <data name="LLM Engine">
+    <value>LLM ইঞ্জিন</value>
+  </data>
+  <data name="Letter">
+    <value>চিঠি</value>
+  </data>
+  <data name="Letters finished - {0} OK, {1} errors.">
+    <value>চিঠি সম্পন্ন - {0} ঠিক আছে, {1} ত্রুটি।</value>
+  </data>
+  <data name="LLM server is not running. Please start it in the sidebar.">
+    <value>LLM সার্ভার চলছে না। সাইডবারে এটি চালু করুন।</value>
+  </data>
+  <data name="LLM server could not be started: {0}">
+    <value>LLM সার্ভার চালু করা যায়নি: {0}</value>
+  </data>
+  <data name="llama-server not configured.">
+    <value>llama-server কনফিগার করা হয়নি।</value>
+  </data>
+  <data name="llama-server.exe not found in ZIP.">
+    <value>ZIP-এ llama-server.exe পাওয়া যায়নি।</value>
+  </data>
+  <data name="Mark as done">
+    <value>সম্পন্ন হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="Mark as irrelevant">
+    <value>অপ্রাসঙ্গিক হিসেবে চিহ্নিত করুন</value>
+  </data>
+  <data name="Marked as irrelevant - ignored when extending.">
+    <value>অপ্রাসঙ্গিক হিসেবে চিহ্নিত - সম্প্রসারণের সময় উপেক্ষা করা হবে।</value>
+  </data>
+  <data name="Match your CV against job ads and extend it in a targeted way.">
+    <value>চাকরির বিজ্ঞাপনের সাথে আপনার CV মেলান এবং লক্ষ্যভিত্তিকভাবে এটি সম্প্রসারণ করুন।</value>
+  </data>
+  <data name="Missing skills - confirm">
+    <value>অনুপস্থিত দক্ষতা - নিশ্চিত করুন</value>
+  </data>
+  <data name="Missing skills:">
+    <value>অনুপস্থিত দক্ষতা:</value>
+  </data>
+  <data name="Model {0} could not be started: {1}">
+    <value>মডেল {0} চালু করা যায়নি: {1}</value>
+  </data>
+  <data name="Model {0} is running.">
+    <value>মডেল {0} চলছে।</value>
+  </data>
+  <data name="Model {0} is not configured.">
+    <value>মডেল {0} কনফিগার করা হয়নি।</value>
+  </data>
+  <data name="Model '{0}' is not configured.">
+    <value>মডেল '{0}' কনফিগার করা হয়নি।</value>
+  </data>
+  <data name="Model not found.">
+    <value>মডেল পাওয়া যায়নি।</value>
+  </data>
+  <data name="Models">
+    <value>মডেল</value>
+  </data>
+  <data name="No analysis yet.">
+    <value>এখনও কোনো বিশ্লেষণ নেই।</value>
+  </data>
+  <data name="No changes">
+    <value>কোনো পরিবর্তন নেই</value>
+  </data>
+  <data name="No changes to apply.">
+    <value>প্রয়োগ করার মতো কোনো পরিবর্তন নেই।</value>
+  </data>
+  <data name="No changes to the CV.">
+    <value>CV-তে কোনো পরিবর্তন নেই।</value>
+  </data>
+  <data name="No cover letter generated yet.">
+    <value>এখনও কোনো কভার লেটার তৈরি হয়নি।</value>
+  </data>
+  <data name="No cover letter will be generated.">
+    <value>কোনো কভার লেটার তৈরি করা হবে না।</value>
+  </data>
+  <data name="No cover letter yet. Please generate one first.">
+    <value>এখনও কোনো কভার লেটার নেই। অনুগ্রহ করে প্রথমে একটি তৈরি করুন।</value>
+  </data>
+  <data name="No entries with a Phase 2 prompt.">
+    <value>Phase 2 প্রম্পটসহ কোনো এন্ট্রি নেই।</value>
+  </data>
+  <data name="No gaps found.">
+    <value>কোনো ফাঁক পাওয়া যায়নি।</value>
+  </data>
+  <data name="No gaps found - your CV matches the ad.">
+    <value>কোনো ফাঁক পাওয়া যায়নি - আপনার CV বিজ্ঞাপনের সাথে মেলে।</value>
+  </data>
+  <data name="No pending entries for Phase 1.">
+    <value>Phase 1-এর জন্য কোনো অপেক্ষমাণ এন্ট্রি নেই।</value>
+  </data>
+  <data name="No pending entries for analysis.">
+    <value>বিশ্লেষণের জন্য কোনো অপেক্ষমাণ এন্ট্রি নেই।</value>
+  </data>
+  <data name="No questions will be asked - adapting the CV is not useful here.">
+    <value>কোনো প্রশ্ন করা হবে না - এখানে CV মানিয়ে নেওয়া কার্যকর নয়।</value>
+  </data>
+  <data name="No substantive changes - the topics are already in the CV.">
+    <value>উল্লেখযোগ্য কোনো পরিবর্তন নেই - বিষয়গুলো ইতিমধ্যে CV-তে রয়েছে।</value>
+  </data>
+  <data name="No text extracted.">
+    <value>কোনো টেক্সট নিষ্কাশন করা হয়নি।</value>
+  </data>
+  <data name="No URLs in the queue yet.">
+    <value>সারিতে এখনও কোনো URL নেই।</value>
+  </data>
+  <data name="Not configured">
+    <value>কনফিগার করা হয়নি</value>
+  </data>
+  <data name="OK">
+    <value>ঠিক আছে</value>
+  </data>
+  <data name="One URL per line...">
+    <value>প্রতি লাইনে একটি URL...</value>
+  </data>
+  <data name="One URL per line. Multiple URLs will be added at once.">
+    <value>প্রতি লাইনে একটি URL। একাধিক URL একসাথে যোগ করা হবে।</value>
+  </data>
+  <data name="Open in browser (letter in clipboard)">
+    <value>ব্রাউজারে খুলুন (চিঠি ক্লিপবোর্ডে)</value>
+  </data>
+  <data name="Open questions">
+    <value>খোলা প্রশ্ন</value>
+  </data>
+  <data name="Operation cancelled.">
+    <value>অপারেশন বাতিল করা হয়েছে।</value>
+  </data>
+  <data name="Operation cancelled. No cover letter was created.">
+    <value>অপারেশন বাতিল করা হয়েছে। কোনো কভার লেটার তৈরি হয়নি।</value>
+  </data>
+  <data name="Or paste the job ad here...">
+    <value>অথবা এখানে চাকরির বিজ্ঞাপন পেস্ট করুন...</value>
+  </data>
+  <data name="Page not found.">
+    <value>পৃষ্ঠা পাওয়া যায়নি।</value>
+  </data>
+  <data name="Partial match.">
+    <value>আংশিক মিল।</value>
+  </data>
+  <data name="Paste a job ad. It will be saved as a separate queue entry.">
+    <value>একটি চাকরির বিজ্ঞাপন পেস্ট করুন। এটি আলাদা সারি এন্ট্রি হিসেবে সংরক্ষিত হবে।</value>
+  </data>
+  <data name="Paste job ad">
+    <value>চাকরির বিজ্ঞাপন পেস্ট করুন</value>
+  </data>
+  <data name="Paste job ad here...">
+    <value>এখানে চাকরির বিজ্ঞাপন পেস্ট করুন...</value>
+  </data>
+  <data name="Pasted job ad - no link available.">
+    <value>পেস্ট করা চাকরির বিজ্ঞাপন - কোনো লিংক নেই।</value>
+  </data>
+  <data name="Phase 0 - Match check">
+    <value>Phase 0 - মিল পরীক্ষা</value>
+  </data>
+  <data name="Phase 0 incorrectly reported the following skills as missing:">
+    <value>Phase 0 ভুলভাবে নিম্নলিখিত দক্ষতাগুলো অনুপস্থিত হিসেবে রিপোর্ট করেছে:</value>
+  </data>
+  <data name="Phase 1">
+    <value>Phase 1</value>
+  </data>
+  <data name="Phase 1 (all)">
+    <value>Phase 1 (সব)</value>
+  </data>
+  <data name="Phase 1 - Analysis">
+    <value>Phase 1 - বিশ্লেষণ</value>
+  </data>
+  <data name="Phase 1 finished - {0} OK, {1} skipped.">
+    <value>Phase 1 সম্পন্ন - {0} ঠিক আছে, {1} বাদ দেওয়া হয়েছে।</value>
+  </data>
+  <data name="Phase 2">
+    <value>Phase 2</value>
+  </data>
+  <data name="Phase 2 - Prompt">
+    <value>Phase 2 - প্রম্পট</value>
+  </data>
+  <data name="Please answer at least one relevant question.">
+    <value>অনুগ্রহ করে অন্তত একটি প্রাসঙ্গিক প্রশ্নের উত্তর দিন।</value>
+  </data>
+  <data name="Please enter at least one URL.">
+    <value>অনুগ্রহ করে অন্তত একটি URL লিখুন।</value>
+  </data>
+  <data name="Please enter a URL.">
+    <value>অনুগ্রহ করে একটি URL লিখুন।</value>
+  </data>
+  <data name="Please enter or extract a job ad first.">
+    <value>অনুগ্রহ করে প্রথমে একটি চাকরির বিজ্ঞাপন লিখুন বা নিষ্কাশন করুন।</value>
+  </data>
+  <data name="Please paste a job ad.">
+    <value>অনুগ্রহ করে একটি চাকরির বিজ্ঞাপন পেস্ট করুন।</value>
+  </data>
+  <data name="Press Ctrl+V to paste into the application form.">
+    <value>আবেদন ফর্মে পেস্ট করতে Ctrl+V চাপুন।</value>
+  </data>
+  <data name="Queue ({0})">
+    <value>সারি ({0})</value>
+  </data>
+  <data name="Raw LLM response (debug)">
+    <value>কাঁচা LLM প্রতিক্রিয়া (ডিবাগ)</value>
+  </data>
+  <data name="Ready">
+    <value>প্রস্তুত</value>
+  </data>
+  <data name="Really delete this URL?">
+    <value>সত্যিই এই URL মুছবেন?</value>
+  </data>
+  <data name="Remove">
+    <value>সরান</value>
+  </data>
+  <data name="Remove tags with the x that you do not have.">
+    <value>যে ট্যাগগুলো আপনার নেই সেগুলো x দিয়ে সরান।</value>
+  </data>
+  <data name="Restore relevance">
+    <value>প্রাসঙ্গিকতা পুনরুদ্ধার করুন</value>
+  </data>
+  <data name="Running - {0}">
+    <value>চলছে - {0}</value>
+  </data>
+  <data name="Save">
+    <value>সংরক্ষণ করুন</value>
+  </data>
+  <data name="Save failed: {0}">
+    <value>সংরক্ষণ ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="ScrapeLabelBlocked">
+    <value>WAF দ্বারা অবরুদ্ধ</value>
+  </data>
+  <data name="ScrapeLabelCaptcha">
+    <value>ক্যাপচা চ্যালেঞ্জ</value>
+  </data>
+  <data name="ScrapeLabelEmpty">
+    <value>খালি বা সংক্ষিপ্ত কনটেন্ট</value>
+  </data>
+  <data name="ScrapeLabelGeo">
+    <value>ভৌগোলিকভাবে অবরুদ্ধ</value>
+  </data>
+  <data name="ScrapeLabelJsRequired">
+    <value>JavaScript প্রয়োজন</value>
+  </data>
+  <data name="ScrapeLabelNetwork">
+    <value>নেটওয়ার্ক ত্রুটি</value>
+  </data>
+  <data name="ScrapeLabelRateLimited">
+    <value>রেট সীমিত</value>
+  </data>
+  <data name="ScrapeLabelUnknown">
+    <value>অজানা ত্রুটি</value>
+  </data>
+  <data name="Selected job">
+    <value>নির্বাচিত চাকরি</value>
+  </data>
+  <data name="Server terminated (ExitCode {0}).">
+    <value>সার্ভার বন্ধ হয়েছে (ExitCode {0})।</value>
+  </data>
+  <data name="Setup">
+    <value>সেটআপ</value>
+  </data>
+  <data name="SetupTitle">
+    <value>সেটআপ</value>
+  </data>
+  <data name="SetupSubtitle">
+    <value>ভাষা, মডেল এবং API ব্যবহার কনফিগার করুন।</value>
+  </data>
+  <data name="Setup incomplete. Please configure llama-server and models first.">
+    <value>সেটআপ অসম্পূর্ণ। অনুগ্রহ করে প্রথমে llama-server এবং মডেল কনফিগার করুন।</value>
+  </data>
+  <data name="Show details">
+    <value>বিস্তারিত দেখান</value>
+  </data>
+  <data name="Start">
+    <value>শুরু করুন</value>
+  </data>
+  <data name="Start failed: {0}">
+    <value>শুরু ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Start gap analysis">
+    <value>ফাঁক বিশ্লেষণ শুরু করুন</value>
+  </data>
+  <data name="Starting {0}... (1-5 minutes)">
+    <value>{0} চালু হচ্ছে... (১-৫ মিনিট)</value>
+  </data>
+  <data name="Starting {0} model... (may take 1-2 minutes)">
+    <value>{0} মডেল চালু হচ্ছে... (১-২ মিনিট লাগতে পারে)</value>
+  </data>
+  <data name="Starting {0}...">
+    <value>{0} চালু হচ্ছে...</value>
+  </data>
+  <data name="Starting LLM server...">
+    <value>LLM সার্ভার চালু হচ্ছে...</value>
+  </data>
+  <data name="Starting...">
+    <value>চালু হচ্ছে...</value>
+  </data>
+  <data name="Stop">
+    <value>থামান</value>
+  </data>
+  <data name="Stopped">
+    <value>থেমে গেছে</value>
+  </data>
+  <data name="Stopping...">
+    <value>থামানো হচ্ছে...</value>
+  </data>
+  <data name="Studio">
+    <value>স্টুডিও</value>
+  </data>
+  <data name="Switch failed: {0}">
+    <value>স্যুইচ ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Switching to {0}...">
+    <value>{0}-এ স্যুইচ করা হচ্ছে...</value>
+  </data>
+  <data name="The ad describes a different role than your CV covers.">
+    <value>বিজ্ঞাপনটি আপনার CV-তে থাকা ভূমিকা থেকে ভিন্ন একটি ভূমিকার বর্ণনা দেয়।</value>
+  </data>
+  <data name="The answers did not add any new information. This happens when the topics are already in the CV. The original CV remains unchanged.">
+    <value>উত্তরগুলো কোনো নতুন তথ্য যোগ করেনি। এটি ঘটে যখন বিষয়গুলো ইতিমধ্যে CV-তে থাকে। মূল CV অপরিবর্তিত থাকে।</value>
+  </data>
+  <data name="The CV only partially matches the job ad.">
+    <value>CV শুধুমাত্র আংশিকভাবে চাকরির বিজ্ঞাপনের সাথে মেলে।</value>
+  </data>
+  <data name="The job ad is too short ({0} words, at least {1} required).">
+    <value>চাকরির বিজ্ঞাপনটি খুব সংক্ষিপ্ত ({0} শব্দ, কমপক্ষে {1} প্রয়োজন)।</value>
+  </data>
+  <data name="These questions were discarded because the skills they contain are already in the CV.">
+    <value>এই প্রশ্নগুলো বাতিল করা হয়েছে কারণ এতে থাকা দক্ষতাগুলো ইতিমধ্যে CV-তে রয়েছে।</value>
+  </data>
+  <data name="Timeout during startup.">
+    <value>শুরুর সময় টাইমআউট।</value>
+  </data>
+  <data name="Tip: Open the ad in your browser, copy the text, and paste it via [Paste job ad].">
+    <value>টিপ: ব্রাউজারে বিজ্ঞাপনটি খুলুন, টেক্সট কপি করুন এবং [Paste job ad] এর মাধ্যমে পেস্ট করুন।</value>
+  </data>
+  <data name="Unknown match level: {0}">
+    <value>অজানা মিল স্তর: {0}</value>
+  </data>
+  <data name="Use [Add URLs] or [Job ad] above.">
+    <value>উপরের [Add URLs] বা [Job ad] ব্যবহার করুন।</value>
+  </data>
+  <data name="Vacancies">
+    <value>শূন্যপদ</value>
+  </data>
+  <data name="WpfTree">
+    <value>WpfTree</value>
+  </data>
+  <data name="WPF .NET 11 File Explorer">
+    <value>WPF .NET 11 ফাইল এক্সপ্লোরার</value>
+  </data>
+  <data name="Your CV covers all requirements.">
+    <value>আপনার CV সব প্রয়োজনীয়তা পূরণ করে।</value>
+  </data>
+  <data name="Your CV does not match the job ad">
+    <value>আপনার CV চাকরির বিজ্ঞাপনের সাথে মেলে না</value>
+  </data>
+  <data name="Your answer... (any language is fine)">
+    <value>আপনার উত্তর... (যেকোনো ভাষা চলবে)</value>
+  </data>
+  <data name="(no URL)">
+    <value>(কোনো URL নেই)</value>
+  </data>
+  <data name="(pasted job ad)">
+    <value>(পেস্ট করা চাকরির বিজ্ঞাপন)</value>
+  </data>
+  <data name="A cover letter already exists for this entry.">
+    <value>এই এন্ট্রির জন্য একটি কভার লেটার ইতিমধ্যে বিদ্যমান।</value>
+  </data>
+  <data name="Applied and saved.">
+    <value>প্রয়োগ ও সংরক্ষণ করা হয়েছে।</value>
+  </data>
+  <data name="Already in CV: {0}">
+    <value>ইতিমধ্যে CV-তে: {0}</value>
+  </data>
+  <data name="DownloadFailed">
+    <value>ডাউনলোড ব্যর্থ হয়েছে</value>
+  </data>
+  <data name="filter by category (you must have tagged your pages to do this)">
+    <value>বিভাগ অনুযায়ী ফিল্টার করুন (এটি করতে আপনাকে আপনার পৃষ্ঠাগুলো ট্যাগ করতে হবে)</value>
+  </data>
+  <data name="GeneralModelTitle">
+    <value>সাধারণ মডেল</value>
+  </data>
+  <data name="GeneralModelDescription">
+    <value>বিশ্লেষণ এবং লেখার জন্য ব্যবহৃত সাধারণ-উদ্দেশ্য মডেল কনফিগার করুন।</value>
+  </data>
+  <data name="CoderModelTitle">
+    <value>কোডার মডেল</value>
+  </data>
+  <data name="CoderModelDescription">
+    <value>কোডিং মডেল কনফিগার করুন।</value>
+  </data>
+  <data name="LlamaServerTitle">
+    <value>llama-server</value>
+  </data>
+  <data name="LlamaServerDescription">
+    <value>GGUF মডেলের জন্য প্রয়োজনীয় স্থানীয় llama-server ডাউনলোড ও কনফিগার করুন।</value>
+  </data>
+  <data name="LlamaServerDownload">
+    <value>llama-server ডাউনলোড করুন</value>
+  </data>
+  <data name="PickExistingFile">
+    <value>বিদ্যমান ফাইল নির্বাচন করুন</value>
+  </data>
+  <data name="StatusReady">
+    <value>প্রস্তুত</value>
+  </data>
+  <data name="StatusIncomplete">
+    <value>সেটআপ অসম্পূর্ণ</value>
+  </data>
+  <data name="StatusMissing">
+    <value>অনুপস্থিত</value>
+  </data>
+  <data name="RestartNow">
+    <value>এখনই পুনরায় চালু করুন</value>
+  </data>
+  <data name="ModeLocalGguf">
+    <value>স্থানীয় (GGUF)</value>
+  </data>
+  <data name="ModeApi">
+    <value>API</value>
+  </data>
+  <data name="DownloadDefaultModel">
+    <value>ডিফল্ট মডেল ডাউনলোড করুন ({0})</value>
+  </data>
+  <data name="PickOwnGguf">
+    <value>নিজের GGUF মডেল নির্বাচন করুন</value>
+  </data>
+  <data name="ApiBaseUrl">
+    <value>API বেস URL</value>
+  </data>
+  <data name="ApiKeyOptional">
+    <value>API কী (ঐচ্ছিক)</value>
+  </data>
+  <data name="ApiModelName">
+    <value>API মডেলের নাম</value>
+  </data>
+  <data name="PrivacyLabel">
+    <value>গোপনীয়তা:</value>
+  </data>
+  <data name="PrivacyWarningApi">
+    <value>অনুসন্ধান অনুরোধ, ফাইলের নাম এবং মেটাডেটা {0}-এ পাঠানো হয়। সেই প্রদানকারীর গোপনীয়তা নীতি পর্যালোচনা করুন।</value>
+  </data>
+  <data name="PrivacyProviderFallback">
+    <value>কনফিগার করা API প্রদানকারী</value>
+  </data>
+  <data name="ModelsDirectoryTitle">
+    <value>মডেল সংরক্ষণের স্থান</value>
+  </data>
+  <data name="Change">
+    <value>পরিবর্তন করুন</value>
+  </data>
+  <data name="ModelsDirectoryCustom">
+    <value>কাস্টম মডেল ডিরেক্টরি</value>
+  </data>
+  <data name="ResetToDefault">
+    <value>ডিফল্টে রিসেট করুন</value>
+  </data>
+  <data name="DefaultLabel">
+    <value>ডিফল্ট:</value>
+  </data>
+  <data name="ApiUsageTitle">
+    <value>API ব্যবহার</value>
+  </data>
+  <data name="Reset">
+    <value>রিসেট করুন</value>
+  </data>
+  <data name="ApiUsageDescription">
+    <value>API মডেল অনুরোধের জন্য রেকর্ড করা টোকেন ব্যবহার।</value>
+  </data>
+  <data name="ApiUsageModel">
+    <value>মডেল</value>
+  </data>
+  <data name="ApiUsageRequests">
+    <value>অনুরোধ</value>
+  </data>
+  <data name="ApiUsagePrompt">
+    <value>প্রম্পট টোকেন</value>
+  </data>
+  <data name="ApiUsageCompletion">
+    <value>সম্পন্নকরণ টোকেন</value>
+  </data>
+  <data name="ApiUsageTotal">
+    <value>মোট টোকেন</value>
+  </data>
+  <data name="ApiUsageSum">
+    <value>মোট</value>
+  </data>
+  <data name="LlamaServerInstalled">
+    <value>llama-server ইনস্টল হয়েছে।</value>
+  </data>
+  <data name="LlamaServerPathSaved">
+    <value>llama-server পাথ সংরক্ষিত হয়েছে।</value>
+  </data>
+  <data name="GeneralModelDownloaded">
+    <value>সাধারণ মডেল ডাউনলোড হয়েছে।</value>
+  </data>
+  <data name="CoderModelDownloaded">
+    <value>কোডার মডেল ডাউনলোড হয়েছে।</value>
+  </data>
+  <data name="ModelPathSaved">
+    <value>মডেল পাথ সংরক্ষিত হয়েছে।</value>
+  </data>
+  <data name="ModelsDirectoryChanged">
+    <value>মডেল ডিরেক্টরি {0}-এ পরিবর্তিত হয়েছে।</value>
+  </data>
+  <data name="ModelsDirectoryReset">
+    <value>মডেল ডিরেক্টরি ডিফল্টে রিসেট হয়েছে।</value>
+  </data>
+  <data name="ApiUsageReset">
+    <value>API ব্যবহার রিসেট হয়েছে।</value>
+  </data>
+  <data name="Restart failed: {0}">
+    <value>পুনরায় চালু করা ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="LanguageChanged">
+    <value>ভাষা পরিবর্তিত হয়েছে। এটি প্রয়োগ করতে অ্যাপটি পুনরায় চালু করুন।</value>
+  </data>
+  <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
+    <value>কোনো প্রাসঙ্গিক ফাঁক নেই - {0}টি অপ্রয়োজনীয় প্রশ্ন স্বয়ংক্রিয়ভাবে ফিল্টার করা হয়েছে।</value>
+  </data>
+  <data name="Pricing">
+    <value>মূল্য</value>
+  </data>
+  <data name="Help and Info">
+    <value>সহায়তা ও তথ্য</value>
+  </data>
+  <data name="Processes">
+    <value>প্রসেস</value>
+  </data>
+  <data name="No processes over 3 GB RAM / 2 GB VRAM">
+    <value>3 GB RAM / 2 GB VRAM এর বেশি ব্যবহারকারী কোনো প্রসেস নেই</value>
+  </data>
+  <data name="End process">
+    <value>প্রসেস শেষ করুন</value>
+  </data>
+  <data name="An error occurred">
+    <value>একটি ত্রুটি ঘটেছে</value>
+  </data>
+  <data name="Retry">
+    <value>পুনরায় চেষ্টা করুন</value>
+  </data>
+  <data name="Report problem">
+    <value>সমস্যা রিপোর্ট করুন</value>
+  </data>
+  <data name="Really end process {0}?">
+    <value>সত্যিই প্রসেস {0} শেষ করবেন?</value>
+  </data>
+  <data name="Process ended.">
+    <value>প্রসেস শেষ হয়েছে।</value>
+  </data>
+  <data name="Process could not be ended.">
+    <value>প্রসেস শেষ করা যায়নি।</value>
+  </data>
+  <data name="{0} of {1} answered">
+    <value>{1}-এর মধ্যে {0}টির উত্তর দেওয়া হয়েছে</value>
+  </data>
+  <data name="Start setup wizard">
+    <value>সেটআপ উইজার্ড শুরু করুন</value>
+  </data>
+  <data name="Hardware">
+    <value>হার্ডওয়্যার</value>
+  </data>
+  <data name="CPU">
+    <value>CPU</value>
+  </data>
+  <data name="Threads">
+    <value>থ্রেড</value>
+  </data>
+  <data name="RAM">
+    <value>RAM</value>
+  </data>
+  <data name="free">
+    <value>ফাঁকা</value>
+  </data>
+  <data name="VRAM">
+    <value>VRAM</value>
+  </data>
+  <data name="Unknown">
+    <value>অজানা</value>
+  </data>
+  <data name="Drives">
+    <value>ড্রাইভ</value>
+  </data>
+  <data name="No drives detected.">
+    <value>কোনো ড্রাইভ শনাক্ত হয়নি।</value>
+  </data>
+  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
+    <value>আপনার হার্ডওয়্যার Qwen3 30B-এর প্রয়োজনীয়তা পূরণ করে (32+ GB RAM, 40+ GB ফাঁকা স্টোরেজ)। সুপারিশ: Local - Qwen3 30B।</value>
+  </data>
+  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
+    <value>Qwen3 30B খুব বড়, তবে Qwen2.5 14B মানানসই (16+ GB RAM, 18+ GB ফাঁকা স্টোরেজ)। সুপারিশ: Local - Qwen2.5 14B।</value>
+  </data>
+  <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
+    <value>স্থানীয় মডেলের জন্য RAM বা ফাঁকা স্টোরেজের অভাব রয়েছে। সুপারিশ: নিজের API মডেল।</value>
+  </data>
+  <data name="Quick start">
+    <value>দ্রুত শুরু</value>
+  </data>
+  <data name="Choose a preconfigured variant. The wizard guides you through setup.">
+    <value>একটি পূর্ব-কনফিগার করা ভ্যারিয়েন্ট বেছে নিন। উইজার্ড আপনাকে সেটআপের মাধ্যমে গাইড করবে।</value>
+  </data>
+  <data name="Active">
+    <value>সক্রিয়</value>
+  </data>
+  <data name="Recommended">
+    <value>প্রস্তাবিত</value>
+  </data>
+  <data name="Local - Qwen3 30B">
+    <value>স্থানীয় - Qwen3 30B</value>
+  </data>
+  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
+    <value>উন্নত মান, বেশি RAM/VRAM। শক্তিশালী হার্ডওয়্যারের জন্য প্রস্তাবিত।</value>
+  </data>
+  <data name="Best local results - no token costs - privacy">
+    <value>সেরা স্থানীয় ফলাফল - কোনো টোকেন খরচ নেই - গোপনীয়তা</value>
+  </data>
+  <data name="40 GB disk - 32+ GB RAM - slower than API">
+    <value>40 GB ডিস্ক - 32+ GB RAM - API-এর চেয়ে ধীর</value>
+  </data>
+  <data name="Hardware suitable">
+    <value>হার্ডওয়্যার উপযুক্ত</value>
+  </data>
+  <data name="Hardware too weak">
+    <value>হার্ডওয়্যার খুব দুর্বল</value>
+  </data>
+  <data name="Check again">
+    <value>আবার পরীক্ষা করুন</value>
+  </data>
+  <data name="Select">
+    <value>নির্বাচন করুন</value>
+  </data>
+  <data name="Local - Qwen2.5 14B">
+    <value>স্থানীয় - Qwen2.5 14B</value>
+  </data>
+  <data name="Faster, less memory. Recommended for mid-range hardware.">
+    <value>দ্রুততর, কম মেমরি। মধ্যম মানের হার্ডওয়্যারের জন্য প্রস্তাবিত।</value>
+  </data>
+  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
+    <value>Qwen3 স্থানীয়ের মতো - কোনো টোকেন খরচ নেই - গোপনীয়তা - ছোট ও দ্রুততর</value>
+  </data>
+  <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
+    <value>কভার লেটার ততটা নিখুঁত নয় - 18 GB ডিস্ক - 16+ GB RAM</value>
+  </data>
+  <data name="Own API model">
+    <value>নিজের API মডেল</value>
+  </data>
+  <data name="Bring your own: OpenAI-compatible endpoint.">
+    <value>নিজেরটি আনুন: OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট।</value>
+  </data>
+  <data name="No download - key + URL required">
+    <value>কোনো ডাউনলোড নেই - কী + URL প্রয়োজন</value>
+  </data>
+  <data name="Fastest responses - no download - no local hardware required">
+    <value>দ্রুততম প্রতিক্রিয়া - কোনো ডাউনলোড নেই - স্থানীয় হার্ডওয়্যার প্রয়োজন নেই</value>
+  </data>
+  <data name="No privacy - costs money - internet/API key required">
+    <value>গোপনীয়তা নেই - অর্থ খরচ হয় - ইন্টারনেট/API কী প্রয়োজন</value>
+  </data>
+  <data name="Always available">
+    <value>সর্বদা উপলব্ধ</value>
+  </data>
+  <data name="Reconfigure">
+    <value>পুনরায় কনফিগার করুন</value>
+  </data>
+  <data name="Advanced settings">
+    <value>উন্নত সেটিংস</value>
+  </data>
+  <data name="Setup Wizard">
+    <value>সেটআপ উইজার্ড</value>
+  </data>
+  <data name="How do you want to run your LLM?">
+    <value>আপনি কীভাবে আপনার LLM চালাতে চান?</value>
+  </data>
+  <data name="Local means: models run on this PC. API means: an external provider performs the calculation.">
+    <value>স্থানীয় মানে: মডেল এই PC-তে চলে। API মানে: একটি বাহ্যিক প্রদানকারী গণনা সম্পাদন করে।</value>
+  </data>
+  <data name="Local">
+    <value>স্থানীয়</value>
+  </data>
+  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
+    <value>মডেল আপনার PC-তে চলে। সম্পূর্ণ গোপনীয়তা। শক্তিশালী হার্ডওয়্যার প্রয়োজন।</value>
+  </data>
+  <data name="Bring your own API">
+    <value>নিজের API আনুন</value>
+  </data>
+  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
+    <value>OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট (OpenAI, Azure, OpenRouter, Ollama, vLLM ...)।</value>
+  </data>
+  <data name="Which model size?">
+    <value>কোন মডেলের আকার?</value>
+  </data>
+  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
+    <value>উভয় ভ্যারিয়েন্ট স্থানীয়ভাবে চলে। বড় মানে উন্নত মান কিন্তু বেশি RAM/VRAM প্রয়োজন।</value>
+  </data>
+  <data name="Large - Qwen3 30B">
+    <value>বড় - Qwen3 30B</value>
+  </data>
+  <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
+    <value>উন্নত মান। প্রায় 40 GB স্টোরেজ, 32+ GB RAM প্রয়োজন।</value>
+  </data>
+  <data name="Small - Qwen2.5 14B">
+    <value>ছোট - Qwen2.5 14B</value>
+  </data>
+  <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
+    <value>দ্রুততর, কম মেমরি। প্রায় 18 GB স্টোরেজ, 16+ GB RAM প্রয়োজন।</value>
+  </data>
+  <data name="API access">
+    <value>API অ্যাক্সেস</value>
+  </data>
+  <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
+    <value>OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট। কী স্থানীয়ভাবে সংরক্ষিত হয় এবং শুধুমাত্র এই এন্ডপয়েন্টে পাঠানো হয়।</value>
+  </data>
+  <data name="Base URL">
+    <value>বেস URL</value>
+  </data>
+  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
+    <value>/ দিয়ে শেষ হতে হবে। উদাহরণ: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
+  </data>
+  <data name="Optional for local endpoints.">
+    <value>স্থানীয় এন্ডপয়েন্টের জন্য ঐচ্ছিক।</value>
+  </data>
+  <data name="Model name">
+    <value>মডেলের নাম</value>
+  </data>
+  <data name="Privacy:">
+    <value>গোপনীয়তা:</value>
+  </data>
+  <data name="CV and job ad content are sent to the specified provider.">
+    <value>CV এবং চাকরির বিজ্ঞাপনের কনটেন্ট নির্দিষ্ট প্রদানকারীতে পাঠানো হয়।</value>
+  </data>
+  <data name="Summary">
+    <value>সারসংক্ষেপ</value>
+  </data>
+  <data name="Local configuration">
+    <value>স্থানীয় কনফিগারেশন</value>
+  </data>
+  <data name="Variant">
+    <value>ভ্যারিয়েন্ট</value>
+  </data>
+  <data name="available">
+    <value>উপলব্ধ</value>
+  </data>
+  <data name="will be downloaded">
+    <value>ডাউনলোড করা হবে</value>
+  </data>
+  <data name="Storage location">
+    <value>সংরক্ষণের স্থান</value>
+  </data>
+  <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
+    <value>মডেলের উপর নির্ভর করে ডাউনলোড 20-40 GB হতে পারে এবং কয়েক মিনিট সময় নিতে পারে। এর মধ্যে আপনি অ্যাপটি ব্যবহার চালিয়ে যেতে পারেন।</value>
+  </data>
+  <data name="API configuration">
+    <value>API কনফিগারেশন</value>
+  </data>
+  <data name="(not set)">
+    <value>(সেট করা হয়নি)</value>
+  </data>
+  <data name="Model">
+    <value>মডেল</value>
+  </data>
+  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
+    <value>সেটআপের সময় এন্ডপয়েন্ট পরীক্ষা করা হয়। ব্যর্থ হলে আপনি বিবরণ সংশোধন করতে পারেন।</value>
+  </data>
+  <data name="Setup in progress...">
+    <value>সেটআপ চলছে...</value>
+  </data>
+  <data name="You can close the window - the download continues in the background and resumes when reopened.">
+    <value>আপনি উইন্ডোটি বন্ধ করতে পারেন - ডাউনলোড পটভূমিতে চলতে থাকে এবং পুনরায় খুললে পুনরায় শুরু হয়।</value>
+  </data>
+  <data name="Done!">
+    <value>সম্পন্ন!</value>
+  </data>
+  <data name="The local models are set up. You can start them from the sidebar.">
+    <value>স্থানীয় মডেলগুলো সেট আপ করা হয়েছে। আপনি সাইডবার থেকে সেগুলো চালু করতে পারেন।</value>
+  </data>
+  <data name="The API is set up. The endpoint was tested successfully.">
+    <value>API সেট আপ করা হয়েছে। এন্ডপয়েন্ট সফলভাবে পরীক্ষিত হয়েছে।</value>
+  </data>
+  <data name="Next">
+    <value>পরবর্তী</value>
+  </data>
+  <data name="Back">
+    <value>পেছনে</value>
+  </data>
+  <data name="Download and set up">
+    <value>ডাউনলোড ও সেট আপ করুন</value>
+  </data>
+  <data name="Test and save">
+    <value>পরীক্ষা ও সংরক্ষণ করুন</value>
+  </data>
+  <data name="Continue in background">
+    <value>পটভূমিতে চালিয়ে যান</value>
+  </data>
+  <data name="Done">
+    <value>সম্পন্ন</value>
+  </data>
+  <data name="Preparing...">
+    <value>প্রস্তুতি চলছে...</value>
+  </data>
+  <data name="Setup failed: {0}">
+    <value>সেটআপ ব্যর্থ হয়েছে: {0}</value>
+  </data>
+  <data name="Downloading llama-server...">
+    <value>llama-server ডাউনলোড হচ্ছে...</value>
+  </data>
+  <data name="Downloading general model...">
+    <value>সাধারণ মডেল ডাউনলোড হচ্ছে...</value>
+  </data>
+  <data name="Downloading coder model...">
+    <value>কোডার মডেল ডাউনলোড হচ্ছে...</value>
+  </data>
+  <data name="Testing API endpoint...">
+    <value>API এন্ডপয়েন্ট পরীক্ষা করা হচ্ছে...</value>
+  </data>
+  <data name="Endpoint not reachable. Check URL, key, and model name.">
+    <value>এন্ডপয়েন্টে পৌঁছানো যাচ্ছে না। URL, কী এবং মডেলের নাম পরীক্ষা করুন।</value>
+  </data>
+  <data name="About">
+    <value>সম্পর্কে</value>
+  </data>
+  <data name="About LetterLoom">
+    <value>LetterLoom সম্পর্কে</value>
+  </data>
+  <data name="Cover letters that convince. One-time EUR 39, no subscription trap.">
+    <value>বিশ্বাসযোগ্য কভার লেটার। এককালীন EUR 39, কোনো সাবস্ক্রিপশন ফাঁদ নেই।</value>
+  </data>
+  <data name="Product">
+    <value>পণ্য</value>
+  </data>
+  <data name="Legal">
+    <value>আইনি</value>
+  </data>
+  <data name="Contact">
+    <value>যোগাযোগ</value>
+  </data>
+  <data name="Contact form">
+    <value>যোগাযোগ ফর্ম</value>
+  </data>
+  <data name="Toggle light / dark">
+    <value>হালকা / গাঢ় মোড পরিবর্তন করুন</value>
+  </data>
+  <data name="Switch color scheme">
+    <value>রঙের স্কিম পরিবর্তন করুন</value>
+  </data>
+  <data name="LetterLoom is a Windows application that creates cover letters that really match the job ad - without cliches, without copy-paste, without monthly costs.">
+    <value>LetterLoom একটি Windows অ্যাপ্লিকেশন যা চাকরির বিজ্ঞাপনের সাথে সত্যিকার অর্থে মেলে এমন কভার লেটার তৈরি করে - কোনো ক্লিশে ছাড়া, কোনো কপি-পেস্ট ছাড়া, কোনো মাসিক খরচ ছাড়া।</value>
+  </data>
+  <data name="Who is LetterLoom for?">
+    <value>LetterLoom কার জন্য?</value>
+  </data>
+  <data name="For applicants who don't want to spend their time writing the same cover letters over and over. LetterLoom compares the job ad with your CV, identifies missing qualifications, and formulates an individual cover letter.">
+    <value>যেসব আবেদনকারীরা একই কভার লেটার বারবার লিখতে সময় ব্যয় করতে চান না। LetterLoom চাকরির বিজ্ঞাপনের সাথে আপনার CV তুলনা করে, অনুপস্থিত যোগ্যতাগুলো চিহ্নিত করে এবং একটি ব্যক্তিগত কভার লেটার তৈরি করে।</value>
+  </data>
+  <data name="Local or API - you decide">
+    <value>স্থানীয় বা API - আপনার সিদ্ধান্ত</value>
+  </data>
+  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
+    <value>LetterLoom সম্পূর্ণরূপে স্থানীয়ভাবে আপনার নিজের কম্পিউটারে Qwen3 30B বা Qwen2.5 14B-এর মতো মডেল দিয়ে চলতে পারে - ডিভাইস থেকে কোনো অ্যাপ্লিকেশন ডেটা বের না করে। বিকল্পভাবে, আপনি যেকোনো OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট সংযুক্ত করতে পারেন।</value>
+  </data>
+  <data name="Technology">
+    <value>প্রযুক্তি</value>
+  </data>
+  <data name="Local LLMs via llama.cpp (llama-server)">
+    <value>llama.cpp (llama-server) এর মাধ্যমে স্থানীয় LLM</value>
+  </data>
+  <data name="SQLite for local data">
+    <value>স্থানীয় ডেটার জন্য SQLite</value>
+  </data>
+  <data name="Questions, feedback, or a problem? Write to us at">
+    <value>প্রশ্ন, মতামত বা সমস্যা? আমাদের লিখুন</value>
+  </data>
+  <data name="Page not found - LetterLoom">
+    <value>পৃষ্ঠা পাওয়া যায়নি - LetterLoom</value>
+  </data>
+  <data name="The requested page does not exist.">
+    <value>অনুরোধকৃত পৃষ্ঠা বিদ্যমান নেই।</value>
+  </data>
+  <data name="Back to home">
+    <value>হোমে ফিরুন</value>
+  </data>
+  <data name="cover letters that really fit">
+    <value>সত্যিকার অর্থে মানানসই কভার লেটার</value>
+  </data>
+  <data name="AI-powered applications">
+    <value>AI-চালিত অ্যাপ্লিকেশন</value>
+  </data>
+  <data name="Cover letters that">
+    <value>যে কভার লেটার</value>
+  </data>
+  <data name="really fit">
+    <value>সত্যিকার অর্থে মানানসই</value>
+  </data>
+  <data name="LetterLoom analyzes the job ad, compares it with your CV, and creates an individual, professional cover letter - locally on your PC or via your own API.">
+    <value>LetterLoom চাকরির বিজ্ঞাপন বিশ্লেষণ করে, আপনার CV-এর সাথে তুলনা করে এবং একটি ব্যক্তিগত, পেশাদার কভার লেটার তৈরি করে - আপনার PC-তে স্থানীয়ভাবে বা আপনার নিজের API-এর মাধ্যমে।</value>
+  </data>
+  <data name="Download for free">
+    <value>বিনামূল্যে ডাউনলোড করুন</value>
+  </data>
+  <data name="View price - EUR 39">
+    <value>মূল্য দেখুন - EUR 39</value>
+  </data>
+  <data name="Windows 10/11 - try 5 cover letters for free - no registration required">
+    <value>Windows 10/11 - ৫টি কভার লেটার বিনামূল্যে চেষ্টা করুন - কোনো নিবন্ধন প্রয়োজন নেই</value>
+  </data>
+  <data name="Watch demo video">
+    <value>ডেমো ভিডিও দেখুন</value>
+  </data>
+  <data name="Sample cover letter">
+    <value>নমুনা কভার লেটার</value>
+  </data>
+  <data name="Watch demo">
+    <value>ডেমো দেখুন</value>
+  </data>
+  <data name="LetterLoom at a glance">
+    <value>এক নজরে LetterLoom</value>
+  </data>
+  <data name="5 cover letters free">
+    <value>৫টি কভার লেটার বিনামূল্যে</value>
+  </data>
+  <data name="full length, no restrictions">
+    <value>পূর্ণ দৈর্ঘ্য, কোনো সীমাবদ্ধতা নেই</value>
+  </data>
+  <data name="EUR 39 one-time">
+    <value>EUR 39 এককালীন</value>
+  </data>
+  <data name="no subscription, no hidden costs">
+    <value>কোনো সাবস্ক্রিপশন নেই, কোনো লুকানো খরচ নেই</value>
+  </data>
+  <data name="8 GB VRAM is enough">
+    <value>8 GB VRAM যথেষ্ট</value>
+  </data>
+  <data name="or even without a GPU">
+    <value>বা GPU ছাড়াও</value>
+  </data>
+  <data name="4 languages">
+    <value>৪টি ভাষা</value>
+  </data>
+  <data name="Cover letters in the job's language">
+    <value>চাকরির ভাষায় কভার লেটার</value>
+  </data>
+  <data name="Page navigation">
+    <value>পৃষ্ঠা নেভিগেশন</value>
+  </data>
+  <data name="Features">
+    <value>বৈশিষ্ট্য</value>
+  </data>
+  <data name="Try for free">
+    <value>বিনামূল্যে চেষ্টা করুন</value>
+  </data>
+  <data name="How it works">
+    <value>এটি কীভাবে কাজ করে</value>
+  </data>
+  <data name="Insights">
+    <value>অন্তর্দৃষ্টি</value>
+  </data>
+  <data name="Local vs. API">
+    <value>স্থানীয় বনাম API</value>
+  </data>
+  <data name="Everything you need for a convincing application">
+    <value>একটি বিশ্বাসযোগ্য আবেদনের জন্য আপনার যা যা প্রয়োজন</value>
+  </data>
+  <data name="No more copy-paste. LetterLoom does the matching and writes the cover letter.">
+    <value>আর কপি-পেস্ট নয়। LetterLoom মিলকরণ করে এবং কভার লেটার লেখে।</value>
+  </data>
+  <data name="Insert job ad">
+    <value>চাকরির বিজ্ঞাপন প্রবেশ করান</value>
+  </data>
+  <data name="Paste a URL or the ad text - LetterLoom automatically extracts the requirements.">
+    <value>একটি URL বা বিজ্ঞাপনের টেক্সট পেস্ট করুন - LetterLoom স্বয়ংক্রিয়ভাবে প্রয়োজনীয়তাগুলো নিষ্কাশন করে।</value>
+  </data>
+  <data name="Match CV">
+    <value>CV মেলান</value>
+  </data>
+  <data name="The CV is checked against the job. Missing skills are identified and can be added.">
+    <value>চাকরির সাথে CV পরীক্ষা করা হয়। অনুপস্থিত দক্ষতা চিহ্নিত করা হয় এবং যোগ করা যায়।</value>
+  </data>
+  <data name="Generate cover letter">
+    <value>কভার লেটার তৈরি করুন</value>
+  </data>
+  <data name="In the language of the job ad, without cliches, with the most relevant projects.">
+    <value>চাকরির বিজ্ঞাপনের ভাষায়, ক্লিশে ছাড়া, সবচেয়ে প্রাসঙ্গিক প্রকল্পসহ।</value>
+  </data>
+  <data name="Local or API">
+    <value>স্থানীয় বা API</value>
+  </data>
+  <data name="Full control: local models on your PC or your own OpenAI-compatible endpoint.">
+    <value>সম্পূর্ণ নিয়ন্ত্রণ: আপনার PC-তে স্থানীয় মডেল বা আপনার নিজের OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট।</value>
+  </data>
+  <data name="Try first, then decide">
+    <value>প্রথমে চেষ্টা করুন, তারপর সিদ্ধান্ত নিন</value>
+  </data>
+  <data name="Download LetterLoom and create your first">
+    <value>LetterLoom ডাউনলোড করুন এবং আপনার প্রথম</value>
+  </data>
+  <data name="5 cover letters for free and in full length">
+    <value>৫টি কভার লেটার বিনামূল্যে ও পূর্ণ দৈর্ঘ্যে তৈরি করুন</value>
+  </data>
+  <data name="The app remains fully usable afterwards - from the 6th cover letter onwards, the result is only displayed as a">
+    <value>অ্যাপটি এরপরও সম্পূর্ণ ব্যবহারযোগ্য থাকে - ৬ষ্ঠ কভার লেটার থেকে, ফলাফল শুধুমাত্র একটি হিসেবে প্রদর্শিত হয়</value>
+  </data>
+  <data name="shortened preview image with watermark">
+    <value>ওয়াটারমার্কসহ সংক্ষিপ্ত প্রিভিউ ছবি</value>
+  </data>
+  <data name="This way you can see at your leisure what LetterLoom can do and then decide whether you want to unlock the full version for a one-time EUR 39.">
+    <value>এভাবে আপনি অবসরে দেখতে পারেন LetterLoom কী করতে পারে এবং তারপর সিদ্ধান্ত নিতে পারেন আপনি এককালীন EUR 39-এ পূর্ণ সংস্করণ আনলক করতে চান কি না।</value>
+  </data>
+  <data name="Download now">
+    <value>এখনই ডাউনলোড করুন</value>
+  </data>
+  <data name="From job ad to finished cover letter - in under a minute.">
+    <value>চাকরির বিজ্ঞাপন থেকে সম্পূর্ণ কভার লেটার - এক মিনিটেরও কম সময়ে।</value>
+  </data>
+  <data name="Your browser cannot play this video.">
+    <value>আপনার ব্রাউজার এই ভিডিওটি চালাতে পারে না।</value>
+  </data>
+  <data name="Download video">
+    <value>ভিডিও ডাউনলোড করুন</value>
+  </data>
+  <data name="Short video without sound. Names and sample data are fictional, waiting times are shortened.">
+    <value>শব্দ ছাড়া সংক্ষিপ্ত ভিডিও। নাম ও নমুনা ডেটা কাল্পনিক, অপেক্ষার সময় সংক্ষিপ্ত করা হয়েছে।</value>
+  </data>
+  <data name="Paste a URL or ad text. LetterLoom extracts the relevant content.">
+    <value>একটি URL বা বিজ্ঞাপনের টেক্সট পেস্ট করুন। LetterLoom প্রাসঙ্গিক কনটেন্ট নিষ্কাশন করে।</value>
+  </data>
+  <data name="LetterLoom checks which requirements your CV meets - and which are missing.">
+    <value>LetterLoom পরীক্ষা করে আপনার CV কোন প্রয়োজনীয়তাগুলো পূরণ করে - এবং কোনগুলো অনুপস্থিত।</value>
+  </data>
+  <data name="Get cover letter">
+    <value>কভার লেটার পান</value>
+  </data>
+  <data name="In the language of the job, with your strongest projects - copyable directly into the application form.">
+    <value>চাকরির ভাষায়, আপনার সবচেয়ে শক্তিশালী প্রকল্পসহ - সরাসরি আবেদন ফর্মে কপি করা যায়।</value>
+  </data>
+  <data name="A look into the app">
+    <value>অ্যাপের ভেতরে এক ঝলক</value>
+  </data>
+  <data name="This is what the workflow in LetterLoom looks like - from job ad to finished cover letter.">
+    <value>LetterLoom-এর কর্মপ্রবাহ এমন দেখায় - চাকরির বিজ্ঞাপন থেকে সম্পূর্ণ কভার লেটার পর্যন্ত।</value>
+  </data>
+  <data name="Vacancy view">
+    <value>শূন্যপদ দৃশ্য</value>
+  </data>
+  <data name="Vacancy view with job ad, phases 1 and 2, and generated cover letter">
+    <value>চাকরির বিজ্ঞাপন, Phase 1 ও 2 এবং তৈরি করা কভার লেটারসহ শূন্যপদ দৃশ্য</value>
+  </data>
+  <data name="Job ad and cover letter">
+    <value>চাকরির বিজ্ঞাপন ও কভার লেটার</value>
+  </data>
+  <data name="Paste a URL or ad text - LetterLoom detects phases and generates the cover letter.">
+    <value>একটি URL বা বিজ্ঞাপনের টেক্সট পেস্ট করুন - LetterLoom ধাপগুলো শনাক্ত করে এবং কভার লেটার তৈরি করে।</value>
+  </data>
+  <data name="CV gap analysis">
+    <value>CV ফাঁক বিশ্লেষণ</value>
+  </data>
+  <data name="CV gap analysis with missing skills and open questions">
+    <value>অনুপস্থিত দক্ষতা ও খোলা প্রশ্নসহ CV ফাঁক বিশ্লেষণ</value>
+  </data>
+  <data name="CV matching with open questions">
+    <value>খোলা প্রশ্নসহ CV মিলকরণ</value>
+  </data>
+  <data name="Missing skills are identified and can be added in one step.">
+    <value>অনুপস্থিত দক্ষতা চিহ্নিত করা হয় এবং এক ধাপে যোগ করা যায়।</value>
+  </data>
+  <data name="Setup wizard with hardware check and preset selection">
+    <value>হার্ডওয়্যার পরীক্ষা ও প্রিসেট নির্বাচনসহ সেটআপ উইজার্ড</value>
+  </data>
+  <data name="Hardware check, preset selection, and model download - in a guided process.">
+    <value>হার্ডওয়্যার পরীক্ষা, প্রিসেট নির্বাচন এবং মডেল ডাউনলোড - একটি নির্দেশিত প্রক্রিয়ায়।</value>
+  </data>
+  <data name="The screenshots are from version 1.0 and show fictional sample data.">
+    <value>স্ক্রিনশটগুলো সংস্করণ 1.0-এর এবং কাল্পনিক নমুনা ডেটা দেখায়।</value>
+  </data>
+  <data name="Local AI or your own API - you decide">
+    <value>স্থানীয় AI বা আপনার নিজের API - আপনার সিদ্ধান্ত</value>
+  </data>
+  <data name="LetterLoom supports both paths. Both have strengths and weaknesses - the setup wizard helps you make the right choice.">
+    <value>LetterLoom উভয় পথ সমর্থন করে। উভয়েরই শক্তি ও দুর্বলতা রয়েছে - সেটআপ উইজার্ড আপনাকে সঠিক পছন্দ করতে সাহায্য করে।</value>
+  </data>
+  <data name="Local AI">
+    <value>স্থানীয় AI</value>
+  </data>
+  <data name="Models run directly on your PC. Full privacy.">
+    <value>মডেল সরাসরি আপনার PC-তে চলে। সম্পূর্ণ গোপনীয়তা।</value>
+  </data>
+  <data name="Maximum privacy">
+    <value>সর্বোচ্চ গোপনীয়তা</value>
+  </data>
+  <data name="Your CV and job ad never leave your computer. No data transfer to third parties.">
+    <value>আপনার CV এবং চাকরির বিজ্ঞাপন কখনও আপনার কম্পিউটার ছেড়ে যায় না। তৃতীয় পক্ষের কাছে কোনো ডেটা স্থানান্তর নেই।</value>
+  </data>
+  <data name="No ongoing costs">
+    <value>কোনো চলমান খরচ নেই</value>
+  </data>
+  <data name="No token fees. Unlimited use after purchase.">
+    <value>কোনো টোকেন ফি নেই। ক্রয়ের পর আনলিমিটেড ব্যবহার।</value>
+  </data>
+  <data name="Works offline">
+    <value>অফলাইনে কাজ করে</value>
+  </data>
+  <data name="No internet, no API key, no sign-up required.">
+    <value>ইন্টারনেট, API কী বা সাইন-আপের প্রয়োজন নেই।</value>
+  </data>
+  <data name="Some hardware required">
+    <value>কিছু হার্ডওয়্যার প্রয়োজন</value>
+  </data>
+  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
+    <value>স্থানীয় মডেলগুলো মাত্র 8 GB VRAM এবং 16 GB RAM দিয়ে মসৃণভাবে চলে - GPU ছাড়াও কাজ করে, শুধু ধীর।</value>
+  </data>
+  <data name="Slower">
+    <value>ধীর</value>
+  </data>
+  <data name="A cover letter takes 1-5 minutes depending on hardware.">
+    <value>হার্ডওয়্যারের উপর নির্ভর করে একটি কভার লেটার ১-৫ মিনিট সময় নেয়।</value>
+  </data>
+  <data name="Your own API">
+    <value>আপনার নিজের API</value>
+  </data>
+  <data name="OpenAI-compatible endpoint. Bring your own.">
+    <value>OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট। নিজেরটি আনুন।</value>
+  </data>
+  <data name="Very fast">
+    <value>খুব দ্রুত</value>
+  </data>
+  <data name="Cover letter in seconds instead of minutes.">
+    <value>মিনিটের বদলে সেকেন্ডে কভার লেটার।</value>
+  </data>
+  <data name="No hardware required">
+    <value>কোনো হার্ডওয়্যার প্রয়োজন নেই</value>
+  </data>
+  <data name="Runs on any PC with an internet connection.">
+    <value>ইন্টারনেট সংযোগসহ যেকোনো PC-তে চলে।</value>
+  </data>
+  <data name="Highest quality possible">
+    <value>সর্বোচ্চ সম্ভাব্য মান</value>
+  </data>
+  <data name="GPT-4, Claude, or other strong models.">
+    <value>GPT-4, Claude বা অন্যান্য শক্তিশালী মডেল।</value>
+  </data>
+  <data name="Token costs">
+    <value>টোকেন খরচ</value>
+  </data>
+  <data name="Depending on the provider, cents to euros per cover letter.">
+    <value>প্রদানকারীর উপর নির্ভর করে, প্রতি কভার লেটারে সেন্ট থেকে ইউরো।</value>
+  </data>
+  <data name="Data goes to provider">
+    <value>ডেটা প্রদানকারীর কাছে যায়</value>
+  </data>
+  <data name="CV and ad are sent to the API endpoint.">
+    <value>CV এবং বিজ্ঞাপন API এন্ডপয়েন্টে পাঠানো হয়।</value>
+  </data>
+  <data name="Internet + API key required">
+    <value>ইন্টারনেট + API কী প্রয়োজন</value>
+  </data>
+  <data name="No connection, no generation.">
+    <value>সংযোগ নেই, তৈরি নেই।</value>
+  </data>
+  <data name="Our recommendation:">
+    <value>আমাদের সুপারিশ:</value>
+  </data>
+  <data name="Local AI runs with just">
+    <value>স্থানীয় AI মাত্র দিয়ে চলে</value>
+  </data>
+  <data name="(or even without a GPU, just slower) and">
+    <value>(বা GPU ছাড়াও, শুধু ধীর) এবং</value>
+  </data>
+  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
+    <value>যাদের 32 GB RAM এবং 20 GB ফাঁকা স্টোরেজ আছে তারা বড় Qwen3 30B ব্যবহার করতে পারেন এবং আরও ভালো কভার লেটার পেতে পারেন। নিজের হার্ডওয়্যার ছাড়া সর্বোচ্চ গতির জন্য একটি API এন্ডপয়েন্ট উপযুক্ত (যেমন OpenAI, OpenRouter, Azure OpenAI বা স্থানীয় Ollama)। সেটআপ উইজার্ড স্বয়ংক্রিয়ভাবে আপনার হার্ডওয়্যার শনাক্ত করে সঠিক প্রিসেট প্রস্তাব করে।</value>
+  </data>
+  <data name="Why not just ChatGPT?">
+    <value>শুধু ChatGPT কেন নয়?</value>
+  </data>
+  <data name="Writing manually, using ChatGPT, or LetterLoom - an honest comparison.">
+    <value>হাতে লেখা, ChatGPT ব্যবহার করা বা LetterLoom - একটি সৎ তুলনা।</value>
+  </data>
+  <data name="Manual">
+    <value>হাতে লেখা</value>
+  </data>
+  <data name="Time per cover letter">
+    <value>প্রতি কভার লেটারে সময়</value>
+  </data>
+  <data name="30-60 min">
+    <value>৩০-৬০ মিনিট</value>
+  </data>
+  <data name="5-15 min">
+    <value>৫-১৫ মিনিট</value>
+  </data>
+  <data name="1-3 min">
+    <value>১-৩ মিনিট</value>
+  </data>
+  <data name="Automatic CV matching">
+    <value>স্বয়ংক্রিয় CV মিলকরণ</value>
+  </data>
+  <data name="Detection of missing skills">
+    <value>অনুপস্থিত দক্ষতা শনাক্তকরণ</value>
+  </data>
+  <data name="Cover letters without cliches">
+    <value>ক্লিশে ছাড়া কভার লেটার</value>
+  </data>
+  <data name="hard">
+    <value>কঠিন</value>
+  </data>
+  <data name="varies">
+    <value>পরিবর্তিত</value>
+  </data>
+  <data name="Data stays local">
+    <value>ডেটা স্থানীয় থাকে</value>
+  </data>
+  <data name="no (server)">
+    <value>না (সার্ভার)</value>
+  </data>
+  <data name="optional">
+    <value>ঐচ্ছিক</value>
+  </data>
+  <data name="Costs">
+    <value>খরচ</value>
+  </data>
+  <data name="EUR 0">
+    <value>EUR 0</value>
+  </data>
+  <data name="EUR 0-20/month">
+    <value>EUR 0-20/মাস</value>
+  </data>
+  <data name="Try before">
+    <value>আগে চেষ্টা করুন</value>
+  </data>
+  <data name="Build the prompt yourself">
+    <value>প্রম্পট নিজে তৈরি করুন</value>
+  </data>
+  <data name="ChatGPT can deliver good cover letters - if you write the right prompts. LetterLoom handles the entire workflow: insert ad, match CV, write cover letter. Fully local if desired, without your data ever hitting a server.">
+    <value>ChatGPT ভালো কভার লেটার দিতে পারে - যদি আপনি সঠিক প্রম্পট লেখেন। LetterLoom সম্পূর্ণ কর্মপ্রবাহ পরিচালনা করে: বিজ্ঞাপন প্রবেশ করান, CV মেলান, কভার লেটার লিখুন। চাইলে সম্পূর্ণ স্থানীয়ভাবে, আপনার ডেটা কখনও সার্ভারে না পৌঁছেই।</value>
+  </data>
+  <data name="Installation and setup">
+    <value>ইনস্টলেশন এবং সেটআপ</value>
+  </data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
+    <value>কয়েক মিনিটেই ব্যবহারের জন্য প্রস্তুত। মাত্র 8 GB VRAM দিয়ে চলে (বা GPU ছাড়াও)। সেটআপ উইজার্ড ধাপে ধাপে কনফিগারেশনের মাধ্যমে গাইড করে - হার্ডওয়্যার পরীক্ষা এবং মডেল ডাউনলোডসহ।</value>
+  </data>
+  <data name="Download and start">
+    <value>ডাউনলোড এবং শুরু করুন</value>
+  </data>
+  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
+    <value>Windows ইনস্টলার চালান। LetterLoom-এর .NET 11 প্রয়োজন (প্রয়োজনে স্বয়ংক্রিয়ভাবে ইনস্টল হয়)।</value>
+  </data>
+  <data name="Run setup wizard">
+    <value>সেটআপ উইজার্ড চালান</value>
+  </data>
+  <data name="The wizard detects your hardware (CPU, RAM, VRAM, storage) and suggests the right preset.">
+    <value>উইজার্ড আপনার হার্ডওয়্যার (CPU, RAM, VRAM, স্টোরেজ) শনাক্ত করে এবং সঠিক প্রিসেট প্রস্তাব করে।</value>
+  </data>
+  <data name="Configure models">
+    <value>মডেল কনফিগার করুন</value>
+  </data>
+  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
+    <value>স্থানীয় মডেল স্বয়ংক্রিয়ভাবে ডাউনলোড হয় - অথবা আপনি আপনার API এন্ডপয়েন্ট দেন।</value>
+  </data>
+  <data name="Get started">
+    <value>শুরু করুন</value>
+  </data>
+  <data name="Insert CV, insert job ad, generate cover letter. Done.">
+    <value>CV প্রবেশ করান, চাকরির বিজ্ঞাপন প্রবেশ করান, কভার লেটার তৈরি করুন। সম্পন্ন।</value>
+  </data>
+  <data name="Recommended for strong PCs">
+    <value>শক্তিশালী PC-এর জন্য প্রস্তাবিত</value>
+  </data>
+  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
+    <value>সেরা স্থানীয় মান। 8 GB VRAM দিয়েও চলে - ধীর, তবে সম্পূর্ণ কার্যকর।</value>
+  </data>
+  <data name="For mid-range hardware">
+    <value>মধ্যম মানের হার্ডওয়্যারের জন্য</value>
+  </data>
+  <data name="Faster and less demanding. Good quality for most applications.">
+    <value>দ্রুততর এবং কম চাহিদাসম্পন্ন। অধিকাংশ আবেদনের জন্য ভালো মান।</value>
+  </data>
+  <data name="For weaker PCs">
+    <value>দুর্বল PC-এর জন্য</value>
+  </data>
+  <data name="Bring your own: OpenAI-compatible endpoint. No local hardware required.">
+    <value>নিজেরটি আনুন: OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট। স্থানীয় হার্ডওয়্যার প্রয়োজন নেই।</value>
+  </data>
+  <data name="Internet connection">
+    <value>ইন্টারনেট সংযোগ</value>
+  </data>
+  <data name="API key">
+    <value>API কী</value>
+  </data>
+  <data name="Maximum speed">
+    <value>সর্বোচ্চ গতি</value>
+  </data>
+  <data name="System requirements">
+    <value>সিস্টেম প্রয়োজনীয়তা</value>
+  </data>
+  <data name="Minimum">
+    <value>সর্বনিম্ন</value>
+  </data>
+  <data name="Windows 10 (64-bit) or newer">
+    <value>Windows 10 (64-বিট) বা নতুন</value>
+  </data>
+  <data name="4 CPU cores">
+    <value>৪টি CPU কোর</value>
+  </data>
+  <data name="10 GB free disk space">
+    <value>10 GB ফাঁকা ডিস্ক স্পেস</value>
+  </data>
+  <data name="Internet (for download and API mode)">
+    <value>ইন্টারনেট (ডাউনলোড এবং API মোডের জন্য)</value>
+  </data>
+  <data name="Windows 11 (64-bit)">
+    <value>Windows 11 (64-বিট)</value>
+  </data>
+  <data name="8+ CPU cores">
+    <value>8+ CPU কোর</value>
+  </data>
+  <data name="20 GB free disk space (for Qwen3 30B)">
+    <value>20 GB ফাঁকা ডিস্ক স্পেস (Qwen3 30B-এর জন্য)</value>
+  </data>
+  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
+    <value>.NET 11 প্রয়োজনে স্বয়ংক্রিয়ভাবে ইনস্টল হয়। ডেডিকেটেড GPU ছাড়া স্থানীয় মডেলগুলোও চলে - শুধু ধীর। সর্বোচ্চ গতির জন্য, দুর্বল হার্ডওয়্যারেও একটি API এন্ডপয়েন্ট কাজ করে।</value>
+  </data>
+  <data name="Local storage">
+    <value>স্থানীয় স্টোরেজ</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
+    <value>সব ডেটা (CV, কভার লেটার, সেটিংস) আপনার PC-তে একটি স্থানীয় SQLite ডেটাবেসে সংরক্ষিত হয়।</value>
+  </data>
+  <data name="Switch anytime">
+    <value>যেকোনো সময় স্যুইচ করুন</value>
+  </data>
+  <data name="You can switch between local and API without reinstalling the app.">
+    <value>অ্যাপ পুনরায় ইনস্টল না করেই আপনি স্থানীয় ও API-এর মধ্যে স্যুইচ করতে পারেন।</value>
+  </data>
+  <data name="Frequently asked questions">
+    <value>সচরাচর জিজ্ঞাসিত প্রশ্ন</value>
+  </data>
+  <data name="Everything you want to know before buying.">
+    <value>কেনার আগে আপনার যা জানতে চান সবকিছু।</value>
+  </data>
+  <data name="Is LetterLoom really free to try?">
+    <value>LetterLoom কি সত্যিই বিনামূল্যে চেষ্টা করা যায়?</value>
+  </data>
+  <data name="Yes. You can download LetterLoom and create the first">
+    <value>হ্যাঁ। আপনি LetterLoom ডাউনলোড করতে পারেন এবং প্রথম</value>
+  </data>
+  <data name="completely and without restrictions">
+    <value>সম্পূর্ণভাবে এবং কোনো সীমাবদ্ধতা ছাড়াই তৈরি করতে পারেন</value>
+  </data>
+  <data name=". From the 6th cover letter onwards, the result is displayed as a shortened preview image with watermark - but the app remains fully usable. This way you can calmly check whether LetterLoom is right for you.">
+    <value>। ৬ষ্ঠ কভার লেটার থেকে, ফলাফল ওয়াটারমার্কসহ সংক্ষিপ্ত প্রিভিউ ছবি হিসেবে দেখানো হয় - তবে অ্যাপটি সম্পূর্ণ ব্যবহারযোগ্য থাকে। এভাবে আপনি শান্তভাবে যাচাই করতে পারেন LetterLoom আপনার জন্য সঠিক কি না।</value>
+  </data>
+  <data name="Do I need a strong graphics card?">
+    <value>আমার কি শক্তিশালী গ্রাফিক্স কার্ড প্রয়োজন?</value>
+  </data>
+  <data name="No. The local models run smoothly with">
+    <value>না। স্থানীয় মডেলগুলো মসৃণভাবে চলে</value>
+  </data>
+  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
+    <value>। এটি ডেডিকেটেড GPU ছাড়াও সম্পূর্ণভাবে কাজ করে - তখন কভার লেটার তৈরি করতে একটু বেশি সময় লাগে। সর্বোচ্চ গতি চাইলে আপনি এর বদলে নিজের API (OpenAI, OpenRouter, Ollama ...) সংযুক্ত করতে পারেন এবং কোনো স্থানীয় কম্পিউটিং শক্তির প্রয়োজন নেই।</value>
+  </data>
+  <data name="Where does my data go (CV, job ad, cover letter)?">
+    <value>আমার ডেটা (CV, চাকরির বিজ্ঞাপন, কভার লেটার) কোথায় যায়?</value>
+  </data>
+  <data name="With local use, your data">
+    <value>স্থানীয় ব্যবহারে, আপনার ডেটা</value>
+  </data>
+  <data name="never leaves your PC">
+    <value>কখনও আপনার PC ছেড়ে যায় না</value>
+  </data>
+  <data name="What is the difference from ChatGPT?">
+    <value>ChatGPT-এর সাথে পার্থক্য কী?</value>
+  </data>
+  <data name="LetterLoom is">
+    <value>LetterLoom হলো</value>
+  </data>
+  <data name="built specifically for applications">
+    <value>বিশেষভাবে আবেদনের জন্য তৈরি</value>
+  </data>
+  <data name=": It automatically compares your CV with the job ad, identifies missing qualifications, filters out redundant skills, and formulates the cover letter according to fixed anti-cliche rules. With ChatGPT, you have to orchestrate these steps yourself each time and write the prompt yourself. LetterLoom does this in one workflow - and optionally locally, without data transfer. A direct comparison can be found in the section above.">
+    <value>: এটি স্বয়ংক্রিয়ভাবে আপনার CV-এর সাথে চাকরির বিজ্ঞাপন তুলনা করে, অনুপস্থিত যোগ্যতা চিহ্নিত করে, অপ্রয়োজনীয় দক্ষতা ফিল্টার করে এবং নির্দিষ্ট অ্যান্টি-ক্লিশে নিয়ম অনুযায়ী কভার লেটার তৈরি করে। ChatGPT-তে, আপনাকে প্রতিবার এই ধাপগুলো নিজে পরিচালনা করতে হয় এবং প্রম্পট নিজে লিখতে হয়। LetterLoom এটি একটি কর্মপ্রবাহে করে - এবং ঐচ্ছিকভাবে স্থানীয়ভাবে, ডেটা স্থানান্তর ছাড়াই। সরাসরি তুলনা উপরের অংশে পাওয়া যাবে।</value>
+  </data>
+  <data name="In which languages does LetterLoom work?">
+    <value>LetterLoom কোন কোন ভাষায় কাজ করে?</value>
+  </data>
+  <data name="The user interface is available in">
+    <value>ব্যবহারকারী ইন্টারফেস উপলব্ধ</value>
+  </data>
+  <data name=". The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set.">
+    <value>। তৈরি করা কভার লেটার স্বয়ংক্রিয়ভাবে চাকরির বিজ্ঞাপনের ভাষা ব্যবহার করে - UI ভাষা যাই সেট করা থাকুক না কেন।</value>
+  </data>
+  <data name="Can I use the license on multiple PCs?">
+    <value>আমি কি একাধিক PC-তে লাইসেন্স ব্যবহার করতে পারি?</value>
+  </data>
+  <data name="A license is valid for">
+    <value>একটি লাইসেন্স বৈধ</value>
+  </data>
+  <data name="one computer">
+    <value>একটি কম্পিউটারের জন্য</value>
+  </data>
+  <data name=". If you want to install LetterLoom on a new PC, write to us via">
+    <value>। নতুন PC-তে LetterLoom ইনস্টল করতে চাইলে আমাদের লিখুন</value>
+  </data>
+  <data name="- we'll help with the transfer.">
+    <value>- আমরা স্থানান্তরে সাহায্য করব।</value>
+  </data>
+  <data name="Is there a refund?">
+    <value>রিফান্ড আছে কি?</value>
+  </data>
+  <data name="The purchase is processed via Paddle (Merchant of Record). Statutory withdrawal rules apply - details can be found in our">
+    <value>ক্রয় Paddle (Merchant of Record)-এর মাধ্যমে প্রক্রিয়া করা হয়। আইনি প্রত্যাহার নিয়ম প্রযোজ্য - বিস্তারিত আমাদের</value>
+  </data>
+  <data name="withdrawal policy">
+    <value>প্রত্যাহার নীতিতে</value>
+  </data>
+  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom with 5 cover letters for free beforehand, we recommend using the trial before purchasing.">
+    <value>পাওয়া যাবে। ভোক্তাদের জন্য ১৪ দিনের প্রত্যাহারের অধিকার প্রযোজ্য। যেহেতু আপনি আগে থেকেই ৫টি কভার লেটার দিয়ে LetterLoom বিনামূল্যে পরীক্ষা করতে পারেন, তাই কেনার আগে ট্রায়াল ব্যবহার করার সুপারিশ করি।</value>
+  </data>
+  <data name="Do I get updates for free?">
+    <value>আমি কি বিনামূল্যে আপডেট পাই?</value>
+  </data>
+  <data name="Yes. Updates within the current major version (1.x) are">
+    <value>হ্যাঁ। বর্তমান প্রধান সংস্করণের (1.x) মধ্যে আপডেটগুলো</value>
+  </data>
+  <data name="Free">
+    <value>বিনামূল্যে</value>
+  </data>
+  <data name=". Should a new major version ever appear, we will inform you in advance by email.">
+    <value>। কোনো নতুন প্রধান সংস্করণ এলেই আমরা আপনাকে আগে থেকে ইমেইলে জানাব।</value>
+  </data>
+  <data name="Your question isn't listed?">
+    <value>আপনার প্রশ্ন তালিকায় নেই?</value>
+  </data>
+  <data name="- we usually respond within 1-2 business days.">
+    <value>- আমরা সাধারণত ১-২ কার্যদিবসের মধ্যে উত্তর দিই।</value>
+  </data>
+  <data name="One-time EUR 39. No subscription.">
+    <value>এককালীন EUR 39। কোনো সাবস্ক্রিপশন নেই।</value>
+  </data>
+  <data name="After the first 5 free cover letters, you can unlock LetterLoom at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment.">
+    <value>প্রথম ৫টি বিনামূল্যের কভার লেটারের পরে, আপনি যেকোনো সময় এককালীন পেমেন্টে LetterLoom আনলক করতে পারেন - প্রধান সংস্করণের মধ্যে সব আপডেটসহ। কোনো মাসিক খরচ নেই, কোনো চুক্তির বাধ্যবাধকতা নেই।</value>
+  </data>
+  <data name="Price details">
+    <value>মূল্যের বিবরণ</value>
+  </data>
+  <data name="Ready to try it out?">
+    <value>চেষ্টা করতে প্রস্তুত?</value>
+  </data>
+  <data name="Download LetterLoom and create your first 5 cover letters for free.">
+    <value>LetterLoom ডাউনলোড করুন এবং আপনার প্রথম ৫টি কভার লেটার বিনামূল্যে তৈরি করুন।</value>
+  </data>
+  <data name="Free beta (cloud)">
+    <value>বিনামূল্যে বিটা (ক্লাউড)</value>
+  </data>
+  <data name="Free during the beta: hosted AI model, no API key needed.">
+    <value>বিটা চলাকালীন বিনামূল্যে: হোস্ট করা AI মডেল, API কী প্রয়োজন নেই।</value>
+  </data>
+  <data name="No download - no API key - no setup">
+    <value>কোনো ডাউনলোড নেই - API কী নেই - সেটআপ নেই</value>
+  </data>
+  <data name="Free - one click - no local hardware required">
+    <value>বিনামূল্যে - এক ক্লিক - স্থানীয় হার্ডওয়্যার প্রয়োজন নেই</value>
+  </data>
+  <data name="No privacy - free model, may be slow or rate-limited - internet required">
+    <value>গোপনীয়তা নেই - বিনামূল্যের মডেল, ধীর বা রেট-সীমিত হতে পারে - ইন্টারনেট প্রয়োজন</value>
+  </data>
+  <data name="Free beta model activated.">
+    <value>বিনামূল্যের বিটা মডেল সক্রিয় করা হয়েছে।</value>
+  </data>
+  <data name="Recent messages">
+    <value>সাম্প্রতিক বার্তা</value>
+  </data>
+  <data name="Clear">
+    <value>পরিষ্কার করুন</value>
+  </data>
+  <data name="Close">
+    <value>বন্ধ করুন</value>
+  </data>
+  <data name="No messages yet.">
+    <value>এখনও কোনো বার্তা নেই।</value>
+  </data>
+  <data name="The connection to the model was interrupted. Please try again.">
+    <value>মডেলের সাথে সংযোগ বিচ্ছিন্ন হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="The model service is busy or its request limit has been reached (HTTP {0}). Please try again later. Details: {1}">
+    <value>মডেল পরিষেবা ব্যস্ত বা এর অনুরোধ সীমা পূর্ণ হয়েছে (HTTP {0})। অনুগ্রহ করে পরে আবার চেষ্টা করুন। বিস্তারিত: {1}</value>
+  </data>
+  <data name="The model service returned an error (HTTP {0}): {1}">
+    <value>মডেল পরিষেবা একটি ত্রুটি ফেরত দিয়েছে (HTTP {0}): {1}</value>
+  </data>
+  <data name="The model returned an error: {0}">
+    <value>মডেল একটি ত্রুটি ফেরত দিয়েছে: {0}</value>
+  </data>
+  <data name="The model returned no text (finish_reason: {0}, model: {1}). Please try again.">
+    <value>মডেল কোনো টেক্সট ফেরত দেয়নি (finish_reason: {0}, model: {1})। অনুগ্রহ করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="Port {0} is already in use by another program. Close it and try again.">
+    <value>পোর্ট {0} ইতিমধ্যে অন্য একটি প্রোগ্রাম দ্বারা ব্যবহৃত হচ্ছে। এটি বন্ধ করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
+    <value>এন্ডপয়েন্টটি '{0}' মডেলটি অফার করে না। মডেলের নাম পরীক্ষা করুন।</value>
+  </data>
+  <data name="Download incomplete ({0} of {1} bytes). Please try again.">
+    <value>ডাউনলোড অসম্পূর্ণ ({1} বাইটের মধ্যে {0})। অনুগ্রহ করে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="Unsaved changes">
+    <value>অসংরক্ষিত পরিবর্তন</value>
+  </data>
+  <data name="The model response could not be read.">
+    <value>মডেলের প্রতিক্রিয়া পড়া যায়নি।</value>
+  </data>
+  <data name="No questions could be extracted. Please run the analysis again; the raw response is shown below.">
+    <value>কোনো প্রশ্ন নিষ্কাশন করা যায়নি। অনুগ্রহ করে বিশ্লেষণটি আবার চালান; কাঁচা প্রতিক্রিয়া নিচে দেখানো হয়েছে।</value>
+  </data>
+  <data name="The model response could not be read. Please run the analysis again (raw response below).">
+    <value>মডেলের প্রতিক্রিয়া পড়া যায়নি। অনুগ্রহ করে বিশ্লেষণটি আবার চালান (কাঁচা প্রতিক্রিয়া নিচে)।</value>
+  </data>
+  <data name="{0} line(s) added, {1} removed">
+    <value>{0} লাইন যোগ করা হয়েছে, {1} মুছে ফেলা হয়েছে</value>
+  </data>
+  <data name="The model output was cut off (token limit). The extended CV is probably incomplete.">
+    <value>মডেলের আউটপুট কাটা গেছে (টোকেন সীমা)। সম্প্রসারিত CV সম্ভবত অসম্পূর্ণ।</value>
+  </data>
+  <data name="The extended CV removes or changes {0} line(s) of your CV or is noticeably shorter. Content may be missing - please review before applying.">
+    <value>সম্প্রসারিত CV আপনার CV-এর {0} লাইন মুছে ফেলে বা পরিবর্তন করে অথবা লক্ষণীয়ভাবে ছোট। কনটেন্ট অনুপস্থিত থাকতে পারে - প্রয়োগের আগে পর্যালোচনা করুন।</value>
+  </data>
+  <data name="I have reviewed the extended CV and want to apply it anyway.">
+    <value>আমি সম্প্রসারিত CV পর্যালোচনা করেছি এবং যেভাবেই হোক এটি প্রয়োগ করতে চাই।</value>
+  </data>
+  <data name="Please confirm that content may be missing before applying.">
+    <value>প্রয়োগের আগে অনুগ্রহ করে নিশ্চিত করুন যে কনটেন্ট অনুপস্থিত থাকতে পারে।</value>
+  </data>
+  <data name="Move back to open questions">
+    <value>খোলা প্রশ্নে ফিরে যান</value>
+  </data>
+  <data name="Restore">
+    <value>পুনরুদ্ধার করুন</value>
+  </data>
+  <data name="{0} line(s) are not valid http(s) URLs and were not added:">
+    <value>{0} লাইন বৈধ http(s) URL নয় এবং যোগ করা হয়নি:</value>
+  </data>
+  <data name="Job ad text saved for this entry. You can now create the cover letter.">
+    <value>এই এন্ট্রির জন্য চাকরির বিজ্ঞাপনের টেক্সট সংরক্ষিত হয়েছে। এখন আপনি কভার লেটার তৈরি করতে পারেন।</value>
+  </data>
+  <data name="Batch cancelled - {0} OK, {1} skipped, {2} not processed.">
+    <value>ব্যাচ বাতিল - {0} ঠিক আছে, {1} বাদ দেওয়া হয়েছে, {2} প্রক্রিয়া করা হয়নি।</value>
+  </data>
+  <data name="Cancelling...">
+    <value>বাতিল করা হচ্ছে...</value>
+  </data>
+  <data name="The cover letter could not be copied to the clipboard.">
+    <value>কভার লেটার ক্লিপবোর্ডে কপি করা যায়নি।</value>
+  </data>
+  <data name="Please copy the cover letter manually from the list.">
+    <value>অনুগ্রহ করে তালিকা থেকে কভার লেটার ম্যানুয়ালি কপি করুন।</value>
+  </data>
+  <data name="All of them are already in your skills table.">
+    <value>এগুলোর সবই ইতিমধ্যে আপনার দক্ষতা টেবিলে রয়েছে।</value>
+  </data>
+  <data name="Stop after the current step">
+    <value>বর্তমান ধাপের পরে থামুন</value>
+  </data>
+  <data name="Paste job ad text">
+    <value>চাকরির বিজ্ঞাপনের টেক্সট পেস্ট করুন</value>
+  </data>
+  <data name="Paste the job ad text copied from your browser. It will be stored for the selected entry.">
+    <value>আপনার ব্রাউজার থেকে কপি করা চাকরির বিজ্ঞাপনের টেক্সট পেস্ট করুন। এটি নির্বাচিত এন্ট্রির জন্য সংরক্ষিত হবে।</value>
+  </data>
+  <data name="Full cover letter only with a license.">
+    <value>পূর্ণ কভার লেটার শুধুমাত্র লাইসেন্সসহ।</value>
+  </data>
+  <data name="Without a license key, only a partially redacted preview is shown.">
+    <value>লাইসেন্স কী ছাড়া, শুধুমাত্র আংশিকভাবে অস্পষ্ট করা প্রিভিউ দেখানো হয়।</value>
+  </data>
+  <data name="Buy license online">
+    <value>অনলাইনে লাইসেন্স কিনুন</value>
+  </data>
+  <data name="Enter license key">
+    <value>লাইসেন্স কী লিখুন</value>
+  </data>
+  <data name="Copying the cover letter requires a license. You can buy one online.">
+    <value>কভার লেটার কপি করতে লাইসেন্স প্রয়োজন। আপনি অনলাইনে একটি কিনতে পারেন।</value>
+  </data>
+  <data name="Browser could not be opened: {0}">
+    <value>ব্রাউজার খোলা যায়নি: {0}</value>
+  </data>
+  <data name="Create cover letter via cloud ({0} of {1} left today)">
+    <value>ক্লাউডের মাধ্যমে কভার লেটার তৈরি করুন (আজ {1}-এর মধ্যে {0}টি বাকি)</value>
+  </data>
+  <data name="Without a license you can create {0} cover letters per day via the cloud.">
+    <value>লাইসেন্স ছাড়া আপনি ক্লাউডের মাধ্যমে প্রতিদিন {0}টি কভার লেটার তৈরি করতে পারেন।</value>
+  </data>
+  <data name="Until you set up your own model in Setup, you can create {0} cover letters per day via the cloud.">
+    <value>Setup-এ নিজের মডেল সেট আপ না করা পর্যন্ত, আপনি ক্লাউডের মাধ্যমে প্রতিদিন {0}টি কভার লেটার তৈরি করতে পারেন।</value>
+  </data>
+  <data name="You have used today's {0} cloud cover letters. Try again tomorrow or buy a license.">
+    <value>আপনি আজকের {0}টি ক্লাউড কভার লেটার ব্যবহার করে ফেলেছেন। আগামীকাল আবার চেষ্টা করুন বা লাইসেন্স কিনুন।</value>
+  </data>
+  <data name="Creating cover letter via cloud...">
+    <value>ক্লাউডের মাধ্যমে কভার লেটার তৈরি হচ্ছে...</value>
+  </data>
+  <data name="Cover letter created via cloud. {0} of {1} left today.">
+    <value>ক্লাউডের মাধ্যমে কভার লেটার তৈরি হয়েছে। আজ {1}-এর মধ্যে {0}টি বাকি।</value>
+  </data>
+  <data name="Free trial">
+    <value>বিনামূল্যে ট্রায়াল</value>
+  </data>
+  <data name="{0} free cover letters every day">
+    <value>প্রতিদিন {0}টি বিনামূল্যের কভার লেটার</value>
+  </data>
+  <data name="Click [Free trial] next to a job ad.">
+    <value>একটি চাকরির বিজ্ঞাপনের পাশে [Free trial] ক্লিক করুন।</value>
+  </data>
+  <data name="{0} of {1} left today">
+    <value>আজ {1}-এর মধ্যে {0}টি বাকি</value>
+  </data>
+  <data name="Free trial via the cloud">
+    <value>ক্লাউডের মাধ্যমে বিনামূল্যে ট্রায়াল</value>
+  </data>
+  <data name="The free trial is not reliable.">
+    <value>বিনামূল্যের ট্রায়াল নির্ভরযোগ্য নয়।</value>
+  </data>
+  <data name="It uses a free AI model (openrouter/free). OpenRouter decides which model answers, so quality varies from run to run.">
+    <value>এটি একটি বিনামূল্যের AI মডেল (openrouter/free) ব্যবহার করে। OpenRouter কোন মডেল উত্তর দেবে তা নির্ধারণ করে, তাই প্রতিবার মান পরিবর্তিত হয়।</value>
+  </data>
+  <data name="The model may be slow, overloaded or not respond at all.">
+    <value>মডেলটি ধীর, ওভারলোডেড হতে পারে বা আদৌ উত্তর নাও দিতে পারে।</value>
+  </data>
+  <data name="Your job ad and CV are sent to the cloud for processing.">
+    <value>আপনার চাকরির বিজ্ঞাপন এবং CV প্রক্রিয়াকরণের জন্য ক্লাউডে পাঠানো হয়।</value>
+  </data>
+  <data name="A trial only counts if a cover letter is actually created.">
+    <value>একটি ট্রায়াল শুধুমাত্র তখনই গণনা করা হয় যখন সত্যিকার অর্থে একটি কভার লেটার তৈরি হয়।</value>
+  </data>
+  <data name="For reliable results, use a license with your own local model or API key.">
+    <value>নির্ভরযোগ্য ফলাফলের জন্য, আপনার নিজের স্থানীয় মডেল বা API কীসহ একটি লাইসেন্স ব্যবহার করুন।</value>
+  </data>
+  <data name="Start anyway ({0} of {1} left today)">
+    <value>যেভাবেই হোক শুরু করুন (আজ {1}-এর মধ্যে {0}টি বাকি)</value>
+  </data>
+  <data name="The free model did not return a cover letter. This trial was not counted - please try again later.">
+    <value>বিনামূল্যের মডেল কোনো কভার লেটার ফেরত দেয়নি। এই ট্রায়াল গণনা করা হয়নি - অনুগ্রহ করে পরে আবার চেষ্টা করুন।</value>
+  </data>
+  <data name="The model is not configured.">
+    <value>মডেল কনফিগার করা হয়নি।</value>
+  </data>
+  <data name="The model is not configured. Please set it up under Setup.">
+    <value>মডেল কনফিগার করা হয়নি। অনুগ্রহ করে Setup-এর অধীনে এটি সেট আপ করুন।</value>
+  </data>
+  <data name="Language model">
+    <value>ভাষা মডেল</value>
+  </data>
+  <data name="One model is used for both the job ad analysis and the cover letter.">
+    <value>চাকরির বিজ্ঞাপন বিশ্লেষণ এবং কভার লেটার উভয়ের জন্য একটি মডেল ব্যবহার করা হয়।</value>
+  </data>
+  <data name="Model downloaded.">
+    <value>মডেল ডাউনলোড হয়েছে।</value>
+  </data>
+  <data name="20 GB disk - 32+ GB RAM - slower than API">
+    <value>20 GB ডিস্ক - 32+ GB RAM - API-এর চেয়ে ধীর</value>
+  </data>
+  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
+    <value>কভার লেটার ততটা নিখুঁত নয় - 10 GB ডিস্ক - 16+ GB RAM</value>
+  </data>
+  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
+    <value>উন্নত মান। প্রায় 20 GB স্টোরেজ, 32+ GB RAM প্রয়োজন।</value>
+  </data>
+  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
+    <value>দ্রুততর, কম মেমরি। প্রায় 10 GB স্টোরেজ, 16+ GB RAM প্রয়োজন।</value>
+  </data>
+  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
+    <value>মডেলের উপর নির্ভর করে ডাউনলোড 10-20 GB হতে পারে এবং কয়েক মিনিট সময় নিতে পারে। এর মধ্যে আপনি অ্যাপটি ব্যবহার চালিয়ে যেতে পারেন।</value>
+  </data>
+  <data name="Downloading model...">
+    <value>মডেল ডাউনলোড হচ্ছে...</value>
+  </data>
+  <data name="Use Phase 1 and Phase 2 to create your cover letter.">
+    <value>আপনার কভার লেটার তৈরি করতে Phase 1 এবং Phase 2 ব্যবহার করুন।</value>
+  </data>
+  <data name="Create all cover letters">
+    <value>সব কভার লেটার তৈরি করুন</value>
+  </data>
+  <data name="No open entries without a cover letter.">
+    <value>কভার লেটার ছাড়া কোনো খোলা এন্ট্রি নেই।</value>
+  </data>
+  <data name="Cover letters finished - {0} created, {1} skipped.">
+    <value>কভার লেটার সম্পন্ন - {0} তৈরি, {1} বাদ দেওয়া হয়েছে।</value>
+  </data>
+  <data name="Practical AI tools for Windows and .NET. Fair one-time prices and open source under MIT." xml:space="preserve">
+		<value>Windows এবং .NET-এর জন্য ব্যবহারিক AI টুল। ন্যায্য এককালীন মূল্য এবং MIT-এর অধীনে ওপেন সোর্স।</value>
+	</data>
+  <data name="Apps" xml:space="preserve">
+		<value>অ্যাপ</value>
+	</data>
+  <data name="Activate license" xml:space="preserve">
+		<value>লাইসেন্স সক্রিয় করুন</value>
+	</data>
+  <data name="Open source" xml:space="preserve">
+		<value>ওপেন সোর্স</value>
+	</data>
+  <data name="Imprint" xml:space="preserve">
+		<value>ইমপ্রিন্ট</value>
+	</data>
+  <data name="Privacy" xml:space="preserve">
+		<value>গোপনীয়তা</value>
+	</data>
+  <data name="Terms and Conditions" xml:space="preserve">
+		<value>শর্তাবলি</value>
+	</data>
+  <data name="Right of withdrawal" xml:space="preserve">
+		<value>প্রত্যাহারের অধিকার</value>
+	</data>
+  <data name="Home" xml:space="preserve">
+		<value>হোম</value>
+	</data>
+  <data name="Try LetterLoom" xml:space="preserve">
+		<value>LetterLoom চেষ্টা করুন</value>
+	</data>
+  <data name="Download" xml:space="preserve">
+		<value>ডাউনলোড</value>
+	</data>
+  <data name="Practical AI tools for Windows and .NET" xml:space="preserve">
+		<value>Windows এবং .NET-এর জন্য ব্যবহারিক AI টুল</value>
+	</data>
+  <data name="Practical AI tools that" xml:space="preserve">
+		<value>ব্যবহারিক AI টুল যা</value>
+	</data>
+  <data name="run on your terms" xml:space="preserve">
+		<value>আপনার শর্তে চলে</value>
+	</data>
+  <data name="Desktop apps for everyday tasks and open-source tools for .NET developers. Local AI where possible, your own API where you prefer - and fair prices without subscriptions." xml:space="preserve">
+		<value>দৈনন্দিন কাজের জন্য ডেস্কটপ অ্যাপ এবং .NET ডেভেলপারদের জন্য ওপেন-সোর্স টুল। যেখানে সম্ভব স্থানীয় AI, যেখানে পছন্দ আপনার নিজের API - এবং সাবস্ক্রিপশন ছাড়া ন্যায্য মূল্য।</value>
+	</data>
+  <data name="Explore the apps" xml:space="preserve">
+		<value>অ্যাপগুলো দেখুন</value>
+	</data>
+  <data name="Windows applications you can try for free and unlock with a one-time payment." xml:space="preserve">
+		<value>Windows অ্যাপ্লিকেশন যা আপনি বিনামূল্যে চেষ্টা করতে পারেন এবং এককালীন পেমেন্টে আনলক করতে পারেন।</value>
+	</data>
+  <data name="Open source for .NET developers" xml:space="preserve">
+		<value>.NET ডেভেলপারদের জন্য ওপেন সোর্স</value>
+	</data>
+  <data name="Build tools under the MIT license. Free to use, free to change, available on NuGet and GitHub." xml:space="preserve">
+		<value>MIT লাইসেন্সের অধীনে বিল্ড টুল। ব্যবহারে বিনামূল্যে, পরিবর্তনে বিনামূল্যে, NuGet এবং GitHub-এ উপলব্ধ।</value>
+	</data>
+  <data name="How NetAi builds software" xml:space="preserve">
+		<value>NetAi কীভাবে সফটওয়্যার তৈরি করে</value>
+	</data>
+  <data name="Local first" xml:space="preserve">
+		<value>স্থানীয় প্রথম</value>
+	</data>
+  <data name="Every AI tool can run against a local model, so your data can stay on your machine." xml:space="preserve">
+		<value>প্রতিটি AI টুল একটি স্থানীয় মডেলের বিরুদ্ধে চলতে পারে, তাই আপনার ডেটা আপনার মেশিনে থাকতে পারে।</value>
+	</data>
+  <data name="Any OpenAI-compatible endpoint" xml:space="preserve">
+		<value>যেকোনো OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্ট</value>
+	</data>
+  <data name="Ollama, LM Studio, llama.cpp or a hosted API - you choose the model." xml:space="preserve">
+		<value>Ollama, LM Studio, llama.cpp বা একটি হোস্ট করা API - মডেল আপনি বেছে নিন।</value>
+	</data>
+  <data name="No subscriptions" xml:space="preserve">
+		<value>কোনো সাবস্ক্রিপশন নেই</value>
+	</data>
+  <data name="Paid apps are a one-time purchase. Try them first, pay only if they help you." xml:space="preserve">
+		<value>প্রদত্ত অ্যাপগুলো এককালীন ক্রয়। প্রথমে সেগুলো চেষ্টা করুন, শুধুমাত্র তখনই অর্থ দিন যদি সেগুলো আপনার কাজে লাগে।</value>
+	</data>
+  <data name="Built with .NET" xml:space="preserve">
+		<value>.NET দিয়ে তৈরি</value>
+	</data>
+  <data name="Questions or ideas?" xml:space="preserve">
+		<value>প্রশ্ন বা ধারণা?</value>
+	</data>
+  <data name="Feedback, bug reports and feature requests are welcome." xml:space="preserve">
+		<value>মতামত, বাগ রিপোর্ট এবং ফিচার অনুরোধ স্বাগত।</value>
+	</data>
+  <data name="Activate LetterLoom" xml:space="preserve">
+		<value>LetterLoom সক্রিয় করুন</value>
+	</data>
+  <data name="You have received a license key? Here is how to unlock the full version." xml:space="preserve">
+		<value>আপনি একটি লাইসেন্স কী পেয়েছেন? পূর্ণ সংস্করণ আনলক করার উপায় এখানে।</value>
+	</data>
+  <data name="Find your license key" xml:space="preserve">
+		<value>আপনার লাইসেন্স কী খুঁজুন</value>
+	</data>
+  <data name="After purchase, Paddle sends the key by email. It looks like this:" xml:space="preserve">
+		<value>ক্রয়ের পরে, Paddle ইমেইলে কী পাঠায়। এটি দেখতে এমন:</value>
+	</data>
+  <data name="Open the license dialog" xml:space="preserve">
+		<value>লাইসেন্স ডায়ালগ খুলুন</value>
+	</data>
+  <data name="Start LetterLoom and choose" xml:space="preserve">
+		<value>LetterLoom চালু করুন এবং বেছে নিন</value>
+	</data>
+  <data name="Help → Enter license" xml:space="preserve">
+		<value>Help → Enter license</value>
+	</data>
+  <data name="from the menu." xml:space="preserve">
+		<value>মেনু থেকে।</value>
+	</data>
+  <data name="Paste and confirm" xml:space="preserve">
+		<value>পেস্ট করুন এবং নিশ্চিত করুন</value>
+	</data>
+  <data name="Paste the key, click 'Activate' - and all features are unlocked immediately. No internet connection required for activation." xml:space="preserve">
+		<value>কী পেস্ট করুন, 'Activate' ক্লিক করুন - এবং সব বৈশিষ্ট্য তাৎক্ষণিকভাবে আনলক হয়ে যাবে। সক্রিয়করণের জন্য ইন্টারনেট সংযোগ প্রয়োজন নেই।</value>
+	</data>
+  <data name="Tip:" xml:space="preserve">
+		<value>টিপ:</value>
+	</data>
+  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
+		<value>আপনি একটি PC-তে লাইসেন্স ব্যবহার করতে পারেন। নতুন কম্পিউটারে স্থানান্তর করতে চাইলে আমাদের সাথে যোগাযোগ করুন</value>
+	</data>
+  <data name="Troubleshooting" xml:space="preserve">
+		<value>সমস্যা সমাধান</value>
+	</data>
+  <data name="'Invalid license' - check for typos, the key contains no spaces." xml:space="preserve">
+		<value>'Invalid license' - বানান ভুল পরীক্ষা করুন, কী-তে কোনো স্পেস নেই।</value>
+	</data>
+  <data name="No email received? Check the spam folder or contact us." xml:space="preserve">
+		<value>ইমেইল পাননি? স্প্যাম ফোল্ডার পরীক্ষা করুন বা আমাদের সাথে যোগাযোগ করুন।</value>
+	</data>
+  <data name="License lost? Write to us - we'll resend it." xml:space="preserve">
+		<value>লাইসেন্স হারিয়েছেন? আমাদের লিখুন - আমরা এটি পুনরায় পাঠাব।</value>
+	</data>
+  <data name="Or download the portable version (no installation required)" xml:space="preserve">
+		<value>অথবা পোর্টেবল সংস্করণ ডাউনলোড করুন (ইনস্টলেশনের প্রয়োজন নেই)</value>
+	</data>
+  <data name="Portable version" xml:space="preserve">
+		<value>পোর্টেবল সংস্করণ</value>
+	</data>
+  <data name="EUR0" xml:space="preserve">
+		<value>EUR0</value>
+	</data>
+  <data name="EUR0-20/month" xml:space="preserve">
+		<value>EUR0-20/মাস</value>
+	</data>
+  <data name="The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set." xml:space="preserve">
+		<value>তৈরি করা কভার লেটার স্বয়ংক্রিয়ভাবে চাকরির বিজ্ঞাপনের ভাষা ব্যবহার করে - UI ভাষা যাই সেট করা থাকুক না কেন।</value>
+	</data>
+  <data name="5 cover letters for free" xml:space="preserve">
+		<value>৫টি কভার লেটার বিনামূল্যে</value>
+	</data>
+  <data name="Pricing - LetterLoom" xml:space="preserve">
+		<value>মূল্য - LetterLoom</value>
+	</data>
+  <data name="Unlock LetterLoom forever - including all updates within version 1.x." xml:space="preserve">
+		<value>LetterLoom চিরতরে আনলক করুন - সংস্করণ 1.x-এর মধ্যে সব আপডেটসহ।</value>
+	</data>
+  <data name="Full version" xml:space="preserve">
+		<value>পূর্ণ সংস্করণ</value>
+	</data>
+  <data name="one-time" xml:space="preserve">
+		<value>এককালীন</value>
+	</data>
+  <data name="No subscription. No hidden costs." xml:space="preserve">
+		<value>কোনো সাবস্ক্রিপশন নেই। কোনো লুকানো খরচ নেই।</value>
+	</data>
+  <data name="Unlimited cover letters" xml:space="preserve">
+		<value>আনলিমিটেড কভার লেটার</value>
+	</data>
+  <data name="All updates within version 1.x" xml:space="preserve">
+		<value>সংস্করণ 1.x-এর মধ্যে সব আপডেট</value>
+	</data>
+  <data name="Local AI or your own API" xml:space="preserve">
+		<value>স্থানীয় AI বা আপনার নিজের API</value>
+	</data>
+  <data name="License for one PC" xml:space="preserve">
+		<value>একটি PC-এর জন্য লাইসেন্স</value>
+	</data>
+  <data name="14-day right of withdrawal" xml:space="preserve">
+		<value>১৪ দিনের প্রত্যাহারের অধিকার</value>
+	</data>
+  <data name="Buy now for EUR 39" xml:space="preserve">
+		<value>এখনই EUR 39-এ কিনুন</value>
+	</data>
+  <data name="Checkout is not configured yet." xml:space="preserve">
+		<value>চেকআউট এখনও কনফিগার করা হয়নি।</value>
+	</data>
+  <data name="Secure payment via Paddle. The license key is sent by email immediately after purchase." xml:space="preserve">
+		<value>Paddle-এর মাধ্যমে নিরাপদ পেমেন্ট। ক্রয়ের পরপরই লাইসেন্স কী ইমেইলে পাঠানো হয়।</value>
+	</data>
+  <data name="Not sure yet? Download LetterLoom and create 5 cover letters for free before you decide." xml:space="preserve">
+		<value>এখনও নিশ্চিত নন? সিদ্ধান্ত নেওয়ার আগে LetterLoom ডাউনলোড করুন এবং ৫টি কভার লেটার বিনামূল্যে তৈরি করুন।</value>
+	</data>
+  <data name="Page not found - NetAi" xml:space="preserve">
+		<value>পৃষ্ঠা পাওয়া যায়নি - NetAi</value>
+	</data>
+  <data name="Page not found" xml:space="preserve">
+		<value>পৃষ্ঠা পাওয়া যায়নি</value>
+	</data>
+  <data name="Open source - NetAi" xml:space="preserve">
+		<value>ওপেন সোর্স - NetAi</value>
+	</data>
+  <data name="Found a bug or have an idea? Open an issue on GitHub." xml:space="preserve">
+		<value>বাগ পেয়েছেন বা ধারণা আছে? GitHub-এ একটি ইস্যু খুলুন।</value>
+	</data>
+  <data name="All repositories on GitHub" xml:space="preserve">
+		<value>GitHub-এ সব রিপোজিটরি</value>
+	</data>
+  <data name="Pricing - NetAi" xml:space="preserve">
+		<value>মূল্য - NetAi</value>
+	</data>
+  <data name="One-time purchases, no subscriptions. Every app can be tried for free first." xml:space="preserve">
+		<value>এককালীন ক্রয়, কোনো সাবস্ক্রিপশন নেই। প্রতিটি অ্যাপ প্রথমে বিনামূল্যে চেষ্টা করা যায়।</value>
+	</data>
+  <data name="Buy now" xml:space="preserve">
+		<value>এখনই কিনুন</value>
+	</data>
+  <data name="Learn more" xml:space="preserve">
+		<value>আরও জানুন</value>
+	</data>
+  <data name="Coming soon" xml:space="preserve">
+		<value>শীঘ্রই আসছে</value>
+	</data>
+  <data name="Pricing will be announced at launch." xml:space="preserve">
+		<value>মূল্য লঞ্চের সময় ঘোষণা করা হবে।</value>
+	</data>
+  <data name="Secure payment via Paddle (Merchant of Record). The license key is sent by email immediately after purchase." xml:space="preserve">
+		<value>Paddle (Merchant of Record)-এর মাধ্যমে নিরাপদ পেমেন্ট। ক্রয়ের পরপরই লাইসেন্স কী ইমেইলে পাঠানো হয়।</value>
+	</data>
+  <data name="Looking for developer tools? Our open-source projects are free under the MIT license." xml:space="preserve">
+		<value>ডেভেলপার টুল খুঁজছেন? আমাদের ওপেন-সোর্স প্রকল্পগুলো MIT লাইসেন্সের অধীনে বিনামূল্যে।</value>
+	</data>
+  <data name="Thank you for your purchase - LetterLoom" xml:space="preserve">
+		<value>আপনার ক্রয়ের জন্য ধন্যবাদ - LetterLoom</value>
+	</data>
+  <data name="Thank you for your purchase!" xml:space="preserve">
+		<value>আপনার ক্রয়ের জন্য ধন্যবাদ!</value>
+	</data>
+  <data name="Your license key is on its way. Paddle will send it to the email address you provided during checkout - usually within a few minutes." xml:space="preserve">
+		<value>আপনার লাইসেন্স কী আসছে। Paddle এটি চেকআউটের সময় দেওয়া ইমেইল ঠিকানায় পাঠাবে - সাধারণত কয়েক মিনিটের মধ্যে।</value>
+	</data>
+  <data name="Download LetterLoom" xml:space="preserve">
+		<value>LetterLoom ডাউনলোড করুন</value>
+	</data>
+  <data name="How to activate" xml:space="preserve">
+		<value>কীভাবে সক্রিয় করবেন</value>
+	</data>
+  <data name="What happens next?" xml:space="preserve">
+		<value>এরপর কী হবে?</value>
+	</data>
+  <data name="Check your inbox for an email from Paddle with your license key." xml:space="preserve">
+		<value>আপনার লাইসেন্স কীসহ Paddle-এর একটি ইমেইলের জন্য আপনার ইনবক্স পরীক্ষা করুন।</value>
+	</data>
+  <data name="Open LetterLoom and go to Help → Enter license." xml:space="preserve">
+		<value>LetterLoom খুলুন এবং Help → Enter license-এ যান।</value>
+	</data>
+  <data name="Paste the key and confirm - all features are unlocked immediately." xml:space="preserve">
+		<value>কী পেস্ট করুন এবং নিশ্চিত করুন - সব বৈশিষ্ট্য তাৎক্ষণিকভাবে আনলক হয়ে যাবে।</value>
+	</data>
+  <data name="No email received? Check your spam folder or contact us via" xml:space="preserve">
+		<value>ইমেইল পাননি? স্প্যাম ফোল্ডার পরীক্ষা করুন বা আমাদের সাথে যোগাযোগ করুন</value>
+	</data>
+  <data name="The problem" xml:space="preserve">
+		<value>সমস্যা</value>
+	</data>
+  <data name="You add a new string to Resources.resx, and from then on Resources.de.resx and Resources.fr.resx are out of date. Nobody notices until a user sees English text in the middle of a German screen. Translating by hand, or copying strings into a chat window, is slow and easy to forget." xml:space="preserve">
+		<value>আপনি Resources.resx-এ একটি নতুন স্ট্রিং যোগ করেন, এবং তারপর থেকে Resources.de.resx এবং Resources.fr.resx পুরনো হয়ে যায়। ব্যবহারকারী জার্মান স্ক্রিনের মাঝখানে ইংরেজি টেক্সট না দেখা পর্যন্ত কেউ খেয়াল করে না। হাতে অনুবাদ করা বা চ্যাট উইন্ডোতে স্ট্রিং কপি করা ধীর এবং ভুলে যাওয়া সহজ।</value>
+	</data>
+  <data name="What it does" xml:space="preserve">
+		<value>এটি যা করে</value>
+	</data>
+  <data name="Creates" xml:space="preserve">
+		<value>তৈরি করে</value>
+	</data>
+  <data name="a satellite file (a .resx for one language) for every language you list, if it is missing." xml:space="preserve">
+		<value>আপনি যে প্রতিটি ভাষা তালিকাভুক্ত করেন তার জন্য একটি স্যাটেলাইট ফাইল (একটি ভাষার জন্য একটি .resx) তৈরি করে, যদি তা অনুপস্থিত থাকে।</value>
+	</data>
+  <data name="Fills only gaps:" xml:space="preserve">
+		<value>শুধুমাত্র ফাঁক পূরণ করে:</value>
+	</data>
+  <data name="empty or missing entries. Existing translations are never sent and never overwritten." xml:space="preserve">
+		<value>খালি বা অনুপস্থিত এন্ট্রি। বিদ্যমান অনুবাদ কখনও পাঠানো হয় না এবং কখনও ওভাররাইট করা হয় না।</value>
+	</data>
+  <data name="Keeps placeholders intact:" xml:space="preserve">
+		<value>প্লেসহোল্ডার অক্ষত রাখে:</value>
+	</data>
+  <data name="a translation whose {0}, {name} or %s differs from the source is discarded and retried on the next build." xml:space="preserve">
+		<value>যে অনুবাদের {0}, {name} বা %s উৎসের থেকে ভিন্ন তা বাতিল করা হয় এবং পরবর্তী বিল্ডে পুনরায় চেষ্টা করা হয়।</value>
+	</data>
+  <data name="Translates in context:" xml:space="preserve">
+		<value>প্রসঙ্গে অনুবাদ করে:</value>
+	</data>
+  <data name="your project description and each entry's comment are passed to the model." xml:space="preserve">
+		<value>আপনার প্রকল্পের বর্ণনা এবং প্রতিটি এন্ট্রির মন্তব্য মডেলে পাঠানো হয়।</value>
+	</data>
+  <data name="Works with any OpenAI-compatible endpoint:" xml:space="preserve">
+		<value>যেকোনো OpenAI-সামঞ্জস্যপূর্ণ এন্ডপয়েন্টের সাথে কাজ করে:</value>
+	</data>
+  <data name="a local server (Ollama, LM Studio, llama.cpp) or a hosted API." xml:space="preserve">
+		<value>একটি স্থানীয় সার্ভার (Ollama, LM Studio, llama.cpp) বা একটি হোস্ট করা API।</value>
+	</data>
+  <data name="Example" xml:space="preserve">
+		<value>উদাহরণ</value>
+	</data>
+  <data name="Your neutral Resources.resx contains Save and Total: {0}, and your settings list German as a target language. You run dotnet build:" xml:space="preserve">
+		<value>আপনার নিরপেক্ষ Resources.resx-এ Save এবং Total: {0} রয়েছে, এবং আপনার সেটিংসে জার্মানকে লক্ষ্য ভাষা হিসেবে তালিকাভুক্ত করা আছে। আপনি dotnet build চালান:</value>
+	</data>
+  <data name="Resources.de.resx now exists and contains, for example, Speichern and Gesamt: {0}. The new file is embedded in the same build." xml:space="preserve">
+		<value>Resources.de.resx এখন বিদ্যমান এবং এতে উদাহরণস্বরূপ Speichern এবং Gesamt: {0} রয়েছে। নতুন ফাইলটি একই বিল্ডে এমবেড করা হয়েছে।</value>
+	</data>
+  <data name="Add the package to the project that owns the .resx files:" xml:space="preserve">
+		<value>.resx ফাইলের মালিক প্রকল্পে প্যাকেজটি যোগ করুন:</value>
+	</data>
+  <data name="Build once. This creates aitranssettings.json and its JSON schema in the project folder." xml:space="preserve">
+		<value>একবার বিল্ড করুন। এটি প্রকল্প ফোল্ডারে aitranssettings.json এবং এর JSON স্কিমা তৈরি করে।</value>
+	</data>
+  <data name="Set your languages and endpoint in aitranssettings.json, for example for a local Ollama server:" xml:space="preserve">
+		<value>aitranssettings.json-এ আপনার ভাষা এবং এন্ডপয়েন্ট সেট করুন, উদাহরণস্বরূপ একটি স্থানীয় Ollama সার্ভারের জন্য:</value>
+	</data>
+  <data name="Make sure the model server is running, then build again." xml:space="preserve">
+		<value>মডেল সার্ভার চলছে তা নিশ্চিত করুন, তারপর আবার বিল্ড করুন।</value>
+	</data>
+  <data name="Privacy and limitations" xml:space="preserve">
+		<value>গোপনীয়তা এবং সীমাবদ্ধতা</value>
+	</data>
+  <data name="The source texts and comments of missing entries are sent to the configured endpoint. With a local server, nothing leaves your machine." xml:space="preserve">
+		<value>অনুপস্থিত এন্ট্রির উৎস টেক্সট এবং মন্তব্য কনফিগার করা এন্ডপয়েন্টে পাঠানো হয়। স্থানীয় সার্ভারের সাথে, কিছুই আপনার মেশিন ছেড়ে যায় না।</value>
+	</data>
+  <data name="If translations are missing and the endpoint cannot be reached, the build fails. To skip it for one build, set the MSBuild property ResxTranslatorEnabled to false." xml:space="preserve">
+		<value>অনুবাদ অনুপস্থিত থাকলে এবং এন্ডপয়েন্টে পৌঁছানো না গেলে বিল্ড ব্যর্থ হয়। একটি বিল্ডের জন্য এটি এড়াতে, MSBuild প্রপার্টি ResxTranslatorEnabled কে false সেট করুন।</value>
+	</data>
+  <data name="Machine translations can be wrong. Review the changes before you commit them." xml:space="preserve">
+		<value>মেশিন অনুবাদ ভুল হতে পারে। কমিট করার আগে পরিবর্তনগুলো পর্যালোচনা করুন।</value>
+	</data>
+  <data name="Full documentation and configuration reference in the README on GitHub." xml:space="preserve">
+		<value>GitHub-এ README-তে সম্পূর্ণ ডকুমেন্টেশন এবং কনফিগারেশন রেফারেন্স।</value>
+	</data>
+  <data name="You know which methods need tests, but writing them keeps losing to other work. Template generators produce tests that assert nothing. If you ask an LLM directly, you get invented types, wrong usings and code that does not build. NetAI.TestGenerator gives the model a fixed test skeleton and only keeps tests that compile." xml:space="preserve">
+		<value>আপনি জানেন কোন মেথডগুলোর টেস্ট প্রয়োজন, কিন্তু সেগুলো লেখা বারবার অন্য কাজের কাছে হেরে যায়। টেমপ্লেট জেনারেটর এমন টেস্ট তৈরি করে যা কিছুই নিশ্চিত করে না। আপনি যদি সরাসরি একটি LLM-কে জিজ্ঞাসা করেন, আপনি বানানো টাইপ, ভুল using এবং বিল্ড না হওয়া কোড পান। NetAI.TestGenerator মডেলকে একটি নির্দিষ্ট টেস্ট স্কেলিটন দেয় এবং শুধুমাত্র কম্পাইল হওয়া টেস্ট রাখে।</value>
+	</data>
+  <data name="Checks every method" xml:space="preserve">
+		<value>প্রতিটি মেথড পরীক্ষা করে</value>
+	</data>
+  <data name="and tells you if it can be tested directly, only through reflection, or needs refactoring first, and why." xml:space="preserve">
+		<value>এবং বলে দেয় এটি সরাসরি পরীক্ষা করা যায়, শুধুমাত্র রিফ্লেকশনের মাধ্যমে, নাকি প্রথমে রিফ্যাক্টরিং প্রয়োজন, এবং কেন।</value>
+	</data>
+  <data name="Writes tests" xml:space="preserve">
+		<value>টেস্ট লেখে</value>
+	</data>
+  <data name="for xUnit, NUnit or MSTest, with Moq, NSubstitute or FakeItEasy, and adds missing usings and NuGet packages." xml:space="preserve">
+		<value>xUnit, NUnit বা MSTest-এর জন্য, Moq, NSubstitute বা FakeItEasy-সহ, এবং অনুপস্থিত using ও NuGet প্যাকেজ যোগ করে।</value>
+	</data>
+  <data name="Keeps only tests that compile:" xml:space="preserve">
+		<value>শুধুমাত্র কম্পাইল হওয়া টেস্ট রাখে:</value>
+	</data>
+  <data name="build errors go back to the model for repair, and anything still broken is discarded." xml:space="preserve">
+		<value>বিল্ড ত্রুটি মেরামতের জন্য মডেলে ফেরত যায়, এবং যা এখনও ভাঙা তা বাতিল করা হয়।</value>
+	</data>
+  <data name="Skips methods that already have tests," xml:space="preserve">
+		<value>যেসব মেথডের ইতিমধ্যে টেস্ট আছে সেগুলো বাদ দেয়,</value>
+	</data>
+  <data name="so you can run it again at any time." xml:space="preserve">
+		<value>তাই আপনি যেকোনো সময় এটি আবার চালাতে পারেন।</value>
+	</data>
+  <data name="Runs on every build" xml:space="preserve">
+		<value>প্রতিটি বিল্ডে চলে</value>
+	</data>
+  <data name="if you want it to (NuGet package) or on demand (netai command line)." xml:space="preserve">
+		<value>আপনি চাইলে (NuGet প্যাকেজ) বা চাহিদামতো (netai কমান্ড লাইন)।</value>
+	</data>
+  <data name="For a Calculator class with a Divide method, you run:" xml:space="preserve">
+		<value>Divide মেথডসহ একটি Calculator ক্লাসের জন্য, আপনি চালান:</value>
+	</data>
+  <data name="You get tests/UnitTests/MyApp.Tests/CalculatorTests.cs, already compiled against your code. A typical result; the exact content depends on your model:" xml:space="preserve">
+		<value>আপনি tests/UnitTests/MyApp.Tests/CalculatorTests.cs পান, যা ইতিমধ্যে আপনার কোডের বিরুদ্ধে কম্পাইল করা। একটি সাধারণ ফলাফল; সঠিক বিষয়বস্তু আপনার মডেলের উপর নির্ভর করে:</value>
+	</data>
+  <data name="You need the .NET 11 SDK, a .sln or .slnx file above your project, and an OpenAI-compatible LLM endpoint." xml:space="preserve">
+		<value>আপনার .NET 11 SDK, আপনার প্রকল্পের উপরে একটি .sln বা .slnx ফাইল এবং একটি OpenAI-সামঞ্জস্যপূর্ণ LLM এন্ডপয়েন্ট প্রয়োজন।</value>
+	</data>
+  <data name="Add the package to the project you want tests for:" xml:space="preserve">
+		<value>যে প্রকল্পের জন্য টেস্ট চান সেখানে প্যাকেজটি যোগ করুন:</value>
+	</data>
+  <data name="Build once. This creates aisettings.json next to your project." xml:space="preserve">
+		<value>একবার বিল্ড করুন। এটি আপনার প্রকল্পের পাশে aisettings.json তৈরি করে।</value>
+	</data>
+  <data name="Point aiConfiguration in aisettings.json at your model, for example a local Ollama server:" xml:space="preserve">
+		<value>aisettings.json-এ aiConfiguration আপনার মডেলের দিকে নির্দেশ করুন, উদাহরণস্বরূপ একটি স্থানীয় Ollama সার্ভার:</value>
+	</data>
+  <data name="Build again. New tests appear in tests/UnitTests/[YourProject].Tests." xml:space="preserve">
+		<value>আবার বিল্ড করুন। নতুন টেস্ট tests/UnitTests/[YourProject].Tests-এ দেখা যাবে।</value>
+	</data>
+  <data name="The source code of each method under test is sent to the configured endpoint. With a local server, nothing leaves your machine." xml:space="preserve">
+		<value>পরীক্ষাধীন প্রতিটি মেথডের সোর্স কোড কনফিগার করা এন্ডপয়েন্টে পাঠানো হয়। স্থানীয় সার্ভারের সাথে, কিছুই আপনার মেশিন ছেড়ে যায় না।</value>
+	</data>
+  <data name="C# only. Your project needs a .sln or .slnx file in a parent folder." xml:space="preserve">
+		<value>শুধুমাত্র C#। আপনার প্রকল্পের একটি প্যারেন্ট ফোল্ডারে .sln বা .slnx ফাইল প্রয়োজন।</value>
+	</data>
+  <data name="Test quality depends on the model. Read the generated tests before you rely on them." xml:space="preserve">
+		<value>টেস্টের মান মডেলের উপর নির্ভর করে। নির্ভর করার আগে তৈরি করা টেস্ট পড়ুন।</value>
+	</data>
+  <data name="Full documentation, CLI options and configuration reference in the README on GitHub." xml:space="preserve">
+		<value>GitHub-এ README-তে সম্পূর্ণ ডকুমেন্টেশন, CLI অপশন এবং কনফিগারেশন রেফারেন্স।</value>
+	</data>
+  <data name="View on GitHub" xml:space="preserve">
+		<value>GitHub-এ দেখুন</value>
+	</data>
+  <data name="Not available yet." xml:space="preserve">
+		<value>এখনও উপলব্ধ নয়।</value>
+	</data>
+  <data name="Tailored cover letters from a job ad and your CV." xml:space="preserve">
+		<value>চাকরির বিজ্ঞাপন এবং আপনার CV থেকে উপযোগী কভার লেটার।</value>
+	</data>
+  <data name="LetterLoom compares the job ad with your CV, shows missing skills and writes a cover letter for that specific role - with local AI on your PC or your own API." xml:space="preserve">
+		<value>LetterLoom চাকরির বিজ্ঞাপনের সাথে আপনার CV তুলনা করে, অনুপস্থিত দক্ষতা দেখায় এবং সেই নির্দিষ্ট ভূমিকার জন্য একটি কভার লেটার লেখে - আপনার PC-তে স্থানীয় AI বা আপনার নিজের API দিয়ে।</value>
+	</data>
+  <data name="Fills in the missing translations of your .resx files every time you build." xml:space="preserve">
+		<value>প্রতিবার বিল্ড করার সময় আপনার .resx ফাইলের অনুপস্থিত অনুবাদ পূরণ করে।</value>
+	</data>
+  <data name="An MSBuild task that creates missing language files and translates only the gaps with any OpenAI-compatible LLM - placeholders stay intact, existing translations are never touched." xml:space="preserve">
+		<value>একটি MSBuild টাস্ক যা অনুপস্থিত ভাষা ফাইল তৈরি করে এবং যেকোনো OpenAI-সামঞ্জস্যপূর্ণ LLM দিয়ে শুধুমাত্র ফাঁকগুলো অনুবাদ করে - প্লেসহোল্ডার অক্ষত থাকে, বিদ্যমান অনুবাদ কখনও স্পর্শ করা হয় না।</value>
+	</data>
+  <data name="Unit tests for your C# code that already compile, written by an LLM." xml:space="preserve">
+		<value>আপনার C# কোডের জন্য ইউনিট টেস্ট যা ইতিমধ্যে কম্পাইল হয়, একটি LLM দ্বারা লেখা।</value>
+	</data>
+  <data name="Analyses your code with the C# compiler, gives the model a fixed test skeleton and keeps only tests that build - from your build (NuGet) or from the netai command line." xml:space="preserve">
+		<value>C# কম্পাইলার দিয়ে আপনার কোড বিশ্লেষণ করে, মডেলকে একটি নির্দিষ্ট টেস্ট স্কেলিটন দেয় এবং শুধুমাত্র বিল্ড হওয়া টেস্ট রাখে - আপনার বিল্ড (NuGet) থেকে বা netai কমান্ড লাইন থেকে।</value>
+	</data>
+  <data name="Fit check and missing skills before you write" xml:space="preserve">
+		<value>লেখার আগে মানানসইতা পরীক্ষা এবং অনুপস্থিত দক্ষতা</value>
+	</data>
+  <data name="Gap questions extend your CV" xml:space="preserve">
+		<value>ফাঁক প্রশ্ন আপনার CV সম্প্রসারিত করে</value>
+	</data>
+  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
+		<value>স্থানীয় AI, বিনামূল্যের বিটা ক্লাউড বা আপনার নিজের API</value>
+	</data>
+  <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
+		<value>৫টি কভার লেটার বিনামূল্যে, তারপর EUR 39 এককালীন</value>
+	</data>
+  <data name="Creates missing satellite .resx files" xml:space="preserve">
+		<value>অনুপস্থিত স্যাটেলাইট .resx ফাইল তৈরি করে</value>
+	</data>
+  <data name="Translates only empty or missing entries" xml:space="preserve">
+		<value>শুধুমাত্র খালি বা অনুপস্থিত এন্ট্রি অনুবাদ করে</value>
+	</data>
+  <data name="Discards translations with broken placeholders" xml:space="preserve">
+		<value>ভাঙা প্লেসহোল্ডারসহ অনুবাদ বাতিল করে</value>
+	</data>
+  <data name="Local server or hosted API" xml:space="preserve">
+		<value>স্থানীয় সার্ভার বা হোস্ট করা API</value>
+	</data>
+  <data name="xUnit, NUnit or MSTest with Moq, NSubstitute or FakeItEasy" xml:space="preserve">
+		<value>xUnit, NUnit বা MSTest, Moq, NSubstitute বা FakeItEasy-সহ</value>
+	</data>
+  <data name="Build errors go back to the model for repair" xml:space="preserve">
+		<value>বিল্ড ত্রুটি মেরামতের জন্য মডেলে ফিরে যায়</value>
+	</data>
+  <data name="Skips methods that already have tests" xml:space="preserve">
+		<value>যেসব মেথডের ইতিমধ্যে টেস্ট আছে সেগুলো বাদ দেয়</value>
+	</data>
+  <data name="Runs on every build or on demand" xml:space="preserve">
+		<value>প্রতিটি বিল্ডে বা চাহিদামতো চলে</value>
+	</data>
+  <data name="Windows 10/11 - try it for free - no registration required" xml:space="preserve">
+		<value>Windows 10/11 - বিনামূল্যে চেষ্টা করুন - কোনো নিবন্ধন প্রয়োজন নেই</value>
+	</data>
+  <data name="2 cloud cover letters per day included" xml:space="preserve">
+		<value>প্রতিদিন ২টি ক্লাউড কভার লেটার অন্তর্ভুক্ত</value>
+	</data>
+  <data name="Download LetterLoom and use it without a license for as long as you like. Without a license, every cover letter is shown as a" xml:space="preserve">
+		<value>LetterLoom ডাউনলোড করুন এবং যতক্ষণ চান লাইসেন্স ছাড়াই ব্যবহার করুন। লাইসেন্স ছাড়া, প্রতিটি কভার লেটার একটি হিসেবে দেখানো হয়</value>
+	</data>
+  <data name="partially redacted preview image with watermark" xml:space="preserve">
+		<value>ওয়াটারমার্কসহ আংশিকভাবে অস্পষ্ট করা প্রিভিউ ছবি</value>
+	</data>
+  <data name="In addition, you can create" xml:space="preserve">
+		<value>এছাড়াও, আপনি তৈরি করতে পারেন</value>
+	</data>
+  <data name="2 cover letters per day via the free cloud" xml:space="preserve">
+		<value>বিনামূল্যের ক্লাউডের মাধ্যমে প্রতিদিন ২টি কভার লেটার</value>
+	</data>
+  <data name="- no API key, no local model needed. This way you can see what LetterLoom can do and then decide whether you want to unlock the full text for a one-time EUR 39." xml:space="preserve">
+		<value>- কোনো API কী, কোনো স্থানীয় মডেল প্রয়োজন নেই। এভাবে আপনি দেখতে পারেন LetterLoom কী করতে পারে এবং তারপর সিদ্ধান্ত নিতে পারেন আপনি এককালীন EUR 39-এ পূর্ণ টেক্সট আনলক করতে চান কি না।</value>
+	</data>
+  <data name="Free preview, no time limit" xml:space="preserve">
+		<value>বিনামূল্যে প্রিভিউ, কোনো সময়সীমা নেই</value>
+	</data>
+  <data name="Yes. You can download LetterLoom and use it without a time limit. Without a license, cover letters are shown as a" xml:space="preserve">
+		<value>হ্যাঁ। আপনি LetterLoom ডাউনলোড করতে পারেন এবং কোনো সময়সীমা ছাড়াই ব্যবহার করতে পারেন। লাইসেন্স ছাড়া, কভার লেটার একটি হিসেবে দেখানো হয়</value>
+	</data>
+  <data name="partially redacted preview with watermark" xml:space="preserve">
+		<value>ওয়াটারমার্কসহ আংশিকভাবে অস্পষ্ট করা প্রিভিউ</value>
+	</data>
+  <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
+		<value>, এবং পূর্ণ টেক্সট কপি করা লক করা থাকে। বিনামূল্যের ক্লাউড আপনাকে নিজের মডেল ছাড়াই প্রতিদিন ২টি কভার লেটার তৈরি করতে দেয়। এটি বিনামূল্যের হোস্ট করা মডেল ব্যবহার করে, তাই গতি ও মান পরিবর্তিত হতে পারে। EUR 39-এর লাইসেন্সের সাথে, আপনি পূর্ণ টেক্সট পান।</value>
+	</data>
+  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
+		<value>। ভোক্তাদের জন্য ১৪ দিনের প্রত্যাহারের অধিকার প্রযোজ্য। যেহেতু আপনি আগে থেকেই LetterLoom বিনামূল্যে পরীক্ষা করতে পারেন, তাই কেনার আগে ট্রায়াল ব্যবহার করার সুপারিশ করি।</value>
+	</data>
+  <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
+		<value>LetterLoom যতক্ষণ চান পরীক্ষা করুন এবং যেকোনো সময় এককালীন পেমেন্টে পূর্ণ কভার লেটার আনলক করুন - প্রধান সংস্করণের মধ্যে সব আপডেটসহ। কোনো মাসিক খরচ নেই, কোনো চুক্তির বাধ্যবাধকতা নেই।</value>
+	</data>
+  <data name="Download LetterLoom and try it for free - no registration, no time limit." xml:space="preserve">
+		<value>LetterLoom ডাউনলোড করুন এবং বিনামূল্যে চেষ্টা করুন - কোনো নিবন্ধন নেই, কোনো সময়সীমা নেই।</value>
+	</data>
+  <data name="Not sure yet? Download LetterLoom and try it for free before you decide: a redacted preview of every cover letter and 2 cloud cover letters per day." xml:space="preserve">
+		<value>এখনও নিশ্চিত নন? সিদ্ধান্ত নেওয়ার আগে LetterLoom ডাউনলোড করুন এবং বিনামূল্যে চেষ্টা করুন: প্রতিটি কভার লেটারের একটি অস্পষ্ট প্রিভিউ এবং প্রতিদিন ২টি ক্লাউড কভার লেটার।</value>
+	</data>
+  <data name="Free to try, full text for EUR 39 one-time" xml:space="preserve">
+		<value>চেষ্টা করতে বিনামূল্যে, পূর্ণ টেক্সটের জন্য EUR 39 এককালীন</value>
+	</data>
+  <data name="find any photo or video" xml:space="preserve">
+		<value>যেকোনো ছবি বা ভিডিও খুঁজুন</value>
+	</data>
+  <data name="Find your photos and videos" xml:space="preserve">
+		<value>আপনার ছবি এবং ভিডিও খুঁজুন</value>
+	</data>
+  <data name="the way you remember them" xml:space="preserve">
+		<value>যেভাবে আপনি সেগুলো মনে রেখেছেন</value>
+	</data>
+  <data name="Find any photo or video by who is in it, when and where it was taken, and what it shows." xml:space="preserve">
+		<value>কে সেখানে আছে, কখন ও কোথায় তোলা হয়েছে এবং এতে কী দেখানো হয়েছে তা দিয়ে যেকোনো ছবি বা ভিডিও খুঁজুন।</value>
+	</data>
+  <data name="Search your photos and videos the way you would describe them. Faces, content and places are analyzed on your PC; an AI model is optional." xml:space="preserve">
+		<value>আপনি যেভাবে বর্ণনা করবেন সেভাবেই আপনার ছবি ও ভিডিও অনুসন্ধান করুন। মুখ, কনটেন্ট এবং স্থান আপনার PC-তে বিশ্লেষণ করা হয়; একটি AI মডেল ঐচ্ছিক।</value>
+	</data>
+  <data name="Search by person, place, date and content" xml:space="preserve">
+		<value>ব্যক্তি, স্থান, তারিখ ও কনটেন্ট অনুযায়ী অনুসন্ধান</value>
+	</data>
+  <data name="Face recognition runs on your PC" xml:space="preserve">
+		<value>মুখ শনাক্তকরণ আপনার PC-তে চলে</value>
+	</data>
+  <data name="Sorts videos, recognizes series and movies" xml:space="preserve">
+		<value>ভিডিও সাজায়, সিরিজ ও সিনেমা শনাক্ত করে</value>
+	</data>
+  <data name="Free for up to 500 files, unlimited for EUR 39 one-time" xml:space="preserve">
+		<value>৫০০ ফাইল পর্যন্ত বিনামূল্যে, EUR 39 এককালীনে আনলিমিটেড</value>
+	</data>
+  <data name="The download will be available here shortly." xml:space="preserve">
+		<value>ডাউনলোড শীঘ্রই এখানে উপলব্ধ হবে।</value>
+	</data>
+  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
+		<value>Windows 10 (সংস্করণ 1809) বা নতুন - আপনার ফাইল অপরিবর্তিত থাকে</value>
+	</data>
+  <data name="Press Ctrl+K and type:" xml:space="preserve">
+		<value>Ctrl+K চাপুন এবং টাইপ করুন:</value>
+	</data>
+  <data name="Sabine on summer vacation" xml:space="preserve">
+		<value>গ্রীষ্মকালীন ছুটিতে Sabine</value>
+	</data>
+  <data name="Once you have named Sabine's face, the app shows what it understood: the person, the summer months and the content. Below that, it lists the matching photos and videos. If nothing fits well, it tells you and offers the closest items." xml:space="preserve">
+		<value>একবার আপনি Sabine-এর মুখের নাম দিলে, অ্যাপটি দেখায় এটি কী বুঝেছে: ব্যক্তি, গ্রীষ্মের মাসগুলো এবং কনটেন্ট। এর নিচে, এটি মিলে যাওয়া ছবি ও ভিডিওর তালিকা দেয়। যদি কিছু ভালোভাবে না মেলে, এটি আপনাকে জানায় এবং সবচেয়ে কাছাকাছি আইটেমগুলো প্রস্তাব করে।</value>
+	</data>
+  <data name="Finds content" xml:space="preserve">
+		<value>কনটেন্ট খুঁজে বের করে</value>
+	</data>
+  <data name="Type what you want to see, such as 'snow 2021', in your own language." xml:space="preserve">
+		<value>আপনি যা দেখতে চান তা আপনার নিজের ভাষায় টাইপ করুন, যেমন 'snow 2021'।</value>
+	</data>
+  <data name="Finds people" xml:space="preserve">
+		<value>মানুষ খুঁজে বের করে</value>
+	</data>
+  <data name="Similar faces are grouped. You name a group and confirm further suggestions." xml:space="preserve">
+		<value>মিলতে থাকা মুখগুলো দলে দলে সাজানো হয়। আপনি একটি দলের নাম দেন এবং পরবর্তী প্রস্তাবগুলো নিশ্চিত করেন।</value>
+	</data>
+  <data name="Finds places" xml:space="preserve">
+		<value>স্থান খুঁজে বের করে</value>
+	</data>
+  <data name="The GPS position stored in a file becomes a place name, so 'Rome' finds your Rome photos." xml:space="preserve">
+		<value>ফাইলে সংরক্ষিত GPS অবস্থান একটি স্থানের নামে পরিণত হয়, তাই 'Rome' আপনার রোমের ছবিগুলো খুঁজে পায়।</value>
+	</data>
+  <data name="Sorts your videos" xml:space="preserve">
+		<value>আপনার ভিডিও সাজায়</value>
+	</data>
+  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
+		<value>এপিসোড, সিনেমা, সংক্ষিপ্ত ভিডিও, ডকুমেন্টারি এবং আপনার নিজের রেকর্ডিং আলাদা রাখা হয়।</value>
+	</data>
+  <data name="Recognizes series and movies" xml:space="preserve">
+		<value>সিরিজ ও সিনেমা শনাক্ত করে</value>
+	</data>
+  <data name="Adds the title, season and episode. This works best with an AI model." xml:space="preserve">
+		<value>শিরোনাম, সিজন এবং এপিসোড যোগ করে। এটি একটি AI মডেলের সাথে সবচেয়ে ভালো কাজ করে।</value>
+	</data>
+  <data name="Download and run the installer or the portable version." xml:space="preserve">
+		<value>ইনস্টলার বা পোর্টেবল সংস্করণ ডাউনলোড করে চালান।</value>
+	</data>
+  <data name="On the Images page, click 'Download AI components'. This is a one-time download of roughly half a gigabyte." xml:space="preserve">
+		<value>Images পৃষ্ঠায়, 'Download AI components' ক্লিক করুন। এটি প্রায় অর্ধেক গিগাবাইটের এককালীন ডাউনলোড।</value>
+	</data>
+  <data name="Drag a folder onto the window or add it under Collections. Subfolders are included." xml:space="preserve">
+		<value>একটি ফোল্ডার উইন্ডোতে টেনে আনুন বা Collections-এর অধীনে যোগ করুন। সাবফোল্ডারগুলো অন্তর্ভুক্ত।</value>
+	</data>
+  <data name="When the analysis is done, open the People tab and name a few faces." xml:space="preserve">
+		<value>বিশ্লেষণ শেষ হলে, People ট্যাব খুলুন এবং কয়েকটি মুখের নাম দিন।</value>
+	</data>
+  <data name="Press Ctrl+K and search." xml:space="preserve">
+		<value>Ctrl+K চাপুন এবং অনুসন্ধান করুন।</value>
+	</data>
+  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
+		<value>ঐচ্ছিক: Setup-এ একটি AI মডেল বেছে নিন। তখন অ্যাপটি আরও জটিল অনুসন্ধান বুঝতে পারে এবং আরও ভিডিও শনাক্ত করে। এটি ছাড়াও অনুসন্ধান কাজ করে।</value>
+	</data>
+  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
+		<value>সেই PC-তে ইন্টারনেট নেই? চালানোর আগে সেটআপ ফাইলের পাশে অফলাইন প্যাকেজটি আনপ্যাক করুন।</value>
+	</data>
+  <data name="Download offline package" xml:space="preserve">
+		<value>অফলাইন প্যাকেজ ডাউনলোড করুন</value>
+	</data>
+  <data name="When you reach the free limit, everything already in your library stays available." xml:space="preserve">
+		<value>যখন আপনি বিনামূল্যের সীমায় পৌঁছাবেন, আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
+	</data>
+  <data name="Free version" xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণ</value>
+	</data>
+  <data name="Up to 2 collections (folders you add)" xml:space="preserve">
+		<value>২টি কালেকশন পর্যন্ত (আপনি যে ফোল্ডার যোগ করেন)</value>
+	</data>
+  <data name="500 photos and videos in total" xml:space="preserve">
+		<value>মোট ৫০০টি ছবি ও ভিডিও</value>
+	</data>
+  <data name="Unlimited collections, photos and videos" xml:space="preserve">
+		<value>আনলিমিটেড কালেকশন, ছবি ও ভিডিও</value>
+	</data>
+  <data name="Lifetime license for one user" xml:space="preserve">
+		<value>একজন ব্যবহারকারীর জন্য আজীবন লাইসেন্স</value>
+	</data>
+  <data name="All updates within the same major version" xml:space="preserve">
+		<value>একই প্রধান সংস্করণের মধ্যে সব আপডেট</value>
+	</data>
+  <data name="Your files stay untouched." xml:space="preserve">
+		<value>আপনার ফাইল অপরিবর্তিত থাকে।</value>
+	</data>
+  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
+		<value>অ্যাপটি সেগুলো সরায় না, নাম পরিবর্তন করে না বা পরিবর্তন করে না; এটি নিজের লাইব্রেরি রাখে।</value>
+	</data>
+  <data name="Local by default." xml:space="preserve">
+		<value>ডিফল্টভাবে স্থানীয়।</value>
+	</data>
+  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
+		<value>মুখ শনাক্তকরণ, কনটেন্ট অনুসন্ধান এবং স্থানের নাম আপনার PC-তে চলে।</value>
+	</data>
+  <data name="Online AI model, only if you set one up:" xml:space="preserve">
+		<value>অনলাইন AI মডেল, শুধুমাত্র আপনি একটি সেট আপ করলে:</value>
+	</data>
+  <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
+		<value>প্রদানকারী আপনার অনুসন্ধান টেক্সট এবং ফাইল শনাক্ত করতে ফাইল ও ফোল্ডারের নাম, ক্যাপশন এবং সাবটাইটেলের শুরু ইত্যাদি বিবরণ পান। নতুন ভিডিও প্রতিটি স্ক্যানের পরে স্বয়ংক্রিয়ভাবে পাঠানো হয়; আপনি Settings-এ এটি বন্ধ করতে পারেন। স্থির ফ্রেম শুধুমাত্র আপনি চালু করলেই পাঠানো হয়।</value>
+	</data>
+  <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধান, শুধুমাত্র আপনার নিজের Brave Search বা Tavily কী দিয়ে:</value>
+	</data>
+  <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
+		<value>পরিষেবাটি শিরোনাম, পারফরমারদের নাম, ক্যাপশন এবং কীওয়ার্ড থেকে তৈরি অনুসন্ধান পদ গ্রহণ করে।</value>
+	</data>
+  <data name="Names of people:" xml:space="preserve">
+		<value>মানুষের নাম:</value>
+	</data>
+  <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
+		<value>আপনার ব্যক্তিগত মানুষের তালিকা অনলাইন পরিষেবাগুলোতে পাঠানো হয় না। একটি নাম তবুও পাঠানো হতে পারে যদি আপনি অনলাইন মডেল দিয়ে অনুসন্ধানে টাইপ করেন, অথবা এটি ফাইলের নাম, ফোল্ডারের নাম বা ক্যাপশনে উপস্থিত থাকে। পাবলিক হিসেবে চিহ্নিত মানুষের জন্য, অ্যাপটি Wikidata-তে জন্ম তারিখ খুঁজতে পারে।</value>
+	</data>
+  <data name="Hardware:" xml:space="preserve">
+		<value>হার্ডওয়্যার:</value>
+	</data>
+  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
+		<value>একটি স্থানীয় AI মডেলের কমপক্ষে 16 GB মেমরি এবং 10-20 GB ফাঁকা ডিস্ক স্পেস প্রয়োজন। কিছু মডেলের উপযুক্ত গ্রাফিক্স কার্ড এবং আলাদা Strata অ্যাপও প্রয়োজন। Setup আপনার PC পরীক্ষা করে এবং কী মানানসই তা দেখায়।</value>
+	</data>
+  <data name="Recognition makes mistakes." xml:space="preserve">
+		<value>শনাক্তকরণ ভুল করে।</value>
+	</data>
+  <data name="You can correct names, titles and video types by hand." xml:space="preserve">
+		<value>আপনি নাম, শিরোনাম এবং ভিডিওর ধরন ম্যানুয়ালি সংশোধন করতে পারেন।</value>
+	</data>
+  <data name="Interface languages:" xml:space="preserve">
+		<value>ইন্টারফেসের ভাষা:</value>
+	</data>
+  <data name="Local - Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>স্থানীয় - Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Runs with the separate Strata app. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>আলাদা Strata অ্যাপের সাথে চলে। গ্রাফিক্স কার্ড ব্যবহার করে, বাকিটা RAM থেকে চলে।</value>
+	</data>
+  <data name="NVIDIA RTX or recent AMD card, 4+ GB VRAM (12 GB recommended)" xml:space="preserve">
+		<value>NVIDIA RTX বা সাম্প্রতিক AMD কার্ড, 4+ GB VRAM (12 GB প্রস্তাবিত)</value>
+	</data>
+  <data name="For RTX and recent AMD cards" xml:space="preserve">
+		<value>RTX এবং সাম্প্রতিক AMD কার্ডের জন্য</value>
+	</data>
+  <data name="Coming with the next update" xml:space="preserve">
+		<value>পরবর্তী আপডেটে আসছে</value>
+	</data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+		<value>। CV, চাকরির বিজ্ঞাপন এবং কভার লেটার আপনার হার্ড ড্রাইভে একটি স্থানীয় SQLite ডেটাবেসে সংরক্ষিত হয়। কোনো নিবন্ধন নেই এবং কোনো টেলিমেট্রি নেই। আপনি বিনামূল্যের ক্লাউড ব্যবহার করলে বা নিজের API সংযুক্ত করলে, CV এবং চাকরির বিজ্ঞাপন সেই AI প্রদানকারীর কাছে পাঠানো হয়।</value>
+	</data>
+  <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
+		<value>ইংরেজি, রুশ, আরবি এবং ঐতিহ্যবাহী চীনা</value>
+	</data>
+  <data name="The four setup variants" xml:space="preserve">
+		<value>চারটি সেটআপ ভ্যারিয়েন্ট</value>
+	</data>
+  <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
+		<value>C#-এ লেখা ডেস্কটপ অ্যাপ ও লাইব্রেরি, WPF এবং Blazor-সহ।</value>
+	</data>
+  <data name="Forgot password" xml:space="preserve">
+		<value>পাসওয়ার্ড ভুলে গেছেন</value>
+	</data>
+  <data name="Forgot password?" xml:space="preserve">
+		<value>পাসওয়ার্ড ভুলে গেছেন?</value>
+	</data>
+  <data name="Reset password" xml:space="preserve">
+		<value>পাসওয়ার্ড রিসেট করুন</value>
+	</data>
+  <data name="If the email address exists, a reset link has been sent." xml:space="preserve">
+		<value>ইমেইল ঠিকানাটি বিদ্যমান থাকলে, একটি রিসেট লিংক পাঠানো হয়েছে।</value>
+	</data>
+  <data name="Email address" xml:space="preserve">
+		<value>ইমেইল ঠিকানা</value>
+	</data>
+  <data name="Request link" xml:space="preserve">
+		<value>লিংক অনুরোধ করুন</value>
+	</data>
+  <data name="Back to sign in" xml:space="preserve">
+		<value>সাইন ইনে ফিরুন</value>
+	</data>
+  <data name="Sign in" xml:space="preserve">
+		<value>সাইন ইন</value>
+	</data>
+  <data name="Sign in here" xml:space="preserve">
+		<value>এখানে সাইন ইন করুন</value>
+	</data>
+  <data name="Password" xml:space="preserve">
+		<value>পাসওয়ার্ড</value>
+	</data>
+  <data name="Stay signed in" xml:space="preserve">
+		<value>সাইন ইন থাকুন</value>
+	</data>
+  <data name="Don't have an account yet?" xml:space="preserve">
+		<value>এখনও কোনো অ্যাকাউন্ট নেই?</value>
+	</data>
+  <data name="Register now" xml:space="preserve">
+		<value>এখনই নিবন্ধন করুন</value>
+	</data>
+  <data name="Register" xml:space="preserve">
+		<value>নিবন্ধন করুন</value>
+	</data>
+  <data name="Create account" xml:space="preserve">
+		<value>অ্যাকাউন্ট তৈরি করুন</value>
+	</data>
+  <data name="Confirm password" xml:space="preserve">
+		<value>পাসওয়ার্ড নিশ্চিত করুন</value>
+	</data>
+  <data name="Already have an account?" xml:space="preserve">
+		<value>ইতিমধ্যে একটি অ্যাকাউন্ট আছে?</value>
+	</data>
+  <data name="Set new password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড সেট করুন</value>
+	</data>
+  <data name="Create new password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড তৈরি করুন</value>
+	</data>
+  <data name="New password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড</value>
+	</data>
+  <data name="Change password" xml:space="preserve">
+		<value>পাসওয়ার্ড পরিবর্তন করুন</value>
+	</data>
+  <data name="Password changed. Redirecting..." xml:space="preserve">
+		<value>পাসওয়ার্ড পরিবর্তিত হয়েছে। পুনঃনির্দেশ করা হচ্ছে...</value>
+	</data>
+  <data name="Current password" xml:space="preserve">
+		<value>বর্তমান পাসওয়ার্ড</value>
+	</data>
+  <data name="Confirm new password" xml:space="preserve">
+		<value>নতুন পাসওয়ার্ড নিশ্চিত করুন</value>
+	</data>
+  <data name="Update" xml:space="preserve">
+		<value>হালনাগাদ করুন</value>
+	</data>
+  <data name="My profile" xml:space="preserve">
+		<value>আমার প্রোফাইল</value>
+	</data>
+  <data name="Edit profile" xml:space="preserve">
+		<value>প্রোফাইল সম্পাদনা করুন</value>
+	</data>
+  <data name="Profile updated!" xml:space="preserve">
+		<value>প্রোফাইল হালনাগাদ হয়েছে!</value>
+	</data>
+  <data name="First name" xml:space="preserve">
+		<value>প্রথম নাম</value>
+	</data>
+  <data name="Last name" xml:space="preserve">
+		<value>শেষ নাম</value>
+	</data>
+  <data name="Questions, feedback, or a problem? Write to us - we usually respond within 1-2 business days." xml:space="preserve">
+		<value>প্রশ্ন, মতামত বা সমস্যা? আমাদের লিখুন - আমরা সাধারণত ১-২ কার্যদিবসের মধ্যে উত্তর দিই।</value>
+	</data>
+  <data name="Thank you! Your message has been sent." xml:space="preserve">
+		<value>ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে।</value>
+	</data>
+  <data name="Website (please leave empty)" xml:space="preserve">
+		<value>ওয়েবসাইট (অনুগ্রহ করে খালি রাখুন)</value>
+	</data>
+  <data name="Name" xml:space="preserve">
+		<value>নাম</value>
+	</data>
+  <data name="Email" xml:space="preserve">
+		<value>ইমেইল</value>
+	</data>
+  <data name="Subject" xml:space="preserve">
+		<value>বিষয়</value>
+	</data>
+  <data name="Message" xml:space="preserve">
+		<value>বার্তা</value>
+	</data>
+  <data name="Sending..." xml:space="preserve">
+		<value>পাঠানো হচ্ছে...</value>
+	</data>
+  <data name="Send message" xml:space="preserve">
+		<value>বার্তা পাঠান</value>
+	</data>
+  <data name="Please wait a moment and try again." xml:space="preserve">
+		<value>অনুগ্রহ করে একটু অপেক্ষা করে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="The message could not be sent." xml:space="preserve">
+		<value>বার্তাটি পাঠানো যায়নি।</value>
+	</data>
+  <data name="The message could not be sent: {0}" xml:space="preserve">
+		<value>বার্তাটি পাঠানো যায়নি: {0}</value>
+	</data>
+  <data name="Server error: {0}" xml:space="preserve">
+		<value>সার্ভার ত্রুটি: {0}</value>
+	</data>
+  <data name="Please enter your name." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার নাম লিখুন।</value>
+	</data>
+  <data name="The name must be 2-100 characters long." xml:space="preserve">
+		<value>নাম ২-১০০ অক্ষরের হতে হবে।</value>
+	</data>
+  <data name="Please enter your email address." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার ইমেইল ঠিকানা লিখুন।</value>
+	</data>
+  <data name="Please enter a valid email address." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি বৈধ ইমেইল ঠিকানা লিখুন।</value>
+	</data>
+  <data name="The email address must not exceed 200 characters." xml:space="preserve">
+		<value>ইমেইল ঠিকানা ২০০ অক্ষরের বেশি হতে পারবে না।</value>
+	</data>
+  <data name="Please enter a subject." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি বিষয় লিখুন।</value>
+	</data>
+  <data name="The subject must not exceed 150 characters." xml:space="preserve">
+		<value>বিষয় ১৫০ অক্ষরের বেশি হতে পারবে না।</value>
+	</data>
+  <data name="Please enter a message." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি বার্তা লিখুন।</value>
+	</data>
+  <data name="The message must be 10-4000 characters long." xml:space="preserve">
+		<value>বার্তা ১০-৪০০০ অক্ষরের হতে হবে।</value>
+	</data>
+  <data name="Please enter a password." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি পাসওয়ার্ড লিখুন।</value>
+	</data>
+  <data name="The password must be at least 6 characters long." xml:space="preserve">
+		<value>পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।</value>
+	</data>
+  <data name="Please confirm your password." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার পাসওয়ার্ড নিশ্চিত করুন।</value>
+	</data>
+  <data name="The passwords do not match." xml:space="preserve">
+		<value>পাসওয়ার্ডগুলো মেলে না।</value>
+	</data>
+  <data name="The Paddle checkout could not be loaded. Please check your internet connection." xml:space="preserve">
+		<value>Paddle চেকআউট লোড করা যায়নি। অনুগ্রহ করে আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন।</value>
+	</data>
+  <data name="Purchasing is not available yet. Please try again later." xml:space="preserve">
+		<value>ক্রয় এখনও উপলব্ধ নয়। অনুগ্রহ করে পরে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="The checkout could not be opened. Please try again later." xml:space="preserve">
+		<value>চেকআউট খোলা যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="Made with .NET 11 and Blazor WASM" xml:space="preserve">
+		<value>.NET 11 এবং Blazor WASM দিয়ে তৈরি</value>
+	</data>
+  <data name="FAQ" xml:space="preserve">
+		<value>সচরাচর জিজ্ঞাসা</value>
+	</data>
+  <data name="e.g." xml:space="preserve">
+		<value>যেমন</value>
+	</data>
+  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
+    <value>যাদের 32 GB RAM এবং 44 GB ফাঁকা স্টোরেজ আছে তারা বড় Qwen3 30B ব্যবহার করতে পারেন এবং আরও ভালো কভার লেটার পেতে পারেন। নিজের হার্ডওয়্যার ছাড়া সর্বোচ্চ গতির জন্য একটি API এন্ডপয়েন্ট উপযুক্ত (যেমন OpenAI, OpenRouter, Azure OpenAI বা স্থানীয় Ollama)। সেটআপ উইজার্ড স্বয়ংক্রিয়ভাবে আপনার হার্ডওয়্যার শনাক্ত করে সঠিক প্রিসেট প্রস্তাব করে।</value>
+  </data>
+  <data name="The three setup variants">
+    <value>তিনটি সেটআপ ভ্যারিয়েন্ট</value>
+  </data>
+  <data name="18 GB free disk space">
+    <value>18 GB ফাঁকা ডিস্ক স্পেস</value>
+  </data>
+  <data name="44 GB free disk space (for Qwen3 30B)">
+    <value>44 GB ফাঁকা ডিস্ক স্পেস (Qwen3 30B-এর জন্য)</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
+    <value>। CV, চাকরির বিজ্ঞাপন এবং কভার লেটার আপনার হার্ড ড্রাইভে একটি স্থানীয় SQLite ডেটাবেসে সংরক্ষিত হয়। কোনো ক্লাউড সংযোগ নেই, কোনো নিবন্ধন নেই এবং কোনো টেলিমেট্রি নেই। আপনি স্বেচ্ছায় একটি API সংযুক্ত করলেই শুধুমাত্র কনটেন্ট আপনার পছন্দের এন্ডপয়েন্টে পাঠানো হয়।</value>
+  </data>
+  <data name="German, English, Italian, and Russian">
+    <value>জার্মান, ইংরেজি, ইতালীয় এবং রুশ</value>
+  </data>
+  <data name="Desktop apps and libraries written in C# on .NET 11, with WPF and Blazor." xml:space="preserve">
+		<value>.NET 11-এ C#-এ লেখা ডেস্কটপ অ্যাপ ও লাইব্রেরি, WPF এবং Blazor-সহ।</value>
+	</data>
+  <data name="Sort photos and videos by the people in them." xml:space="preserve">
+		<value>ছবি ও ভিডিওতে থাকা মানুষ অনুযায়ী সেগুলো সাজান।</value>
+	</data>
+  <data name="Face recognition for your photo and video collection, processed locally on your PC." xml:space="preserve">
+		<value>আপনার ছবি ও ভিডিও সংগ্রহের জন্য মুখ শনাক্তকরণ, আপনার PC-তে স্থানীয়ভাবে প্রক্রিয়াকৃত।</value>
+	</data>
+  <data name="License" xml:space="preserve">
+		<value>লাইসেন্স</value>
+	</data>
+  <data name="Homepage" xml:space="preserve">
+		<value>হোমপেজ</value>
+	</data>
+  <data name="Documentation, feedback, changelog and legal." xml:space="preserve">
+		<value>ডকুমেন্টেশন, মতামত, পরিবর্তনলগ এবং আইনি।</value>
+	</data>
+  <data name="Getting started" xml:space="preserve">
+		<value>শুরু করা</value>
+	</data>
+  <data name="Open Setup and choose a preset (Local Large, Local Small or Your own API)." xml:space="preserve">
+		<value>Setup খুলুন এবং একটি প্রিসেট বেছে নিন (Local Large, Local Small বা Your own API)।</value>
+	</data>
+  <data name="Wait until both models show a green checkmark." xml:space="preserve">
+		<value>উভয় মডেল সবুজ টিকচিহ্ন দেখানো পর্যন্ত অপেক্ষা করুন।</value>
+	</data>
+  <data name="Start the LLM engine in the sidebar." xml:space="preserve">
+		<value>সাইডবারে LLM ইঞ্জিন চালু করুন।</value>
+	</data>
+  <data name="On Vacancies, add a URL or paste a job ad." xml:space="preserve">
+		<value>Vacancies-এ একটি URL যোগ করুন বা একটি চাকরির বিজ্ঞাপন পেস্ট করুন।</value>
+	</data>
+  <data name="Open Setup" xml:space="preserve">
+		<value>Setup খুলুন</value>
+	</data>
+  <data name="Feedback and error reporting" xml:space="preserve">
+		<value>মতামত এবং ত্রুটি রিপোর্টিং</value>
+	</data>
+  <data name="Found a bug? Missing a feature? Please send us a short message." xml:space="preserve">
+		<value>বাগ পেয়েছেন? কোনো বৈশিষ্ট্য অনুপস্থিত? অনুগ্রহ করে আমাদের একটি সংক্ষিপ্ত বার্তা পাঠান।</value>
+	</data>
+  <data name="Send email" xml:space="preserve">
+		<value>ইমেইল পাঠান</value>
+	</data>
+  <data name="Copy diagnostics" xml:space="preserve">
+		<value>ডায়াগনস্টিক কপি করুন</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines - no CV or job-ad data." xml:space="preserve">
+		<value>ডায়াগনস্টিকে সংস্করণ, OS, মডেলের অবস্থা এবং শেষ লগ লাইনগুলো থাকে - কোনো CV বা চাকরির বিজ্ঞাপনের ডেটা নয়।</value>
+	</data>
+  <data name="Changelog" xml:space="preserve">
+		<value>পরিবর্তনলগ</value>
+	</data>
+  <data name="First release." xml:space="preserve">
+		<value>প্রথম মুক্তি।</value>
+	</data>
+  <data name="Full changelog" xml:space="preserve">
+		<value>সম্পূর্ণ পরিবর্তনলগ</value>
+	</data>
+  <data name="Privacy Policy" xml:space="preserve">
+		<value>গোপনীয়তা নীতি</value>
+	</data>
+  <data name="Diagnostic copied to clipboard." xml:space="preserve">
+		<value>ডায়াগনস্টিক ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+	</data>
+  <data name="Import CV from file" xml:space="preserve">
+		<value>ফাইল থেকে CV আমদানি করুন</value>
+	</data>
+  <data name="Paste your CV here or use [Import CV from file] to load a PDF/DOCX/TXT." xml:space="preserve">
+		<value>এখানে আপনার CV পেস্ট করুন বা একটি PDF/DOCX/TXT লোড করতে [Import CV from file] ব্যবহার করুন।</value>
+	</data>
+  <data name="Choose a file (.txt, .pdf, .docx) with your existing CV. The text will be extracted, then optionally structured by the AI into the standard markdown format." xml:space="preserve">
+		<value>আপনার বিদ্যমান CVসহ একটি ফাইল (.txt, .pdf, .docx) বেছে নিন। টেক্সট নিষ্কাশন করা হবে, তারপর ঐচ্ছিকভাবে AI দ্বারা মানক markdown ফরম্যাটে গঠন করা হবে।</value>
+	</data>
+  <data name="Browse..." xml:space="preserve">
+		<value>ব্রাউজ করুন...</value>
+	</data>
+  <data name="Raw text extracted ({0} chars). Click [Structure with AI] to convert it into the standard markdown format." xml:space="preserve">
+		<value>কাঁচা টেক্সট নিষ্কাশিত ({0} অক্ষর)। মানক markdown ফরম্যাটে রূপান্তর করতে [Structure with AI] ক্লিক করুন।</value>
+	</data>
+  <data name="Review the structured CV below, then click [Apply to CV] to save it." xml:space="preserve">
+		<value>নিচের গঠিত CV পর্যালোচনা করুন, তারপর সংরক্ষণ করতে [Apply to CV] ক্লিক করুন।</value>
+	</data>
+  <data name="Structure with AI" xml:space="preserve">
+		<value>AI দিয়ে গঠন করুন</value>
+	</data>
+  <data name="No text extracted from the file." xml:space="preserve">
+		<value>ফাইল থেকে কোনো টেক্সট নিষ্কাশন করা হয়নি।</value>
+	</data>
+  <data name="Read failed: {0}" xml:space="preserve">
+		<value>পড়া ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Structuring failed - no output." xml:space="preserve">
+		<value>গঠন ব্যর্থ হয়েছে - কোনো আউটপুট নেই।</value>
+	</data>
+  <data name="Structuring failed: {0}" xml:space="preserve">
+		<value>গঠন ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Imported CV applied and saved." xml:space="preserve">
+		<value>আমদানিকৃত CV প্রয়োগ ও সংরক্ষণ করা হয়েছে।</value>
+	</data>
+  <data name="The extracted text is too short ({0} words, at least {1} required)." xml:space="preserve">
+		<value>নিষ্কাশিত টেক্সট খুব সংক্ষিপ্ত ({0} শব্দ, কমপক্ষে {1} প্রয়োজন)।</value>
+	</data>
+  <data name="Activate the full version of LetterLoom." xml:space="preserve">
+		<value>LetterLoom-এর পূর্ণ সংস্করণ সক্রিয় করুন।</value>
+	</data>
+  <data name="Pro license active" xml:space="preserve">
+		<value>প্রো লাইসেন্স সক্রিয়</value>
+	</data>
+  <data name="All features are unlocked on this PC." xml:space="preserve">
+		<value>এই PC-তে সব বৈশিষ্ট্য আনলক করা আছে।</value>
+	</data>
+  <data name="License ID" xml:space="preserve">
+		<value>লাইসেন্স আইডি</value>
+	</data>
+  <data name="Customer" xml:space="preserve">
+		<value>গ্রাহক</value>
+	</data>
+  <data name="Tier" xml:space="preserve">
+		<value>স্তর</value>
+	</data>
+  <data name="Issued" xml:space="preserve">
+		<value>প্রদত্ত</value>
+	</data>
+  <data name="Expires" xml:space="preserve">
+		<value>মেয়াদোত্তীর্ণ</value>
+	</data>
+  <data name="Never" xml:space="preserve">
+		<value>কখনও নয়</value>
+	</data>
+  <data name="Actions" xml:space="preserve">
+		<value>কার্যক্রম</value>
+	</data>
+  <data name="Deactivating removes the license from this PC. You can activate it again at any time." xml:space="preserve">
+		<value>নিষ্ক্রিয় করলে এই PC থেকে লাইসেন্স সরে যায়। আপনি যেকোনো সময় এটি আবার সক্রিয় করতে পারেন।</value>
+	</data>
+  <data name="Deactivate on this PC" xml:space="preserve">
+		<value>এই PC-তে নিষ্ক্রিয় করুন</value>
+	</data>
+  <data name="Paste your license key here. You can find it in the email you received after purchase." xml:space="preserve">
+		<value>এখানে আপনার লাইসেন্স কী পেস্ট করুন। এটি ক্রয়ের পরে পাওয়া ইমেইলে পাবেন।</value>
+	</data>
+  <data name="Activate" xml:space="preserve">
+		<value>সক্রিয় করুন</value>
+	</data>
+  <data name="Buy license" xml:space="preserve">
+		<value>লাইসেন্স কিনুন</value>
+	</data>
+  <data name="Where do I get a license?" xml:space="preserve">
+		<value>আমি লাইসেন্স কোথায় পাব?</value>
+	</data>
+  <data name="Open the pricing page and complete the purchase via Paddle." xml:space="preserve">
+		<value>মূল্য পৃষ্ঠা খুলুন এবং Paddle-এর মাধ্যমে ক্রয় সম্পন্ন করুন।</value>
+	</data>
+  <data name="You will receive an email with your license key (usually within a few minutes)." xml:space="preserve">
+		<value>আপনি আপনার লাইসেন্স কীসহ একটি ইমেইল পাবেন (সাধারণত কয়েক মিনিটের মধ্যে)।</value>
+	</data>
+  <data name="Copy the key and paste it in the field above." xml:space="preserve">
+		<value>কী কপি করুন এবং উপরের ঘরে পেস্ট করুন।</value>
+	</data>
+  <data name="Click 'Activate' – done." xml:space="preserve">
+		<value>'Activate' ক্লিক করুন – সম্পন্ন।</value>
+	</data>
+  <data name="License activated successfully." xml:space="preserve">
+		<value>লাইসেন্স সফলভাবে সক্রিয় হয়েছে।</value>
+	</data>
+  <data name="Activation failed." xml:space="preserve">
+		<value>সক্রিয়করণ ব্যর্থ হয়েছে।</value>
+	</data>
+  <data name="Deactivate the license on this PC?" xml:space="preserve">
+		<value>এই PC-তে লাইসেন্স নিষ্ক্রিয় করবেন?</value>
+	</data>
+  <data name="License deactivated." xml:space="preserve">
+		<value>লাইসেন্স নিষ্ক্রিয় করা হয়েছে।</value>
+	</data>
+  <data name="The license key format is invalid. Please check for typos." xml:space="preserve">
+		<value>লাইসেন্স কী-এর ফরম্যাট অবৈধ। অনুগ্রহ করে বানান ভুল পরীক্ষা করুন।</value>
+	</data>
+  <data name="The license key is invalid or has been tampered with." xml:space="preserve">
+		<value>লাইসেন্স কী অবৈধ বা এতে কারচুপি করা হয়েছে।</value>
+	</data>
+  <data name="This license is for a different product." xml:space="preserve">
+		<value>এই লাইসেন্সটি ভিন্ন একটি পণ্যের জন্য।</value>
+	</data>
+  <data name="This license has expired." xml:space="preserve">
+		<value>এই লাইসেন্সের মেয়াদ শেষ হয়েছে।</value>
+	</data>
+  <data name="An error occurred while verifying the license." xml:space="preserve">
+		<value>লাইসেন্স যাচাই করার সময় একটি ত্রুটি ঘটেছে।</value>
+	</data>
+  <data name="Unknown error." xml:space="preserve">
+		<value>অজানা ত্রুটি।</value>
+	</data>
+  <data name="One-time payment. No subscription. No hidden costs." xml:space="preserve">
+		<value>এককালীন পেমেন্ট। কোনো সাবস্ক্রিপশন নেই। কোনো লুকানো খরচ নেই।</value>
+	</data>
+  <data name="One-time payment, incl. VAT" xml:space="preserve">
+		<value>এককালীন পেমেন্ট, VAT সহ</value>
+	</data>
+  <data name="Buy now in browser" xml:space="preserve">
+		<value>ব্রাউজারে এখনই কিনুন</value>
+	</data>
+  <data name="The checkout opens in your default browser. After purchase you will receive the license key by email." xml:space="preserve">
+		<value>চেকআউট আপনার ডিফল্ট ব্রাউজারে খোলে। ক্রয়ের পরে আপনি ইমেইলে লাইসেন্স কী পাবেন।</value>
+	</data>
+  <data name="What you get" xml:space="preserve">
+		<value>আপনি যা পান</value>
+	</data>
+  <data name="Local LLM support (no API costs)" xml:space="preserve">
+		<value>স্থানীয় LLM সমর্থন (কোনো API খরচ নেই)</value>
+	</data>
+  <data name="Bring your own API keys" xml:space="preserve">
+		<value>নিজের API কী আনুন</value>
+	</data>
+  <data name="German, English, Italian, Russian UI" xml:space="preserve">
+		<value>জার্মান, ইংরেজি, ইতালীয়, রুশ UI</value>
+	</data>
+  <data name="Already have a license?" xml:space="preserve">
+		<value>ইতিমধ্যে একটি লাইসেন্স আছে?</value>
+	</data>
+  <data name="Open the license dialog to activate the full version." xml:space="preserve">
+		<value>পূর্ণ সংস্করণ সক্রিয় করতে লাইসেন্স ডায়ালগ খুলুন।</value>
+	</data>
+  <data name="Runs with the Strata engine. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>Strata ইঞ্জিনের সাথে চলে। গ্রাফিক্স কার্ড ব্যবহার করে, বাকিটা RAM থেকে চলে।</value>
+	</data>
+  <data name="No token costs - privacy - fast on 12 GB graphics cards" xml:space="preserve">
+		<value>কোনো টোকেন খরচ নেই - গোপনীয়তা - 12 GB গ্রাফিক্স কার্ডে দ্রুত</value>
+	</data>
+  <data name="Strata must be installed - 11 GB disk - NVIDIA RTX or recent AMD card" xml:space="preserve">
+		<value>Strata ইনস্টল থাকতে হবে - 11 GB ডিস্ক - NVIDIA RTX বা সাম্প্রতিক AMD কার্ড</value>
+	</data>
+  <data name="Personal data" xml:space="preserve">
+		<value>ব্যক্তিগত ডেটা</value>
+	</data>
+  <data name="Used in the signature of every generated cover letter. These values belong to you as the user, not to the app vendor." xml:space="preserve">
+		<value>প্রতিটি তৈরি করা কভার লেটারের স্বাক্ষরে ব্যবহৃত হয়। এই মানগুলো ব্যবহারকারী হিসেবে আপনার, অ্যাপ বিক্রেতার নয়।</value>
+	</data>
+  <data name="Please fill in all three fields - otherwise cover letters will have an empty signature." xml:space="preserve">
+		<value>অনুগ্রহ করে তিনটি ঘরই পূরণ করুন - অন্যথায় কভার লেটারে খালি স্বাক্ষর থাকবে।</value>
+	</data>
+  <data name="Your full name" xml:space="preserve">
+		<value>আপনার পূর্ণ নাম</value>
+	</data>
+  <data name="City" xml:space="preserve">
+		<value>শহর</value>
+	</data>
+  <data name="City (no street)" xml:space="preserve">
+		<value>শহর (রাস্তা ছাড়া)</value>
+	</data>
+  <data name="Strata engine" xml:space="preserve">
+		<value>Strata ইঞ্জিন</value>
+	</data>
+  <data name="Strata runs .strata models such as Inkling 2 Mini. Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe or control\bin\strata.cmd from the Strata folder. On the first start Strata downloads its engine package, which can take several minutes." xml:space="preserve">
+		<value>Strata Inkling 2 Mini-এর মতো .strata মডেল চালায়। প্রথমে Strata অ্যাপ ইনস্টল করুন; এটি স্বয়ংক্রিয়ভাবে শনাক্ত হয়। অন্যথায় Strata ফোল্ডার থেকে strata-desktop.exe বা control\bin\strata.cmd নির্বাচন করুন। প্রথম শুরুর সময় Strata তার ইঞ্জিন প্যাকেজ ডাউনলোড করে, যা কয়েক মিনিট সময় নিতে পারে।</value>
+	</data>
+  <data name="Select Strata" xml:space="preserve">
+		<value>Strata নির্বাচন করুন</value>
+	</data>
+  <data name="Local (Strata)" xml:space="preserve">
+		<value>স্থানীয় (Strata)</value>
+	</data>
+  <data name="Download Inkling 2 Mini SQ-10 ({0})" xml:space="preserve">
+		<value>Inkling 2 Mini SQ-10 ডাউনলোড করুন ({0})</value>
+	</data>
+  <data name="Select own .strata file" xml:space="preserve">
+		<value>নিজের .strata ফাইল নির্বাচন করুন</value>
+	</data>
+  <data name="Path to Strata saved." xml:space="preserve">
+		<value>Strata-এর পাথ সংরক্ষিত হয়েছে।</value>
+	</data>
+  <data name="Strata model|*.strata" xml:space="preserve">
+		<value>Strata মডেল|*.strata</value>
+	</data>
+  <data name="Show as image with watermark" xml:space="preserve">
+		<value>ওয়াটারমার্কসহ ছবি হিসেবে দেখান</value>
+	</data>
+  <data name="Preview" xml:space="preserve">
+		<value>প্রিভিউ</value>
+	</data>
+  <data name="Preview with watermark" xml:space="preserve">
+		<value>ওয়াটারমার্কসহ প্রিভিউ</value>
+	</data>
+  <data name="Download image" xml:space="preserve">
+		<value>ছবি ডাউনলোড করুন</value>
+	</data>
+  <data name="Cover letter preview" xml:space="preserve">
+		<value>কভার লেটার প্রিভিউ</value>
+	</data>
+  <data name="Image could not be created." xml:space="preserve">
+		<value>ছবি তৈরি করা যায়নি।</value>
+	</data>
+  <data name="Image could not be created: {0}" xml:space="preserve">
+		<value>ছবি তৈরি করা যায়নি: {0}</value>
+	</data>
+  <data name="Image downloaded." xml:space="preserve">
+		<value>ছবি ডাউনলোড হয়েছে।</value>
+	</data>
+  <data name="Your personal data (name, email, city) is not set. Please fill it in under Setup → Personal data." xml:space="preserve">
+		<value>আপনার ব্যক্তিগত ডেটা (নাম, ইমেইল, শহর) সেট করা হয়নি। অনুগ্রহ করে Setup → Personal data-এর অধীনে এটি পূরণ করুন।</value>
+	</data>
+  <data name="Your CV is empty. Please fill it in on the CV page or import an existing CV first." xml:space="preserve">
+		<value>আপনার CV খালি। অনুগ্রহ করে CV পৃষ্ঠায় এটি পূরণ করুন বা প্রথমে একটি বিদ্যমান CV আমদানি করুন।</value>
+	</data>
+  <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
+		<value>Strata ইঞ্জিন প্রয়োজন। প্রায় 11 GB স্টোরেজ, 12 GB VRAM প্রস্তাবিত (RAM-সহ 4 GB থেকে)।</value>
+	</data>
+  <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
+		<value>প্রথমে Strata অ্যাপ ইনস্টল করুন; এটি স্বয়ংক্রিয়ভাবে শনাক্ত হয়। অন্যথায় strata-desktop.exe নির্বাচন করুন। প্রথম শুরুর সময় Strata তার ইঞ্জিন প্যাকেজ ডাউনলোড করে।</value>
+	</data>
+  <data name="llama-server" xml:space="preserve">
+		<value>llama-server</value>
+	</data>
+  <data name="({0} chars)" xml:space="preserve">
+		<value>({0} অক্ষর)</value>
+	</data>
+  <data name="CV files" xml:space="preserve">
+		<value>CV ফাইল</value>
+	</data>
+  <data name="Text files" xml:space="preserve">
+		<value>টেক্সট ফাইল</value>
+	</data>
+  <data name="PDF files" xml:space="preserve">
+		<value>PDF ফাইল</value>
+	</data>
+  <data name="Word files" xml:space="preserve">
+		<value>Word ফাইল</value>
+	</data>
+  <data name="File path is empty." xml:space="preserve">
+		<value>ফাইল পাথ খালি।</value>
+	</data>
+  <data name="File not found: {0}" xml:space="preserve">
+		<value>ফাইল পাওয়া যায়নি: {0}</value>
+	</data>
+  <data name="The legacy .doc format is not supported. Please open the file in Word and save it as .docx first." xml:space="preserve">
+		<value>পুরনো .doc ফরম্যাট সমর্থিত নয়। অনুগ্রহ করে ফাইলটি Word-এ খুলে প্রথমে .docx হিসেবে সংরক্ষণ করুন।</value>
+	</data>
+  <data name="File type '{0}' is not supported. Supported: .txt, .pdf, .docx" xml:space="preserve">
+		<value>ফাইলের ধরন '{0}' সমর্থিত নয়। সমর্থিত: .txt, .pdf, .docx</value>
+	</data>
+  <data name="Disk" xml:space="preserve">
+		<value>ডিস্ক</value>
+	</data>
+  <data name="API URL is missing." xml:space="preserve">
+		<value>API URL অনুপস্থিত।</value>
+	</data>
+  <data name="From:" xml:space="preserve">
+		<value>থেকে:</value>
+	</data>
+  <data name="API endpoint unreachable or configuration invalid." xml:space="preserve">
+		<value>API এন্ডপয়েন্টে পৌঁছানো যাচ্ছে না বা কনফিগারেশন অবৈধ।</value>
+	</data>
+  <data name="Out-of-memory fallback also failed: {0}" xml:space="preserve">
+		<value>আউট-অব-মেমরি ফলব্যাকও ব্যর্থ হয়েছে: {0}</value>
+	</data>
+  <data name="Strata engine not configured." xml:space="preserve">
+		<value>Strata ইঞ্জিন কনফিগার করা হয়নি।</value>
+	</data>
+  <data name="Strata could not be started (exit code {0})." xml:space="preserve">
+		<value>Strata চালু করা যায়নি (exit code {0})।</value>
+	</data>
+  <data name="If the email exists, a reset link has been sent." xml:space="preserve">
+		<value>ইমেইল বিদ্যমান থাকলে, একটি রিসেট লিংক পাঠানো হয়েছে।</value>
+	</data>
+  <data name="Back to login" xml:space="preserve">
+		<value>লগইনে ফিরুন</value>
+	</data>
+  <data name="Email is required." xml:space="preserve">
+		<value>ইমেইল প্রয়োজন।</value>
+	</data>
+  <data name="Invalid email address." xml:space="preserve">
+		<value>অবৈধ ইমেইল ঠিকানা।</value>
+	</data>
+  <data name="Login" xml:space="preserve">
+		<value>লগইন</value>
+	</data>
+  <data name="Log in" xml:space="preserve">
+		<value>লগ ইন</value>
+	</data>
+  <data name="No account yet?" xml:space="preserve">
+		<value>এখনও কোনো অ্যাকাউন্ট নেই?</value>
+	</data>
+  <data name="Password is required." xml:space="preserve">
+		<value>পাসওয়ার্ড প্রয়োজন।</value>
+	</data>
+  <data name="Log in here" xml:space="preserve">
+		<value>এখানে লগ ইন করুন</value>
+	</data>
+  <data name="Please confirm the password." xml:space="preserve">
+		<value>অনুগ্রহ করে পাসওয়ার্ড নিশ্চিত করুন।</value>
+	</data>
+  <data name="Passwords do not match." xml:space="preserve">
+		<value>পাসওয়ার্ড মেলে না।</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
+		<value>প্রশ্ন, মতামত বা সমস্যা? আমাদের লিখুন - আমরা সাধারণত ১-২ কার্যদিবসের মধ্যে উত্তর দিই।</value>
+	</data>
+  <data name="Thank you! Your message has been submitted." xml:space="preserve">
+		<value>ধন্যবাদ! আপনার বার্তা জমা দেওয়া হয়েছে।</value>
+	</data>
+  <data name="Sending ..." xml:space="preserve">
+		<value>পাঠানো হচ্ছে ...</value>
+	</data>
+  <data name="Please choose a subject." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি বিষয় বেছে নিন।</value>
+	</data>
+  <data name="ScrapeHintRateLimited" xml:space="preserve">
+		<value>সাইটটি অনুরোধ সীমিত করছে (HTTP 429)। অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+		<value>LinkedIn স্বয়ংক্রিয় অ্যাক্সেস অবরুদ্ধ করে। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintCaptcha" xml:space="preserve">
+		<value>সাইটটির একটি ক্যাপচা প্রয়োজন। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+		<value>সাইটটি {0} দ্বারা সুরক্ষিত এবং স্বয়ংক্রিয় অ্যাক্সেস অবরুদ্ধ করে। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintForbidden" xml:space="preserve">
+		<value>সাইটটি অ্যাক্সেস অস্বীকার করেছে (HTTP 403)। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintJsRequired" xml:space="preserve">
+		<value>পৃষ্ঠাটি শুধুমাত্র JavaScript দিয়ে কাজ করে এবং স্বয়ংক্রিয়ভাবে পড়া যায় না। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+		<value>পৃষ্ঠাটিতে খুব কম টেক্সট রয়েছে। অনুগ্রহ করে URL পরীক্ষা করুন বা বিজ্ঞাপনের টেক্সট ম্যানুয়ালি পেস্ট করুন।</value>
+	</data>
+  <data name="ScrapeHintHttpError" xml:space="preserve">
+		<value>সাইটটি একটি ত্রুটি ফেরত দিয়েছে (HTTP {0})। অনুগ্রহ করে URL পরীক্ষা করুন বা পরে আবার চেষ্টা করুন।</value>
+	</data>
+  <data name="ScrapeHintNetworkError" xml:space="preserve">
+		<value>পৃষ্ঠাটি লোড করা যায়নি: {0}</value>
+	</data>
+  <data name="ScrapeHintParseError" xml:space="preserve">
+		<value>পৃষ্ঠার কনটেন্ট পড়া যায়নি: {0}</value>
+	</data>
+  <data name="Please enter your current password." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার বর্তমান পাসওয়ার্ড লিখুন।</value>
+	</data>
+  <data name="Please enter a new password." xml:space="preserve">
+		<value>অনুগ্রহ করে একটি নতুন পাসওয়ার্ড লিখুন।</value>
+	</data>
+  <data name="Please enter your first name." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার প্রথম নাম লিখুন।</value>
+	</data>
+  <data name="Please enter your last name." xml:space="preserve">
+		<value>অনুগ্রহ করে আপনার শেষ নাম লিখুন।</value>
+	</data>
+  <data name="Distributor">
+    <value>বিতরণকারী</value>
+  </data>
+  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
+    <value>আপনার হার্ডওয়্যার Qwen3 30B-এর প্রয়োজনীয়তা পূরণ করে (32+ GB RAM, 20+ GB ফাঁকা স্টোরেজ)। সুপারিশ: Local - Qwen3 30B।</value>
+  </data>
+  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
+    <value>Qwen3 30B খুব বড়, তবে Qwen2.5 14B মানানসই (16+ GB RAM, 10+ GB ফাঁকা স্টোরেজ)। সুপারিশ: Local - Qwen2.5 14B।</value>
+  </data>
+  <data name="Download cancelled." xml:space="preserve">
+		<value>ডাউনলোড বাতিল করা হয়েছে।</value>
+	</data>
+  <data name="The download stopped receiving data. Start it again to resume." xml:space="preserve">
+		<value>ডাউনলোড ডেটা গ্রহণ করা বন্ধ করেছে। পুনরায় শুরু করতে এটি আবার চালু করুন।</value>
+	</data>
+  <data name="Settings" xml:space="preserve">
+		<value>সেটিংস</value>
+	</data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the Setup page." xml:space="preserve">
+		<value>অ্যাপটি কীভাবে আচরণ করে তা পরিবর্তনকারী বিকল্প। ইনস্টলেশন, মডেল এবং কী Setup পৃষ্ঠায় রয়েছে।</value>
+	</data>
+  <data name="Faces and persons" xml:space="preserve">
+		<value>মুখ ও ব্যক্তি</value>
+	</data>
+  <data name="Use performers from the web search for face suggestions" xml:space="preserve">
+		<value>মুখের প্রস্তাবের জন্য ওয়েব অনুসন্ধান থেকে পারফরমার ব্যবহার করুন</value>
+	</data>
+  <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
+		<value>পারফরমারদের নাম ক্যাপশনের মতো নামের ইঙ্গিত হিসেবে গণ্য হয়। যদি একটি ভিডিওতে ঠিক একজন অজানা ব্যক্তি থাকে এবং ঠিক একজন পারফরমার এখনও ব্যক্তি না হন, সেই ব্যক্তিকে তৈরি করে প্রস্তাব করা হয়। আপনি যে ব্যক্তিকে মুছে ফেলেন তাকে আবার তৈরি করা হয় না।</value>
+	</data>
+  <data name="Recompute face suggestions after a web search" xml:space="preserve">
+		<value>ওয়েব অনুসন্ধানের পরে মুখের প্রস্তাব পুনঃগণনা করুন</value>
+	</data>
+  <data name="A few seconds after a web search result was saved, the face suggestions are computed again." xml:space="preserve">
+		<value>একটি ওয়েব অনুসন্ধান ফলাফল সংরক্ষণের কয়েক সেকেন্ড পরে, মুখের প্রস্তাবগুলো পুনরায় গণনা করা হয়।</value>
+	</data>
+  <data name="Average a person's face over all frames of a video" xml:space="preserve">
+		<value>একটি ভিডিওর সব ফ্রেম জুড়ে একজন ব্যক্তির মুখের গড় করুন</value>
+	</data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+		<value>অন্যথায় সেরা একক ফ্রেম ব্যবহার করা হয়। এখন থেকে বিশ্লেষণ করা ভিডিওগুলোর জন্য প্রযোজ্য; বিদ্যমান ভিডিওগুলোর জন্য Setup পৃষ্ঠায় 'Analyze faces in all videos again' ব্যবহার করুন।</value>
+	</data>
+  <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
+		<value>একটি স্থানীয় API (যেমন এই PC-তে llama-server, Ollama বা LM Studio) সাধারণত কোনো API কী প্রয়োজন হয় না।</value>
+	</data>
+  <data name="Search" xml:space="preserve">
+		<value>অনুসন্ধান</value>
+	</data>
+  <data name="Search photos and videos, e.g. 'Sabine on summer vacation' or 'birthday Tom 2021'" xml:space="preserve">
+		<value>ছবি ও ভিডিও অনুসন্ধান করুন, যেমন 'Sabine on summer vacation' বা 'birthday Tom 2021'</value>
+	</data>
+  <data name="Finds photos and videos by people, time, place and content." xml:space="preserve">
+		<value>মানুষ, সময়, স্থান ও কনটেন্ট অনুযায়ী ছবি ও ভিডিও খুঁজে বের করে।</value>
+	</data>
+  <data name="Searching…" xml:space="preserve">
+		<value>অনুসন্ধান করা হচ্ছে…</value>
+	</data>
+  <data name="No clear match." xml:space="preserve">
+		<value>কোনো স্পষ্ট মিল নেই।</value>
+	</data>
+  <data name="Show the closest items" xml:space="preserve">
+		<value>সবচেয়ে কাছাকাছি আইটেমগুলো দেখান</value>
+	</data>
+  <data name="The app is optimized for {0}. Other models work too, but results and speed may vary." xml:space="preserve">
+		<value>অ্যাপটি {0}-এর জন্য অপ্টিমাইজ করা হয়েছে। অন্য মডেলগুলোও কাজ করে, তবে ফলাফল ও গতি পরিবর্তিত হতে পারে।</value>
+	</data>
+  <data name="Country names: Unicode CLDR (unicode.org), Unicode License V3." xml:space="preserve">
+		<value>দেশের নাম: Unicode CLDR (unicode.org), Unicode License V3।</value>
+	</data>
+  <data name="Collections" xml:space="preserve">
+		<value>কালেকশন</value>
+	</data>
+  <data name="All your collections in one place. Each one adds its images and videos to the library." xml:space="preserve">
+		<value>আপনার সব কালেকশন এক জায়গায়। প্রতিটি তার ছবি ও ভিডিও লাইব্রেরিতে যোগ করে।</value>
+	</data>
+  <data name="Category for new collections" xml:space="preserve">
+		<value>নতুন কালেকশনের জন্য বিভাগ</value>
+	</data>
+  <data name="Uncategorized" xml:space="preserve">
+		<value>অশ্রেণীবদ্ধ</value>
+	</data>
+  <data name="Add collection" xml:space="preserve">
+		<value>কালেকশন যোগ করুন</value>
+	</data>
+  <data name="Checking..." xml:space="preserve">
+		<value>পরীক্ষা করা হচ্ছে...</value>
+	</data>
+  <data name="{0} collections" xml:space="preserve">
+		<value>{0}টি কালেকশন</value>
+	</data>
+  <data name="Show categories" xml:space="preserve">
+		<value>বিভাগ দেখান</value>
+	</data>
+  <data name="Rename" xml:space="preserve">
+		<value>নাম পরিবর্তন করুন</value>
+	</data>
+  <data name="Delete category" xml:space="preserve">
+		<value>বিভাগ মুছুন</value>
+	</data>
+  <data name="New category" xml:space="preserve">
+		<value>নতুন বিভাগ</value>
+	</data>
+  <data name="Add a collection to start. Subfolders are included." xml:space="preserve">
+		<value>শুরু করতে একটি কালেকশন যোগ করুন। সাবফোল্ডারগুলো অন্তর্ভুক্ত।</value>
+	</data>
+  <data name="No collections in this category." xml:space="preserve">
+		<value>এই বিভাগে কোনো কালেকশন নেই।</value>
+	</data>
+  <data name="Folder not found" xml:space="preserve">
+		<value>ফোল্ডার পাওয়া যায়নি</value>
+	</data>
+  <data name="Category" xml:space="preserve">
+		<value>বিভাগ</value>
+	</data>
+  <data name="All categories are hidden by the filter." xml:space="preserve">
+		<value>ফিল্টার দ্বারা সব বিভাগ লুকানো হয়েছে।</value>
+	</data>
+  <data name="Collection added. Its images and videos are being indexed." xml:space="preserve">
+		<value>কালেকশন যোগ করা হয়েছে। এর ছবি ও ভিডিও ইনডেক্স করা হচ্ছে।</value>
+	</data>
+  <data name="Rescanning '{0}'..." xml:space="preserve">
+		<value>'{0}' পুনঃস্ক্যান করা হচ্ছে...</value>
+	</data>
+  <data name="A category with this name already exists." xml:space="preserve">
+		<value>এই নামের একটি বিভাগ ইতিমধ্যে বিদ্যমান।</value>
+	</data>
+  <data name="Delete the category '{0}'? Its collections stay and become uncategorized." xml:space="preserve">
+		<value>বিভাগ '{0}' মুছবেন? এর কালেকশনগুলো থেকে যাবে এবং অশ্রেণীবদ্ধ হয়ে যাবে।</value>
+	</data>
+  <data name="Last check: {0}" xml:space="preserve">
+		<value>শেষ পরীক্ষা: {0}</value>
+	</data>
+  <data name="Not checked yet" xml:space="preserve">
+		<value>এখনও পরীক্ষা করা হয়নি</value>
+	</data>
+  <data name="Change the category filter on the Collections page" xml:space="preserve">
+		<value>Collections পৃষ্ঠায় বিভাগ ফিল্টার পরিবর্তন করুন</value>
+	</data>
+  <data name="{0} hidden by the collection filter" xml:space="preserve">
+		<value>কালেকশন ফিল্টার দ্বারা {0}টি লুকানো হয়েছে</value>
+	</data>
+  <data name="All folders are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Collections পৃষ্ঠার বিভাগ ফিল্টার দ্বারা সব ফোল্ডার লুকানো হয়েছে।</value>
+	</data>
+  <data name="Open Collections" xml:space="preserve">
+		<value>Collections খুলুন</value>
+	</data>
+  <data name="Free version limit reached" xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণের সীমায় পৌঁছেছেন</value>
+	</data>
+  <data name="The free version holds up to {0} collections with {1} images and videos in total." xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণ মোট {1}টি ছবি ও ভিডিওসহ সর্বোচ্চ {0}টি কালেকশন ধারণ করে।</value>
+	</data>
+  <data name="Everything already in your library stays available." xml:space="preserve">
+		<value>আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
+	</data>
+  <data name="Unlimited collections, images and videos" xml:space="preserve">
+		<value>আনলিমিটেড কালেকশন, ছবি ও ভিডিও</value>
+	</data>
+  <data name="Not now" xml:space="preserve">
+		<value>এখন নয়</value>
+	</data>
+  <data name="Get the full version" xml:space="preserve">
+		<value>পূর্ণ সংস্করণ পান</value>
+	</data>
+  <data name="Free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণ: {1}-এর মধ্যে {0}টি কালেকশন, {3}-এর মধ্যে {2}টি ফাইল।</value>
+	</data>
+  <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
+		<value>বিনামূল্যের সংস্করণের সীমায় পৌঁছেছেন: {0}টি ফাইল যোগ করা হয়নি।</value>
+	</data>
+  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0}টি ফাইল এবং {1} জন মানুষ সংগঠিত। SmartMediaOrganizer উপভোগ করছেন?</value>
+	</data>
+  <data name="The full version has no limits and supports further development." xml:space="preserve">
+		<value>পূর্ণ সংস্করণের কোনো সীমা নেই এবং আরও উন্নয়নকে সমর্থন করে।</value>
+	</data>
+  <data name="You are using the free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>আপনি বিনামূল্যের সংস্করণ ব্যবহার করছেন: {1}-এর মধ্যে {0}টি কালেকশন, {3}-এর মধ্যে {2}টি ফাইল।</value>
+	</data>
+  <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
+		<value>পূর্ণ সংস্করণ এই সীমাগুলো সরিয়ে দেয়। যেভাবেই হোক আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
+	</data>
+  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+		<value>জার্মান, ইংরেজি, রুশ, আরবি এবং চীনা (ঐতিহ্যবাহী) UI</value>
+	</data>
+  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0}টি ফাইল সংগঠিত। SmartMediaOrganizer উপভোগ করছেন?</value>
+	</data>
+  <data name="Search photos and videos" xml:space="preserve">
+		<value>ছবি ও ভিডিও অনুসন্ধান করুন</value>
+	</data>
+  <data name="Indexing" xml:space="preserve">
+		<value>ইনডেক্সিং</value>
+	</data>
+  <data name="Minimize" xml:space="preserve">
+		<value>মিনিমাইজ করুন</value>
+	</data>
+  <data name="Maximize" xml:space="preserve">
+		<value>ম্যাক্সিমাইজ করুন</value>
+	</data>
+  <data name="Expand sidebar" xml:space="preserve">
+		<value>সাইডবার প্রসারিত করুন</value>
+	</data>
+  <data name="Collapse sidebar" xml:space="preserve">
+		<value>সাইডবার সংকুচিত করুন</value>
+	</data>
+  <data name="{0} of {1} done" xml:space="preserve">
+		<value>{1}-এর মধ্যে {0}টি সম্পন্ন</value>
+	</data>
+  <data name="Hide until the next start" xml:space="preserve">
+		<value>পরবর্তী শুরুর আগ পর্যন্ত লুকান</value>
+	</data>
+  <data name="Optional (badge)" xml:space="preserve">
+		<value>ঐচ্ছিক</value>
+	</data>
+  <data name="Download the AI components" xml:space="preserve">
+		<value>AI উপাদানগুলো ডাউনলোড করুন</value>
+	</data>
+  <data name="Face recognition, content search and video tools. Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>মুখ শনাক্তকরণ, কনটেন্ট অনুসন্ধান এবং ভিডিও টুল। সবকিছু এই PC-তে স্থানীয়ভাবে চলে। প্রায় {0} MB-এর এককালীন ডাউনলোড।</value>
+	</data>
+  <data name="Add your first collection" xml:space="preserve">
+		<value>আপনার প্রথম কালেকশন যোগ করুন</value>
+	</data>
+  <data name="Pick a folder: its images and videos are added automatically, subfolders included." xml:space="preserve">
+		<value>একটি ফোল্ডার বেছে নিন: এর ছবি ও ভিডিও স্বয়ংক্রিয়ভাবে যোগ হয়, সাবফোল্ডারসহ।</value>
+	</data>
+  <data name="Add a web search key" xml:space="preserve">
+		<value>একটি ওয়েব অনুসন্ধান কী যোগ করুন</value>
+	</data>
+  <data name="Add a TMDb key" xml:space="preserve">
+		<value>একটি TMDb কী যোগ করুন</value>
+	</data>
+  <data name="Set up an AI model" xml:space="preserve">
+		<value>একটি AI মডেল সেট আপ করুন</value>
+	</data>
+  <data name="or drop a folder onto the window" xml:space="preserve">
+		<value>অথবা উইন্ডোতে একটি ফোল্ডার ফেলুন</value>
+	</data>
+  <data name="Previous" xml:space="preserve">
+		<value>পূর্ববর্তী</value>
+	</data>
+  <data name="Drop a folder to add it as a collection." xml:space="preserve">
+		<value>একটি কালেকশন হিসেবে যোগ করতে একটি ফোল্ডার ফেলুন।</value>
+	</data>
+  <data name="{0} collections added. Their images and videos are being indexed." xml:space="preserve">
+		<value>{0}টি কালেকশন যোগ করা হয়েছে। তাদের ছবি ও ভিডিও ইনডেক্স করা হচ্ছে।</value>
+	</data>
+  <data name="AI status" xml:space="preserve">
+		<value>AI অবস্থা</value>
+	</data>
+  <data name="AI error" xml:space="preserve">
+		<value>AI ত্রুটি</value>
+	</data>
+  <data name="AI not set up" xml:space="preserve">
+		<value>AI সেট আপ করা হয়নি</value>
+	</data>
+  <data name="AI ready" xml:space="preserve">
+		<value>AI প্রস্তুত</value>
+	</data>
+  <data name="AI stopped" xml:space="preserve">
+		<value>AI থেমে গেছে</value>
+	</data>
+  <data name="Keyboard shortcuts" xml:space="preserve">
+		<value>কীবোর্ড শর্টকাট</value>
+	</data>
+  <data name="Shortcuts" xml:space="preserve">
+		<value>শর্টকাট</value>
+	</data>
+  <data name="Collapse or expand the sidebar" xml:space="preserve">
+		<value>সাইডবার সংকুচিত বা প্রসারিত করুন</value>
+	</data>
+  <data name="Previous / next file in the detail view" xml:space="preserve">
+		<value>বিস্তারিত দৃশ্যে পূর্ববর্তী / পরবর্তী ফাইল</value>
+	</data>
+  <data name="Close dialog" xml:space="preserve">
+		<value>ডায়ালগ বন্ধ করুন</value>
+	</data>
+  <data name="Design: {0} (click to change)" xml:space="preserve">
+		<value>ডিজাইন: {0} (পরিবর্তন করতে ক্লিক করুন)</value>
+	</data>
+  <data name="Light" xml:space="preserve">
+		<value>হালকা</value>
+	</data>
+  <data name="Dark" xml:space="preserve">
+		<value>গাঢ়</value>
+	</data>
+  <data name="Like Windows" xml:space="preserve">
+		<value>Windows-এর মতো</value>
+	</data>
+  <data name="Appearance" xml:space="preserve">
+		<value>চেহারা</value>
+	</data>
+  <data name="Design" xml:space="preserve">
+		<value>ডিজাইন</value>
+	</data>
+  <data name="Also in the title bar. Like Windows follows the light or dark mode set in Windows." xml:space="preserve">
+		<value>টাইটেল বারে-ও। Like Windows Windows-এ সেট করা হালকা বা গাঢ় মোড অনুসরণ করে।</value>
+	</data>
+  <data name="This folder overlaps with the collection {0}. Collections cannot be nested." xml:space="preserve">
+		<value>এই ফোল্ডারটি {0} কালেকশনের সাথে ওভারল্যাপ করে। কালেকশন নেস্ট করা যায় না।</value>
+	</data>
+  <data name="Another model download is already running." xml:space="preserve">
+		<value>অন্য একটি মডেল ডাউনলোড ইতিমধ্যে চলছে।</value>
+	</data>
+  <data name="Ignore {0} faces? They will no longer be suggested." xml:space="preserve">
+		<value>{0}টি মুখ উপেক্ষা করবেন? সেগুলো আর প্রস্তাব করা হবে না।</value>
+	</data>
+  <data name="AI components: {0} ({1} of {2})" xml:space="preserve">
+		<value>AI উপাদান: {0} ({2}-এর মধ্যে {1})</value>
+	</data>
+  <data name="AI components" xml:space="preserve">
+		<value>AI উপাদান</value>
+	</data>
+  <data name="AI engine (llama-server)" xml:space="preserve">
+		<value>AI ইঞ্জিন (llama-server)</value>
+	</data>
+  <data name="AI model: {0}" xml:space="preserve">
+		<value>AI মডেল: {0}</value>
+	</data>
+  <data name="Downloading (click for Setup):" xml:space="preserve">
+		<value>ডাউনলোড হচ্ছে (Setup-এর জন্য ক্লিক করুন):</value>
+	</data>
+  <data name="From the folder {0}" xml:space="preserve">
+		<value>ফোল্ডার {0} থেকে</value>
+	</data>
+  <data name="Set by hand" xml:space="preserve">
+		<value>ম্যানুয়ালি সেট করা</value>
+	</data>
+  <data name="Confidence: {0:P0}" xml:space="preserve">
+		<value>আত্মবিশ্বাস: {0:P0}</value>
+	</data>
+  <data name="Episode" xml:space="preserve">
+		<value>এপিসোড</value>
+	</data>
+  <data name="Movie" xml:space="preserve">
+		<value>সিনেমা</value>
+	</data>
+  <data name="Short video" xml:space="preserve">
+		<value>সংক্ষিপ্ত ভিডিও</value>
+	</data>
+  <data name="Own recording" xml:space="preserve">
+		<value>নিজের রেকর্ডিং</value>
+	</data>
+  <data name="Documentary" xml:space="preserve">
+		<value>ডকুমেন্টারি</value>
+	</data>
+  <data name="Animation" xml:space="preserve">
+		<value>অ্যানিমেশন</value>
+	</data>
+  <data name="Adult" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক</value>
+	</data>
+  <data name="No people" xml:space="preserve">
+		<value>কোনো মানুষ নেই</value>
+	</data>
+  <data name="Classification" xml:space="preserve">
+		<value>শ্রেণীবিভাগ</value>
+	</data>
+  <data name="The automatic classification leaves the values set by hand alone." xml:space="preserve">
+		<value>স্বয়ংক্রিয় শ্রেণীবিভাগ ম্যানুয়ালি সেট করা মানগুলোকে অক্ষত রাখে।</value>
+	</data>
+  <data name="Not classified yet. This happens in the background after indexing." xml:space="preserve">
+		<value>এখনও শ্রেণীবদ্ধ করা হয়নি। এটি ইনডেক্সিংয়ের পরে পটভূমিতে ঘটে।</value>
+	</data>
+  <data name="Probably {0}" xml:space="preserve">
+		<value>সম্ভবত {0}</value>
+	</data>
+  <data name="Open" xml:space="preserve">
+		<value>খুলুন</value>
+	</data>
+  <data name="Why?" xml:space="preserve">
+		<value>কেন?</value>
+	</data>
+  <data name="Edit" xml:space="preserve">
+		<value>সম্পাদনা করুন</value>
+	</data>
+  <data name="Forget the values set by hand and classify this video again in the background." xml:space="preserve">
+		<value>ম্যানুয়ালি সেট করা মান ভুলে যান এবং এই ভিডিওটি পটভূমিতে আবার শ্রেণীবদ্ধ করুন।</value>
+	</data>
+  <data name="Back to automatic" xml:space="preserve">
+		<value>স্বয়ংক্রিয় অবস্থায় ফিরে যান</value>
+	</data>
+  <data name="Classify again" xml:space="preserve">
+		<value>আবার শ্রেণীবদ্ধ করুন</value>
+	</data>
+  <data name="Type" xml:space="preserve">
+		<value>ধরন</value>
+	</data>
+  <data name="Real people visible" xml:space="preserve">
+		<value>প্রকৃত মানুষ দৃশ্যমান</value>
+	</data>
+  <data name="Projection" xml:space="preserve">
+		<value>প্রজেকশন</value>
+	</data>
+  <data name="Stereo" xml:space="preserve">
+		<value>স্টেরিও</value>
+	</data>
+  <data name="2D" xml:space="preserve">
+		<value>2D</value>
+	</data>
+  <data name="Mono" xml:space="preserve">
+		<value>মনো</value>
+	</data>
+  <data name="Side by side" xml:space="preserve">
+		<value>পাশাপাশি</value>
+	</data>
+  <data name="Top-bottom" xml:space="preserve">
+		<value>উপর-নিচ</value>
+	</data>
+  <data name="Yes" xml:space="preserve">
+		<value>হ্যাঁ</value>
+	</data>
+  <data name="No" xml:space="preserve">
+		<value>না</value>
+	</data>
+  <data name="taken from the folder {0}" xml:space="preserve">
+		<value>ফোল্ডার {0} থেকে নেওয়া</value>
+	</data>
+  <data name="entered manually" xml:space="preserve">
+		<value>ম্যানুয়ালি প্রবেশ করানো</value>
+	</data>
+  <data name="file name" xml:space="preserve">
+		<value>ফাইলের নাম</value>
+	</data>
+  <data name="folder names" xml:space="preserve">
+		<value>ফোল্ডারের নাম</value>
+	</data>
+  <data name="video metadata" xml:space="preserve">
+		<value>ভিডিও মেটাডেটা</value>
+	</data>
+  <data name="library data" xml:space="preserve">
+		<value>লাইব্রেরি ডেটা</value>
+	</data>
+  <data name="image analysis" xml:space="preserve">
+		<value>ছবি বিশ্লেষণ</value>
+	</data>
+  <data name="AI" xml:space="preserve">
+		<value>AI</value>
+	</data>
+  <data name="Show only videos of this type" xml:space="preserve">
+		<value>শুধুমাত্র এই ধরনের ভিডিও দেখান</value>
+	</data>
+  <data name="All types" xml:space="preserve">
+		<value>সব ধরন</value>
+	</data>
+  <data name="Episodes" xml:space="preserve">
+		<value>এপিসোড</value>
+	</data>
+  <data name="Movies" xml:space="preserve">
+		<value>সিনেমা</value>
+	</data>
+  <data name="Short videos" xml:space="preserve">
+		<value>সংক্ষিপ্ত ভিডিও</value>
+	</data>
+  <data name="Own recordings" xml:space="preserve">
+		<value>নিজের রেকর্ডিং</value>
+	</data>
+  <data name="Documentaries" xml:space="preserve">
+		<value>ডকুমেন্টারি</value>
+	</data>
+  <data name="Not adult" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক নয়</value>
+	</data>
+  <data name="Not classified" xml:space="preserve">
+		<value>শ্রেণীবদ্ধ নয়</value>
+	</data>
+  <data name="Classifying: {0} / {1}" xml:space="preserve">
+		<value>শ্রেণীবদ্ধ করা হচ্ছে: {0} / {1}</value>
+	</data>
+  <data name="Folders in which all classified videos agree" xml:space="preserve">
+		<value>যেসব ফোল্ডারে সব শ্রেণীবদ্ধ ভিডিও একমত</value>
+	</data>
+  <data name="All videos" xml:space="preserve">
+		<value>সব ভিডিও</value>
+	</data>
+  <data name="and {0} more folders" xml:space="preserve">
+		<value>এবং আরও {0}টি ফোল্ডার</value>
+	</data>
+  <data name="Classify the videos again" xml:space="preserve">
+		<value>ভিডিওগুলো আবার শ্রেণীবদ্ধ করুন</value>
+	</data>
+  <data name="The videos of '{0}' are classified again in the background." xml:space="preserve">
+		<value>'{0}'-এর ভিডিওগুলো পটভূমিতে আবার শ্রেণীবদ্ধ করা হচ্ছে।</value>
+	</data>
+  <data name="Video classification" xml:space="preserve">
+		<value>ভিডিও শ্রেণীবিভাগ</value>
+	</data>
+  <data name="Videos are sorted by type (episode, movie, short video, own recording), documentary, animation, adult, real people and 2D/VR. File and folder names, video metadata and what the library already knows are used." xml:space="preserve">
+		<value>ভিডিওগুলো ধরন (এপিসোড, সিনেমা, সংক্ষিপ্ত ভিডিও, নিজের রেকর্ডিং), ডকুমেন্টারি, অ্যানিমেশন, প্রাপ্তবয়স্ক, প্রকৃত মানুষ এবং 2D/VR অনুযায়ী সাজানো হয়। ফাইল ও ফোল্ডারের নাম, ভিডিও মেটাডেটা এবং লাইব্রেরি যা ইতিমধ্যে জানে তা ব্যবহার করা হয়।</value>
+	</data>
+  <data name="Folder verdict from this many matching videos" xml:space="preserve">
+		<value>এই সংখ্যক মিলে যাওয়া ভিডিও থেকে ফোল্ডারের রায়</value>
+	</data>
+  <data name="When this many classified videos below a folder all agree (e.g. all movies) and none disagrees, the folder's other videos get the same value. Recommended: 7 to 10." xml:space="preserve">
+		<value>যখন একটি ফোল্ডারের নিচে এই সংখ্যক শ্রেণীবদ্ধ ভিডিও সব একমত (যেমন সব সিনেমা) এবং কোনোটি দ্বিমত না করে, ফোল্ডারের অন্য ভিডিওগুলো একই মান পায়। প্রস্তাবিত: 7 থেকে 10।</value>
+	</data>
+  <data name="Own terms (studios, folder names): file {0}, same format as the built-in list." xml:space="preserve">
+		<value>নিজের পদ (স্টুডিও, ফোল্ডারের নাম): ফাইল {0}, বিল্ট-ইন তালিকার মতো একই ফরম্যাট।</value>
+	</data>
+  <data name="Classify all videos again" xml:space="preserve">
+		<value>সব ভিডিও আবার শ্রেণীবদ্ধ করুন</value>
+	</data>
+  <data name="{0} videos are classified again in the background." xml:space="preserve">
+		<value>{0}টি ভিডিও পটভূমিতে আবার শ্রেণীবদ্ধ করা হচ্ছে।</value>
+	</data>
+  <data name="Videos skipped because the folder verdict already covers them: {0}" xml:space="preserve">
+		<value>ফোল্ডারের রায় ইতিমধ্যে সেগুলো কভার করে থাকায় বাদ দেওয়া ভিডিও: {0}</value>
+	</data>
+  <data name="Analyzing frames: {0} videos ({1} skipped)" xml:space="preserve">
+		<value>ফ্রেম বিশ্লেষণ করা হচ্ছে: {0}টি ভিডিও ({1}টি বাদ দেওয়া হয়েছে)</value>
+	</data>
+  <data name="Looks at 8 frames of every video whose type is still open (people, animation, adult, VR). Stops early in a folder once enough videos agree." xml:space="preserve">
+		<value>যেসব ভিডিওর ধরন এখনও খোলা (মানুষ, অ্যানিমেশন, প্রাপ্তবয়স্ক, VR) সেগুলোর ৮টি ফ্রেম দেখে। একটি ফোল্ডারে যথেষ্ট ভিডিও একমত হলে আগেভাগে থামে।</value>
+	</data>
+  <data name="Analyze frames" xml:space="preserve">
+		<value>ফ্রেম বিশ্লেষণ করুন</value>
+	</data>
+  <data name="Analyze frames automatically after indexing" xml:space="preserve">
+		<value>ইনডেক্সিংয়ের পরে স্বয়ংক্রিয়ভাবে ফ্রেম বিশ্লেষণ করুন</value>
+	</data>
+  <data name="Otherwise start it with 'Analyze frames' on the Videos page. It takes a few seconds per video; everything stays on this PC." xml:space="preserve">
+		<value>অন্যথায় Videos পৃষ্ঠায় 'Analyze frames' দিয়ে এটি শুরু করুন। প্রতি ভিডিওতে কয়েক সেকেন্ড সময় লাগে; সবকিছু এই PC-তেই থাকে।</value>
+	</data>
+  <data name="Adult content detection (optional)" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক কনটেন্ট শনাক্তকরণ (ঐচ্ছিক)</value>
+	</data>
+  <data name="Improves the adult classification of videos. Without it, the content search model (CLIP) is used." xml:space="preserve">
+		<value>ভিডিওর প্রাপ্তবয়স্ক শ্রেণীবিভাগ উন্নত করে। এটি ছাড়া, কনটেন্ট অনুসন্ধান মডেল (CLIP) ব্যবহার করা হয়।</value>
+	</data>
+  <data name="Download ({0} MB)" xml:space="preserve">
+		<value>ডাউনলোড করুন ({0} MB)</value>
+	</data>
+  <data name="Adult content detection: Falconsai nsfw_image_detection (Apache-2.0)." xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক কনটেন্ট শনাক্তকরণ: Falconsai nsfw_image_detection (Apache-2.0)।</value>
+	</data>
+  <data name="Adult content detection installed. It is used the next time frames are analyzed." xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক কনটেন্ট শনাক্তকরণ ইনস্টল হয়েছে। পরবর্তীবার ফ্রেম বিশ্লেষণ করার সময় এটি ব্যবহার করা হবে।</value>
+	</data>
+  <data name="Ask the AI model about videos that are still open" xml:space="preserve">
+		<value>এখনও খোলা ভিডিও সম্পর্কে AI মডেলকে জিজ্ঞাসা করুন</value>
+	</data>
+  <data name="Runs with 'Analyze frames', only for what names, metadata and frames left open. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>'Analyze frames'-এর সাথে চলে, শুধুমাত্র যা নাম, মেটাডেটা ও ফ্রেম খোলা রেখেছে তার জন্য। ফাইলের নাম, ফোল্ডার এবং পাওয়া তথ্য টেক্সট হিসেবে পাঠায়, কোনো ছবি নয়। অনলাইন মডেলের সাথে, পারফরমারদের নাম বাদ দেওয়া হয়।</value>
+	</data>
+  <data name="Ignored - click to restore this face" xml:space="preserve">
+		<value>উপেক্ষিত - এই মুখ পুনরুদ্ধার করতে ক্লিক করুন</value>
+	</data>
+  <data name="Face ignored." xml:space="preserve">
+		<value>মুখ উপেক্ষা করা হয়েছে।</value>
+	</data>
+  <data name="Undo" xml:space="preserve">
+		<value>পূর্বাবস্থায় ফেরান</value>
+	</data>
+  <data name="Ignored faces ({0})" xml:space="preserve">
+		<value>উপেক্ষিত মুখ ({0})</value>
+	</data>
+  <data name="Ignored" xml:space="preserve">
+		<value>উপেক্ষিত</value>
+	</data>
+  <data name="The face is unknown again and can be named." xml:space="preserve">
+		<value>মুখটি আবার অজানা এবং নাম দেওয়া যায়।</value>
+	</data>
+  <data name="double-click to show the person" xml:space="preserve">
+		<value>ব্যক্তিকে দেখাতে ডাবল-ক্লিক করুন</value>
+	</data>
+  <data name="Unknown error" xml:space="preserve">
+		<value>অজানা ত্রুটি</value>
+	</data>
+  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+		<value>AI মডেল চালু করা যায়নি: {0} Setup পৃষ্ঠায় মডেলটি পরীক্ষা করুন।</value>
+	</data>
+  <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Collections পৃষ্ঠার বিভাগ ফিল্টার দ্বারা সব কালেকশন লুকানো হয়েছে।</value>
+	</data>
+  <data name="Status" xml:space="preserve">
+		<value>অবস্থা</value>
+	</data>
+  <data name="Analyzed: faces and content search computed on this PC. Recognized: title found by the AI and the web search." xml:space="preserve">
+		<value>বিশ্লেষিত: মুখ ও কনটেন্ট অনুসন্ধান এই PC-তে গণনা করা হয়েছে। স্বীকৃত: AI এবং ওয়েব অনুসন্ধান দ্বারা পাওয়া শিরোনাম।</value>
+	</data>
+  <data name="Analyzed: faces and content search are ready" xml:space="preserve">
+		<value>বিশ্লেষিত: মুখ ও কনটেন্ট অনুসন্ধান প্রস্তুত</value>
+	</data>
+  <data name="Not analyzed yet" xml:space="preserve">
+		<value>এখনও বিশ্লেষণ করা হয়নি</value>
+	</data>
+  <data name="Recognized and confirmed" xml:space="preserve">
+		<value>স্বীকৃত এবং নিশ্চিত</value>
+	</data>
+  <data name="Recognized, not confirmed yet" xml:space="preserve">
+		<value>স্বীকৃত, এখনও নিশ্চিত নয়</value>
+	</data>
+  <data name="Not recognized yet" xml:space="preserve">
+		<value>এখনও স্বীকৃত নয়</value>
+	</data>
+  <data name="AI (frames)" xml:space="preserve">
+		<value>AI (ফ্রেম)</value>
+	</data>
+  <data name="Show frames of videos that are still open to the AI model" xml:space="preserve">
+		<value>এখনও খোলা ভিডিওর ফ্রেম AI মডেলকে দেখান</value>
+	</data>
+  <data name="Last step of 'Analyze frames': 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>'Analyze frames'-এর শেষ ধাপ: প্রতি ভিডিওতে ৪টি ফ্রেম, শুধুমাত্র এই PC-তে একটি মডেলের সাথে। তখন মডেলটি ইমেজ ইনপুট দিয়ে শুরু হয় এবং আরও গ্রাফিক্স মেমরি প্রয়োজন।</value>
+	</data>
+  <data name="The configured AI model cannot read images." xml:space="preserve">
+		<value>কনফিগার করা AI মডেল ছবি পড়তে পারে না।</value>
+	</data>
+  <data name="Always" xml:space="preserve">
+		<value>সর্বদা</value>
+	</data>
+  <data name="Auto" xml:space="preserve">
+		<value>স্বয়ংক্রিয়</value>
+	</data>
+  <data name="Classify this video again in the background." xml:space="preserve">
+		<value>এই ভিডিওটি পটভূমিতে আবার শ্রেণীবদ্ধ করুন।</value>
+	</data>
+  <data name="Auto: the app decides. Anything else is set by hand; the other values stay automatic." xml:space="preserve">
+		<value>স্বয়ংক্রিয়: অ্যাপ সিদ্ধান্ত নেয়। অন্য যেকোনো কিছু ম্যানুয়ালি সেট করা; বাকি মানগুলো স্বয়ংক্রিয় থাকে।</value>
+	</data>
+  <data name="Show the adult flag" xml:space="preserve">
+		<value>প্রাপ্তবয়স্ক পতাকা দেখান</value>
+	</data>
+  <data name="From 80 % likelihood" xml:space="preserve">
+		<value>৮০% সম্ভাবনা থেকে</value>
+	</data>
+  <data name="Only affects the display in the video details and badges. With 'From 80 % likelihood', a value you set by hand is always shown." xml:space="preserve">
+		<value>শুধুমাত্র ভিডিওর বিবরণ ও ব্যাজে প্রদর্শনকে প্রভাবিত করে। 'From 80 % likelihood'-এর সাথে, আপনার ম্যানুয়ালি সেট করা মান সর্বদা দেখানো হয়।</value>
+	</data>
+  <data name="Only with" xml:space="preserve">
+		<value>শুধুমাত্র সাথে</value>
+	</data>
+  <data name="Show all" xml:space="preserve">
+		<value>সব দেখান</value>
+	</data>
+  <data name="Only collections whose videos contain all chosen classifications" xml:space="preserve">
+		<value>শুধুমাত্র সেই কালেকশন যাদের ভিডিওতে সমস্ত নির্বাচিত শ্রেণীবিভাগ রয়েছে</value>
+	</data>
+  <data name="No collection in the shown categories contains all chosen classifications." xml:space="preserve">
+		<value>প্রদর্শিত বিভাগগুলোর কোনো কালেকশনে সমস্ত নির্বাচিত শ্রেণীবিভাগ নেই।</value>
+	</data>
+  <data name="Copy image" xml:space="preserve">
+		<value>ছবি কপি করুন</value>
+	</data>
+  <data name="Copy image to clipboard" xml:space="preserve">
+		<value>ছবি ক্লিপবোর্ডে কপি করুন</value>
+	</data>
+  <data name="Image copied to clipboard." xml:space="preserve">
+		<value>ছবি ক্লিপবোর্ডে কপি করা হয়েছে।</value>
+	</data>
+  <data name="The image could not be copied." xml:space="preserve">
+		<value>ছবিটি কপি করা যায়নি।</value>
+	</data>
+  <data name="An error occurred: {0}" xml:space="preserve">
+		<value>একটি ত্রুটি ঘটেছে: {0}</value>
+	</data>
+  <data name="Details are in the error log:" xml:space="preserve">
+		<value>বিস্তারিত ত্রুটি লগে রয়েছে:</value>
+	</data>
+  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
+		<value>একটি ত্রুটির কারণে SmartMediaOrganizer বন্ধ হতে হবে: {0}</value>
+	</data>
+</root>
