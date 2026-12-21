@@ -3437,7 +3437,7 @@
 		<value>Das Gesicht einer Person über alle Frames eines Videos mitteln</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-		<value>Andernfalls wird der beste einzelne Frame verwendet. Gilt für ab jetzt analysierte Videos; verwenden Sie „Gesichter in allen Videos erneut analysieren“ auf der Seite „Einrichtung“ für bestehende Videos.</value>
+		<value>Andernfalls wird der beste einzelne Frame verwendet. Gilt für ab jetzt analysierte Videos; verwenden Sie „Gesichter in allen Videos erneut analysieren“ auf der Seite „KI und Modelle“ für bestehende Videos.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Eine lokale API (z. B. llama-server, Ollama oder LM Studio auf diesem PC) benötigt normalerweise keinen API-Schlüssel.</value>
@@ -3968,7 +3968,7 @@
 		<value>Unbekannter Fehler</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-		<value>Das KI-Modell konnte nicht gestartet werden: {0} Prüfen Sie das Modell auf der Seite „Einrichtung“.</value>
+		<value>Das KI-Modell konnte nicht gestartet werden: {0} Prüfen Sie das Modell auf der Seite „KI und Modelle“.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Alle Sammlungen sind durch den Kategoriefilter auf der Seite „Sammlungen“ ausgeblendet.</value>
@@ -4094,7 +4094,7 @@
 		<value>Benennen Sie Gesichter auf der Registerkarte „Personen“, um Fotos und Videos einer Person zu finden.</value>
 	</data>
   <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Optional: Richten Sie in der Einrichtung ein KI-Modell ein. Die App versteht dann längere Suchanfragen und erkennt mehr Videos.</value>
+		<value>Optional: Richten Sie unter „KI und Modelle“ ein KI-Modell ein. Die App versteht dann längere Suchanfragen und erkennt mehr Videos.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Die Diagnose enthält Version, Betriebssystem, Modellstatus und die letzten Log-Zeilen.</value>
@@ -5027,7 +5027,7 @@
 		<value>Kopieren Sie den Schlüssel.</value>
 	</data>
   <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Wählen Sie in der Einrichtung unter „Bilder und Videos“ Brave Search als Websuche und fügen Sie den Schlüssel in „Brave Search-API-Schlüssel“ ein.</value>
+		<value>Wählen Sie auf der Seite „KI und Modelle“ unter „Bilder und Videos“ Brave Search als Websuche und fügen Sie den Schlüssel in „Brave Search-API-Schlüssel“ ein.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Dateinamen und Metadaten werden an Brave gesendet. Behandeln Sie den Schlüssel wie ein Passwort.</value>
@@ -5045,7 +5045,7 @@
 		<value>Nach der Anmeldung zeigt die Übersicht Ihren API-Schlüssel (beginnt mit tvly-). Kopieren Sie ihn.</value>
 	</data>
   <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Wählen Sie in der Einrichtung unter „Bilder und Videos“ Tavily als Websuche und fügen Sie den Schlüssel in „Tavily-API-Schlüssel“ ein.</value>
+		<value>Wählen Sie auf der Seite „KI und Modelle“ unter „Bilder und Videos“ Tavily als Websuche und fügen Sie den Schlüssel in „Tavily-API-Schlüssel“ ein.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Dateinamen und Metadaten werden an Tavily gesendet. Behandeln Sie den Schlüssel wie ein Passwort.</value>
@@ -5069,7 +5069,7 @@
 		<value>Kopieren Sie den API Key (v3) oder den API Read Access Token. Beide funktionieren.</value>
 	</data>
   <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Fügen Sie ihn in der Einrichtung unter „Bilder und Videos“ in „TMDb-API-Schlüssel“ ein.</value>
+		<value>Fügen Sie ihn auf der Seite „KI und Modelle“ unter „Bilder und Videos“ in „TMDb-API-Schlüssel“ ein.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Dieses Produkt verwendet die TMDB-API, wird aber von TMDB nicht unterstützt oder zertifiziert.</value>
@@ -5084,7 +5084,7 @@
 		<value>Öffnen Sie „API keys“ und klicken Sie auf „Create new secret key“. Kopieren Sie den Schlüssel sofort – er wird nur einmal angezeigt.</value>
 	</data>
   <data name="In Setup enter:" xml:space="preserve">
-		<value>Geben Sie in der Einrichtung ein:</value>
+		<value>Geben Sie auf der Seite „KI und Modelle“ ein:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>den Schlüssel und einen Modellnamen, z. B.</value>
@@ -5394,5 +5394,59 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Stellenanzeigen dieser Portale ließen sich zuletzt nicht lesen. Fügen Sie den Anzeigentext besser direkt ein:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>KI und Modelle</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>KI und Modelle öffnen</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Details siehe KI und Modelle → API-Nutzung</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Optionen, die das Verhalten der App ändern. Installation, Modelle und Schlüssel befinden sich auf der Seite „KI und Modelle“.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Sie haben die Vollversion</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Alle Funktionen sind auf diesem PC freigeschaltet. Danke für Ihre Unterstützung!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Nur diese Sammlung anzeigen</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Alle Sammlungen ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Sammlungen verwalten</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Kachelgröße</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Probieren Sie:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>Strand</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>Schnee</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>Sonnenuntergang</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>Hund</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>Geburtstagstorte</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>Berge</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Zurück zur Bibliothek</value>
   </data>
 </root>
