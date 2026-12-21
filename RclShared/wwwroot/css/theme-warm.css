@@ -290,6 +290,8 @@ textarea.form-control.text-mono { font-family: var(--app-font-mono); font-size: 
 .alert { border-radius: var(--app-radius); }
 .alert-success { background: var(--app-success-soft); border-color: #b7e4c7; color: #14532d; }
 .alert-warning { background: var(--app-warning-soft); border-color: var(--app-warning-border); color: #7a3306; }
+.alert-info { background: var(--app-surface-alt); border-color: var(--app-border); color: var(--app-text); }
+.alert-info > i, .alert-info > .bi { color: var(--app-accent); }
 .alert-secondary { background: var(--app-surface-alt); border-color: var(--app-border); color: var(--app-text-muted); }
 
 .skill-tag { border-color: #f0c4b2; }
