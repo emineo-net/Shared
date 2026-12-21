@@ -3436,8 +3436,8 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>Average a person's face over all frames of a video</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-		<value>Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos.</value>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+		<value>Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key.</value>
@@ -3967,8 +3967,8 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>Unknown error</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-		<value>The AI model could not be started: {0} Check the model on the Setup page.</value>
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+		<value>The AI model could not be started: {0} Check the model on the page 'AI and models'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>All collections are hidden by the category filter on the Collections page.</value>
@@ -4093,8 +4093,8 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>Name faces on the People tab to find photos and videos of a person.</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos.</value>
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Diagnostics contain version, OS, model status and the last log lines.</value>
@@ -5026,8 +5026,8 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>Copy the key.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>File names and metadata are sent to Brave. Treat the key like a password.</value>
@@ -5044,8 +5044,8 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>After signing in, the overview shows your API key (it starts with tvly-). Copy it.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>File names and metadata are sent to Tavily. Treat the key like a password.</value>
@@ -5068,8 +5068,8 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>Copy the API Key (v3) or the API Read Access Token. Both work.</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>In Setup under Images and videos, paste it into TMDb API key.</value>
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>On the page 'AI and models' under Images and videos, paste it into TMDb API key.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>This product uses the TMDB API but is not endorsed or certified by TMDB.</value>
@@ -5083,8 +5083,8 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>Open API keys and click Create new secret key. Copy the key right away - it is shown only once.</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
-		<value>In Setup enter:</value>
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
+		<value>On the page 'AI and models' enter:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>the key and a model name, e.g.</value>

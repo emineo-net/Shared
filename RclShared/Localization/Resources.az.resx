@@ -3430,7 +3430,7 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>Şəxsin üzünü videonun bütün kadrları üzrə ortala</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
 		<value>Əks halda ən yaxşı tək kadr istifadə olunur. Bundan sonra təhlil edilən videolara tətbiq olunur; mövcud videolar üçün Quraşdırma səhifəsində 'Bütün videolarda üzləri yenidən təhlil et' istifadə edin.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
@@ -3961,7 +3961,7 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>Naməlum xəta</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
 		<value>AI modeli başladıla bilmədi: {0} Modeli Quraşdırma səhifəsində yoxlayın.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
@@ -4087,7 +4087,7 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>Şəxsin foto və videolarını tapmaq üçün İnsanlar tabında üzləri adlandırın.</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
 		<value>İstəyə bağlı: Quraşdırmada AI modeli qurun. Proqram sonra daha uzun axtarış sorğularını başa düşür və daha çox video tanıyır.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
@@ -5020,7 +5020,7 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>Açarı kopyalayın.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
 		<value>Quraşdırmada Şəkillər və videolar altında veb axtarış kimi Brave Search seçin və açarı Brave Search API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
@@ -5038,7 +5038,7 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>Giriş etdikdən sonra, ümumi baxış API açarınızı göstərir (tvly- ilə başlayır). Onu kopyalayın.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
 		<value>Quraşdırmada Şəkillər və videolar altında veb axtarış kimi Tavily seçin və açarı Tavily API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
@@ -5062,7 +5062,7 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>API Açarını (v3) və ya API Oxuma Giriş Tokenini kopyalayın. Hər ikisi işləyir.</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
 		<value>Quraşdırmada Şəkillər və videolar altında onu TMDb API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
@@ -5077,7 +5077,7 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>API açarlarını açın və Yeni sirli açar yarat klikləyin. Açarı dərhal kopyalayın - yalnız bir dəfə göstərilir.</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
 		<value>Quraşdırmada daxil edin:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">

@@ -3436,8 +3436,8 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>متوسط وجه الشخص عبر جميع إطارات الفيديو</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-		<value>إلا يتم استخدام أفضل إطار واحد. ينطبق على مقاطع الفيديو التي يتم تحليلها من الآن فصاعداً؛ استخدم 'تحليل الوجوه في جميع مقاطع الفيديو مرة أخرى' في صفحة الإعدادات لمقاطع الفيديو الموجودة.</value>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+		<value>وإلا يتم استخدام أفضل إطار واحد. ينطبق على مقاطع الفيديو التي يتم تحليلها من الآن فصاعداً؛ استخدم 'تحليل الوجوه في جميع مقاطع الفيديو مرة أخرى' في صفحة 'الذكاء الاصطناعي والنماذج' لمقاطع الفيديو الموجودة.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>عادةً لا تحتاج API المحلية (مثلاً llama-server، Ollama أو LM Studio على هذا الجهاز) إلى مفتاح API.</value>
@@ -3967,8 +3967,8 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>خطأ غير معروف</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-		<value>لم يتمكّن من بدء نموذج الذكاء الاصطناعي: {0} تحقق من النموذج في صفحة الإعدادات.</value>
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+		<value>لم يتمكّن من بدء نموذج الذكاء الاصطناعي: {0} تحقق من النموذج في صفحة 'الذكاء الاصطناعي والنماذج'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>جميع المجموعات مخفية بواسطة فلتر الفئة في صفحة المجموعات.</value>
@@ -4093,8 +4093,8 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>سمِّ الوجوه في علامة التبويب الأشخاص للعثور على صور ومقاطع فيديو لشخص.</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>اختياري: قم بإعداد نموذج ذكاء اصطناعي في الإعدادات. يفهم التطبيق بعد ذلك طلبات البحث الأطول ويتعرف على المزيد من مقاطع الفيديو.</value>
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>اختياري: قم بإعداد نموذج ذكاء اصطناعي في 'الذكاء الاصطناعي والنماذج'. يفهم التطبيق بعد ذلك طلبات البحث الأطول ويتعرف على المزيد من مقاطع الفيديو.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>تحتوي التشخيصات على الإصدار، نظام التشغيل، حالة النموذج وآخر أسطر السجل.</value>
@@ -5026,8 +5026,8 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>انسخ المفتاح.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>في الإعدادات تحت الصور ومقاطع الفيديو، حدد Brave Search كبحث ويب والصق المفتاح في مفتاح Brave Search API.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>في صفحة 'الذكاء الاصطناعي والنماذج' تحت الصور ومقاطع الفيديو، حدد Brave Search كبحث ويب والصق المفتاح في مفتاح Brave Search API.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>يتم إرسال أسماء الملفات والبيانات الوصفية إلى Brave. تعامل مع المفتاح مثل كلمة المرور.</value>
@@ -5044,8 +5044,8 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>بعد تسجيل الدخول، تعرض النظرة العامة مفتاح API الخاص بك (يبدأ بـ tvly-). انسخه.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>في الإعدادات تحت الصور ومقاطع الفيديو، حدد Tavily كبحث ويب والصق المفتاح في مفتاح Tavily API.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>في صفحة 'الذكاء الاصطناعي والنماذج' تحت الصور ومقاطع الفيديو، حدد Tavily كبحث ويب والصق المفتاح في مفتاح Tavily API.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>يتم إرسال أسماء الملفات والبيانات الوصفية إلى Tavily. تعامل مع المفتاح مثل كلمة المرور.</value>
@@ -5068,8 +5068,8 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>انسخ مفتاح API (v3) أو رمز وصول القراءة لـ API. كلاهما يعمل.</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>في الإعدادات تحت الصور ومقاطع الفيديو، الصقه في مفتاح TMDb API.</value>
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>في صفحة 'الذكاء الاصطناعي والنماذج' تحت الصور ومقاطع الفيديو، الصقه في مفتاح TMDb API.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>يستخدم هذا المنتج TMDB API ولكن لا يتم تأييده أو اعتماده من قبل TMDB.</value>
@@ -5083,8 +5083,8 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>افتح مفاتيح API وانقر فوق إنشاء مفتاح سري جديد. انسخ المفتاح فوراً - يظهر مرة واحدة فقط.</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
-		<value>في الإعدادات أدخل:</value>
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
+		<value>في صفحة 'الذكاء الاصطناعي والنماذج' أدخل:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>المفتاح واسم نموذج، مثلاً</value>
@@ -5394,5 +5394,59 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>تعذّرت قراءة إعلانات الوظائف من هذه البوابات مؤخرًا. يُفضَّل لصق نص الإعلان مباشرةً:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>الذكاء الاصطناعي والنماذج</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>افتح الذكاء الاصطناعي والنماذج</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>التفاصيل في الذكاء الاصطناعي والنماذج ← استخدام API</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>خيارات تغيّر سلوك التطبيق. التثبيت والنماذج والمفاتيح موجودة في صفحة 'الذكاء الاصطناعي والنماذج'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>لديك النسخة الكاملة</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>جميع الميزات مفعّلة على هذا الحاسوب. شكرًا لدعمك!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>عرض هذه المجموعة فقط</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>كل المجموعات ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>إدارة المجموعات</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>حجم المربعات</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>جرّب:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>شاطئ</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>ثلج</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>غروب الشمس</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>كلب</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>كعكة عيد ميلاد</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>جبال</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>العودة إلى المكتبة</value>
   </data>
 </root>

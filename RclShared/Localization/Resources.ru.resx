@@ -3425,8 +3425,8 @@ value   : The object must be serialized into a byte array
 <data name="Average a person's face over all frames of a video" xml:space="preserve">
 <value>Усреднять лицо человека по всем кадрам видео</value>
 </data>
-<data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-<value>В противном случае используется лучший одиночный кадр. Применяется к видео, анализируемым с этого момента; используйте «Анализировать лица во всех видео снова» на странице Настройки для существующих видео.</value>
+<data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+<value>В противном случае используется лучший одиночный кадр. Применяется к видео, анализируемым с этого момента; используйте «Анализировать лица во всех видео снова» на странице «ИИ и модели» для существующих видео.</value>
 </data>
 <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 <value>Локальный API (например, llama-server, Ollama или LM Studio на этом ПК) обычно не требует ключа API.</value>
@@ -3956,8 +3956,8 @@ value   : The object must be serialized into a byte array
 <data name="Unknown error" xml:space="preserve">
 <value>Неизвестная ошибка</value>
 </data>
-<data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-<value>Не удалось запустить модель ИИ: {0} Проверьте модель на странице Настройки.</value>
+<data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+<value>Не удалось запустить модель ИИ: {0} Проверьте модель на странице «ИИ и модели».</value>
 </data>
 <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 <value>Все коллекции скрыты фильтром категорий на странице Коллекции.</value>
@@ -4082,8 +4082,8 @@ value   : The object must be serialized into a byte array
 <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 <value>Называйте лица на вкладке «Люди», чтобы находить фото и видео человека.</value>
 </data>
-<data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-<value>Необязательно: настройте модель ИИ в Настройках. Затем приложение понимает более длинные поисковые запросы и распознает больше видео.</value>
+<data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+<value>Необязательно: настройте модель ИИ в разделе «ИИ и модели». Затем приложение понимает более длинные поисковые запросы и распознает больше видео.</value>
 </data>
 <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 <value>Диагностика содержит версию, ОС, статус модели и последние строки журнала.</value>
@@ -5015,8 +5015,8 @@ value   : The object must be serialized into a byte array
 <data name="Copy the key." xml:space="preserve">
 <value>Скопируйте ключ.</value>
 </data>
-<data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-<value>В Настройках в разделе «Изображения и видео» выберите Brave Search в качестве веб-поиска и вставьте ключ в поле «Ключ API Brave Search».</value>
+<data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+<value>На странице «ИИ и модели» в разделе «Изображения и видео» выберите Brave Search в качестве веб-поиска и вставьте ключ в поле «Ключ API Brave Search».</value>
 </data>
 <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 <value>Имена файлов и метаданные отправляются в Brave. Относитесь к ключу как к паролю.</value>
@@ -5033,8 +5033,8 @@ value   : The object must be serialized into a byte array
 <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 <value>После входа в систему обзор показывает ваш ключ API (он начинается с tvly-). Скопируйте его.</value>
 </data>
-<data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-<value>В Настройках в разделе «Изображения и видео» выберите Tavily в качестве веб-поиска и вставьте ключ в поле «Ключ API Tavily».</value>
+<data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+<value>На странице «ИИ и модели» в разделе «Изображения и видео» выберите Tavily в качестве веб-поиска и вставьте ключ в поле «Ключ API Tavily».</value>
 </data>
 <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 <value>Имена файлов и метаданные отправляются в Tavily. Относитесь к ключу как к паролю.</value>
@@ -5057,8 +5057,8 @@ value   : The object must be serialized into a byte array
 <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 <value>Скопируйте ключ API (v3) или токен доступа API для чтения. Оба работают.</value>
 </data>
-<data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-<value>В Настройках в разделе «Изображения и видео» вставьте его в поле «Ключ API TMDb».</value>
+<data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+<value>На странице «ИИ и модели» в разделе «Изображения и видео» вставьте его в поле «Ключ API TMDb».</value>
 </data>
 <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 <value>Этот продукт использует API TMDB, но не одобрен и не сертифицирован TMDB.</value>
@@ -5072,8 +5072,8 @@ value   : The object must be serialized into a byte array
 <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 <value>Откройте «Ключи API» и нажмите «Создать новый секретный ключ». Скопируйте ключ сразу - он показывается только один раз.</value>
 </data>
-<data name="In Setup enter:" xml:space="preserve">
-<value>В Настройках введите:</value>
+<data name="On the page 'AI and models' enter:" xml:space="preserve">
+<value>На странице «ИИ и модели» введите:</value>
 </data>
 <data name="the key and a model name, e.g." xml:space="preserve">
 <value>ключ и имя модели, например</value>
@@ -5383,5 +5383,59 @@ value   : The object must be serialized into a byte array
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Вакансии с этих порталов в последнее время не удавалось прочитать. Лучше вставьте текст вакансии вручную:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>ИИ и модели</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Открыть «ИИ и модели»</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Подробнее: ИИ и модели → Использование API</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Параметры, которые меняют поведение приложения. Установка, модели и ключи находятся на странице «ИИ и модели».</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>У вас полная версия</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Все функции разблокированы на этом ПК. Спасибо за поддержку!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Показывать только эту коллекцию</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Все коллекции ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Управление коллекциями</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Размер плиток</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Попробуйте:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>пляж</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>снег</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>закат</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>собака</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>торт на день рождения</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>горы</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Назад в библиотеку</value>
   </data>
 </root>

@@ -3430,7 +3430,7 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>Batezbestekotu pertsona baten aurpegia bideoaren frame guztietan</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
 		<value>Bestela, frame bakarra onena erabiltzen da. Hemendik aurrera analizatutako bideoei aplikatzen zaie; erabili 'Analizatu aurpegiak bideo guztietan berriro' Konfigurazio orrian lehendik dauden bideoetarako.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
@@ -3970,7 +3970,7 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>Errore ezezaguna</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
 		<value>Ezin izan da AA eredua abiarazi: {0} Egiaztatu eredua Konfigurazioa orrian.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
@@ -4096,7 +4096,7 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>Izendatu aurpegiak Pertsonak fitxan pertsona baten argazkiak eta bideoak aurkitzeko.</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
 		<value>Aukerakoa: konfiguratu AA eredu bat Konfigurazioan. Orduan aplikazioak bilaketa-eskaera luzeagoak ulertzen ditu eta bideo gehiago ezagutzen ditu.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
@@ -5026,7 +5026,7 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>Kopiatu gakoa.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
 		<value>Konfigurazioan, Irudiak eta bideoak atalean, hautatu Brave Search web bilaketa gisa eta itsatsi gakoa Brave Search API gakoa eremuan.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
@@ -5044,7 +5044,7 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>Saioa hasi ondoren, ikuspegi orokorrak zure API gakoa erakusten du (tvly- hasten da). Kopiatu.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
 		<value>Konfigurazioan, Irudiak eta bideoak atalean, hautatu Tavily web bilaketa gisa eta itsatsi gakoa Tavily API gakoa eremuan.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
@@ -5068,7 +5068,7 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>Kopiatu API Key (v3) edo API Read Access Token. Biek funtzionatzen dute.</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
 		<value>Konfigurazioan, Irudiak eta bideoak atalean, itsatsi TMDb API gakoa eremuan.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
@@ -5083,7 +5083,7 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>Ireki API keys eta egin klik Create new secret key aukeran. Kopiatu gakoa berehala - behin bakarrik erakusten da.</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
 		<value>Konfigurazioan sartu:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">

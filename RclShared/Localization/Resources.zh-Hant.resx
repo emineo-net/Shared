@@ -3436,8 +3436,8 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>對影片中所有幀的人臉進行平均</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-		<value>否則使用最佳單幀。適用於從現在開始分析的影片；對於現有影片，請使用設定頁面上的「再次分析所有影片中的人臉」。</value>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+		<value>否則使用最佳單幀。適用於從現在開始分析的影片；對於現有影片，請使用「AI 與模型」頁面上的「再次分析所有影片中的人臉」。</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>本地 API（例如本機上的 llama-server、Ollama 或 LM Studio）通常不需要 API 金鑰。</value>
@@ -3967,8 +3967,8 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>未知錯誤</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-		<value>無法啟動 AI 模型：{0} 請在設定頁面檢查模型。</value>
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+		<value>無法啟動 AI 模型：{0} 請在「AI 與模型」頁面檢查模型。</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>所有收藏都被「收藏」頁面上的類別過濾器隱藏。</value>
@@ -4093,8 +4093,8 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>在「人物」標籤上命名人臉以查找某人的照片和影片。</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>選用：在設定中設定 AI 模型。應用程式隨後能理解更長的搜尋請求並識別更多影片。</value>
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>選用：在「AI 與模型」中設定 AI 模型。應用程式隨後能理解更長的搜尋請求並識別更多影片。</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>診斷資訊包含版本、作業系統、模型狀態和最後幾行日誌。</value>
@@ -5026,8 +5026,8 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>複製金鑰。</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>在設定的「圖片和影片」下，選擇 Brave Search 作為網路搜尋並將金鑰貼上到 Brave Search API 金鑰。</value>
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>在「AI 與模型」頁面的「圖片和影片」下，選擇 Brave Search 作為網路搜尋並將金鑰貼上到 Brave Search API 金鑰。</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>檔案名和元數據發送到 Brave。像對待密碼一樣對待金鑰。</value>
@@ -5044,8 +5044,8 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>登入後，概覽顯示您的 API 金鑰（以 tvly- 開頭）。複製它。</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>在設定的「圖片和影片」下，選擇 Tavily 作為網路搜尋並將金鑰貼上到 Tavily API 金鑰。</value>
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>在「AI 與模型」頁面的「圖片和影片」下，選擇 Tavily 作為網路搜尋並將金鑰貼上到 Tavily API 金鑰。</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>檔案名和元數據發送到 Tavily。像對待密碼一樣對待金鑰。</value>
@@ -5068,8 +5068,8 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>複製 API 金鑰 (v3) 或 API 讀取存取令牌。兩者都有效。</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>在設定的「圖片和影片」下，將其貼上到 TMDb API 金鑰。</value>
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>在「AI 與模型」頁面的「圖片和影片」下，將其貼上到 TMDb API 金鑰。</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>本產品使用 TMDB API，但未獲 TMDB 認可或認證。</value>
@@ -5083,8 +5083,8 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>開啟 API 金鑰並點擊建立新密鑰。立即複製金鑰 - 它僅顯示一次。</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
-		<value>在設定中輸入：</value>
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
+		<value>在「AI 與模型」頁面輸入：</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>金鑰和模型名稱，例如</value>
@@ -5394,5 +5394,59 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>最近無法讀取這些入口網站的職缺。建議直接貼上職缺內容：</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI 與模型</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>開啟 AI 與模型</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>詳情請見 AI 與模型 → API 使用量</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>變更應用程式行為的選項。安裝、模型和金鑰位於「AI 與模型」頁面。</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>您擁有完整版</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>此電腦已解鎖所有功能。感謝您的支持！</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>只顯示此收藏</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>所有收藏（{0}）</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>管理收藏</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>圖塊大小</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>試試：</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>海灘</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>雪</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>日落</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>狗</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>生日蛋糕</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>山</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>返回庫</value>
   </data>
 </root>

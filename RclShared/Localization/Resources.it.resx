@@ -3436,8 +3436,8 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>Media del volto di una persona su tutti i fotogrammi di un video</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
-		<value>Altrimenti viene usato il miglior singolo fotogramma. Si applica ai video analizzati da ora in poi; usa 'Analizza di nuovo i volti in tutti i video' nella pagina Configurazione per i video esistenti.</value>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+		<value>Altrimenti viene usato il miglior singolo fotogramma. Si applica ai video analizzati da ora in poi; usa 'Analizza di nuovo i volti in tutti i video' nella pagina 'AI e modelli' per i video esistenti.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Un'API locale (es. llama-server, Ollama o LM Studio su questo PC) di solito non richiede chiave API.</value>
@@ -3967,8 +3967,8 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>Errore sconosciuto</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
-		<value>Impossibile avviare il modello AI: {0} Controlla il modello nella pagina Configurazione.</value>
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+		<value>Impossibile avviare il modello AI: {0} Controlla il modello nella pagina 'AI e modelli'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Tutte le collezioni sono nascoste dal filtro di categoria nella pagina Collezioni.</value>
@@ -4093,8 +4093,8 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
 		<value>Assegna un nome ai volti nella scheda Persone per trovare foto e video di una persona.</value>
 	</data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Facoltativo: configura un modello AI in Configurazione. L'app comprenderà allora richieste di ricerca più lunghe e riconoscerà più video.</value>
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>Facoltativo: configura un modello AI in 'AI e modelli'. L'app comprenderà allora richieste di ricerca più lunghe e riconoscerà più video.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>La diagnostica contiene versione, sistema operativo, stato del modello e le ultime righe di log.</value>
@@ -5026,8 +5026,8 @@
   <data name="Copy the key." xml:space="preserve">
 		<value>Copia la chiave.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>In Configurazione, sotto Immagini e video, seleziona Brave Search come ricerca web e incolla la chiave in Chiave API Brave Search.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>Nella pagina 'AI e modelli', sotto Immagini e video, seleziona Brave Search come ricerca web e incolla la chiave in Chiave API Brave Search.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Nomi di file e metadati vengono inviati a Brave. Tratta la chiave come una password.</value>
@@ -5044,8 +5044,8 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
 		<value>Dopo l'accesso, la panoramica mostra la tua chiave API (inizia con tvly-). Copiala.</value>
 	</data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>In Configurazione, sotto Immagini e video, seleziona Tavily come ricerca web e incolla la chiave in Chiave API Tavily.</value>
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>Nella pagina 'AI e modelli', sotto Immagini e video, seleziona Tavily come ricerca web e incolla la chiave in Chiave API Tavily.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Nomi di file e metadati vengono inviati a Tavily. Tratta la chiave come una password.</value>
@@ -5068,8 +5068,8 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
 		<value>Copia la API Key (v3) o l'API Read Access Token. Funzionano entrambi.</value>
 	</data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>In Configurazione, sotto Immagini e video, incollala in Chiave API TMDb.</value>
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>Nella pagina 'AI e modelli', sotto Immagini e video, incollala in Chiave API TMDb.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.</value>
@@ -5083,8 +5083,8 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
 		<value>Apri API keys e fai clic su Create new secret key. Copia subito la chiave - viene mostrata una sola volta.</value>
 	</data>
-  <data name="In Setup enter:" xml:space="preserve">
-		<value>In Configurazione inserisci:</value>
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
+		<value>Nella pagina 'AI e modelli' inserisci:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>la chiave e un nome di modello, ad es.</value>
@@ -5394,5 +5394,59 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Gli annunci di questi portali non sono stati letti di recente. Meglio incollare direttamente il testo dell'annuncio:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI e modelli</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Apri AI e modelli</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Dettagli in AI e modelli → Utilizzo API</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Opzioni che modificano il comportamento dell'app. Installazione, modelli e chiavi si trovano nella pagina 'AI e modelli'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Hai la versione completa</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Tutte le funzioni sono sbloccate su questo PC. Grazie per il tuo supporto!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Mostra solo questa collezione</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Tutte le collezioni ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Gestisci collezioni</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Dimensione riquadri</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Prova:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>spiaggia</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>neve</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>tramonto</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>cane</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>torta di compleanno</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>montagne</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Torna alla libreria</value>
   </data>
 </root>

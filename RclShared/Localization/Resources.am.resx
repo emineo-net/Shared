@@ -3436,7 +3436,7 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>የአንድን ሰው ፊት በሁሉም የቪዲዮ ፍሬሞች ላይ አማካይ አድርግ</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
 		<value>አለበለዚያ ምርጡ ነጠላ ፍሬም ይጠቀማል። ከአሁን በኋላ ለሚተነተኑ ቪዲዮዎች ይተገበራል፤ ላሉት ቪዲዮዎች በማዋቀር ገጽ ላይ 'በሁሉም ቪዲዮዎች ፊቶችን እንደገና ተንትን'ን ይጠቀሙ።</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
@@ -3967,7 +3967,7 @@
   <data name="Unknown error" xml:space="preserve">
     <value>ያልታወቀ ስህተት</value>
   </data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
     <value>የAI ሞዴሉን ማስጀመር አልተቻለም፦ {0} በማዋቀር ገጽ ላይ ሞዴሉን ያረጋግጡ።</value>
   </data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
@@ -4093,7 +4093,7 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
     <value>የአንድን ሰው ፎቶዎችና ቪዲዮዎች ለማግኘት በሰዎች ትር ላይ ፊቶችን ይሰይሙ።</value>
   </data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
     <value>አማራጭ፦ በማዋቀር ውስጥ AI ሞዴል ያዋቅሩ። ከዚያ መተግበሪያው ረዘም ያሉ የፍለጋ ጥያቄዎችን ይረዳል፣ ተጨማሪ ቪዲዮዎችንም ይለያል።</value>
   </data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
@@ -5026,7 +5026,7 @@
   <data name="Copy the key." xml:space="preserve">
     <value>ቁልፉን ይቅዱ።</value>
   </data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
     <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር Brave Searchን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በBrave Search API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
   </data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
@@ -5044,7 +5044,7 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
     <value>ከገቡ በኋላ አጠቃላይ እይታው የAPI ቁልፍዎን ያሳያል (በtvly- ይጀምራል)። ይቅዱት።</value>
   </data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
     <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር Tavilyን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በTavily API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
   </data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
@@ -5068,7 +5068,7 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
     <value>API Key (v3) ወይም API Read Access Token ይቅዱ። ሁለቱም ይሠራሉ።</value>
   </data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
     <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር በTMDb API ቁልፍ መስክ ውስጥ ይለጥፉት።</value>
   </data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
@@ -5083,7 +5083,7 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
     <value>API keys ይክፈቱና Create new secret key የሚለውን ጠቅ ያድርጉ። ቁልፉን ወዲያውኑ ይቅዱ - የሚታየው አንድ ጊዜ ብቻ ነው።</value>
   </data>
-  <data name="In Setup enter:" xml:space="preserve">
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
     <value>በማዋቀር ውስጥ ያስገቡ፦</value>
   </data>
   <data name="the key and a model name, e.g." xml:space="preserve">

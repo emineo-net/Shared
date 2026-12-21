@@ -3436,7 +3436,7 @@
   <data name="Average a person's face over all frames of a video" xml:space="preserve">
 		<value>Gemiddelde 'n persoon se gesig oor alle rame van 'n video</value>
 	</data>
-  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the Setup page for existing videos." xml:space="preserve">
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
 		<value>Andersins word die beste enkele raam gebruik. Geld vir video's wat van nou af ontleed word; gebruik 'Ontleed gesigte in alle video's weer' op die Opstelling-bladsy vir bestaande video's.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
@@ -3967,7 +3967,7 @@
   <data name="Unknown error" xml:space="preserve">
 		<value>Onbekende fout</value>
 	</data>
-  <data name="The AI model could not be started: {0} Check the model on the Setup page." xml:space="preserve">
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
 		<value>Die KI-model kon nie begin word nie: {0} Kontroleer die model op die Opstelling-bladsy.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
@@ -4093,7 +4093,7 @@
   <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
     <value>Benoem gesigte op die Mense-oortjie om foto's en video's van 'n persoon te vind.</value>
   </data>
-  <data name="Optional: set up an AI model in Setup. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
     <value>Opsioneel: stel 'n KI-model in Opstelling op. Die program verstaan dan langer soekversoeke en herken meer video's.</value>
   </data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
@@ -5026,7 +5026,7 @@
   <data name="Copy the key." xml:space="preserve">
     <value>Kopieer die sleutel.</value>
   </data>
-  <data name="In Setup under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
     <value>Kies in Opstelling onder Beelde en video's Brave Search as websoektog en plak die sleutel in Brave Search-API-sleutel.</value>
   </data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
@@ -5044,7 +5044,7 @@
   <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
     <value>Nadat jy aangemeld het, wys die oorsig jou API-sleutel (dit begin met tvly-). Kopieer dit.</value>
   </data>
-  <data name="In Setup under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
     <value>Kies in Opstelling onder Beelde en video's Tavily as websoektog en plak die sleutel in Tavily-API-sleutel.</value>
   </data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
@@ -5068,7 +5068,7 @@
   <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
     <value>Kopieer die API Key (v3) of die API Read Access Token. Albei werk.</value>
   </data>
-  <data name="In Setup under Images and videos, paste it into TMDb API key." xml:space="preserve">
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
     <value>Plak dit in Opstelling onder Beelde en video's in TMDb-API-sleutel.</value>
   </data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
@@ -5083,7 +5083,7 @@
   <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
     <value>Maak API keys oop en klik op Create new secret key. Kopieer die sleutel dadelik - dit word net een keer gewys.</value>
   </data>
-  <data name="In Setup enter:" xml:space="preserve">
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
     <value>Voer in Opstelling in:</value>
   </data>
   <data name="the key and a model name, e.g." xml:space="preserve">
