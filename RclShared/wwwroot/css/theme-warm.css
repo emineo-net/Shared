@@ -1,0 +1,370 @@
+/* ================================================================
+   Theme "warm" (an Claude Code angelehnt) – Opt-in
+   ----------------------------------------------------------------
+   Wird NACH app.css geladen und überschreibt nur Tokens und fest
+   eingetragene Farben. Apps ohne diesen <link> bleiben unverändert.
+     <link rel="stylesheet" href="_content/RclShared/css/theme-warm.css"/>
+   Schriften (OFL-1.1, siehe ../fonts/LICENSES.md):
+     Onest          – Oberfläche (inkl. Kyrillisch)
+     Lora           – Seitentitel und Brieftext
+     JetBrains Mono – URLs, Modellnamen, Pfade, IDs
+   Arabisch/Chinesisch fallen auf Segoe UI bzw. die Systemschrift zurück.
+   ================================================================ */
+
+@font-face { font-family: "Onest"; src: url("../fonts/Onest-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("../fonts/Onest-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("../fonts/Onest-SemiBold.ttf") format("truetype"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("../fonts/Lora-SemiBold.ttf") format("truetype"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+/* ================================================================
+   Tokens
+   ================================================================ */
+:root {
+    --app-font-ui: "Onest", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    --app-font-display: "Lora", Georgia, "Times New Roman", serif;
+    --app-font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+
+    --app-accent: #d97757;
+    --app-accent-hover: #c4633f;
+    --app-accent-pressed: #a94f2e;
+    --app-accent-soft: #fbeee8;
+    --app-selection: #f5ddd0;
+    --app-bg: #faf9f5;
+    --app-surface: #ffffff;
+    --app-surface-alt: #f5f1ea;
+    --app-surface-hover: #f0ebe0;
+    --app-border: #e8e2d8;
+    --app-border-strong: #d4ccbe;
+    --app-divider: #efeae0;
+    --app-text: #1f1d1a;
+    --app-text-muted: #6b6358;
+    --app-success: #15803d;
+    --app-success-soft: #ecfdf3;
+    --app-danger: #b42318;
+    --app-danger-soft: #fdecea;
+    --app-warning: #b54708;
+    --app-warning-border: #e8b364;
+    --app-warning-soft: #fef7ec;
+
+    --app-sidebar-bg: #f5f1ea;
+    --app-sidebar-fg: #3d3832;
+    --app-sidebar-active: #ebe3d6;
+    --app-radius: 8px;
+    --app-radius-sm: 6px;
+    --app-shadow-sm: none;
+    --app-shadow-md: 0 1px 3px rgba(31, 29, 26, .06);
+    --app-shadow-lg: 0 8px 28px rgba(31, 29, 26, .12);
+
+    /* Bootstrap auf das Theme umbiegen (Links, Outline-Buttons, Fokus) */
+    --bs-body-font-family: var(--app-font-ui);
+    --bs-font-monospace: var(--app-font-mono);
+    --bs-body-bg: var(--app-surface);
+    --bs-body-color: var(--app-text);
+    --bs-secondary-color: var(--app-text-muted);
+    --bs-tertiary-bg: var(--app-surface-alt);
+    --bs-border-color: var(--app-border);
+    --bs-primary: #d97757;
+    --bs-primary-rgb: 217, 119, 87;
+    --bs-primary-bg-subtle: #fbeee8;
+    --bs-primary-border-subtle: #f0c4b2;
+    --bs-primary-text-emphasis: #a94f2e;
+    --bs-link-color: #c4633f;
+    --bs-link-color-rgb: 196, 99, 63;
+    --bs-link-hover-color: #a94f2e;
+    --bs-link-hover-color-rgb: 169, 79, 46;
+    --bs-code-color: var(--app-text);
+    --bs-success: #15803d;
+    --bs-success-rgb: 21, 128, 61;
+    --bs-success-bg-subtle: #ecfdf3;
+    --bs-success-text-emphasis: #166534;
+    --bs-success-border-subtle: #b7e4c7;
+    --bs-warning-bg-subtle: #fef7ec;
+    --bs-warning-border-subtle: #e8b364;
+    --bs-warning-text-emphasis: #b54708;
+    --bs-danger: #b42318;
+    --bs-danger-rgb: 180, 35, 24;
+    --bs-focus-ring-color: rgba(217, 119, 87, .25);
+}
+
+html, body {
+    font-family: var(--app-font-ui);
+    background: var(--app-bg);
+    color: var(--app-text);
+}
+
+::selection { background: var(--app-selection); }
+
+code, kbd, .font-monospace, .text-mono {
+    font-family: var(--app-font-mono);
+    color: var(--app-text);
+    font-size: .875em;
+}
+
+/* ================================================================
+   Sidebar – hell und warm
+   ================================================================ */
+.app-sidebar {
+    background: var(--app-sidebar-bg);
+    border-inline-end: 1px solid var(--app-border);
+    color: var(--app-sidebar-fg);
+}
+
+.app-brand {
+    color: var(--app-text);
+    border-bottom-color: var(--app-border);
+    font-family: var(--app-font-display);
+    font-size: 17px;
+    letter-spacing: 0;
+}
+
+.app-nav-item { color: var(--app-sidebar-fg); border-radius: var(--app-radius-sm); }
+.app-nav-item:hover { background: var(--app-surface-hover); color: var(--app-text); }
+.app-nav-item.active { background: var(--app-sidebar-active); color: var(--app-text); box-shadow: none; font-weight: 600; }
+.app-nav-item.active i { color: var(--app-accent); }
+.app-nav-divider { border-top-color: var(--app-border); }
+.app-nav-config .app-nav-item { color: var(--app-text-muted); }
+.app-nav-config .app-nav-item:hover,
+.app-nav-config .app-nav-item.active { color: var(--app-text); }
+
+.app-sidebar-footer { color: var(--app-text-muted); border-top-color: var(--app-border); }
+.sidebar-footer-links a { color: var(--app-text-muted); }
+.sidebar-footer-links a:hover { color: var(--app-accent-hover); }
+.sidebar-footer-links span { color: var(--app-border-strong); }
+
+.app-status-block { border-top-color: var(--app-border); }
+.app-status-title { color: var(--app-text-muted); }
+.app-status-row { color: var(--app-sidebar-fg); }
+.app-status-row:hover { background: var(--app-surface-hover); }
+.app-status-row.ok i { color: var(--app-success); }
+.app-status-row.miss i { color: var(--app-danger); }
+
+.toast-history-btn { color: var(--app-text-muted); }
+.toast-history-btn:hover { background: var(--app-surface-hover); color: var(--app-text); }
+.toast-history-count { background: var(--app-accent); }
+
+/* Engine-Karte (unten in der Sidebar) */
+.engine-state { background: var(--app-surface); border: 1px solid var(--app-border); color: var(--app-sidebar-fg); }
+.engine-state i.bi-circle-fill { color: var(--app-text-muted); }
+.engine-state.running { background: var(--app-success-soft); border-color: #b7e4c7; color: var(--app-success); }
+.engine-state.running i { color: var(--app-success); }
+.engine-state.stopping { background: var(--app-accent-soft); color: var(--app-accent-hover); }
+.engine-state.error { background: var(--app-danger-soft); border-color: #f4c7c3; color: var(--app-danger); }
+.engine-state.error i { color: var(--app-danger); }
+
+.engine-action-btn.start { background: var(--app-accent); border-color: var(--app-accent); color: #fff; }
+.engine-action-btn.start:hover:not(:disabled) { background: var(--app-accent-hover); color: #fff; }
+.engine-action-btn.start:disabled { background: var(--app-surface); border-color: var(--app-border); color: var(--app-text-muted); opacity: 1; }
+.engine-action-btn.stop { background: var(--app-surface); border-color: var(--app-border-strong); color: var(--app-danger); }
+.engine-action-btn.stop:hover { background: var(--app-danger-soft); color: var(--app-danger); }
+.engine-error { background: var(--app-danger-soft); color: var(--app-danger); }
+.engine-error-link, .engine-error-link:hover { color: var(--app-danger); }
+
+.engine-model-btn { background: var(--app-surface); border-color: var(--app-border); color: var(--app-sidebar-fg); }
+.engine-model-btn:hover:not(:disabled) { background: var(--app-surface-hover); color: var(--app-text); }
+.engine-model-btn.active { background: var(--app-accent); color: #fff; box-shadow: none; }
+
+.process-row:hover { background: var(--app-surface-hover); }
+.process-mem { color: var(--app-text-muted); }
+.process-kill { color: var(--app-danger); }
+.process-kill:hover { background: var(--app-danger-soft); color: var(--app-danger); }
+
+/* ================================================================
+   Content, Seitentitel, Cards
+   ================================================================ */
+/* Kopf: Aktionen bleiben einzeilig nebeneinander, der Untertitel bricht stattdessen um */
+.app-page-header { gap: 24px; }
+.app-page-header > div:last-child:not(:first-child) { flex-shrink: 0; flex-wrap: nowrap !important; }
+.app-page-header .btn { white-space: nowrap; }
+
+.app-page-title {
+    font-family: var(--app-font-display);
+    font-weight: 600;
+    font-size: 26px;
+    letter-spacing: -.2px;
+}
+
+/* Textseiten (Lizenz, Hilfe): Zeilen nicht über die ganze Fensterbreite ziehen */
+.page-narrow { max-width: 960px; }
+
+.app-card { border-radius: var(--app-radius); box-shadow: none; }
+.app-card:hover { box-shadow: var(--app-shadow-md); }
+.app-card-title { letter-spacing: .5px; font-weight: 600; }
+.app-card-title i { color: var(--app-accent); }
+
+.modal-content, .app-modal-dialog { border-radius: var(--app-radius); }
+.app-modal-dialog, .app-offcanvas { box-shadow: var(--app-shadow-lg); }
+.app-overlay-backdrop { background: rgba(31, 29, 26, .35); }
+
+/* ================================================================
+   Formulare
+   ================================================================ */
+.form-control, .form-select { background: var(--app-surface); border-color: var(--app-border); }
+.form-control:focus, .form-select:focus { border-color: var(--app-accent); box-shadow: 0 0 0 3px rgba(217, 119, 87, .18); background: var(--app-surface); }
+
+/* Fließtext (Lebenslauf, Stellenanzeige) in der UI-Schrift statt Consolas */
+textarea.form-control { font-family: var(--app-font-ui); font-size: 13.5px; line-height: 1.6; }
+textarea.form-control.text-mono { font-family: var(--app-font-mono); font-size: 12.5px; }
+
+.form-check-input:checked { background-color: var(--app-accent); border-color: var(--app-accent); }
+.form-check-input:focus { border-color: var(--app-accent); box-shadow: 0 0 0 .2rem rgba(217, 119, 87, .2); }
+
+/* ================================================================
+   Buttons
+   ================================================================ */
+.btn { border-radius: var(--app-radius-sm); }
+
+.btn-primary {
+    --bs-btn-bg: var(--app-accent);
+    --bs-btn-border-color: var(--app-accent);
+    --bs-btn-hover-bg: var(--app-accent-hover);
+    --bs-btn-hover-border-color: var(--app-accent-hover);
+    --bs-btn-active-bg: var(--app-accent-pressed);
+    --bs-btn-active-border-color: var(--app-accent-pressed);
+    --bs-btn-disabled-bg: var(--app-accent);
+    --bs-btn-disabled-border-color: var(--app-accent);
+    --bs-btn-focus-shadow-rgb: 217, 119, 87;
+    background: var(--app-accent);
+    border-color: var(--app-accent);
+    box-shadow: none;
+    font-weight: 600;
+}
+.btn-primary:hover:not(:disabled) { background: var(--app-accent-hover); border-color: var(--app-accent-hover); box-shadow: none; }
+
+.btn-outline-primary, .btn-outline-secondary {
+    --bs-btn-color: var(--app-text);
+    --bs-btn-bg: var(--app-surface);
+    --bs-btn-border-color: var(--app-border-strong);
+    --bs-btn-hover-color: var(--app-text);
+    --bs-btn-hover-bg: var(--app-surface-hover);
+    --bs-btn-hover-border-color: var(--app-border-strong);
+    --bs-btn-active-color: var(--app-text);
+    --bs-btn-active-bg: var(--app-selection);
+    --bs-btn-active-border-color: var(--app-accent);
+    --bs-btn-disabled-color: var(--app-text-muted);
+    --bs-btn-disabled-bg: var(--app-surface);
+    --bs-btn-disabled-border-color: var(--app-border);
+    --bs-btn-focus-shadow-rgb: 217, 119, 87;
+}
+.btn-outline-primary i { color: var(--app-accent); }
+
+.btn-outline-danger {
+    --bs-btn-color: var(--app-danger);
+    --bs-btn-border-color: #f4c7c3;
+    --bs-btn-hover-bg: var(--app-danger-soft);
+    --bs-btn-hover-color: var(--app-danger);
+    --bs-btn-hover-border-color: var(--app-danger);
+}
+
+.btn-success {
+    --bs-btn-bg: var(--app-success);
+    --bs-btn-border-color: var(--app-success);
+    --bs-btn-hover-bg: #126b33;
+    --bs-btn-hover-border-color: #126b33;
+}
+
+.btn-check:checked + .btn-outline-primary,
+.btn-group > .btn-outline-primary.active {
+    background: var(--app-accent-soft);
+    border-color: var(--app-accent);
+    color: var(--app-accent-pressed);
+}
+
+.btn-ghost { border-radius: var(--app-radius-sm); }
+.btn-ghost:hover { background: var(--app-surface-hover); color: var(--app-text); }
+.btn-ghost.highlight { background: var(--app-accent); color: #fff; box-shadow: none; }
+.btn-ghost.highlight:hover { background: var(--app-accent-hover); color: #fff; }
+
+/* ================================================================
+   Pills, Badges, Alerts
+   ================================================================ */
+.status-pill { background: var(--app-surface-alt); color: var(--app-text-muted); }
+.status-pill.ok { background: var(--app-success-soft); color: var(--app-success); }
+.status-pill.ok:hover { background: #d7f5e3; }
+.status-pill.miss { background: var(--app-surface-alt); color: var(--app-text-muted); }
+.status-pill.scrape-pill { background: var(--app-warning-soft); color: var(--app-warning); }
+.status-pill.scrape-pill:hover { background: #fdebd0; }
+
+.text-bg-success { background-color: var(--app-success) !important; }
+.alert { border-radius: var(--app-radius); }
+.alert-success { background: var(--app-success-soft); border-color: #b7e4c7; color: #14532d; }
+.alert-warning { background: var(--app-warning-soft); border-color: var(--app-warning-border); color: #7a3306; }
+.alert-secondary { background: var(--app-surface-alt); border-color: var(--app-border); color: var(--app-text-muted); }
+
+.skill-tag { border-color: #f0c4b2; }
+
+/* ================================================================
+   Toasts
+   ================================================================ */
+.app-toast { background: var(--app-surface); border-radius: var(--app-radius); }
+.app-toast.success, .toast-history-item.success { border-left-color: var(--app-success); }
+.app-toast.error, .toast-history-item.error { border-left-color: var(--app-danger); }
+.app-toast.warning, .toast-history-item.warning { border-left-color: var(--app-warning); }
+.toast-history-item.success i { color: var(--app-success); }
+.toast-history-item.error i { color: var(--app-danger); }
+.toast-history-item.warning i { color: var(--app-warning); }
+
+/* ================================================================
+   Stellenangebote / URL-Items
+   ================================================================ */
+.url-item { background: var(--app-surface); }
+.url-item:hover { border-color: var(--app-border-strong); }
+.url-item.selected,
+.url-item:focus-within,
+.url-item.selected:focus-within,
+.url-item.context-active {
+    background: var(--app-surface);
+    border-color: var(--app-accent);
+    box-shadow: 0 0 0 3px rgba(217, 119, 87, .12);
+}
+.url-item-header:hover { background-color: var(--app-surface-alt); }
+.url-item.selected .url-item-header { background-color: var(--app-accent-soft); }
+.url-item-letter { background: var(--app-surface); }
+
+/* Brieftext: Serifenschrift wie in einem echten Anschreiben */
+.letter-text, .url-item-letter textarea, .letter-preview-sheet {
+    font-family: var(--app-font-display);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.empty-state i { color: var(--app-border-strong); }
+.gap-question { background: var(--app-surface); }
+.gap-question.irrelevant { background: var(--app-surface-alt); }
+
+/* ================================================================
+   Einrichtung: Preset-Karten, Assistent
+   ================================================================ */
+.preset-card { border-radius: var(--app-radius); }
+.preset-card.active, .wizard-size-card.selected { background: var(--app-accent-soft); box-shadow: none; }
+.preset-card.recommended { border-color: var(--app-accent); }
+.preset-card-badge.recommended { background: var(--app-accent); }
+.preset-card-models { font-family: var(--app-font-mono); background: var(--app-surface-alt); }
+.hint-pro { color: var(--app-success); }
+.hint-con { color: var(--app-warning); }
+.wizard-step-dot { background: var(--app-border); }
+.wizard-step-dot.done { background: var(--app-success); }
+.wizard-size-card { border-radius: var(--app-radius); }
+
+/* ================================================================
+   Preise
+   ================================================================ */
+.pricing-hero { background: var(--app-surface); }
+.pricing-features li::before { color: var(--app-success); }
+
+/* ================================================================
+   Scrollbars, Brief-Vorschau
+   ================================================================ */
+::-webkit-scrollbar-thumb { background: #cfc8ba; }
+::-webkit-scrollbar-thumb:hover { background: #b0a897; }
+.letter-preview-overlay { background: rgba(31, 29, 26, .55); }
+
+/* ================================================================
+   RTL
+   ================================================================ */
+[dir="rtl"] .app-toast.success { border-right-color: var(--app-success); }
+[dir="rtl"] .app-toast.error { border-right-color: var(--app-danger); }
+[dir="rtl"] .app-toast.warning { border-right-color: var(--app-warning); }
+[dir="rtl"] .url-item-header:hover,
+[dir="rtl"] .url-item.selected .url-item-header { border-right-color: var(--app-accent); }
