@@ -260,7 +260,7 @@
     <value>Prvo ga izbrišite (ako je potrebno) da biste ga ponovo generisali.</value>
   </data>
   <data name="Details see Setup → API usage">
-    <value>Detalji pogledajte u Setup → Korištenje API-ja</value>
+    <value>Detalje pogledajte pod Podešavanje → Korištenje API-ja</value>
   </data>
   <data name="Discard">
     <value>Odbaci</value>
@@ -611,16 +611,16 @@
     <value>Server prekinut (ExitCode {0}).</value>
   </data>
   <data name="Setup">
-    <value>Postavke</value>
+    <value>Podešavanje</value>
   </data>
   <data name="SetupTitle">
-    <value>Postavke</value>
+    <value>Podešavanje</value>
   </data>
   <data name="SetupSubtitle">
     <value>Konfigurišite jezik, modele i korištenje API-ja.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
-    <value>Postavke nisu potpune. Molimo prvo konfigurišite llama-server i modele.</value>
+    <value>Podešavanje nije potpuno. Molimo prvo konfigurišite llama-server i modele.</value>
   </data>
   <data name="Show details">
     <value>Prikaži detalje</value>
@@ -761,7 +761,7 @@
     <value>Spremno</value>
   </data>
   <data name="StatusIncomplete">
-    <value>Postavke nepotpune</value>
+    <value>Podešavanje nepotpuno</value>
   </data>
   <data name="StatusMissing">
     <value>Nedostaje</value>
@@ -911,7 +911,7 @@
     <value>{0} od {1} odgovoreno</value>
   </data>
   <data name="Start setup wizard">
-    <value>Pokreni čarobnjak za postavke</value>
+    <value>Pokreni čarobnjak za podešavanje</value>
   </data>
   <data name="Hardware">
     <value>Hardver</value>
@@ -953,7 +953,7 @@
     <value>Brzi početak</value>
   </data>
   <data name="Choose a preconfigured variant. The wizard guides you through setup.">
-    <value>Odaberite unaprijed konfigurisanu varijantu. Čarobnjak vas vodi kroz postavke.</value>
+    <value>Odaberite unaprijed konfigurisanu varijantu. Čarobnjak vas vodi kroz podešavanje.</value>
   </data>
   <data name="Active">
     <value>Aktivno</value>
@@ -1022,7 +1022,7 @@
     <value>Napredne postavke</value>
   </data>
   <data name="Setup Wizard">
-    <value>Čarobnjak za postavke</value>
+    <value>Čarobnjak za podešavanje</value>
   </data>
   <data name="How do you want to run your LLM?">
     <value>Kako želite pokretati svoj LLM?</value>
@@ -1115,10 +1115,10 @@
     <value>Model</value>
   </data>
   <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Tokom postavki endpoint se testira. Ako ne uspije, možete ispraviti detalje.</value>
+    <value>Tokom podešavanja endpoint se testira. Ako ne uspije, možete ispraviti detalje.</value>
   </data>
   <data name="Setup in progress...">
-    <value>Postavke u toku...</value>
+    <value>Podešavanje u toku...</value>
   </data>
   <data name="You can close the window - the download continues in the background and resumes when reopened.">
     <value>Možete zatvoriti prozor - preuzimanje se nastavlja u pozadini i nastavlja se kada ga ponovo otvorite.</value>
@@ -1154,7 +1154,7 @@
     <value>Pripremam...</value>
   </data>
   <data name="Setup failed: {0}">
-    <value>Postavke nisu uspjele: {0}</value>
+    <value>Podešavanje nije uspjelo: {0}</value>
   </data>
   <data name="Downloading llama-server...">
     <value>Preuzimam llama-server...</value>
@@ -1418,7 +1418,7 @@
     <value>Nedostajuće vještine se identificiraju i mogu se dodati u jednom koraku.</value>
   </data>
   <data name="Setup wizard with hardware check and preset selection">
-    <value>Čarobnjak za postavke s provjerom hardvera i odabirom predloška</value>
+    <value>Čarobnjak za podešavanje s provjerom hardvera i odabirom predloška</value>
   </data>
   <data name="Hardware check, preset selection, and model download - in a guided process.">
     <value>Provjera hardvera, odabir predloška i preuzimanje modela - u vođenom procesu.</value>
@@ -1430,7 +1430,7 @@
     <value>Lokalna AI ili vaš vlastiti API - vi odlučujete</value>
   </data>
   <data name="LetterLoom supports both paths. Both have strengths and weaknesses - the setup wizard helps you make the right choice.">
-    <value>LetterLoom podržava oba puta. Oba imaju prednosti i nedostatke - čarobnjak za postavke vam pomaže da napravite pravi izbor.</value>
+    <value>LetterLoom podržava oba puta. Oba imaju prednosti i nedostatke - čarobnjak za podešavanje vam pomaže da napravite pravi izbor.</value>
   </data>
   <data name="Local AI">
     <value>Lokalna AI</value>
@@ -1520,7 +1520,7 @@
     <value>(ili čak i bez GPU-a, samo sporije) i</value>
   </data>
   <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Oni s 32 GB RAM-a i 20 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za postavke automatski detektuje vaš hardver i predlaže pravi predložak.</value>
+    <value>Oni s 32 GB RAM-a i 20 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za podešavanje automatski detektuje vaš hardver i predlaže pravi predložak.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Zašto ne samo ChatGPT?</value>
@@ -1586,10 +1586,10 @@
     <value>ChatGPT može dati dobra propratna pisma - ako napišete prave promptove. LetterLoom obrađuje cijeli tok rada: umetni oglas, uskladi CV, napiši propratno pismo. Potpuno lokalno ako želite, bez da vaši podaci ikada dođu na server.</value>
   </data>
   <data name="Installation and setup">
-    <value>Instalacija i postavke</value>
+    <value>Instalacija i podešavanje</value>
   </data>
   <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Spremno za korištenje za nekoliko minuta. Radi sa samo 8 GB VRAM-a (ili bez GPU-a). Čarobnjak za postavke vas vodi korak po korak kroz konfiguraciju - uključujući provjeru hardvera i preuzimanje modela.</value>
+    <value>Spremno za korištenje za nekoliko minuta. Radi sa samo 8 GB VRAM-a (ili bez GPU-a). Čarobnjak za podešavanje vas vodi korak po korak kroz konfiguraciju - uključujući provjeru hardvera i preuzimanje modela.</value>
   </data>
   <data name="Download and start">
     <value>Preuzmi i pokreni</value>
@@ -1598,7 +1598,7 @@
     <value>Pokrenite Windows instalater. LetterLoom zahtijeva .NET 11 (automatski se instalira ako je potrebno).</value>
   </data>
   <data name="Run setup wizard">
-    <value>Pokreni čarobnjak za postavke</value>
+    <value>Pokreni čarobnjak za podešavanje</value>
   </data>
   <data name="The wizard detects your hardware (CPU, RAM, VRAM, storage) and suggests the right preset.">
     <value>Čarobnjak detektuje vaš hardver (CPU, RAM, VRAM, pohranu) i predlaže pravi predložak.</value>
@@ -1808,7 +1808,7 @@
     <value>Besplatno tokom bete: hostirani AI model, nije potreban API ključ.</value>
   </data>
   <data name="No download - no API key - no setup">
-    <value>Nema preuzimanja - nema API ključa - nema postavki</value>
+    <value>Nema preuzimanja - nema API ključa - nema podešavanja</value>
   </data>
   <data name="Free - one click - no local hardware required">
     <value>Besplatno - jedan klik - nije potreban lokalni hardver</value>
@@ -1943,7 +1943,7 @@
     <value>Bez licence možete kreirati {0} propratnih pisama dnevno putem clouda.</value>
   </data>
   <data name="Until you set up your own model in Setup, you can create {0} cover letters per day via the cloud.">
-    <value>Dok ne postavite vlastiti model u Postavkama, možete kreirati {0} propratnih pisama dnevno putem clouda.</value>
+    <value>Dok ne postavite vlastiti model u Podešavanju, možete kreirati {0} propratnih pisama dnevno putem clouda.</value>
   </data>
   <data name="You have used today's {0} cloud cover letters. Try again tomorrow or buy a license.">
     <value>Iskoristili ste današnjih {0} cloud propratnih pisama. Pokušajte sutra ili kupite licencu.</value>
@@ -1997,7 +1997,7 @@
     <value>Model nije konfigurisan.</value>
   </data>
   <data name="The model is not configured. Please set it up under Setup.">
-    <value>Model nije konfigurisan. Molimo postavite ga u Postavkama.</value>
+    <value>Model nije konfigurisan. Molimo postavite ga u Podešavanju.</value>
   </data>
   <data name="Language model">
     <value>Jezički model</value>
@@ -2639,7 +2639,7 @@
 		<value>Pritisnite Ctrl+K i pretražite.</value>
 	</data>
   <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Opcionalno: odaberite AI model u Postavkama. Aplikacija tada razumije složenije pretrage i prepoznaje više video zapisa. Pretraga radi i bez toga.</value>
+		<value>Opcionalno: odaberite AI model u Podešavanju. Aplikacija tada razumije složenije pretrage i prepoznaje više video zapisa. Pretraga radi i bez toga.</value>
 	</data>
   <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
 		<value>Nema interneta na tom PC-ju? Raspakujte offline paket pored setup datoteke prije nego što ga pokrenete.</value>
@@ -2702,7 +2702,7 @@
 		<value>Hardver:</value>
 	</data>
   <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Lokalni AI model treba najmanje 16 GB memorije i 10-20 GB slobodnog prostora na disku. Neki također trebaju odgovarajuću grafičku karticu i zasebnu Strata aplikaciju. Postavke provjeravaju vaš PC i pokazuju šta odgovara.</value>
+		<value>Lokalni AI model treba najmanje 16 GB memorije i 10-20 GB slobodnog prostora na disku. Neki također trebaju odgovarajuću grafičku karticu i zasebnu Strata aplikaciju. Podešavanje provjerava vaš PC i pokazuje šta odgovara.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Prepoznavanje pravi greške.</value>
@@ -2735,7 +2735,7 @@
 		<value>Engleski, ruski, arapski i tradicionalni kineski</value>
 	</data>
   <data name="The four setup variants" xml:space="preserve">
-		<value>Četiri varijante postavki</value>
+		<value>Četiri varijante podešavanja</value>
 	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Desktop aplikacije i biblioteke napisane u C#, s WPF-om i Blazorom.</value>
@@ -2927,10 +2927,10 @@
 		<value>npr.</value>
 	</data>
   <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Oni s 32 GB RAM-a i 44 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za postavke automatski detektuje vaš hardver i predlaže pravi predložak.</value>
+    <value>Oni s 32 GB RAM-a i 44 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za podešavanje automatski detektuje vaš hardver i predlaže pravi predložak.</value>
   </data>
   <data name="The three setup variants">
-    <value>Tri varijante postavki</value>
+    <value>Tri varijante podešavanja</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB slobodnog prostora na disku</value>
@@ -2966,7 +2966,7 @@
 		<value>Početak rada</value>
 	</data>
   <data name="Open Setup and choose a preset (Local Large, Local Small or Your own API)." xml:space="preserve">
-		<value>Otvorite Postavke i odaberite predložak (Lokalno veliko, Lokalno malo ili Vaš vlastiti API).</value>
+		<value>Otvorite Podešavanje i odaberite predložak (Lokalno veliko, Lokalno malo ili Vaš vlastiti API).</value>
 	</data>
   <data name="Wait until both models show a green checkmark." xml:space="preserve">
 		<value>Sačekajte dok oba modela ne pokažu zelenu kvačicu.</value>
@@ -2978,7 +2978,7 @@
 		<value>U Pozicijama dodajte URL ili zalijepite oglas za posao.</value>
 	</data>
   <data name="Open Setup" xml:space="preserve">
-		<value>Otvori Postavke</value>
+		<value>Otvori Podešavanje</value>
 	</data>
   <data name="Feedback and error reporting" xml:space="preserve">
 		<value>Povratne informacije i prijava grešaka</value>
@@ -3245,7 +3245,7 @@
 		<value>Slika preuzeta.</value>
 	</data>
   <data name="Your personal data (name, email, city) is not set. Please fill it in under Setup → Personal data." xml:space="preserve">
-		<value>Vaši lični podaci (ime, email, grad) nisu postavljeni. Molimo popunite ih u Postavkama → Lični podaci.</value>
+		<value>Vaši lični podaci (ime, email, grad) nisu postavljeni. Molimo popunite ih pod Podešavanje → Lični podaci.</value>
 	</data>
   <data name="Your CV is empty. Please fill it in on the CV page or import an existing CV first." xml:space="preserve">
 		<value>Vaš CV je prazan. Molimo popunite ga na stranici CV ili prvo uvezite postojeći CV.</value>
@@ -3416,7 +3416,7 @@
 		<value>Postavke</value>
 	</data>
   <data name="Options that change how the app behaves. Installation, models and keys are on the Setup page." xml:space="preserve">
-		<value>Opcije koje mijenjaju ponašanje aplikacije. Instalacija, modeli i ključevi su na stranici Postavke.</value>
+		<value>Opcije koje mijenjaju ponašanje aplikacije. Instalacija, modeli i ključevi su na stranici Podešavanje.</value>
 	</data>
   <data name="Faces and persons" xml:space="preserve">
 		<value>Lica i osobe</value>
@@ -3719,7 +3719,7 @@
 		<value>AI model: {0}</value>
 	</data>
   <data name="Downloading (click for Setup):" xml:space="preserve">
-		<value>Preuzimanje (kliknite za Postavke):</value>
+		<value>Preuzimanje (kliknite za Podešavanje):</value>
 	</data>
   <data name="From the folder {0}" xml:space="preserve">
 		<value>Iz mape {0}</value>
@@ -4060,4 +4060,1438 @@
   <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
 		<value>SmartMediaOrganizer se mora zatvoriti zbog greške: {0}</value>
 	</data>
+  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>SmartMediaOrganizer se prošli put nije pravilno zatvorio (pokrenut {0}). Otvoriti izvještaj o grešci?</value>
+	</data>
+  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
+		<value>Prikaz SmartMediaOrganizera je prestao raditi. Molimo ponovo pokrenite aplikaciju.</value>
+	</data>
+  <data name="Are all videos adult?" xml:space="preserve">
+		<value>Jesu li svi video zapisi za odrasle?</value>
+	</data>
+  <data name="Are all videos VR?" xml:space="preserve">
+		<value>Jesu li svi video zapisi VR?</value>
+	</data>
+  <data name="All videos adult" xml:space="preserve">
+		<value>Svi video zapisi su za odrasle</value>
+	</data>
+  <data name="All videos VR" xml:space="preserve">
+		<value>Svi video zapisi su VR</value>
+	</data>
+  <data name="Forget this answer" xml:space="preserve">
+		<value>Zaboravi ovaj odgovor</value>
+	</data>
+  <data name="Your answer for this collection" xml:space="preserve">
+		<value>Vaš odgovor za ovu kolekciju</value>
+	</data>
+  <data name="your answer for the collection" xml:space="preserve">
+		<value>vaš odgovor za kolekciju</value>
+	</data>
+  <data name="Your answer counts for every video of the collection, also for videos added later." xml:space="preserve">
+		<value>Vaš odgovor važi za svaki video u kolekciji, i za video zapise koji se dodaju kasnije.</value>
+	</data>
+  <data name="Name faces on the People tab to find photos and videos of a person." xml:space="preserve">
+		<value>Imenujte lica na kartici Osobe da biste pronašli fotografije i video zapise neke osobe.</value>
+	</data>
+  <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
+		<value>Opcionalno: postavite AI model pod 'AI i modeli'. Aplikacija tada razumije duže zahtjeve za pretragu i prepoznaje više video zapisa.</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
+		<value>Dijagnostika sadrži verziju, OS, status modela i posljednje linije loga.</value>
+	</data>
+  <data name="The email address must not be longer than 200 characters." xml:space="preserve">
+		<value>Email adresa ne smije biti duža od 200 znakova.</value>
+	</data>
+  <data name="The subject must not be longer than 150 characters." xml:space="preserve">
+		<value>Predmet ne smije biti duži od 150 znakova.</value>
+	</data>
+  <data name="Matching faces" xml:space="preserve">
+		<value>Upoređujem lica</value>
+	</data>
+  <data name="Reading metadata" xml:space="preserve">
+		<value>Čitam metapodatke</value>
+	</data>
+  <data name="Updating face recognition" xml:space="preserve">
+		<value>Ažuriram prepoznavanje lica</value>
+	</data>
+  <data name="Frames, AI model and web search" xml:space="preserve">
+		<value>Kadrovi, AI model i web pretraga</value>
+	</data>
+  <data name="Recognizing" xml:space="preserve">
+		<value>Prepoznajem</value>
+	</data>
+  <data name="Starting" xml:space="preserve">
+		<value>Pokrećem</value>
+	</data>
+  <data name="Classifying" xml:space="preserve">
+		<value>Klasificiram</value>
+	</data>
+  <data name="No frame" xml:space="preserve">
+		<value>Nema kadra</value>
+	</data>
+  <data name="ffmpeg missing" xml:space="preserve">
+		<value>ffmpeg nedostaje</value>
+	</data>
+  <data name="No web results." xml:space="preserve">
+		<value>Nema web rezultata.</value>
+	</data>
+  <data name="The model gave no usable answer for the web results." xml:space="preserve">
+		<value>Model nije dao upotrebljiv odgovor za web rezultate.</value>
+	</data>
+  <data name="Nothing to search for." xml:space="preserve">
+		<value>Nema ničega za pretragu.</value>
+	</data>
+  <data name="Face detection (YuNet)" xml:space="preserve">
+		<value>Detekcija lica (YuNet)</value>
+	</data>
+  <data name="Face recognition (ArcFace)" xml:space="preserve">
+		<value>Prepoznavanje lica (ArcFace)</value>
+	</data>
+  <data name="Image search (CLIP image encoder)" xml:space="preserve">
+		<value>Pretraga slika (CLIP enkoder slika)</value>
+	</data>
+  <data name="Image search (CLIP text encoder)" xml:space="preserve">
+		<value>Pretraga slika (CLIP enkoder teksta)</value>
+	</data>
+  <data name="CLIP vocabulary" xml:space="preserve">
+		<value>CLIP vokabular</value>
+	</data>
+  <data name="CLIP merges" xml:space="preserve">
+		<value>CLIP spajanja</value>
+	</data>
+  <data name="Search in any language (multilingual text encoder)" xml:space="preserve">
+		<value>Pretraga na bilo kojem jeziku (višejezični enkoder teksta)</value>
+	</data>
+  <data name="Multilingual text projection" xml:space="preserve">
+		<value>Višejezična projekcija teksta</value>
+	</data>
+  <data name="Multilingual vocabulary" xml:space="preserve">
+		<value>Višejezični vokabular</value>
+	</data>
+  <data name="Place names (GeoNames, places from 500 inhabitants)" xml:space="preserve">
+		<value>Nazivi mjesta (GeoNames, mjesta od 500 stanovnika)</value>
+	</data>
+  <data name="Region names (GeoNames)" xml:space="preserve">
+		<value>Nazivi regija (GeoNames)</value>
+	</data>
+  <data name="Adult content detection (ViT)" xml:space="preserve">
+		<value>Detekcija sadržaja za odrasle (ViT)</value>
+	</data>
+  <data name="Own recording: nothing to look up on the web." xml:space="preserve">
+		<value>Vlastita snimka: nema ničega za traženje na webu.</value>
+	</data>
+  <data name="Episode with season and episode number: the AI model and TMDb know series, no web search needed." xml:space="preserve">
+		<value>Epizoda sa sezonom i brojem epizode: AI model i TMDb poznaju serije, web pretraga nije potrebna.</value>
+	</data>
+  <data name="Not classified yet: the web search waits for the classification." xml:space="preserve">
+		<value>Još nije klasificirano: web pretraga čeka klasifikaciju.</value>
+	</data>
+  <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
+		<value>O ovom videu nije poznato ništa što bi pretraga mogla iskoristiti. Sam naziv datoteke se ne pretražuje.</value>
+	</data>
+  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
+		<value>U datoteci nema opisa ni ključnih riječi. Sam naziv datoteke se ne pretražuje.</value>
+	</data>
+  <data name="({0} characters)" xml:space="preserve">
+		<value>({0} znakova)</value>
+	</data>
+  <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
+		<value>Ni ponovni pokušaj sa smanjenom upotrebom memorije nije uspio: {0}</value>
+	</data>
+  <data name="Folder not found: {0}" xml:space="preserve">
+		<value>Mapa nije pronađena: {0}</value>
+	</data>
+  <data name="Scanning {0}" xml:space="preserve">
+		<value>Skeniram {0}</value>
+	</data>
+  <data name="Reading {0}" xml:space="preserve">
+		<value>Čitam {0}</value>
+	</data>
+  <data name="Analysis made no progress: {0}" xml:space="preserve">
+		<value>Analiza nije napredovala: {0}</value>
+	</data>
+  <data name="No {0} API key configured." xml:space="preserve">
+		<value>Nije konfigurisan API ključ za {0}.</value>
+	</data>
+  <data name="{0}: API key rejected." xml:space="preserve">
+		<value>{0}: API ključ je odbijen.</value>
+	</data>
+  <data name="Brave Search: rate limit or monthly quota reached." xml:space="preserve">
+		<value>Brave Search: dostignuto je ograničenje broja zahtjeva ili mjesečna kvota.</value>
+	</data>
+  <data name="Tavily: too many requests, please try again shortly." xml:space="preserve">
+		<value>Tavily: previše zahtjeva, molimo pokušajte ponovo uskoro.</value>
+	</data>
+  <data name="Tavily: the plan's credit limit is reached." xml:space="preserve">
+		<value>Tavily: dostignuto je ograničenje kredita za ovaj plan.</value>
+	</data>
+  <data name="{0} not reachable. With system proxy: {1} | Without proxy: {2}" xml:space="preserve">
+		<value>{0} nije dostupan. Sa sistemskim proxyjem: {1} | Bez proxyja: {2}</value>
+	</data>
+  <data name="{0}: no answer within {1:0} seconds." xml:space="preserve">
+		<value>{0}: nema odgovora u roku od {1:0} sekundi.</value>
+	</data>
+  <data name="ffmpeg.exe / ffprobe.exe not found in the downloaded archive." xml:space="preserve">
+		<value>ffmpeg.exe / ffprobe.exe nije pronađen u preuzetoj arhivi.</value>
+	</data>
+  <data name="No Windows LGPL build of ffmpeg found." xml:space="preserve">
+		<value>Nije pronađen Windows LGPL build za ffmpeg.</value>
+	</data>
+  <data name="Camera file name - an own recording, not a film or series." xml:space="preserve">
+		<value>Naziv datoteke s kamere - vlastita snimka, a ne film ili serija.</value>
+	</data>
+  <data name="No AI model configured: only the search results are shown." xml:space="preserve">
+		<value>AI model nije konfigurisan: prikazuju se samo rezultati pretrage.</value>
+	</data>
+  <data name="From the file name only (no model configured)." xml:space="preserve">
+		<value>Samo iz naziva datoteke (model nije konfigurisan).</value>
+	</data>
+  <data name="TMDb: series not found." xml:space="preserve">
+		<value>TMDb: serija nije pronađena.</value>
+	</data>
+  <data name="TMDb: episode S{0}E{1} not found." xml:space="preserve">
+		<value>TMDb: epizoda S{0}E{1} nije pronađena.</value>
+	</data>
+  <data name="TMDb: movie not found." xml:space="preserve">
+		<value>TMDb: film nije pronađen.</value>
+	</data>
+  <data name="API key rejected" xml:space="preserve">
+		<value>API ključ je odbijen</value>
+	</data>
+  <data name="The model gave no usable answer." xml:space="preserve">
+		<value>Model nije dao upotrebljiv odgovor.</value>
+	</data>
+  <data name="Performer in {0}" xml:space="preserve">
+		<value>Izvođač u: {0}</value>
+	</data>
+  <data name="Caption: {0}" xml:space="preserve">
+		<value>Opis: {0}</value>
+	</data>
+  <data name="Back to sign-in" xml:space="preserve">
+		<value>Nazad na prijavu</value>
+	</data>
+  <data name="Forgot your password?" xml:space="preserve">
+		<value>Zaboravili ste lozinku?</value>
+	</data>
+  <data name="Set a new password" xml:space="preserve">
+		<value>Postavite novu lozinku</value>
+	</data>
+  <data name="Create a new password" xml:space="preserve">
+		<value>Kreirajte novu lozinku</value>
+	</data>
+  <data name="Profile updated." xml:space="preserve">
+		<value>Profil je ažuriran.</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 working days." xml:space="preserve">
+		<value>Pitanja, povratne informacije ili problem? Pišite nam - obično odgovaramo u roku od 1-2 radna dana.</value>
+	</data>
+  <data name="Images" xml:space="preserve">
+		<value>Slike</value>
+	</data>
+  <data name="Videos" xml:space="preserve">
+		<value>Video zapisi</value>
+	</data>
+  <data name="The web search then finds titles, performers and distributors from file names and metadata. Free plan at api-dashboard.search.brave.com. Alternatively Tavily (app.tavily.com)." xml:space="preserve">
+		<value>Web pretraga tada pronalazi naslove, izvođače i distributere na osnovu naziva datoteka i metapodataka. Besplatan plan na api-dashboard.search.brave.com. Alternativno Tavily (app.tavily.com).</value>
+	</data>
+  <data name="Recognize series and movies more reliably with a TMDb API key." xml:space="preserve">
+		<value>Pouzdanije prepoznajte serije i filmove uz TMDb API ključ.</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API)." xml:space="preserve">
+		<value>Besplatan ključ na themoviedb.org (Settings - API).</value>
+	</data>
+  <data name="Your computer can run a local AI model - free, private and without an internet connection." xml:space="preserve">
+		<value>Vaš računar može pokretati lokalni AI model - besplatno, privatno i bez internet konekcije.</value>
+	</data>
+  <data name="Recommended: Inkling 2 Mini via Strata. It uses your graphics card and improves search and video recognition." xml:space="preserve">
+		<value>Preporučeno: Inkling 2 Mini putem Strate. Koristi vašu grafičku karticu i poboljšava pretragu i prepoznavanje video zapisa.</value>
+	</data>
+  <data name="Set up Inkling 2 Mini" xml:space="preserve">
+		<value>Postavi Inkling 2 Mini</value>
+	</data>
+  <data name="Recommended: {0}. It improves search and video recognition." xml:space="preserve">
+		<value>Preporučeno: {0}. Poboljšava pretragu i prepoznavanje video zapisa.</value>
+	</data>
+  <data name="Set up {0}" xml:space="preserve">
+		<value>Postavi {0}</value>
+	</data>
+  <data name="Search and video recognition then only use names and dates." xml:space="preserve">
+		<value>Pretraga i prepoznavanje video zapisa tada koriste samo imena i datume.</value>
+	</data>
+  <data name="AI components for images and videos" xml:space="preserve">
+		<value>AI komponente za slike i video zapise</value>
+	</data>
+  <data name="Face recognition" xml:space="preserve">
+		<value>Prepoznavanje lica</value>
+	</data>
+  <data name="Content search (CLIP)" xml:space="preserve">
+		<value>Pretraga sadržaja (CLIP)</value>
+	</data>
+  <data name="Video tools (ffmpeg)" xml:space="preserve">
+		<value>Video alati (ffmpeg)</value>
+	</data>
+  <data name="Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>Sve radi lokalno na ovom PC-ju. Jednokratno preuzimanje od oko {0} MB.</value>
+	</data>
+  <data name="Licenses: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL)." xml:space="preserve">
+		<value>Licence: YuNet (MIT), ArcFace (Apache-2.0), CLIP (MIT), ffmpeg (LGPL).</value>
+	</data>
+  <data name="Place names: GeoNames (geonames.org), CC BY 4.0." xml:space="preserve">
+		<value>Nazivi mjesta: GeoNames (geonames.org), CC BY 4.0.</value>
+	</data>
+  <data name="Download AI components" xml:space="preserve">
+		<value>Preuzmi AI komponente</value>
+	</data>
+  <data name="AI components installed. Analysis starts now." xml:space="preserve">
+		<value>AI komponente su instalirane. Analiza sada počinje.</value>
+	</data>
+  <data name="Play" xml:space="preserve">
+		<value>Reproduciraj</value>
+	</data>
+  <data name="Show in Explorer" xml:space="preserve">
+		<value>Prikaži u Exploreru</value>
+	</data>
+  <data name="Map" xml:space="preserve">
+		<value>Karta</value>
+	</data>
+  <data name="All metadata" xml:space="preserve">
+		<value>Svi metapodaci</value>
+	</data>
+  <data name="Reading metadata..." xml:space="preserve">
+		<value>Čitam metapodatke...</value>
+	</data>
+  <data name="No embedded metadata found." xml:space="preserve">
+		<value>Nisu pronađeni ugrađeni metapodaci.</value>
+	</data>
+  <data name="Filter..." xml:space="preserve">
+		<value>Filtriraj...</value>
+	</data>
+  <data name="Date" xml:space="preserve">
+		<value>Datum</value>
+	</data>
+  <data name="File" xml:space="preserve">
+		<value>Datoteka</value>
+	</data>
+  <data name="Size" xml:space="preserve">
+		<value>Veličina</value>
+	</data>
+  <data name="Camera" xml:space="preserve">
+		<value>Kamera</value>
+	</data>
+  <data name="Place" xml:space="preserve">
+		<value>Mjesto</value>
+	</data>
+  <data name="Caption" xml:space="preserve">
+		<value>Opis</value>
+	</data>
+  <data name="Keywords" xml:space="preserve">
+		<value>Ključne riječi</value>
+	</data>
+  <data name="Photographer" xml:space="preserve">
+		<value>Fotograf</value>
+	</data>
+  <data name="People" xml:space="preserve">
+		<value>Osobe</value>
+	</data>
+  <data name="Not analyzed yet." xml:space="preserve">
+		<value>Još nije analizirano.</value>
+	</data>
+  <data name="No faces found." xml:space="preserve">
+		<value>Nisu pronađena lica.</value>
+	</data>
+  <data name="Analyzed before main characters were weighted." xml:space="preserve">
+		<value>Analizirano prije uvođenja isticanja glavnih likova.</value>
+	</data>
+  <data name="Same person listed several times?" xml:space="preserve">
+		<value>Ista osoba je navedena više puta?</value>
+	</data>
+  <data name="Analyze again" xml:space="preserve">
+		<value>Ponovo analiziraj</value>
+	</data>
+  <data name="Is this {0}?" xml:space="preserve">
+		<value>Je li ovo {0}?</value>
+	</data>
+  <data name="Names from the web search" xml:space="preserve">
+		<value>Imena iz web pretrage</value>
+	</data>
+  <data name="Accept" xml:space="preserve">
+		<value>Prihvati</value>
+	</data>
+  <data name="Swap" xml:space="preserve">
+		<value>Zamijeni</value>
+	</data>
+  <data name="Suggestion from the caption" xml:space="preserve">
+		<value>Prijedlog iz opisa</value>
+	</data>
+  <data name="Suggestion ({0:P0})" xml:space="preserve">
+		<value>Prijedlog ({0:P0})</value>
+	</data>
+  <data name="Confirm" xml:space="preserve">
+		<value>Potvrdi</value>
+	</data>
+  <data name="This is someone else" xml:space="preserve">
+		<value>Ovo je neko drugi</value>
+	</data>
+  <data name="Name..." xml:space="preserve">
+		<value>Ime...</value>
+	</data>
+  <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
+		<value>Imena iz opisa i web pretrage - kliknite da dodijelite</value>
+	</data>
+  <data name="Not a face / ignore" xml:space="preserve">
+		<value>Nije lice / ignoriši</value>
+	</data>
+  <data name="Show main characters only" xml:space="preserve">
+		<value>Prikaži samo glavne likove</value>
+	</data>
+  <data name="Supporting roles, intro/credits and background faces" xml:space="preserve">
+		<value>Sporedne uloge, uvodna/odjavna špica i lica u pozadini</value>
+	</data>
+  <data name="{0} more people (minor roles, intro)" xml:space="preserve">
+		<value>Još {0} osoba (manje uloge, uvodna špica)</value>
+	</data>
+  <data name="Main character" xml:space="preserve">
+		<value>Glavni lik</value>
+	</data>
+  <data name="in {0} scenes" xml:space="preserve">
+		<value>broj scena: {0}</value>
+	</data>
+  <data name="The video is analyzed again in the background; confirmed names are kept." xml:space="preserve">
+		<value>Video se ponovo analizira u pozadini; potvrđena imena se zadržavaju.</value>
+	</data>
+  <data name="Last scan: {0}" xml:space="preserve">
+		<value>Posljednje skeniranje: {0}</value>
+	</data>
+  <data name="Not scanned yet" xml:space="preserve">
+		<value>Još nije skenirano</value>
+	</data>
+  <data name="Rescan" xml:space="preserve">
+		<value>Ponovo skeniraj</value>
+	</data>
+  <data name="Remove from library" xml:space="preserve">
+		<value>Ukloni iz biblioteke</value>
+	</data>
+  <data name="Rescan all" xml:space="preserve">
+		<value>Ponovo skeniraj sve</value>
+	</data>
+  <data name="{0} files" xml:space="preserve">
+		<value>{0} datoteka</value>
+	</data>
+  <data name="{0} to analyze" xml:space="preserve">
+		<value>{0} za analizu</value>
+	</data>
+  <data name="Table" xml:space="preserve">
+		<value>Tabela</value>
+	</data>
+  <data name="Tiles" xml:space="preserve">
+		<value>Pločice</value>
+	</data>
+  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
+		<value>Faza 1 od 2: brza analiza</value>
+	</data>
+  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
+		<value>Faza 2 od 2: dubinska analiza</value>
+	</data>
+  <data name="{0} skipped" xml:space="preserve">
+		<value>{0} preskočeno</value>
+	</data>
+  <data name="Only unrecognized videos" xml:space="preserve">
+		<value>Samo neprepoznati video zapisi</value>
+	</data>
+  <data name="Phase 2 for everything still open: the AI model recognizes and classifies each video in one request, with a web search built from what is already known; frames of older videos; also tries again videos that could not be recognized before. Keeps running while the window is closed to the tray." xml:space="preserve">
+		<value>Faza 2 za sve što je još otvoreno: AI model prepoznaje i klasificira svaki video u jednom zahtjevu, uz web pretragu sastavljenu od onoga što je već poznato; kadrovi starijih video zapisa; ponovo pokušava i s video zapisima koji se ranije nisu mogli prepoznati. Nastavlja raditi i kada je prozor zatvoren u sistemsku traku.</value>
+	</data>
+  <data name="Start deep analysis" xml:space="preserve">
+		<value>Pokreni dubinsku analizu</value>
+	</data>
+  <data name="Recognized: {0} accepted, {1} unconfirmed, {2} failed" xml:space="preserve">
+		<value>Prepoznato: {0} prihvaćeno, {1} nepotvrđeno, {2} neuspjelo</value>
+	</data>
+  <data name="Last error: {0}" xml:space="preserve">
+		<value>Posljednja greška: {0}</value>
+	</data>
+  <data name="Nothing found." xml:space="preserve">
+		<value>Ništa nije pronađeno.</value>
+	</data>
+  <data name="Show more ({0} of {1})" xml:space="preserve">
+		<value>Prikaži više ({0} od {1})</value>
+	</data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces in these files are lost." xml:space="preserve">
+		<value>Ukloniti "{0}" iz biblioteke? Datoteke na disku se ne diraju; imena dodijeljena licima u ovim datotekama se gube.</value>
+	</data>
+  <data name="Images and videos" xml:space="preserve">
+		<value>Slike i video zapisi</value>
+	</data>
+  <data name="Use the AI model to understand search requests" xml:space="preserve">
+		<value>Koristi AI model za razumijevanje zahtjeva za pretragu</value>
+	</data>
+  <data name="TMDb API key (optional)" xml:space="preserve">
+		<value>TMDb API ključ (opcionalno)</value>
+	</data>
+  <data name="How do I get a key?" xml:space="preserve">
+		<value>Kako mogu dobiti ključ?</value>
+	</data>
+  <data name="TMDb language" xml:space="preserve">
+		<value>TMDb jezik</value>
+	</data>
+  <data name="Automatic: {0}" xml:space="preserve">
+		<value>Automatski: {0}</value>
+	</data>
+  <data name="Empty = app language. Otherwise e.g. en-US, de-DE, ru-RU." xml:space="preserve">
+		<value>Prazno = jezik aplikacije. U suprotnom npr. en-US, de-DE, ru-RU.</value>
+	</data>
+  <data name="Free key at themoviedb.org (Settings - API). This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>Besplatan ključ na themoviedb.org (Settings - API). Ovaj proizvod koristi TMDB API, ali ga TMDB ne podržava niti certificira.</value>
+	</data>
+  <data name="Web search" xml:space="preserve">
+		<value>Web pretraga</value>
+	</data>
+  <data name="Tavily API key (optional)" xml:space="preserve">
+		<value>Tavily API ključ (opcionalno)</value>
+	</data>
+  <data name="Brave Search API key (optional)" xml:space="preserve">
+		<value>Brave Search API ključ (opcionalno)</value>
+	</data>
+  <data name="Safe search" xml:space="preserve">
+		<value>Sigurna pretraga</value>
+	</data>
+  <data name="What is this?" xml:space="preserve">
+		<value>Šta je ovo?</value>
+	</data>
+  <data name="Off" xml:space="preserve">
+		<value>Isključeno</value>
+	</data>
+  <data name="Moderate" xml:space="preserve">
+		<value>Umjereno</value>
+	</data>
+  <data name="Strict" xml:space="preserve">
+		<value>Strogo</value>
+	</data>
+  <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
+		<value>Automatski prepoznaj (uklj. web pretragu) kada otvorena stavka još nema naslov, opis ili prepoznavanje</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
+		<value>Web pretraga naslova, izvođača i distributera na osnovu naziva datoteke i metapodataka. Koristite vlastiti ključ s app.tavily.com (dostupan je besplatan plan). Nazivi datoteka i metapodaci šalju se servisu Tavily.</value>
+	</data>
+  <data name="Web search for title, performers and distributor from the file name and metadata. Key at api-dashboard.search.brave.com (free plan available). File names and metadata are sent to Brave." xml:space="preserve">
+		<value>Web pretraga naslova, izvođača i distributera na osnovu naziva datoteke i metapodataka. Ključ na api-dashboard.search.brave.com (dostupan je besplatan plan). Nazivi datoteka i metapodaci šalju se servisu Brave.</value>
+	</data>
+  <data name="Also send 3 still frames to the model (only for vision-capable models, e.g. GPT-4o)" xml:space="preserve">
+		<value>Pošalji modelu i 3 statične slike (samo za modele koji podržavaju slike, npr. GPT-4o)</value>
+	</data>
+  <data name="In the background recognition only for the first {0} videos of a run, because frames make each request much slower." xml:space="preserve">
+		<value>Pri prepoznavanju u pozadini samo za prvih {0} video zapisa u jednom prolazu, jer kadrovi znatno usporavaju svaki zahtjev.</value>
+	</data>
+  <data name="Recompute face suggestions" xml:space="preserve">
+		<value>Ponovo izračunaj prijedloge lica</value>
+	</data>
+  <data name="All videos are analyzed again (people grouping, main characters). Confirmed names are kept." xml:space="preserve">
+		<value>Svi video zapisi se ponovo analiziraju (grupisanje osoba, glavni likovi). Potvrđena imena se zadržavaju.</value>
+	</data>
+  <data name="Analyze faces in all videos again" xml:space="preserve">
+		<value>Ponovo analiziraj lica u svim video zapisima</value>
+	</data>
+  <data name="{0} videos are analyzed again in the background." xml:space="preserve">
+		<value>{0} video zapisa se ponovo analizira u pozadini.</value>
+	</data>
+  <data name="Face suggestions updated." xml:space="preserve">
+		<value>Prijedlozi lica su ažurirani.</value>
+	</data>
+  <data name="FileNameColumn" xml:space="preserve">
+		<value>Naziv datoteke</value>
+	</data>
+  <data name="Date created" xml:space="preserve">
+		<value>Datum kreiranja</value>
+	</data>
+  <data name="Title" xml:space="preserve">
+		<value>Naslov</value>
+	</data>
+  <data name="Duration" xml:space="preserve">
+		<value>Trajanje</value>
+	</data>
+  <data name="Folder" xml:space="preserve">
+		<value>Mapa</value>
+	</data>
+  <data name="Metadata" xml:space="preserve">
+		<value>Metapodaci</value>
+	</data>
+  <data name="Collapse" xml:space="preserve">
+		<value>Skupi</value>
+	</data>
+  <data name="Show all metadata" xml:space="preserve">
+		<value>Prikaži sve metapodatke</value>
+	</data>
+  <data name="Double-click to open the file" xml:space="preserve">
+		<value>Dvaput kliknite da otvorite datoteku</value>
+	</data>
+  <data name="Faces found, not named yet" xml:space="preserve">
+		<value>Lica pronađena, još nisu imenovana</value>
+	</data>
+  <data name="Unconfirmed" xml:space="preserve">
+		<value>Nepotvrđeno</value>
+	</data>
+  <data name="Path" xml:space="preserve">
+		<value>Putanja</value>
+	</data>
+  <data name="Resolution" xml:space="preserve">
+		<value>Rezolucija</value>
+	</data>
+  <data name="Photographer / credit" xml:space="preserve">
+		<value>Fotograf / autor</value>
+	</data>
+  <data name="GPS" xml:space="preserve">
+		<value>GPS</value>
+	</data>
+  <data name="Recognized as" xml:space="preserve">
+		<value>Prepoznato kao</value>
+	</data>
+  <data name="Overview" xml:space="preserve">
+		<value>Pregled</value>
+	</data>
+  <data name="Title (web)" xml:space="preserve">
+		<value>Naslov (web)</value>
+	</data>
+  <data name="Performers" xml:space="preserve">
+		<value>Izvođači</value>
+	</data>
+  <data name="Release date" xml:space="preserve">
+		<value>Datum izlaska</value>
+	</data>
+  <data name="Description" xml:space="preserve">
+		<value>Kratak sadržaj</value>
+	</data>
+  <data name="Source" xml:space="preserve">
+		<value>Izvor</value>
+	</data>
+  <data name="Unknown faces" xml:space="preserve">
+		<value>Nepoznata lica</value>
+	</data>
+  <data name="Public person" xml:space="preserve">
+		<value>Javna osoba</value>
+	</data>
+  <data name="Confirmed / suggested" xml:space="preserve">
+		<value>Potvrđeno / predloženo</value>
+	</data>
+  <data name="No persons yet. Name a face group on the right." xml:space="preserve">
+		<value>Još nema osoba. Imenujte grupu lica na desnoj strani.</value>
+	</data>
+  <data name="No unknown faces. New faces appear here after the analysis." xml:space="preserve">
+		<value>Nema nepoznatih lica. Nova lica se ovdje pojavljuju nakon analize.</value>
+	</data>
+  <data name="{0} photos" xml:space="preserve">
+		<value>{0} fotografija</value>
+	</data>
+  <data name="Who is this?" xml:space="preserve">
+		<value>Ko je ovo?</value>
+	</data>
+  <data name="Ignore these faces" xml:space="preserve">
+		<value>Ignoriši ova lica</value>
+	</data>
+  <data name="Not part of this group" xml:space="preserve">
+		<value>Ne pripada ovoj grupi</value>
+	</data>
+  <data name="Single faces" xml:space="preserve">
+		<value>Pojedinačna lica</value>
+	</data>
+  <data name="Click a face to open the photo or video and name it." xml:space="preserve">
+		<value>Kliknite na lice da otvorite fotografiju ili video i imenujete ga.</value>
+	</data>
+  <data name="Birth date" xml:space="preserve">
+		<value>Datum rođenja</value>
+	</data>
+  <data name="Merge into another person" xml:space="preserve">
+		<value>Spoji s drugom osobom</value>
+	</data>
+  <data name="Merge into..." xml:space="preserve">
+		<value>Spoji s...</value>
+	</data>
+  <data name="Delete person" xml:space="preserve">
+		<value>Izbriši osobu</value>
+	</data>
+  <data name="Birth date {0}." xml:space="preserve">
+		<value>Datum rođenja {0}.</value>
+	</data>
+  <data name="With a birth date, photos are sorted into life stages automatically and recognition compares faces of a similar age. Without one, set the age on single photos." xml:space="preserve">
+		<value>Uz datum rođenja, fotografije se automatski razvrstavaju u životna razdoblja, a prepoznavanje upoređuje lica slične dobi. Bez njega postavite dob na pojedinačnim fotografijama.</value>
+	</data>
+  <data name="Private" xml:space="preserve">
+		<value>Privatna</value>
+	</data>
+  <data name="Public" xml:space="preserve">
+		<value>Javna</value>
+	</data>
+  <data name="Because: {0}" xml:space="preserve">
+		<value>Razlog: {0}</value>
+	</data>
+  <data name="Looks the birth date up on Wikidata, then with the web search (if a key is set). A birth date you entered is never replaced." xml:space="preserve">
+		<value>Traži datum rođenja na Wikidati, zatim putem web pretrage (ako je postavljen ključ). Datum rođenja koji ste sami unijeli nikada se ne zamjenjuje.</value>
+	</data>
+  <data name="Look up birth date" xml:space="preserve">
+		<value>Potraži datum rođenja</value>
+	</data>
+  <data name="Set by hand - the automatic check leaves this person alone." xml:space="preserve">
+		<value>Postavljeno ručno - automatska provjera ne mijenja ovu osobu.</value>
+	</data>
+  <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
+		<value>Automatski postaje javna kada je osoba izvođač u prepoznatom videu ili kada je opis navodi s ulogom (npr. 'Jensen Huang – NVIDIA'). Imena privatnih osoba se nikada nikamo ne šalju.</value>
+	</data>
+  <data name="Is this {0}? ({1})" xml:space="preserve">
+		<value>Je li ovo {0}? ({1})</value>
+	</data>
+  <data name="Confirm all" xml:space="preserve">
+		<value>Potvrdi sve</value>
+	</data>
+  <data name="Show more" xml:space="preserve">
+		<value>Prikaži više</value>
+	</data>
+  <data name="No photos from this age yet. Name faces of this age under 'Unknown faces' or in a photo." xml:space="preserve">
+		<value>Još nema fotografija iz ove dobi. Imenujte lica ove dobi pod 'Nepoznata lica' ili na fotografiji.</value>
+	</data>
+  <data name="Open video" xml:space="preserve">
+		<value>Otvori video</value>
+	</data>
+  <data name="Open photo" xml:space="preserve">
+		<value>Otvori fotografiju</value>
+	</data>
+  <data name="Use as profile picture" xml:space="preserve">
+		<value>Koristi kao profilnu sliku</value>
+	</data>
+  <data name="Age" xml:space="preserve">
+		<value>Dob</value>
+	</data>
+  <data name="Not {0}" xml:space="preserve">
+		<value>Nije {0}</value>
+	</data>
+  <data name="{0} photos assigned to {1}. Searching for more..." xml:space="preserve">
+		<value>Broj fotografija dodijeljenih osobi {1}: {0}. Tražim još...</value>
+	</data>
+  <data name="'{0}' exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. '{2}'." xml:space="preserve">
+		<value>"{0}" već postoji. Isto ime znači ista osoba - spojiti osobu {1} s osobom {0}? U suprotnom odaberite drugo ime, npr. "{2}".</value>
+	</data>
+  <data name="Saved." xml:space="preserve">
+		<value>Sačuvano.</value>
+	</data>
+  <data name="Merge {0} into {1}? All photos of {0} will belong to {1}." xml:space="preserve">
+		<value>Spojiti osobu {0} s osobom {1}? Sve fotografije osobe {0} će pripadati osobi {1}.</value>
+	</data>
+  <data name="Delete {0}? The faces become unknown again; the photos stay." xml:space="preserve">
+		<value>Izbrisati osobu {0}? Lica ponovo postaju nepoznata; fotografije ostaju.</value>
+	</data>
+  <data name="Removed from {0}." xml:space="preserve">
+		<value>Uklonjeno iz osobe {0}.</value>
+	</data>
+  <data name="Birth date found." xml:space="preserve">
+		<value>Datum rođenja je pronađen.</value>
+	</data>
+  <data name="No birth date found." xml:space="preserve">
+		<value>Datum rođenja nije pronađen.</value>
+	</data>
+  <data name="Lookup failed: {0}" xml:space="preserve">
+		<value>Traženje nije uspjelo: {0}</value>
+	</data>
+  <data name="from Wikidata" xml:space="preserve">
+		<value>s Wikidate</value>
+	</data>
+  <data name="from Wikidata, year only" xml:space="preserve">
+		<value>s Wikidate, samo godina</value>
+	</data>
+  <data name="from the web search" xml:space="preserve">
+		<value>iz web pretrage</value>
+	</data>
+  <data name="from the web search, year only" xml:space="preserve">
+		<value>iz web pretrage, samo godina</value>
+	</data>
+  <data name="Suggestion, not confirmed yet" xml:space="preserve">
+		<value>Prijedlog, još nije potvrđen</value>
+	</data>
+  <data name="Videos with {0}" xml:space="preserve">
+		<value>Video zapisi s osobom {0}</value>
+	</data>
+  <data name="Photos with {0}" xml:space="preserve">
+		<value>Fotografije s osobom {0}</value>
+	</data>
+  <data name="No videos with {0} yet. Name faces from videos under 'Unknown faces' or open a video and name the face there." xml:space="preserve">
+		<value>Još nema video zapisa s osobom {0}. Imenujte lica iz video zapisa pod 'Nepoznata lica' ili otvorite video i tamo imenujte lice.</value>
+	</data>
+  <data name="No photos with {0} yet. Name faces under 'Unknown faces' or open a photo and name the face there." xml:space="preserve">
+		<value>Još nema fotografija s osobom {0}. Imenujte lica pod 'Nepoznata lica' ili otvorite fotografiju i tamo imenujte lice.</value>
+	</data>
+  <data name="Not {0} - remove from this person" xml:space="preserve">
+		<value>Nije {0} - ukloni iz ove osobe</value>
+	</data>
+  <data name="Recognize video" xml:space="preserve">
+		<value>Prepoznaj video</value>
+	</data>
+  <data name="Recognize image" xml:space="preserve">
+		<value>Prepoznaj sliku</value>
+	</data>
+  <data name="Released" xml:space="preserve">
+		<value>Objavljeno</value>
+	</data>
+  <data name="Confirmed" xml:space="preserve">
+		<value>Potvrđeno</value>
+	</data>
+  <data name="TV episode" xml:space="preserve">
+		<value>TV epizoda</value>
+	</data>
+  <data name="Other" xml:space="preserve">
+		<value>Ostalo</value>
+	</data>
+  <data name="Year" xml:space="preserve">
+		<value>Godina</value>
+	</data>
+  <data name="Season" xml:space="preserve">
+		<value>Sezona</value>
+	</data>
+  <data name="Episode title" xml:space="preserve">
+		<value>Naslov epizode</value>
+	</data>
+  <data name="Performers (comma separated)" xml:space="preserve">
+		<value>Izvođači (odvojeni zarezom)</value>
+	</data>
+  <data name="checked with TMDb" xml:space="preserve">
+		<value>provjereno putem TMDb</value>
+	</data>
+  <data name="Web: {0:P0}" xml:space="preserve">
+		<value>Web: {0:P0}</value>
+	</data>
+  <data name="Query: {0}" xml:space="preserve">
+		<value>Upit: {0}</value>
+	</data>
+  <data name="Search results ({0})" xml:space="preserve">
+		<value>Rezultati pretrage ({0})</value>
+	</data>
+  <data name="Use as source" xml:space="preserve">
+		<value>Koristi kao izvor</value>
+	</data>
+  <data name="Web search failed: {0}" xml:space="preserve">
+		<value>Web pretraga nije uspjela: {0}</value>
+	</data>
+  <data name="Web search query" xml:space="preserve">
+		<value>Upit za web pretragu</value>
+	</data>
+  <data name="Recognize again" xml:space="preserve">
+		<value>Ponovo prepoznaj</value>
+	</data>
+  <data name="Recognize" xml:space="preserve">
+		<value>Prepoznaj</value>
+	</data>
+  <data name="Tip: with your own Brave Search or Tavily API key (Settings below) performers, distributor and release date are found on the web as well." xml:space="preserve">
+		<value>Savjet: s vlastitim Brave Search ili Tavily API ključem (Postavke ispod) i na webu se pronalaze izvođači, distributer i datum izlaska.</value>
+	</data>
+  <data name="Tip: with a TMDb API key (Settings below) titles and episodes are checked and completed." xml:space="preserve">
+		<value>Savjet: s TMDb API ključem (Postavke ispod) naslovi i epizode se provjeravaju i dopunjavaju.</value>
+	</data>
+  <data name="Also searched: {0}" xml:space="preserve">
+		<value>Također pretraženo: {0}</value>
+	</data>
+  <data name="Automatic recognition failed: {0}" xml:space="preserve">
+		<value>Automatsko prepoznavanje nije uspjelo: {0}</value>
+	</data>
+  <data name="Recognition failed: {0}" xml:space="preserve">
+		<value>Prepoznavanje nije uspjelo: {0}</value>
+	</data>
+  <data name="No clear match - showing the closest items." xml:space="preserve">
+		<value>Nema jasnog podudaranja - prikazuju se najbliže stavke.</value>
+	</data>
+  <data name="From a video" xml:space="preserve">
+		<value>Iz videa</value>
+	</data>
+  <data name="Credits" xml:space="preserve">
+		<value>Zasluge</value>
+	</data>
+  <data name="This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB." xml:space="preserve">
+		<value>Ova aplikacija koristi TMDB i TMDB API-je, ali je TMDB ne podržava, ne certificira niti na drugi način odobrava.</value>
+	</data>
+  <data name="Your photos, indexed locally. Search by people, time and content." xml:space="preserve">
+		<value>Vaše fotografije, lokalno indeksirane. Pretražujte po osobama, vremenu i sadržaju.</value>
+	</data>
+  <data name="Library" xml:space="preserve">
+		<value>Biblioteka</value>
+	</data>
+  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
+		<value>Aktivirajte punu verziju SmartMediaOrganizera.</value>
+	</data>
+  <data name="Understood:" xml:space="preserve">
+		<value>Razumljeno:</value>
+	</data>
+  <data name="No person with this name yet" xml:space="preserve">
+		<value>Još nema osobe s ovim imenom</value>
+	</data>
+  <data name="(AI)" xml:space="preserve">
+		<value>(AI)</value>
+	</data>
+  <data name="(simple)" xml:space="preserve">
+		<value>(jednostavno)</value>
+	</data>
+  <data name="Search failed: {0}" xml:space="preserve">
+		<value>Pretraga nije uspjela: {0}</value>
+	</data>
+  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
+		<value>Automatski pokreni dubinsku analizu nakon brze analize</value>
+	</data>
+  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
+		<value>Brza analiza (imena, metapodaci, kadrovi, lica) uvijek se izvršava nakon skeniranja, na ovom PC-ju. Dubinska analiza pita AI model o onome što je još otvoreno i prepoznaje video zapise, uz web pretragu sastavljenu od onoga što je već poznato (troši vašu kvotu za pretragu) i TMDb. U suprotnom je pokrenite s 'Pokreni dubinsku analizu' na stranici Video zapisi.</value>
+	</data>
+  <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>Izvršava se u dubinskoj analizi, samo za ono što su nazivi, metapodaci i kadrovi ostavili otvorenim, u istom zahtjevu kao i prepoznavanje. Šalje naziv datoteke, mape i pronađene činjenice kao tekst, bez slika. S online modelom, imena izvođača se izostavljaju.</value>
+	</data>
+  <data name="Last step of the deep analysis: 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>Posljednji korak dubinske analize: 4 kadra po videu, samo s modelom na ovom PC-ju. Model se tada pokreće s unosom slika i treba više grafičke memorije.</value>
+	</data>
+  <data name="Setup is not complete yet. Still missing:" xml:space="preserve">
+		<value>Podešavanje još nije završeno. Još nedostaje:</value>
+	</data>
+  <data name="Setup is complete. You can still improve:" xml:space="preserve">
+		<value>Podešavanje je završeno. Još možete poboljšati:</value>
+	</data>
+  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
+		<value>Nešto manje precizno prepoznavanje - 10 GB disk - 16+ GB RAM</value>
+	</data>
+  <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
+		<value>Jedan model se koristi za zahtjeve za pretragu i za prepoznavanje slika i video zapisa.</value>
+	</data>
+  <data name="Change model storage location?" xml:space="preserve">
+		<value>Promijeniti lokaciju pohrane modela?</value>
+	</data>
+  <data name="Models that are already downloaded are not moved. New downloads go to the new folder. Each model takes 10-20 GB, so make sure that no model exists twice on this PC." xml:space="preserve">
+		<value>Modeli koji su već preuzeti se ne premještaju. Nova preuzimanja idu u novu mapu. Svaki model zauzima 10-20 GB, zato provjerite da nijedan model ne postoji dvaput na ovom PC-ju.</value>
+	</data>
+  <data name="Current folder" xml:space="preserve">
+		<value>Trenutna mapa</value>
+	</data>
+  <data name="New folder" xml:space="preserve">
+		<value>Nova mapa</value>
+	</data>
+  <data name="These models exist in both folders:" xml:space="preserve">
+		<value>Ovi modeli postoje u obje mape:</value>
+	</data>
+  <data name="Delete one of the copies to free up space." xml:space="preserve">
+		<value>Izbrišite jednu od kopija da oslobodite prostor.</value>
+	</data>
+  <data name="The active model stays where it is: {0}. If you download it again into the new folder, it exists twice." xml:space="preserve">
+		<value>Aktivni model ostaje gdje jeste: {0}. Ako ga ponovo preuzmete u novu mapu, postojat će dvaput.</value>
+	</data>
+  <data name="Also check other places, e.g. an older installation or other AI apps such as LM Studio or Ollama. To use a model that already exists, select it with Select own GGUF model / Select own .strata file instead of downloading it again." xml:space="preserve">
+		<value>Provjerite i druga mjesta, npr. stariju instalaciju ili druge AI aplikacije kao što su LM Studio ili Ollama. Da biste koristili model koji već postoji, odaberite ga putem Odaberi vlastiti GGUF model / Odaberi vlastitu .strata datoteku umjesto da ga ponovo preuzimate.</value>
+	</data>
+  <data name="I have checked that no model exists twice in other folders." xml:space="preserve">
+		<value>Provjerio/la sam da nijedan model ne postoji dvaput u drugim mapama.</value>
+	</data>
+  <data name="Change folder" xml:space="preserve">
+		<value>Promijeni mapu</value>
+	</data>
+  <data name="No language model is set up. Without it, search and video recognition only use names and dates." xml:space="preserve">
+		<value>Jezički model nije postavljen. Bez njega pretraga i prepoznavanje video zapisa koriste samo imena i datume.</value>
+	</data>
+  <data name="llama-server is missing. It runs the local GGUF model." xml:space="preserve">
+		<value>Nedostaje llama-server. On pokreće lokalni GGUF model.</value>
+	</data>
+  <data name="Show" xml:space="preserve">
+		<value>Prikaži</value>
+	</data>
+  <data name="The Strata engine was not found. It runs the Inkling 2 Mini model." xml:space="preserve">
+		<value>Strata engine nije pronađen. On pokreće model Inkling 2 Mini.</value>
+	</data>
+  <data name="The AI components for images and videos (faces, content search, ffmpeg) are not downloaded yet." xml:space="preserve">
+		<value>AI komponente za slike i video zapise (lica, pretraga sadržaja, ffmpeg) još nisu preuzete.</value>
+	</data>
+  <data name="No web search key: titles, performers and distributors are not looked up on the web." xml:space="preserve">
+		<value>Nema ključa za web pretragu: naslovi, izvođači i distributeri se ne traže na webu.</value>
+	</data>
+  <data name="No TMDb key: series and movies are recognized less reliably." xml:space="preserve">
+		<value>Nema TMDb ključa: serije i filmovi se prepoznaju manje pouzdano.</value>
+	</data>
+  <data name="This is already the model storage location." xml:space="preserve">
+		<value>Ovo je već lokacija pohrane modela.</value>
+	</data>
+  <data name="Find people in your videos and let the AI recognize series and movies." xml:space="preserve">
+		<value>Pronađite osobe u svojim video zapisima i pustite AI da prepozna serije i filmove.</value>
+	</data>
+  <data name="With a Brave Search API key the app searches the web for titles, performers and distributors of your images and videos." xml:space="preserve">
+		<value>S Brave Search API ključem aplikacija na webu traži naslove, izvođače i distributere vaših slika i video zapisa.</value>
+	</data>
+  <data name="Open the Brave Search API dashboard:" xml:space="preserve">
+		<value>Otvorite Brave Search API kontrolnu ploču:</value>
+	</data>
+  <data name="Click Sign up and register with your email address. Confirm the email you receive." xml:space="preserve">
+		<value>Kliknite Sign up i registrujte se svojom email adresom. Potvrdite email koji primite.</value>
+	</data>
+  <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
+		<value>Pod Subscriptions odaberite plan. Dostupan je besplatan plan; Brave može zatražiti kreditnu karticu za provjeru vašeg računa.</value>
+	</data>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
+		<value>Otvorite API Keys i kliknite Add API key. Unesite bilo koji naziv, npr. SmartMediaOrganizer.</value>
+	</data>
+  <data name="Copy the key." xml:space="preserve">
+		<value>Kopirajte ključ.</value>
+	</data>
+  <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
+		<value>Na stranici 'AI i modeli' pod Slike i video zapisi odaberite Brave Search kao web pretragu i zalijepite ključ u polje Brave Search API ključ.</value>
+	</data>
+  <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
+		<value>Nazivi datoteka i metapodaci šalju se servisu Brave. Čuvajte ključ kao lozinku.</value>
+	</data>
+  <data name="Tavily is an alternative to Brave Search for the web lookup of your images and videos." xml:space="preserve">
+		<value>Tavily je alternativa za Brave Search pri traženju vaših slika i video zapisa na webu.</value>
+	</data>
+  <data name="Open Tavily:" xml:space="preserve">
+		<value>Otvorite Tavily:</value>
+	</data>
+  <data name="Sign up with your email address or a Google/GitHub account. The free plan includes a monthly number of searches." xml:space="preserve">
+		<value>Registrujte se svojom email adresom ili Google/GitHub računom. Besplatan plan uključuje određeni broj pretraga mjesečno.</value>
+	</data>
+  <data name="After signing in, the overview shows your API key (it starts with tvly-). Copy it." xml:space="preserve">
+		<value>Nakon prijave, pregled prikazuje vaš API ključ (počinje s tvly-). Kopirajte ga.</value>
+	</data>
+  <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
+		<value>Na stranici 'AI i modeli' pod Slike i video zapisi odaberite Tavily kao web pretragu i zalijepite ključ u polje Tavily API ključ.</value>
+	</data>
+  <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
+		<value>Nazivi datoteka i metapodaci šalju se servisu Tavily. Čuvajte ključ kao lozinku.</value>
+	</data>
+  <data name="With a TMDb key the app recognizes series and movies more reliably, including title, year and cast." xml:space="preserve">
+		<value>S TMDb ključem aplikacija pouzdanije prepoznaje serije i filmove, uključujući naslov, godinu i glumce.</value>
+	</data>
+  <data name="Create a free account at themoviedb.org:" xml:space="preserve">
+		<value>Kreirajte besplatan račun na themoviedb.org:</value>
+	</data>
+  <data name="Confirm the email you receive and sign in." xml:space="preserve">
+		<value>Potvrdite email koji primite i prijavite se.</value>
+	</data>
+  <data name="Open your profile, then Settings - API:" xml:space="preserve">
+		<value>Otvorite svoj profil, zatim Settings - API:</value>
+	</data>
+  <data name="Request an API key for personal use (Developer), accept the terms and fill in the short form." xml:space="preserve">
+		<value>Zatražite API ključ za ličnu upotrebu (Developer), prihvatite uslove i popunite kratki obrazac.</value>
+	</data>
+  <data name="Copy the API Key (v3) or the API Read Access Token. Both work." xml:space="preserve">
+		<value>Kopirajte API Key (v3) ili API Read Access Token. Oba rade.</value>
+	</data>
+  <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
+		<value>Na stranici 'AI i modeli' pod Slike i video zapisi zalijepite ga u polje TMDb API ključ.</value>
+	</data>
+  <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
+		<value>Ovaj proizvod koristi TMDB API, ali ga TMDB ne podržava niti certificira.</value>
+	</data>
+  <data name="An API model runs at an external provider. Any OpenAI-compatible endpoint works. Two examples:" xml:space="preserve">
+		<value>API model radi kod vanjskog provajdera. Radi bilo koji OpenAI-kompatibilni endpoint. Dva primjera:</value>
+	</data>
+  <data name="Sign in at the OpenAI platform and add a payment method under Billing:" xml:space="preserve">
+		<value>Prijavite se na OpenAI platformu i dodajte način plaćanja pod Billing:</value>
+	</data>
+  <data name="Open API keys and click Create new secret key. Copy the key right away - it is shown only once." xml:space="preserve">
+		<value>Otvorite API keys i kliknite Create new secret key. Odmah kopirajte ključ - prikazuje se samo jednom.</value>
+	</data>
+  <data name="On the page 'AI and models' enter:" xml:space="preserve">
+		<value>Na stranici 'AI i modeli' unesite:</value>
+	</data>
+  <data name="the key and a model name, e.g." xml:space="preserve">
+		<value>ključ i naziv modela, npr.</value>
+	</data>
+  <data name="Sign in at OpenRouter and buy credits if the model you want is not free:" xml:space="preserve">
+		<value>Prijavite se na OpenRouter i kupite kredite ako model koji želite nije besplatan:</value>
+	</data>
+  <data name="Open Keys and click Create Key. Copy the key." xml:space="preserve">
+		<value>Otvorite Keys i kliknite Create Key. Kopirajte ključ.</value>
+	</data>
+  <data name="the key and the model name as shown on OpenRouter, e.g." xml:space="preserve">
+		<value>ključ i naziv modela kako je prikazan na OpenRouteru, npr.</value>
+	</data>
+  <data name="API requests cost money and leave your PC. For full privacy use a local model." xml:space="preserve">
+		<value>API zahtjevi koštaju i napuštaju vaš PC. Za potpunu privatnost koristite lokalni model.</value>
+	</data>
+  <data name="Safe search filters adult content out of the web search results the app uses to recognize your images and videos. It does not change, hide or delete any of your files." xml:space="preserve">
+		<value>Sigurna pretraga filtrira sadržaj za odrasle iz rezultata web pretrage koje aplikacija koristi za prepoznavanje vaših slika i video zapisa. Ona ne mijenja, ne sakriva niti briše nijednu vašu datoteku.</value>
+	</data>
+  <data name="No filter. All results are used." xml:space="preserve">
+		<value>Bez filtera. Koriste se svi rezultati.</value>
+	</data>
+  <data name="Default. Explicit images and videos are filtered, other results stay." xml:space="preserve">
+		<value>Zadano. Eksplicitne slike i video zapisi se filtriraju, ostali rezultati ostaju.</value>
+	</data>
+  <data name="All adult content is filtered." xml:space="preserve">
+		<value>Filtrira se sav sadržaj za odrasle.</value>
+	</data>
+  <data name="When should I change it?" xml:space="preserve">
+		<value>Kada je trebam promijeniti?</value>
+	</data>
+  <data name="Set it to Off if your collection contains adult content and its titles or performers are not found." xml:space="preserve">
+		<value>Postavite je na Isključeno ako vaša kolekcija sadrži sadržaj za odrasle, a njegovi naslovi ili izvođači se ne pronalaze.</value>
+	</data>
+  <data name="Set it to Strict if children use this PC or you want to avoid adult results in any case." xml:space="preserve">
+		<value>Postavite je na Strogo ako ovaj PC koriste djeca ili ako u svakom slučaju želite izbjeći rezultate za odrasle.</value>
+	</data>
+  <data name="Otherwise keep Moderate." xml:space="preserve">
+		<value>U suprotnom zadržite Umjereno.</value>
+	</data>
+  <data name="Tavily only knows on and off: Moderate and Strict both switch its filter on." xml:space="preserve">
+		<value>Tavily poznaje samo uključeno i isključeno: i Umjereno i Strogo uključuju njegov filter.</value>
+	</data>
+  <data name="How do I create a Brave Search API key?" xml:space="preserve">
+		<value>Kako mogu kreirati Brave Search API ključ?</value>
+	</data>
+  <data name="How do I create a Tavily API key?" xml:space="preserve">
+		<value>Kako mogu kreirati Tavily API ključ?</value>
+	</data>
+  <data name="How do I create a TMDb API key?" xml:space="preserve">
+		<value>Kako mogu kreirati TMDb API ključ?</value>
+	</data>
+  <data name="How do I get an API key for an API model?" xml:space="preserve">
+		<value>Kako mogu dobiti API ključ za API model?</value>
+	</data>
+  <data name="What is safe search and when should I change it?" xml:space="preserve">
+		<value>Šta je sigurna pretraga i kada je trebam promijeniti?</value>
+	</data>
+  <data name="Search requests, file names and metadata are sent to the specified provider." xml:space="preserve">
+		<value>Zahtjevi za pretragu, nazivi datoteka i metapodaci šalju se navedenom provajderu.</value>
+	</data>
+  <data name="Stop analysis" xml:space="preserve">
+		<value>Zaustavi analizu</value>
+	</data>
+  <data name="Exit" xml:space="preserve">
+		<value>Izlaz</value>
+	</data>
+  <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+		<value>Analiza se nastavlja u pozadini. Dvaput kliknite na ikonu da otvorite prozor.</value>
+	</data>
+  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - brza analiza: {0}</value>
+	</data>
+  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer - dubinska analiza: {0}</value>
+	</data>
+  <data name="Deep analysis finished" xml:space="preserve">
+		<value>Dubinska analiza je završena</value>
+	</data>
+  <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
+		<value>{0} video zapisa: {1} prihvaćeno, {2} nepotvrđeno, {3} neuspjelo.</value>
+	</data>
+  <data name="ApiUrl fehlt." xml:space="preserve">
+		<value>Nedostaje API URL.</value>
+	</data>
+  <data name="The local model server could not be started." xml:space="preserve">
+		<value>Lokalni server modela nije mogao biti pokrenut.</value>
+	</data>
+  <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
+		<value>{0} se ne može učitati: nijedan izvor nije isporučio datoteku očekivane veličine i kontrolnog zbira.</value>
+	</data>
+  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
+		<value>API endpoint nije dostupan ili je konfiguracija nevažeća.</value>
+	</data>
+  <data name="Baby (0-2)" xml:space="preserve">
+		<value>Beba (0-2)</value>
+	</data>
+  <data name="Child (3-12)" xml:space="preserve">
+		<value>Dijete (3-12)</value>
+	</data>
+  <data name="Teenager (13-17)" xml:space="preserve">
+		<value>Tinejdžer (13-17)</value>
+	</data>
+  <data name="Young adult (18-29)" xml:space="preserve">
+		<value>Mlada odrasla osoba (18-29)</value>
+	</data>
+  <data name="Adult (30-59)" xml:space="preserve">
+		<value>Odrasla osoba (30-59)</value>
+	</data>
+  <data name="Senior (60+)" xml:space="preserve">
+		<value>Starija osoba (60+)</value>
+	</data>
+  <data name="Age unknown" xml:space="preserve">
+		<value>Dob nepoznata</value>
+	</data>
+  <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
+		<value>Vaš ključ licence ćemo poslati na email adresu koju ste unijeli prilikom naplate.</value>
+	</data>
+  <data name="Download SmartMediaOrganizer" xml:space="preserve">
+		<value>Preuzmi SmartMediaOrganizer</value>
+	</data>
+  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
+		<value>Aktivirajte SmartMediaOrganizer</value>
+	</data>
+  <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
+		<value>Nakon kupovine šaljemo ključ e-poštom. To je jedan dugi red koji počinje ovako:</value>
+	</data>
+  <data name="Open the license page" xml:space="preserve">
+		<value>Otvorite stranicu za licencu</value>
+	</data>
+  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
+		<value>Pokrenite SmartMediaOrganizer i odaberite Licenca u bočnoj traci.</value>
+	</data>
+  <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
+		<value>Ključ nije prihvaćen? Kopirajte ga u cijelosti, od 'llv1' do posljednjeg znaka.</value>
+	</data>
+  <data name="Secure payment via Paddle (Merchant of Record). You receive the license key by email after purchase." xml:space="preserve">
+		<value>Sigurno plaćanje putem Paddlea (Merchant of Record). Ključ licence primate e-poštom nakon kupovine.</value>
+	</data>
+	<data name="Updates" xml:space="preserve">
+		<value>Ažuriranja</value>
+	</data>
+	<data name="Installed version: {0}" xml:space="preserve">
+		<value>Instalirana verzija: {0}</value>
+	</data>
+	<data name="Check for updates automatically" xml:space="preserve">
+		<value>Automatski provjeravaj ažuriranja</value>
+	</data>
+	<data name="Once a day, the app asks the product website for the latest version. No data about you or your library is sent. Nothing is installed without your consent." xml:space="preserve">
+		<value>Jednom dnevno aplikacija pita web stranicu proizvoda za najnoviju verziju. Ne šalju se nikakvi podaci o vama ili vašoj biblioteci. Ništa se ne instalira bez vašeg pristanka.</value>
+	</data>
+	<data name="Check for updates" xml:space="preserve">
+		<value>Provjeri ažuriranja</value>
+	</data>
+	<data name="You have the latest version." xml:space="preserve">
+		<value>Imate najnoviju verziju.</value>
+	</data>
+	<data name="Version {0} is available." xml:space="preserve">
+		<value>Dostupna je verzija {0}.</value>
+	</data>
+	<data name="Update now" xml:space="preserve">
+		<value>Ažuriraj sada</value>
+	</data>
+	<data name="Later" xml:space="preserve">
+		<value>Kasnije</value>
+	</data>
+	<data name="Open download page" xml:space="preserve">
+		<value>Otvori stranicu za preuzimanje</value>
+	</data>
+	<data name="Downloading update: {0} %" xml:space="preserve">
+		<value>Preuzimam ažuriranje: {0} %</value>
+	</data>
+	<data name="The update is starting. Windows may ask for permission." xml:space="preserve">
+		<value>Ažuriranje se pokreće. Windows može zatražiti dozvolu.</value>
+	</data>
+	<data name="The app closes, installs the update and starts again." xml:space="preserve">
+		<value>Aplikacija se zatvara, instalira ažuriranje i ponovo se pokreće.</value>
+	</data>
+	<data name="This copy was not installed with the setup. Please download the new version from the website." xml:space="preserve">
+		<value>Ova kopija nije instalirana instalaterom. Molimo preuzmite novu verziju s web stranice.</value>
+	</data>
+	<data name="Automatic updates are not set up in this build." xml:space="preserve">
+		<value>Automatska ažuriranja nisu postavljena u ovom buildu.</value>
+	</data>
+	<data name="The update check failed: {0}" xml:space="preserve">
+		<value>Provjera ažuriranja nije uspjela: {0}</value>
+	</data>
+	<data name="Update failed: {0}" xml:space="preserve">
+		<value>Ažuriranje nije uspjelo: {0}</value>
+	</data>
+	<data name="The downloaded file is damaged or was changed." xml:space="preserve">
+		<value>Preuzeta datoteka je oštećena ili je izmijenjena.</value>
+	</data>
+	<data name="The update was canceled." xml:space="preserve">
+		<value>Ažuriranje je otkazano.</value>
+	</data>
+  <data name="Real search results from the free version, without an AI model set up." xml:space="preserve">
+    <value>Stvarni rezultati pretrage iz besplatne verzije, bez postavljenog AI modela.</value>
+  </data>
+  <data name="Search for people and time" xml:space="preserve">
+    <value>Pretražujte po osobama i vremenu</value>
+  </data>
+  <data name="Two names and a month are enough. The app finds the photos that show both people." xml:space="preserve">
+    <value>Dovoljna su dva imena i mjesec. Aplikacija pronalazi fotografije na kojima su obje osobe.</value>
+  </data>
+  <data name="Search page with photos of Mia and Ben in December" xml:space="preserve">
+    <value>Stranica za pretragu s fotografijama Mie i Bena u decembru</value>
+  </data>
+  <data name="Search for what is in the picture" xml:space="preserve">
+    <value>Pretražujte po onome što je na slici</value>
+  </data>
+  <data name="The app recognizes the beach in the photo and reads the date. Nobody had to add tags." xml:space="preserve">
+    <value>Aplikacija prepoznaje plažu na fotografiji i čita datum. Niko nije morao dodavati oznake.</value>
+  </data>
+  <data name="Search page with beach photos from July" xml:space="preserve">
+    <value>Stranica za pretragu s fotografijama plaže iz jula</value>
+  </data>
+  <data name="Name a face once" xml:space="preserve">
+    <value>Imenujte lice jednom</value>
+  </data>
+  <data name="The app groups similar faces. Give a group a name and see all its photos." xml:space="preserve">
+    <value>Aplikacija grupiše slična lica. Dajte grupi ime i pogledajte sve njene fotografije.</value>
+  </data>
+  <data name="People tab with groups of similar faces" xml:space="preserve">
+    <value>Kartica Osobe s grupama sličnih lica</value>
+  </data>
+  <data name="The screenshots are from version 1.0. Names, dates and the series are made up. Photos: Pexels." xml:space="preserve">
+    <value>Snimci ekrana su iz verzije 1.0. Imena, datumi i serija su izmišljeni. Fotografije: Pexels.</value>
+  </data>
+  <data name="Photos and videos in one search" xml:space="preserve">
+    <value>Fotografije i video zapisi u jednoj pretrazi</value>
+  </data>
+  <data name="'Snow and trees' finds the winter photos and the matching episode of a series." xml:space="preserve">
+    <value>'Snijeg i drveće' pronalazi zimske fotografije i odgovarajuću epizodu serije.</value>
+  </data>
+  <data name="Search page with winter photos and a video" xml:space="preserve">
+    <value>Stranica za pretragu sa zimskim fotografijama i videom</value>
+  </data>
+  <data name="All episodes at a glance" xml:space="preserve">
+    <value>Sve epizode na jednom mjestu</value>
+  </data>
+  <data name="The app tells from the file name that these are episodes. Filter by type to see only your series." xml:space="preserve">
+    <value>Aplikacija iz naziva datoteke prepoznaje da su ovo epizode. Filtrirajte po tipu da vidite samo svoje serije.</value>
+  </data>
+  <data name="Videos page with eight episodes of a series" xml:space="preserve">
+    <value>Stranica Video zapisi s osam epizoda serije</value>
+  </data>
+  <data name="File name and title side by side" xml:space="preserve">
+    <value>Naziv datoteke i naslov jedno pored drugog</value>
+  </data>
+  <data name="The titles were entered by hand here. With an AI model, the app can suggest them." xml:space="preserve">
+    <value>Naslovi su ovdje uneseni ručno. S AI modelom, aplikacija ih može predložiti.</value>
+  </data>
+  <data name="Table with file name, title, duration and type of each episode" xml:space="preserve">
+    <value>Tabela s nazivom datoteke, naslovom, trajanjem i tipom svake epizode</value>
+  </data>
+  <data name="Enlarge" xml:space="preserve">
+    <value>Uvećaj</value>
+  </data>
+  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
+    <value>SmartMediaOrganizer za 20 sekundi</value>
+  </data>
+  <data name="Try failed files again" xml:space="preserve">
+    <value>Ponovo pokušaj s neuspjelim datotekama</value>
+  </data>
+  <data name="Analyzes files again that could not be read, for example because a drive was disconnected." xml:space="preserve">
+    <value>Ponovo analizira datoteke koje se nisu mogle pročitati, na primjer zato što je disk bio isključen.</value>
+  </data>
+  <data name="{0} failed files are analyzed again in the background." xml:space="preserve">
+    <value>Broj neuspjelih datoteka koje se ponovo analiziraju u pozadini: {0}.</value>
+  </data>
+  <data name="No failed files found." xml:space="preserve">
+    <value>Nisu pronađene neuspjele datoteke.</value>
+  </data>
+  <data name="The download stopped: no data arrived for {0} seconds." xml:space="preserve">
+    <value>Preuzimanje je zaustavljeno: podaci nisu stizali {0} sekundi.</value>
+  </data>
+  <data name="The backup could not be restored: {0}" xml:space="preserve">
+    <value>Sigurnosna kopija nije mogla biti vraćena: {0}</value>
+  </data>
+  <data name="Library backups" xml:space="preserve">
+    <value>Sigurnosne kopije biblioteke</value>
+  </data>
+  <data name="Once a day the app copies its library (names, corrections and analysis results). Restoring replaces the current library with the chosen copy at the next start; the current library is kept as {0}." xml:space="preserve">
+    <value>Jednom dnevno aplikacija kopira svoju biblioteku (imena, ispravke i rezultate analize). Vraćanje pri sljedećem pokretanju zamjenjuje trenutnu biblioteku odabranom kopijom; trenutna biblioteka se čuva kao {0}.</value>
+  </data>
+  <data name="The backup from {0} replaces the library at the next start." xml:space="preserve">
+    <value>Sigurnosna kopija od {0} zamjenjuje biblioteku pri sljedećem pokretanju.</value>
+  </data>
+  <data name="Cancel restore" xml:space="preserve">
+    <value>Otkaži vraćanje</value>
+  </data>
+  <data name="No backups yet." xml:space="preserve">
+    <value>Još nema sigurnosnih kopija.</value>
+  </data>
+  <data name="Replace the current library with the backup from {0}? This happens at the next start of the app." xml:space="preserve">
+    <value>Zamijeniti trenutnu biblioteku sigurnosnom kopijom od {0}? To se dešava pri sljedećem pokretanju aplikacije.</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="Suggested" xml:space="preserve">
+    <value>Predloženo</value>
+  </data>
+  <data name="All languages" xml:space="preserve">
+    <value>Svi jezici</value>
+  </data>
+  <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
+    <value>Oglasi za posao s ovih portala se nedavno nisu mogli pročitati. Bolje je zalijepiti tekst oglasa za posao:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI i modeli</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Otvori AI i modeli</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Detalje pogledajte pod AI i modeli → Korištenje API-ja</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Opcije koje mijenjaju ponašanje aplikacije. Instalacija, modeli i ključevi su na stranici 'AI i modeli'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Imate punu verziju</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Sve funkcije su otključane na ovom PC-ju. Hvala vam na podršci!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Prikaži samo ovu kolekciju</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Sve kolekcije ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Upravljaj kolekcijama</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Veličina pločica</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Isprobajte:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>plaža</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>snijeg</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>zalazak sunca</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>pas</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>rođendanska torta</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>planine</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Nazad na biblioteku</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Kopiraj i otvori</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Ponovo generiši</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Još nema propratnog pisma.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Odaberite oglas za posao na lijevoj strani.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Radi</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Sučelje na {0} jezika</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Otvorite Postavke i odaberite opciju za brzi početak.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Sačekajte da model u bočnoj traci bude spreman.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Odaberi iz reda čekanja</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Isprobajte SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Analizirano na vašem PC-ju - bez cloud računa, bez pretplate</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>engleski, njemački, italijanski, ruski, arapski i kineski (tradicionalni)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Cijene - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Otključajte SmartMediaOrganizer zauvijek - uključujući sva ažuriranja unutar verzije 1.x.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Niste sigurni? Isprobajte SmartMediaOrganizer besplatno s do 2 kolekcije i 500 fotografija i video zapisa. Kada dostignete ograničenje, sve što je već u vašoj biblioteci ostaje dostupno.</value>
+  </data>
 </root>

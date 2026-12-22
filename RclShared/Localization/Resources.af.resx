@@ -3437,7 +3437,7 @@
 		<value>Gemiddelde 'n persoon se gesig oor alle rame van 'n video</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Andersins word die beste enkele raam gebruik. Geld vir video's wat van nou af ontleed word; gebruik 'Ontleed gesigte in alle video's weer' op die Opstelling-bladsy vir bestaande video's.</value>
+		<value>Andersins word die beste enkele raam gebruik. Geld vir video's wat van nou af ontleed word; gebruik 'Ontleed gesigte in alle video's weer' op die bladsy 'KI en modelle' vir bestaande video's.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>'n Plaaslike API (bv. llama-server, Ollama of LM Studio op hierdie rekenaar) benodig gewoonlik geen API-sleutel nie.</value>
@@ -3968,7 +3968,7 @@
 		<value>Onbekende fout</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>Die KI-model kon nie begin word nie: {0} Kontroleer die model op die Opstelling-bladsy.</value>
+		<value>Die KI-model kon nie begin word nie: {0} Kontroleer die model op die bladsy 'KI en modelle'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Alle versamelings word deur die kategoriefilter op die Versamelings-bladsy verberg.</value>
@@ -4094,7 +4094,7 @@
     <value>Benoem gesigte op die Mense-oortjie om foto's en video's van 'n persoon te vind.</value>
   </data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-    <value>Opsioneel: stel 'n KI-model in Opstelling op. Die program verstaan dan langer soekversoeke en herken meer video's.</value>
+    <value>Opsioneel: stel 'n KI-model onder 'KI en modelle' op. Die program verstaan dan langer soekversoeke en herken meer video's.</value>
   </data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
     <value>Diagnostiek bevat weergawe, bedryfstelsel, modelstatus en die laaste loglyne.</value>
@@ -5027,7 +5027,7 @@
     <value>Kopieer die sleutel.</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-    <value>Kies in Opstelling onder Beelde en video's Brave Search as websoektog en plak die sleutel in Brave Search-API-sleutel.</value>
+    <value>Kies op die bladsy 'KI en modelle' onder Beelde en video's Brave Search as websoektog en plak die sleutel in Brave Search-API-sleutel.</value>
   </data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
     <value>Lêername en metadata word na Brave gestuur. Hanteer die sleutel soos 'n wagwoord.</value>
@@ -5045,7 +5045,7 @@
     <value>Nadat jy aangemeld het, wys die oorsig jou API-sleutel (dit begin met tvly-). Kopieer dit.</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-    <value>Kies in Opstelling onder Beelde en video's Tavily as websoektog en plak die sleutel in Tavily-API-sleutel.</value>
+    <value>Kies op die bladsy 'KI en modelle' onder Beelde en video's Tavily as websoektog en plak die sleutel in Tavily-API-sleutel.</value>
   </data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
     <value>Lêername en metadata word na Tavily gestuur. Hanteer die sleutel soos 'n wagwoord.</value>
@@ -5069,7 +5069,7 @@
     <value>Kopieer die API Key (v3) of die API Read Access Token. Albei werk.</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-    <value>Plak dit in Opstelling onder Beelde en video's in TMDb-API-sleutel.</value>
+    <value>Plak dit op die bladsy 'KI en modelle' onder Beelde en video's in TMDb-API-sleutel.</value>
   </data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
     <value>Hierdie produk gebruik die TMDB-API, maar word nie deur TMDB onderskryf of gesertifiseer nie.</value>
@@ -5084,7 +5084,7 @@
     <value>Maak API keys oop en klik op Create new secret key. Kopieer die sleutel dadelik - dit word net een keer gewys.</value>
   </data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-    <value>Voer in Opstelling in:</value>
+    <value>Voer op die bladsy 'KI en modelle' in:</value>
   </data>
   <data name="the key and a model name, e.g." xml:space="preserve">
     <value>die sleutel en 'n modelnaam, bv.</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Advertensies van hierdie portale kon onlangs nie gelees word nie. Plak liewer die teks van die advertensie:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>KI en modelle</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Maak KI en modelle oop</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Besonderhede sien KI en modelle → API-gebruik</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Opsies wat verander hoe die program optree. Installasie, modelle en sleutels is op die bladsy 'KI en modelle'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Jy het die volle weergawe</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Alle kenmerke is op hierdie rekenaar ontsluit. Dankie vir jou ondersteuning!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Wys net hierdie versameling</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Alle versamelings ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Bestuur versamelings</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Teëlgrootte</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Probeer:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>strand</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>sneeu</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>sonsondergang</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>hond</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>verjaardagkoek</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>berge</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Terug na die biblioteek</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Kopieer en maak oop</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Genereer weer</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Nog geen dekbrief nie.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Kies 'n werkadvertensie aan die linkerkant.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Loop tans</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Koppelvlak in {0} tale</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Maak Instellings oop en kies 'n opsie vir 'n vinnige begin.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Wag totdat die model in die sybalk gereed is.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Kies uit die tou</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Probeer SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Op jou rekenaar ontleed - geen wolkrekening, geen intekening nie</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Engels, Duits, Italiaans, Russies, Arabies en Chinees (Tradisioneel)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Pryse - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Ontsluit SmartMediaOrganizer vir altyd - insluitend alle opdaterings binne weergawe 1.x.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Nog nie seker nie? Probeer SmartMediaOrganizer gratis met tot 2 versamelings en 500 foto's en video's. Wanneer jy die limiet bereik, bly alles wat reeds in jou biblioteek is beskikbaar.</value>
   </data>
 </root>

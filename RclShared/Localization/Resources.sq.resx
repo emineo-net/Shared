@@ -3434,7 +3434,7 @@
 		<value>Mesatarizo fytyrën e një personi në të gjitha kuadret e një video</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Përndryshe përdoret kuadri i vetëm më i mirë. Zbatohet për videot e analizuar nga tani e tutje; përdorni 'Analizo fytyrat në të gjitha videot përsëri' në faqen Konfigurimi për videot ekzistuese.</value>
+		<value>Përndryshe përdoret kuadri i vetëm më i mirë. Zbatohet për videot e analizuar nga tani e tutje; përdorni 'Analizo fytyrat në të gjitha videot përsëri' në faqen 'AI dhe modelet' për videot ekzistuese.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Një API lokale (p.sh. llama-server, Ollama ose LM Studio në këtë PC) zakonisht nuk ka nevojë për çelës API.</value>
@@ -3965,7 +3965,7 @@
 		<value>Gabim i panjohur</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>Modeli AI nuk mundi të nisej: {0} Kontrolloni modelin në faqen Konfigurimi.</value>
+		<value>Modeli AI nuk mundi të nisej: {0} Kontrolloni modelin në faqen 'AI dhe modelet'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Të gjitha koleksionet janë të fshehura nga filtri i kategorisë në faqen Koleksionet.</value>
@@ -4091,7 +4091,7 @@
 		<value>Emërtoni fytyrat në skedën Njerëzit për të gjetur foto dhe video të një personi.</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Opsionale: konfiguroni një model AI në Konfigurim. Aplikacioni kupton më pas kërkesa kërkimi më të gjata dhe njeh më shumë video.</value>
+		<value>Opsionale: konfiguroni një model AI nën 'AI dhe modelet'. Aplikacioni kupton më pas kërkesa kërkimi më të gjata dhe njeh më shumë video.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Diagnostikimi përmban versionin, OS-në, statusin e modelit dhe rreshtat e fundit të regjistrit.</value>
@@ -5024,7 +5024,7 @@
 		<value>Kopjoni çelësin.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Në Konfigurim nën Imazhe dhe video, zgjidhni Brave Search si kërkim web dhe ngjitni çelësin në Çelësi API Brave Search.</value>
+		<value>Në faqen 'AI dhe modelet' nën Imazhe dhe video, zgjidhni Brave Search si kërkim web dhe ngjitni çelësin në Çelësi API Brave Search.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Emrat e skedarëve dhe meta-të dhënat dërgohen te Brave. Trajtoni çelësin si fjalëkalim.</value>
@@ -5042,7 +5042,7 @@
 		<value>Pas hyrjes, përmbledhja tregon çelësin tuaj API (fillon me tvly-). Kopjoni atë.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Në Konfigurim nën Imazhe dhe video, zgjidhni Tavily si kërkim web dhe ngjitni çelësin në Çelësi API Tavily.</value>
+		<value>Në faqen 'AI dhe modelet' nën Imazhe dhe video, zgjidhni Tavily si kërkim web dhe ngjitni çelësin në Çelësi API Tavily.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Emrat e skedarëve dhe meta-të dhënat dërgohen te Tavily. Trajtoni çelësin si fjalëkalim.</value>
@@ -5066,7 +5066,7 @@
 		<value>Kopjoni Çelësin API (v3) ose Tokenin e Aksesit për Lexim API. Të dyja funksionojnë.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Në Konfigurim nën Imazhe dhe video, ngjiteni atë në Çelësi API TMDb.</value>
+		<value>Në faqen 'AI dhe modelet' nën Imazhe dhe video, ngjiteni atë në Çelësi API TMDb.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Ky produkt përdor API-në TMDB por nuk mbështetet ose certifikohet nga TMDB.</value>
@@ -5081,7 +5081,7 @@
 		<value>Hapni çelësat API dhe klikoni Krijo çelës të ri sekret. Kopjoni çelësin menjëherë - shfaqet vetëm një herë.</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>Në Konfigurim vendosni:</value>
+		<value>Në faqen 'AI dhe modelet' vendosni:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>çelësin dhe emrin e një modeli, p.sh.</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Njoftimet për punë nga këto portale nuk mund të lexoheshin së fundmi. Më mirë ngjitni drejtpërdrejt tekstin e njoftimit:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI dhe modelet</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Hap AI dhe modelet</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Për detaje shihni AI dhe modelet → Përdorimi i API-së</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Opsione që ndryshojnë mënyrën se si sillet aplikacioni. Instalimi, modelet dhe çelësat janë në faqen 'AI dhe modelet'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Ju keni versionin e plotë</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Të gjitha veçoritë janë të zhbllokuara në këtë PC. Faleminderit për mbështetjen tuaj!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Shfaq vetëm këtë koleksion</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Të gjitha koleksionet ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Menaxho koleksionet</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Madhësia e pllakave</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Provoni:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>plazh</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>borë</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>perëndim dielli</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>qen</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>tortë ditëlindjeje</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>male</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Kthehu te biblioteka</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Kopjo dhe hap</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Rigjenero</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Ende nuk ka letër motivimi.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Zgjidhni një shpallje pune në të majtë.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Duke funksionuar</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Ndërfaqe në {0} gjuhë</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Hapni Cilësimet dhe zgjidhni një opsion të fillimit të shpejtë.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Prisni derisa modeli në shiritin anësor të jetë gati.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Zgjidh nga radha</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Provo SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Analizohet në PC-në tuaj - pa llogari cloud, pa abonim</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Anglisht, gjermanisht, italisht, rusisht, arabisht dhe kinezisht (tradicionale)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Çmimet - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Zhbllokoni SmartMediaOrganizer përgjithmonë - duke përfshirë të gjitha përditësimet brenda versionit 1.x.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Ende i pasigurt? Provoni SmartMediaOrganizer falas me deri në 2 koleksione dhe 500 foto dhe video. Kur arrini limitin, çdo gjë që është tashmë në bibliotekën tuaj mbetet e disponueshme.</value>
   </data>
 </root>

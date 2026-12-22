@@ -3434,7 +3434,7 @@
 		<value>Միջինացնել անձի դեմքը տեսանյութի բոլոր կադրերում</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Հակառակ դեպքում օգտագործվում է լավագույն մեկ կադրը: Կիրառվում է այսուհետ վերլուծվող տեսանյութերի համար. գոյություն ունեցող տեսանյութերի համար օգտագործեք 'Վերլուծել դեմքերը բոլոր տեսանյութերում կրկին' Կարգավորում էջում:</value>
+		<value>Հակառակ դեպքում օգտագործվում է լավագույն մեկ կադրը: Կիրառվում է այսուհետ վերլուծվող տեսանյութերի համար. գոյություն ունեցող տեսանյութերի համար օգտագործեք 'Կրկին վերլուծել դեմքերը բոլոր տեսանյութերում' 'AI և մոդելներ' էջում:</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Տեղական API-ն (օր. llama-server, Ollama կամ LM Studio այս համակարգչում) սովորաբար API բանալի չի պահանջում:</value>
@@ -3965,7 +3965,7 @@
 		<value>Անհայտ սխալ</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>AI մոդելը չհաջողվեց միացնել. {0} Ստուգեք մոդելը Կարգավորում էջում:</value>
+		<value>AI մոդելը չհաջողվեց միացնել. {0} Ստուգեք մոդելը 'AI և մոդելներ' էջում:</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Բոլոր հավաքածուները թաքնված են Հավաքածուներ էջի կատեգորիայի զտիչով:</value>
@@ -4091,7 +4091,7 @@
 		<value>Անվանեք դեմքերը Մարդիկ ներդիրում, որպեսզի գտնեք անձի լուսանկարներն ու տեսանյութերը:</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Ըստ ցանկության. կարգավորեք AI մոդել Կարգավորումներում: Հավելվածը այդ դեպքում հասկանում է ավելի երկար որոնման հարցումներ և ճանաչում է ավելի շատ տեսանյութեր:</value>
+		<value>Ըստ ցանկության. կարգավորեք AI մոդել 'AI և մոդելներ' բաժնում: Հավելվածը այդ դեպքում հասկանում է ավելի երկար որոնման հարցումներ և ճանաչում է ավելի շատ տեսանյութեր:</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Ախտորոշումը պարունակում է տարբերակ, OS, մոդելի կարգավիճակ և վերջին գրառումները:</value>
@@ -5024,7 +5024,7 @@
 		<value>Պատճենեք բանալին:</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Կարգավորումներում Պատկերներ և տեսանյութեր բաժնում ընտրեք Brave Search որպես վեբ որոնում և տեղադրեք բանալին Brave Search API բանալի դաշտում:</value>
+		<value>'AI և մոդելներ' էջում Պատկերներ և տեսանյութեր բաժնում ընտրեք Brave Search որպես վեբ որոնում և տեղադրեք բանալին Brave Search API բանալի դաշտում:</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Ֆայլի անունները և մետատվյալները ուղարկվում են Brave: Վերաբերվեք բանալուն ինչպես գաղտնաբառին:</value>
@@ -5042,7 +5042,7 @@
 		<value>Մուտք գործելուց հետո, համառոտագիրը ցույց է տալիս ձեր API բանալին (այն սկսվում է tvly-ով): Պատճենեք այն:</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Կարգավորումներում Պատկերներ և տեսանյութեր բաժնում ընտրեք Tavily որպես վեբ որոնում և տեղադրեք բանալին Tavily API բանալի դաշտում:</value>
+		<value>'AI և մոդելներ' էջում Պատկերներ և տեսանյութեր բաժնում ընտրեք Tavily որպես վեբ որոնում և տեղադրեք բանալին Tavily API բանալի դաշտում:</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Ֆայլի անունները և մետատվյալները ուղարկվում են Tavily: Վերաբերվեք բանալուն ինչպես գաղտնաբառին:</value>
@@ -5066,7 +5066,7 @@
 		<value>Պատճենեք API բանալին (v3) կամ API ընթերցման մուտքի թոքենը: Երկուսն էլ աշխատում են:</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Կարգավորումներում Պատկերներ և տեսանյութեր բաժնում տեղադրեք այն TMDb API բանալի դաշտում:</value>
+		<value>'AI և մոդելներ' էջում Պատկերներ և տեսանյութեր բաժնում տեղադրեք այն TMDb API բանալի դաշտում:</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Այս ապրանքը օգտագործում է TMDB API-ն, բայց չի հաստատված կամ վավերացված TMDB-ի կողմից:</value>
@@ -5081,7 +5081,7 @@
 		<value>Բացեք API բանալիներ և սեղմեք Ստեղծել նոր գաղտնի բանալի: Պատճենեք բանալին անմիջապես - այն ցուցադրվում է միայն մեկ անգամ:</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>Կարգավորումներում մուտքագրեք.</value>
+		<value>'AI և մոդելներ' էջում մուտքագրեք.</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>բանալին և մոդելի անուն, օր.</value>
@@ -5340,5 +5340,158 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Այս պորտալների աշխատանքի հայտարարությունները վերջերս հնարավոր չէր կարդալ։ Ավելի լավ է ուղղակիորեն տեղադրել հայտարարության տեքստը.</value>
+  </data>
+  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
+    <value>OpenAI-ին համատեղելի վերջնակետ (OpenAI, Azure, OpenRouter, Ollama, vLLM ...):</value>
+  </data>
+  <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
+		<value>{0} տեսանյութ. {1} ընդունված, {2} չհաստատված, {3} ձախողված:</value>
+	</data>
+  <data name="Search for people and time" xml:space="preserve">
+    <value>Որոնեք ըստ մարդկանց և ժամանակի</value>
+  </data>
+  <data name="Two names and a month are enough. The app finds the photos that show both people." xml:space="preserve">
+    <value>Երկու անունն ու մեկ ամիսը բավական են: Հավելվածը գտնում է լուսանկարները, որոնցում երևում են երկուսն էլ:</value>
+  </data>
+  <data name="Search page with photos of Mia and Ben in December" xml:space="preserve">
+    <value>Որոնման էջ՝ Միայի և Բենի դեկտեմբերյան լուսանկարներով</value>
+  </data>
+  <data name="The app recognizes the beach in the photo and reads the date. Nobody had to add tags." xml:space="preserve">
+    <value>Հավելվածը ճանաչում է լուսանկարի լողափը և կարդում ամսաթիվը: Ոչ ոք ստիպված չէր պիտակներ ավելացնել:</value>
+  </data>
+  <data name="Search page with beach photos from July" xml:space="preserve">
+    <value>Որոնման էջ՝ հուլիսյան լողափի լուսանկարներով</value>
+  </data>
+  <data name="People tab with groups of similar faces" xml:space="preserve">
+    <value>Մարդիկ ներդիրը՝ նման դեմքերի խմբերով</value>
+  </data>
+  <data name="The screenshots are from version 1.0. Names, dates and the series are made up. Photos: Pexels." xml:space="preserve">
+    <value>Էկրանի պատկերները տարբերակ 1.0-ից են: Անունները, ամսաթվերը և սերիալը հորինված են: Լուսանկարները՝ Pexels:</value>
+  </data>
+  <data name="Photos and videos in one search" xml:space="preserve">
+    <value>Լուսանկարներ և տեսանյութեր մեկ որոնմամբ</value>
+  </data>
+  <data name="'Snow and trees' finds the winter photos and the matching episode of a series." xml:space="preserve">
+    <value>'Ձյուն և ծառեր' որոնումը գտնում է ձմեռային լուսանկարները և սերիալի համապատասխան էպիզոդը:</value>
+  </data>
+  <data name="Search page with winter photos and a video" xml:space="preserve">
+    <value>Որոնման էջ՝ ձմեռային լուսանկարներով և մեկ տեսանյութով</value>
+  </data>
+  <data name="All episodes at a glance" xml:space="preserve">
+    <value>Բոլոր էպիզոդները մեկ հայացքով</value>
+  </data>
+  <data name="The app tells from the file name that these are episodes. Filter by type to see only your series." xml:space="preserve">
+    <value>Հավելվածը ֆայլի անունից հասկանում է, որ դրանք էպիզոդներ են: Զտեք ըստ տիպի՝ միայն ձեր սերիալները տեսնելու համար:</value>
+  </data>
+  <data name="Videos page with eight episodes of a series" xml:space="preserve">
+    <value>Տեսանյութերի էջ՝ սերիալի ութ էպիզոդով</value>
+  </data>
+  <data name="File name and title side by side" xml:space="preserve">
+    <value>Ֆայլի անունն ու վերնագիրը կողք կողքի</value>
+  </data>
+  <data name="The titles were entered by hand here. With an AI model, the app can suggest them." xml:space="preserve">
+    <value>Այստեղ վերնագրերը մուտքագրվել են ձեռքով: AI մոդելի օգնությամբ հավելվածը կարող է առաջարկել դրանք:</value>
+  </data>
+  <data name="Table with file name, title, duration and type of each episode" xml:space="preserve">
+    <value>Աղյուսակ՝ յուրաքանչյուր էպիզոդի ֆայլի անունով, վերնագրով, տևողությամբ և տիպով</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI և մոդելներ</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Բացել AI և մոդելներ</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Մանրամասները տես՝ AI և մոդելներ → API օգտագործում</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Ընտրանքներ, որոնք փոխում են հավելվածի աշխատանքը: Տեղադրումը, մոդելները և բանալիները 'AI և մոդելներ' էջում են:</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Դուք ունեք լիարժեք տարբերակը</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Բոլոր ֆունկցիաները բացված են այս համակարգչում: Շնորհակալություն ձեր աջակցության համար!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Ցույց տալ միայն այս հավաքածուն</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Բոլոր հավաքածուները ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Կառավարել հավաքածուները</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Սալիկների չափը</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Փորձեք՝</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>լողափ</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>ձյուն</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>մայրամուտ</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>շուն</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>ծննդյան տորթ</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>լեռներ</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Վերադառնալ գրադարան</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Պատճենել և բացել</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Կրկին գեներացնել</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Դեռևս ուղեկցող նամակ չկա:</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Ընտրեք աշխատանքի հայտարարություն ձախ կողմում:</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Աշխատում է</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Ինտերֆեյս {0} լեզվով</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Բացեք Կարգավորումները և ընտրեք արագ մեկնարկի տարբերակ:</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Սպասեք, մինչև կողային գոտու մոդելը պատրաստ լինի:</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Ընտրել հերթից</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Փորձեք SmartMediaOrganizer-ը</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Վերլուծվում է ձեր համակարգչում - առանց ամպային հաշվի, առանց բաժանորդագրության</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Անգլերեն, գերմաներեն, իտալերեն, ռուսերեն, արաբերեն և չինարեն (ավանդական)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Գնագոյացում - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Բացեք SmartMediaOrganizer-ը ընդմիշտ - ներառյալ բոլոր թարմացումները 1.x տարբերակի շրջանակներում:</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Դեռևս վստահ չե՞ք: Փորձեք SmartMediaOrganizer-ը անվճար՝ մինչև 2 հավաքածուով և 500 լուսանկարով ու տեսանյութով: Երբ հասնեք սահմանին, գրադարանում արդեն գոյություն ունեցող ամեն ինչ մնում է հասանելի:</value>
   </data>
 </root>

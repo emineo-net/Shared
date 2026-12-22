@@ -3431,7 +3431,7 @@
 		<value>Şəxsin üzünü videonun bütün kadrları üzrə ortala</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Əks halda ən yaxşı tək kadr istifadə olunur. Bundan sonra təhlil edilən videolara tətbiq olunur; mövcud videolar üçün Quraşdırma səhifəsində 'Bütün videolarda üzləri yenidən təhlil et' istifadə edin.</value>
+		<value>Əks halda ən yaxşı tək kadr istifadə olunur. Bundan sonra təhlil edilən videolara tətbiq olunur; mövcud videolar üçün 'AI və modellər' səhifəsində 'Bütün videolarda üzləri yenidən təhlil et' istifadə edin.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Yerli API (məs., bu PC-də llama-server, Ollama və ya LM Studio) adətən API açarı tələb etmir.</value>
@@ -3962,7 +3962,7 @@
 		<value>Naməlum xəta</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>AI modeli başladıla bilmədi: {0} Modeli Quraşdırma səhifəsində yoxlayın.</value>
+		<value>AI modeli başladıla bilmədi: {0} Modeli 'AI və modellər' səhifəsində yoxlayın.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Bütün kolleksiyalar Kolleksiyalar səhifəsindəki kateqoriya filtrinə görə gizlədilib.</value>
@@ -4088,7 +4088,7 @@
 		<value>Şəxsin foto və videolarını tapmaq üçün İnsanlar tabında üzləri adlandırın.</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>İstəyə bağlı: Quraşdırmada AI modeli qurun. Proqram sonra daha uzun axtarış sorğularını başa düşür və daha çox video tanıyır.</value>
+		<value>İstəyə bağlı: 'AI və modellər' bölməsində AI modeli qurun. Proqram sonra daha uzun axtarış sorğularını başa düşür və daha çox video tanıyır.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Diaqnostika versiya, OS, model statusu və son log sətirlərini ehtiva edir.</value>
@@ -5021,7 +5021,7 @@
 		<value>Açarı kopyalayın.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Quraşdırmada Şəkillər və videolar altında veb axtarış kimi Brave Search seçin və açarı Brave Search API açarı sahəsinə yapışdırın.</value>
+		<value>'AI və modellər' səhifəsində Şəkillər və videolar altında veb axtarış kimi Brave Search seçin və açarı Brave Search API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Fayl adları və meta verilənlər Brave-ə göndərilir. Açarı şifrə kimi saxlayın.</value>
@@ -5039,7 +5039,7 @@
 		<value>Giriş etdikdən sonra, ümumi baxış API açarınızı göstərir (tvly- ilə başlayır). Onu kopyalayın.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Quraşdırmada Şəkillər və videolar altında veb axtarış kimi Tavily seçin və açarı Tavily API açarı sahəsinə yapışdırın.</value>
+		<value>'AI və modellər' səhifəsində Şəkillər və videolar altında veb axtarış kimi Tavily seçin və açarı Tavily API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Fayl adları və meta verilənlər Tavily-ə göndərilir. Açarı şifrə kimi saxlayın.</value>
@@ -5063,7 +5063,7 @@
 		<value>API Açarını (v3) və ya API Oxuma Giriş Tokenini kopyalayın. Hər ikisi işləyir.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Quraşdırmada Şəkillər və videolar altında onu TMDb API açarı sahəsinə yapışdırın.</value>
+		<value>'AI və modellər' səhifəsində Şəkillər və videolar altında onu TMDb API açarı sahəsinə yapışdırın.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Bu məhsul TMDB API istifadə edir, lakin TMDB tərəfindən təsdiq edilmir və ya sertifikatlaşdırılmır.</value>
@@ -5078,7 +5078,7 @@
 		<value>API açarlarını açın və Yeni sirli açar yarat klikləyin. Açarı dərhal kopyalayın - yalnız bir dəfə göstərilir.</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>Quraşdırmada daxil edin:</value>
+		<value>'AI və modellər' səhifəsində daxil edin:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>açar və model adı, məs.</value>
@@ -5388,5 +5388,110 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Bu portalların vakansiyalarını son vaxtlar oxumaq mümkün olmadı. Elan mətnini birbaşa yapışdırmaq daha yaxşıdır:</value>
+  </data>
+  <data name=": It automatically compares your CV with the job ad, identifies missing qualifications, filters out redundant skills, and formulates the cover letter according to fixed anti-cliche rules. With ChatGPT, you have to orchestrate these steps yourself each time and write the prompt yourself. LetterLoom does this in one workflow - and optionally locally, without data transfer. A direct comparison can be found in the section above.">
+    <value>: O, CV-nizi iş elanı ilə avtomatik müqayisə edir, çatışmayan ixtisasları müəyyənləşdirir, təkrarlanan bacarıqları süzür və motivasiya məktubunu klişelərə qarşı sabit qaydalara uyğun tərtib edir. ChatGPT ilə bu addımları hər dəfə özünüz əlaqələndirməli və promptu özünüz yazmalısınız. LetterLoom bunu bir iş axınında edir - istəsəniz, məlumat ötürülmədən yerli olaraq. Birbaşa müqayisəni yuxarıdakı bölmədə tapa bilərsiniz.</value>
+  </data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
+		<value>Suallar, rəy və ya problem? Bizə yazın - adətən 1-2 iş günü ərzində cavab veririk.</value>
+	</data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI və modellər</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>AI və modelləri aç</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Detallar üçün AI və modellər → API istifadəsi bölməsinə baxın</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Proqramın davranışını dəyişən seçimlər. Quraşdırma, modellər və açarlar 'AI və modellər' səhifəsindədir.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Sizdə tam versiya var</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Bu PC-də bütün xüsusiyyətlər açılıb. Dəstəyiniz üçün təşəkkür edirik!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Yalnız bu kolleksiyanı göstər</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Bütün kolleksiyalar ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Kolleksiyaları idarə et</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Plitə ölçüsü</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Sınayın:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>çimərlik</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>qar</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>qürub</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>it</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>ad günü tortu</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>dağlar</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Kitabxanaya qayıt</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Kopyala və aç</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Yenidən yarat</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Hələ motivasiya məktubu yoxdur.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Solda bir iş elanı seçin.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>İşləyir</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>İnterfeys {0} dildə</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Ayarları açın və sürətli başlanğıc seçimini seçin.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Yan paneldəki model hazır olana qədər gözləyin.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Növbədən seç</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>SmartMediaOrganizer-i sınayın</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>PC-nizdə təhlil edilir - bulud hesabı yoxdur, abunə yoxdur</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>İngilis, alman, italyan, rus, ərəb və çin (ənənəvi)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Qiymətləndirmə - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>SmartMediaOrganizer-i həmişəlik açın - 1.x versiyası daxilindəki bütün yenilənmələr daxil.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Hələ əmin deyilsiniz? SmartMediaOrganizer-i 2-yə qədər kolleksiya və 500 foto və video ilə pulsuz sınayın. Limitə çatdıqda, artıq kitabxananızda olan hər şey mövcud qalır.</value>
   </data>
 </root>

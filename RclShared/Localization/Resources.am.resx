@@ -3437,7 +3437,7 @@
 		<value>የአንድን ሰው ፊት በሁሉም የቪዲዮ ፍሬሞች ላይ አማካይ አድርግ</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>አለበለዚያ ምርጡ ነጠላ ፍሬም ይጠቀማል። ከአሁን በኋላ ለሚተነተኑ ቪዲዮዎች ይተገበራል፤ ላሉት ቪዲዮዎች በማዋቀር ገጽ ላይ 'በሁሉም ቪዲዮዎች ፊቶችን እንደገና ተንትን'ን ይጠቀሙ።</value>
+		<value>አለበለዚያ ምርጡ ነጠላ ፍሬም ይጠቀማል። ከአሁን በኋላ ለሚተነተኑ ቪዲዮዎች ይተገበራል፤ ላሉት ቪዲዮዎች በ'AI እና ሞዴሎች' ገጽ ላይ 'በሁሉም ቪዲዮዎች ውስጥ ያሉ ፊቶችን እንደገና ተንትን'ን ይጠቀሙ።</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>የአካባቢ API (ለምሳሌ በዚህ ፒሲ ላይ llama-server፣ Ollama ወይም LM Studio) አብዛኛውን ጊዜ API ቁልፍ አያስፈልገውም።</value>
@@ -3968,7 +3968,7 @@
     <value>ያልታወቀ ስህተት</value>
   </data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-    <value>የAI ሞዴሉን ማስጀመር አልተቻለም፦ {0} በማዋቀር ገጽ ላይ ሞዴሉን ያረጋግጡ።</value>
+    <value>የAI ሞዴሉን ማስጀመር አልተቻለም፦ {0} በ'AI እና ሞዴሎች' ገጽ ላይ ሞዴሉን ያረጋግጡ።</value>
   </data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
     <value>ሁሉም ስብስቦች በስብስቦች ገጽ ላይ ባለው የምድብ ማጣሪያ ተደብቀዋል።</value>
@@ -4094,7 +4094,7 @@
     <value>የአንድን ሰው ፎቶዎችና ቪዲዮዎች ለማግኘት በሰዎች ትር ላይ ፊቶችን ይሰይሙ።</value>
   </data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-    <value>አማራጭ፦ በማዋቀር ውስጥ AI ሞዴል ያዋቅሩ። ከዚያ መተግበሪያው ረዘም ያሉ የፍለጋ ጥያቄዎችን ይረዳል፣ ተጨማሪ ቪዲዮዎችንም ይለያል።</value>
+    <value>አማራጭ፦ በ'AI እና ሞዴሎች' ስር AI ሞዴል ያዋቅሩ። ከዚያ መተግበሪያው ረዘም ያሉ የፍለጋ ጥያቄዎችን ይረዳል፣ ተጨማሪ ቪዲዮዎችንም ይለያል።</value>
   </data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
     <value>ምርመራዎቹ ስሪት፣ ስርዓተ ክወና፣ የሞዴል ሁኔታና የመጨረሻዎቹን የምዝገባ መስመሮች ይይዛሉ።</value>
@@ -5027,7 +5027,7 @@
     <value>ቁልፉን ይቅዱ።</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-    <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር Brave Searchን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በBrave Search API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
+    <value>በ'AI እና ሞዴሎች' ገጽ ላይ በምስሎችና ቪዲዮዎች ስር Brave Searchን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በBrave Search API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
   </data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
     <value>የፋይል ስሞችና ሜታዳታ ወደ Brave ይላካሉ። ቁልፉን እንደ የይለፍ ቃል ይጠብቁት።</value>
@@ -5045,7 +5045,7 @@
     <value>ከገቡ በኋላ አጠቃላይ እይታው የAPI ቁልፍዎን ያሳያል (በtvly- ይጀምራል)። ይቅዱት።</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-    <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር Tavilyን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በTavily API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
+    <value>በ'AI እና ሞዴሎች' ገጽ ላይ በምስሎችና ቪዲዮዎች ስር Tavilyን እንደ ድር ፍለጋ ይምረጡና ቁልፉን በTavily API ቁልፍ መስክ ውስጥ ይለጥፉ።</value>
   </data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
     <value>የፋይል ስሞችና ሜታዳታ ወደ Tavily ይላካሉ። ቁልፉን እንደ የይለፍ ቃል ይጠብቁት።</value>
@@ -5069,7 +5069,7 @@
     <value>API Key (v3) ወይም API Read Access Token ይቅዱ። ሁለቱም ይሠራሉ።</value>
   </data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-    <value>በማዋቀር ውስጥ በምስሎችና ቪዲዮዎች ስር በTMDb API ቁልፍ መስክ ውስጥ ይለጥፉት።</value>
+    <value>በ'AI እና ሞዴሎች' ገጽ ላይ በምስሎችና ቪዲዮዎች ስር በTMDb API ቁልፍ መስክ ውስጥ ይለጥፉት።</value>
   </data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
     <value>ይህ ምርት የTMDB API ይጠቀማል፣ ነገር ግን በTMDB የተደገፈ ወይም የተረጋገጠ አይደለም።</value>
@@ -5084,7 +5084,7 @@
     <value>API keys ይክፈቱና Create new secret key የሚለውን ጠቅ ያድርጉ። ቁልፉን ወዲያውኑ ይቅዱ - የሚታየው አንድ ጊዜ ብቻ ነው።</value>
   </data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-    <value>በማዋቀር ውስጥ ያስገቡ፦</value>
+    <value>በ'AI እና ሞዴሎች' ገጽ ላይ ያስገቡ፦</value>
   </data>
   <data name="the key and a model name, e.g." xml:space="preserve">
     <value>ቁልፉንና የሞዴል ስም፣ ለምሳሌ</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>ከእነዚህ መግቢያዎች የሥራ ማስታወቂያዎች በቅርቡ ሊነበቡ አልቻሉም። የማስታወቂያውን ጽሑፍ በቀጥታ መለጠፍ ይሻላል፦</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI እና ሞዴሎች</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>AI እና ሞዴሎችን ክፈት</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>ዝርዝሮች ተመልከት AI እና ሞዴሎች → የAPI አጠቃቀም</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>የመተግበሪያውን ባህሪ የሚቀይሩ አማራጮች። መጫን፣ ሞዴሎችና ቁልፎች በ'AI እና ሞዴሎች' ገጽ ላይ አሉ።</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>ሙሉው ስሪት አለዎት</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>በዚህ ፒሲ ላይ ሁሉም ባህሪያት ተከፍተዋል። ስለድጋፍዎ እናመሰግናለን!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>ይህን ስብስብ ብቻ አሳይ</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>ሁሉም ስብስቦች ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>ስብስቦችን አስተዳድር</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>የሰድር መጠን</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>ይሞክሩ፦</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>የባህር ዳርቻ</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>በረዶ</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>የፀሐይ መጥለቅ</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>ውሻ</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>የልደት ኬክ</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>ተራሮች</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>ወደ ቤተ-መጻሕፍት ተመለስ</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>ቅዳና ክፈት</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>እንደገና አመንጭ</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>እስካሁን የሽፋን ደብዳቤ የለም።</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>በግራ በኩል የሥራ ማስታወቂያ ይምረጡ።</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>እየሄደ ነው</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>በይነገጽ በ{0} ቋንቋዎች</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>ቅንብሮችን ይክፈቱና የፈጣን ጅምር አማራጭ ይምረጡ።</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>በጎን አሞሌው ያለው ሞዴል ዝግጁ እስኪሆን ይጠብቁ።</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>ከወረፋ ምረጥ</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>SmartMediaOrganizerን ይሞክሩ</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>በፒሲዎ ላይ ይተነተናል - የደመና መለያ የለም፣ ደንበኝነት የለም</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>እንግሊዝኛ፣ ጀርመንኛ፣ ጣሊያንኛ፣ ሩሲያኛ፣ ዐረብኛ እና ቻይንኛ (ባህላዊ)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>ዋጋ - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>SmartMediaOrganizerን ለዘላለም ይክፈቱ - በስሪት 1.x ውስጥ ያሉ ሁሉንም ዝማኔዎች ጨምሮ።</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>እስካሁን እርግጠኛ አይደሉም? SmartMediaOrganizerን እስከ 2 ስብስቦችና 500 ፎቶዎችና ቪዲዮዎች ድረስ በነጻ ይሞክሩ። ገደቡን ሲደርሱ አስቀድሞ በቤተ-መጻሕፍትዎ ውስጥ ያለው ሁሉ እንደሚገኝ ይቀጥላል።</value>
   </data>
 </root>

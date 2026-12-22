@@ -3437,7 +3437,7 @@
 		<value>Moyenner le visage d'une personne sur toutes les images d'une vidéo</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Sinon, la meilleure image unique est utilisée. S'applique aux vidéos analysées à partir de maintenant ; utilisez 'Analyser à nouveau les visages dans toutes les vidéos' sur la page Configuration pour les vidéos existantes.</value>
+		<value>Sinon, la meilleure image unique est utilisée. S'applique aux vidéos analysées à partir de maintenant ; utilisez 'Analyser à nouveau les visages dans toutes les vidéos' sur la page 'IA et modèles' pour les vidéos existantes.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Une API locale (par ex. llama-server, Ollama ou LM Studio sur ce PC) ne nécessite généralement pas de clé API.</value>
@@ -3968,7 +3968,7 @@
 		<value>Erreur inconnue</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>Le modèle IA n'a pas pu être démarré : {0} Vérifiez le modèle sur la page Configuration.</value>
+		<value>Le modèle IA n'a pas pu être démarré : {0} Vérifiez le modèle sur la page 'IA et modèles'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Toutes les collections sont masquées par le filtre de catégorie sur la page Collections.</value>
@@ -4094,7 +4094,7 @@
 		<value>Nommez les visages dans l'onglet Personnes pour trouver des photos et vidéos d'une personne.</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Facultatif : configurez un modèle IA dans la Configuration. L'application comprend alors des demandes de recherche plus longues et reconnaît plus de vidéos.</value>
+		<value>Facultatif : configurez un modèle IA sous 'IA et modèles'. L'application comprend alors des demandes de recherche plus longues et reconnaît plus de vidéos.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Les diagnostics contiennent la version, le système d'exploitation, l'état du modèle et les dernières lignes du journal.</value>
@@ -5027,7 +5027,7 @@
 		<value>Copiez la clé.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Dans la Configuration sous Images et vidéos, sélectionnez Brave Search comme recherche Web et collez la clé dans Clé API Brave Search.</value>
+		<value>Sur la page 'IA et modèles' sous Images et vidéos, sélectionnez Brave Search comme recherche Web et collez la clé dans Clé API Brave Search.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Les noms de fichiers et les métadonnées sont envoyés à Brave. Traitez la clé comme un mot de passe.</value>
@@ -5045,7 +5045,7 @@
 		<value>Après la connexion, l'aperçu affiche votre clé API (elle commence par tvly-). Copiez-la.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Dans la Configuration sous Images et vidéos, sélectionnez Tavily comme recherche Web et collez la clé dans Clé API Tavily.</value>
+		<value>Sur la page 'IA et modèles' sous Images et vidéos, sélectionnez Tavily comme recherche Web et collez la clé dans Clé API Tavily.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Les noms de fichiers et les métadonnées sont envoyés à Tavily. Traitez la clé comme un mot de passe.</value>
@@ -5069,7 +5069,7 @@
 		<value>Copiez la clé API (v3) ou le jeton d'accès en lecture API. Les deux fonctionnent.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Dans la Configuration sous Images et vidéos, collez-la dans Clé API TMDb.</value>
+		<value>Sur la page 'IA et modèles' sous Images et vidéos, collez-la dans Clé API TMDb.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Ce produit utilise l'API TMDB mais n'est pas approuvé ou certifié par TMDB.</value>
@@ -5084,7 +5084,7 @@
 		<value>Ouvrez Clés API et cliquez sur Créer une nouvelle clé secrète. Copiez la clé immédiatement - elle n'est affichée qu'une seule fois.</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>Dans la Configuration, entrez :</value>
+		<value>Sur la page 'IA et modèles', entrez :</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>la clé et un nom de modèle, par ex.</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Les offres de ces portails n'ont pas pu être lues récemment. Mieux vaut coller directement le texte de l'offre :</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>IA et modèles</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Ouvrir IA et modèles</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Détails voir IA et modèles → Utilisation de l'API</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Options qui modifient le comportement de l'application. L'installation, les modèles et les clés se trouvent sur la page 'IA et modèles'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Vous avez la version complète</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Toutes les fonctionnalités sont déverrouillées sur ce PC. Merci pour votre soutien !</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Afficher uniquement cette collection</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Toutes les collections ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Gérer les collections</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Taille des vignettes</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Essayez :</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>plage</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>neige</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>coucher de soleil</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>chien</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>gâteau d'anniversaire</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>montagnes</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Retour à la bibliothèque</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Copier et ouvrir</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Régénérer</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Pas encore de lettre de motivation.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Sélectionnez une offre d'emploi à gauche.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>En cours d'exécution</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Interface en {0} langues</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Ouvrez les Paramètres et choisissez une option de démarrage rapide.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Attendez que le modèle dans la barre latérale soit prêt.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Choisir dans la file d'attente</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Essayer SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Analyse sur votre PC - sans compte cloud, sans abonnement</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Anglais, allemand, italien, russe, arabe et chinois (traditionnel)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Tarifs - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Déverrouillez SmartMediaOrganizer pour toujours - incluant toutes les mises à jour au sein de la version 1.x.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Pas encore sûr ? Essayez SmartMediaOrganizer gratuitement avec jusqu'à 2 collections et 500 photos et vidéos. Lorsque vous atteignez la limite, tout ce qui est déjà dans votre bibliothèque reste disponible.</value>
   </data>
 </root>

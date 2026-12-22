@@ -3431,7 +3431,7 @@
 		<value>Batezbestekotu pertsona baten aurpegia bideoaren frame guztietan</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Bestela, frame bakarra onena erabiltzen da. Hemendik aurrera analizatutako bideoei aplikatzen zaie; erabili 'Analizatu aurpegiak bideo guztietan berriro' Konfigurazio orrian lehendik dauden bideoetarako.</value>
+		<value>Bestela, frame bakarra onena erabiltzen da. Hemendik aurrera analizatutako bideoei aplikatzen zaie; erabili 'Aztertu berriro aurpegiak bideo guztietan' 'AA eta ereduak' orrian lehendik dauden bideoetarako.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Tokiko API batek (adb. llama-server, Ollama edo LM Studio PC honetan) normalean ez du API gakoa behar.</value>
@@ -3971,7 +3971,7 @@
 		<value>Errore ezezaguna</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>Ezin izan da AA eredua abiarazi: {0} Egiaztatu eredua Konfigurazioa orrian.</value>
+		<value>Ezin izan da AA eredua abiarazi: {0} Egiaztatu eredua 'AA eta ereduak' orrian.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Bilduma guztiak Bildumak orriko kategoria-iragazkiak ezkutatu ditu.</value>
@@ -4097,7 +4097,7 @@
 		<value>Izendatu aurpegiak Pertsonak fitxan pertsona baten argazkiak eta bideoak aurkitzeko.</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Aukerakoa: konfiguratu AA eredu bat Konfigurazioan. Orduan aplikazioak bilaketa-eskaera luzeagoak ulertzen ditu eta bideo gehiago ezagutzen ditu.</value>
+		<value>Aukerakoa: konfiguratu AA eredu bat 'AA eta ereduak' atalean. Orduan aplikazioak bilaketa-eskaera luzeagoak ulertzen ditu eta bideo gehiago ezagutzen ditu.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Diagnostikoek bertsioa, sistema eragilea, ereduaren egoera eta azken erregistro-lerroak dituzte.</value>
@@ -5027,7 +5027,7 @@
 		<value>Kopiatu gakoa.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>Konfigurazioan, Irudiak eta bideoak atalean, hautatu Brave Search web bilaketa gisa eta itsatsi gakoa Brave Search API gakoa eremuan.</value>
+		<value>'AA eta ereduak' orrian, Irudiak eta bideoak atalean, hautatu Brave Search web bilaketa gisa eta itsatsi gakoa Brave Search API gakoa eremuan.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Fitxategi-izenak eta metadatuak Braveri bidaltzen zaizkio. Tratatu gakoa pasahitz bat bezala.</value>
@@ -5045,7 +5045,7 @@
 		<value>Saioa hasi ondoren, ikuspegi orokorrak zure API gakoa erakusten du (tvly- hasten da). Kopiatu.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>Konfigurazioan, Irudiak eta bideoak atalean, hautatu Tavily web bilaketa gisa eta itsatsi gakoa Tavily API gakoa eremuan.</value>
+		<value>'AA eta ereduak' orrian, Irudiak eta bideoak atalean, hautatu Tavily web bilaketa gisa eta itsatsi gakoa Tavily API gakoa eremuan.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Fitxategi-izenak eta metadatuak Tavilyri bidaltzen zaizkio. Tratatu gakoa pasahitz bat bezala.</value>
@@ -5069,7 +5069,7 @@
 		<value>Kopiatu API Key (v3) edo API Read Access Token. Biek funtzionatzen dute.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>Konfigurazioan, Irudiak eta bideoak atalean, itsatsi TMDb API gakoa eremuan.</value>
+		<value>'AA eta ereduak' orrian, Irudiak eta bideoak atalean, itsatsi TMDb API gakoa eremuan.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Produktu honek TMDB APIa erabiltzen du, baina TMDBk ez du babestu ezta ziurtatu ere.</value>
@@ -5084,7 +5084,7 @@
 		<value>Ireki API keys eta egin klik Create new secret key aukeran. Kopiatu gakoa berehala - behin bakarrik erakusten da.</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>Konfigurazioan sartu:</value>
+		<value>'AA eta ereduak' orrian sartu:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>gakoa eta eredu-izen bat, adib.</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Ataritako hauen lan-eskaintzak ezin izan dira azkenaldian irakurri. Hobe da eskaintzaren testua zuzenean itsastea:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AA eta ereduak</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Ireki AA eta ereduak</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Xehetasunak ikusi AA eta ereduak → APIren erabilera</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Aplikazioaren portaera aldatzen duten aukerak. Instalazioa, ereduak eta gakoak 'AA eta ereduak' orrian daude.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>Bertsio osoa duzu</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Ezaugarri guztiak desblokeatuta daude PC honetan. Eskerrik asko zure laguntzagatik!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Erakutsi bilduma hau bakarrik</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Bilduma guztiak ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Kudeatu bildumak</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Lauzen tamaina</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Probatu:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>hondartza</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>elurra</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>ilunabarra</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>txakurra</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>urtebetetze-tarta</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>mendiak</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Itzuli liburutegira</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Kopiatu eta ireki</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Sortu berriro</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Ez dago aurkezpen-gutunik oraindik.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Hautatu lan-eskaintza bat ezkerrean.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Martxan</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Interfazea {0} hizkuntzatan</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Ireki Ezarpenak eta aukeratu hasiera azkarreko aukera bat.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Itxaron alboko barrako eredua prest egon arte.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Aukeratu ilaratik</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Probatu SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Zure PCan aztertua - hodeiko konturik gabe, harpidetzarik gabe</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Ingelesa, alemana, italiera, errusiera, arabiera eta txinera (tradizionala)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Prezioak - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Desblokeatu SmartMediaOrganizer betiko - 1.x bertsioaren barruko eguneraketa guztiak barne.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Ez zara ziur? Probatu SmartMediaOrganizer doan, gehienez 2 bildumarekin eta 500 argazki eta bideorekin. Mugara iristen zarenean, zure liburutegian dagoen guztia eskuragarri geratzen da.</value>
   </data>
 </root>

@@ -3437,7 +3437,7 @@
 		<value>Усярэдніць твар чалавека па ўсіх кадрах відэа</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>Інакш выкарыстоўваецца лепшы адзіночны кадр. Прымяняецца да відэа, якія аналізуюцца з гэтага моманту; выкарыстайце 'Аналізаваць твары ва ўсіх відэа зноў' на старонцы Наладка для існуючых відэа.</value>
+		<value>Інакш выкарыстоўваецца лепшы адзіночны кадр. Прымяняецца да відэа, якія аналізуюцца з гэтага моманту; выкарыстайце 'Зноў аналізаваць твары ва ўсіх відэа' на старонцы 'AI і мадэлі' для існуючых відэа.</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>Лакальны API (напрыклад, llama-server, Ollama або LM Studio на гэтым ПК) звычайна не патрабуе ключа API.</value>
@@ -3968,7 +3968,7 @@
 		<value>Невядомая памылка</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>Мадэль AI не ўдалося запусціць: {0} Праверце мадэль на старонцы Наладка.</value>
+		<value>Мадэль AI не ўдалося запусціць: {0} Праверце мадэль на старонцы 'AI і мадэлі'.</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Усе калекцыі схаваны фільтрам катэгорый на старонцы Калекцыі.</value>
@@ -4094,7 +4094,7 @@
 		<value>Назавіце твары на ўкладцы Людзі, каб знаходзіць фота і відэа чалавека.</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>Неабавязкова: наладзьце мадэль AI у Наладцы. Тады праграма разумее больш доўгія пошукавыя запыты і распазнае больш відэа.</value>
+		<value>Неабавязкова: наладзьце мадэль AI у раздзеле 'AI і мадэлі'. Тады праграма разумее больш доўгія пошукавыя запыты і распазнае больш відэа.</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>Дыягностыка змяшчае версію, АС, стан мадэлі і апошнія радкі журнала.</value>
@@ -5027,7 +5027,7 @@
 		<value>Скапіруйце ключ.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>У Наладцы ў раздзеле Выявы і відэа выберыце Brave Search як вэб-пошук і ўстаўце ключ у поле Ключ API Brave Search.</value>
+		<value>На старонцы 'AI і мадэлі' ў раздзеле Выявы і відэа выберыце Brave Search як вэб-пошук і ўстаўце ключ у поле Ключ API Brave Search.</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>Назвы файлаў і метаданыя адпраўляюцца ў Brave. Захоўвайце ключ як пароль.</value>
@@ -5045,7 +5045,7 @@
 		<value>Пасля ўваходу ў аглядзе паказваецца ваш ключ API (ён пачынаецца з tvly-). Скапіруйце яго.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>У Наладцы ў раздзеле Выявы і відэа выберыце Tavily як вэб-пошук і ўстаўце ключ у поле Ключ API Tavily.</value>
+		<value>На старонцы 'AI і мадэлі' ў раздзеле Выявы і відэа выберыце Tavily як вэб-пошук і ўстаўце ключ у поле Ключ API Tavily.</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>Назвы файлаў і метаданыя адпраўляюцца ў Tavily. Захоўвайце ключ як пароль.</value>
@@ -5069,7 +5069,7 @@
 		<value>Скапіруйце API Key (v3) або API Read Access Token. Падыходзіць любы.</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>У Наладцы ў раздзеле Выявы і відэа ўстаўце яго ў поле Ключ API TMDb.</value>
+		<value>На старонцы 'AI і мадэлі' ў раздзеле Выявы і відэа ўстаўце яго ў поле Ключ API TMDb.</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>Гэты прадукт выкарыстоўвае TMDB API, але не ўхвалены і не сертыфікаваны TMDB.</value>
@@ -5084,7 +5084,7 @@
 		<value>Адкрыйце API keys і націсніце Create new secret key. Скапіруйце ключ адразу - ён паказваецца толькі адзін раз.</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>У Наладцы ўвядзіце:</value>
+		<value>На старонцы 'AI і мадэлі' ўвядзіце:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>ключ і назву мадэлі, напр.</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>Вакансіі з гэтых парталаў апошнім часам не ўдавалася прачытаць. Лепш устаўце тэкст вакансіі ўручную:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI і мадэлі</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>Адкрыць AI і мадэлі</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>Падрабязнасці гл. AI і мадэлі → Выкарыстанне API</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>Опцыі, якія змяняюць паводзіны праграмы. Усталяванне, мадэлі і ключы знаходзяцца на старонцы 'AI і мадэлі'.</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>У вас поўная версія</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>Усе функцыі разблакіраваны на гэтым ПК. Дзякуй за падтрымку!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>Паказаць толькі гэту калекцыю</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>Усе калекцыі ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>Кіраваць калекцыямі</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>Памер плітак</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>Паспрабуйце:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>пляж</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>снег</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>захад сонца</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>сабака</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>торт на дзень нараджэння</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>горы</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>Назад у бібліятэку</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>Скапіяваць і адкрыць</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Згенераваць зноў</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>Суправаджальнага ліста яшчэ няма.</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>Выберыце вакансію злева.</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>Выконваецца</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>Колькасць моў інтэрфейсу: {0}</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>Адкрыйце Налады і выберыце варыянт хуткага старту.</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>Пачакайце, пакуль мадэль у бакавой панэлі будзе гатовая.</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>Выбраць з чаргі</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>Паспрабаваць SmartMediaOrganizer</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>Аналіз на вашым ПК - без воблачнага ўліковага запісу, без падпіскі</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>Англійская, нямецкая, італьянская, руская, арабская і кітайская (традыцыйная)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>Цэны - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Адкрыйце SmartMediaOrganizer назаўсёды - уключаючы ўсе абнаўленні ў межах версіі 1.x.</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Яшчэ не ўпэўнены? Паспрабуйце SmartMediaOrganizer бясплатна: да 2 калекцый і 500 фота і відэа. Калі вы дасягнеце ліміту, усё, што ўжо ёсць у вашай бібліятэцы, застанецца даступным.</value>
   </data>
 </root>

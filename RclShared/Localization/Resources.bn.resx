@@ -3437,7 +3437,7 @@
 		<value>একটি ভিডিওর সব ফ্রেম জুড়ে একজন ব্যক্তির মুখের গড় করুন</value>
 	</data>
   <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
-		<value>অন্যথায় সেরা একক ফ্রেম ব্যবহার করা হয়। এখন থেকে বিশ্লেষণ করা ভিডিওগুলোর জন্য প্রযোজ্য; বিদ্যমান ভিডিওগুলোর জন্য Setup পৃষ্ঠায় 'Analyze faces in all videos again' ব্যবহার করুন।</value>
+		<value>অন্যথায় সেরা একক ফ্রেম ব্যবহার করা হয়। এখন থেকে বিশ্লেষণ করা ভিডিওগুলোর জন্য প্রযোজ্য; বিদ্যমান ভিডিওগুলোর জন্য 'AI ও মডেল' পৃষ্ঠায় 'সব ভিডিওতে মুখ আবার বিশ্লেষণ করুন' ব্যবহার করুন।</value>
 	</data>
   <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
 		<value>একটি স্থানীয় API (যেমন এই PC-তে llama-server, Ollama বা LM Studio) সাধারণত কোনো API কী প্রয়োজন হয় না।</value>
@@ -3968,7 +3968,7 @@
 		<value>অজানা ত্রুটি</value>
 	</data>
   <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
-		<value>AI মডেল চালু করা যায়নি: {0} Setup পৃষ্ঠায় মডেলটি পরীক্ষা করুন।</value>
+		<value>AI মডেল চালু করা যায়নি: {0} 'AI ও মডেল' পৃষ্ঠায় মডেলটি পরীক্ষা করুন।</value>
 	</data>
   <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
 		<value>Collections পৃষ্ঠার বিভাগ ফিল্টার দ্বারা সব কালেকশন লুকানো হয়েছে।</value>
@@ -4094,7 +4094,7 @@
 		<value>কোনো ব্যক্তির ছবি ও ভিডিও খুঁজতে People ট্যাবে মুখের নাম দিন।</value>
 	</data>
   <data name="Optional: set up an AI model under 'AI and models'. The app then understands longer search requests and recognizes more videos." xml:space="preserve">
-		<value>ঐচ্ছিক: সেটআপে একটি AI মডেল সেট আপ করুন। তখন অ্যাপটি দীর্ঘ অনুসন্ধান অনুরোধ বোঝে এবং আরও বেশি ভিডিও শনাক্ত করে।</value>
+		<value>ঐচ্ছিক: 'AI ও মডেল'-এর অধীনে একটি AI মডেল সেট আপ করুন। তখন অ্যাপটি দীর্ঘ অনুসন্ধান অনুরোধ বোঝে এবং আরও বেশি ভিডিও শনাক্ত করে।</value>
 	</data>
   <data name="Diagnostics contain version, OS, model status and the last log lines." xml:space="preserve">
 		<value>ডায়াগনস্টিকসে সংস্করণ, OS, মডেলের অবস্থা এবং শেষ লগ লাইনগুলো থাকে।</value>
@@ -5027,7 +5027,7 @@
 		<value>কী কপি করুন।</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Brave Search as web search and paste the key into Brave Search API key." xml:space="preserve">
-		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Brave Search নির্বাচন করুন এবং কীটি Brave Search API কী-তে পেস্ট করুন।</value>
+		<value>'AI ও মডেল' পৃষ্ঠায় ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Brave Search নির্বাচন করুন এবং কীটি Brave Search API কী-তে পেস্ট করুন।</value>
 	</data>
   <data name="File names and metadata are sent to Brave. Treat the key like a password." xml:space="preserve">
 		<value>ফাইলের নাম ও মেটাডেটা Brave-এ পাঠানো হয়। কীটিকে পাসওয়ার্ডের মতো ব্যবহার করুন।</value>
@@ -5045,7 +5045,7 @@
 		<value>সাইন ইন করার পরে, ওভারভিউ আপনার API কী দেখায় (এটি tvly- দিয়ে শুরু হয়)। এটি কপি করুন।</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, select Tavily as web search and paste the key into Tavily API key." xml:space="preserve">
-		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Tavily নির্বাচন করুন এবং কীটি Tavily API কী-তে পেস্ট করুন।</value>
+		<value>'AI ও মডেল' পৃষ্ঠায় ছবি ও ভিডিও-এর অধীনে ওয়েব অনুসন্ধান হিসেবে Tavily নির্বাচন করুন এবং কীটি Tavily API কী-তে পেস্ট করুন।</value>
 	</data>
   <data name="File names and metadata are sent to Tavily. Treat the key like a password." xml:space="preserve">
 		<value>ফাইলের নাম ও মেটাডেটা Tavily-তে পাঠানো হয়। কীটিকে পাসওয়ার্ডের মতো ব্যবহার করুন।</value>
@@ -5069,7 +5069,7 @@
 		<value>API Key (v3) বা API Read Access Token কপি করুন। দুটোই কাজ করে।</value>
 	</data>
   <data name="On the page 'AI and models' under Images and videos, paste it into TMDb API key." xml:space="preserve">
-		<value>সেটআপে ছবি ও ভিডিও-এর অধীনে এটি TMDb API কী-তে পেস্ট করুন।</value>
+		<value>'AI ও মডেল' পৃষ্ঠায় ছবি ও ভিডিও-এর অধীনে এটি TMDb API কী-তে পেস্ট করুন।</value>
 	</data>
   <data name="This product uses the TMDB API but is not endorsed or certified by TMDB." xml:space="preserve">
 		<value>এই পণ্যটি TMDB API ব্যবহার করে কিন্তু TMDB দ্বারা অনুমোদিত বা প্রত্যয়িত নয়।</value>
@@ -5084,7 +5084,7 @@
 		<value>API keys খুলুন এবং Create new secret key ক্লিক করুন। কীটি সঙ্গে সঙ্গে কপি করুন - এটি শুধু একবার দেখানো হয়।</value>
 	</data>
   <data name="On the page 'AI and models' enter:" xml:space="preserve">
-		<value>সেটআপে লিখুন:</value>
+		<value>'AI ও মডেল' পৃষ্ঠায় লিখুন:</value>
 	</data>
   <data name="the key and a model name, e.g." xml:space="preserve">
 		<value>কী এবং একটি মডেলের নাম, যেমন</value>
@@ -5394,5 +5394,104 @@
   </data>
   <data name="Job ads from these portals could not be read recently. It is better to paste the job ad text:" xml:space="preserve">
     <value>এই পোর্টালগুলোর চাকরির বিজ্ঞাপন সম্প্রতি পড়া যায়নি। বিজ্ঞাপনের লেখা সরাসরি পেস্ট করাই ভালো:</value>
+  </data>
+  <data name="AI and models" xml:space="preserve">
+    <value>AI ও মডেল</value>
+  </data>
+  <data name="Open AI and models" xml:space="preserve">
+    <value>AI ও মডেল খুলুন</value>
+  </data>
+  <data name="Details see AI and models → API usage" xml:space="preserve">
+    <value>বিস্তারিত দেখুন AI ও মডেল → API usage</value>
+  </data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the page 'AI and models'." xml:space="preserve">
+    <value>অ্যাপটি কীভাবে আচরণ করে তা পরিবর্তনকারী বিকল্প। ইনস্টলেশন, মডেল এবং কী 'AI ও মডেল' পৃষ্ঠায় রয়েছে।</value>
+  </data>
+  <data name="You have the full version" xml:space="preserve">
+    <value>আপনার কাছে পূর্ণ সংস্করণ রয়েছে</value>
+  </data>
+  <data name="All features are unlocked on this PC. Thank you for your support!" xml:space="preserve">
+    <value>এই PC-তে সব বৈশিষ্ট্য আনলক করা আছে। আপনার সমর্থনের জন্য ধন্যবাদ!</value>
+  </data>
+  <data name="Show only this collection" xml:space="preserve">
+    <value>শুধু এই কালেকশনটি দেখান</value>
+  </data>
+  <data name="All collections ({0})" xml:space="preserve">
+    <value>সব কালেকশন ({0})</value>
+  </data>
+  <data name="Manage collections" xml:space="preserve">
+    <value>কালেকশন পরিচালনা করুন</value>
+  </data>
+  <data name="Tile size" xml:space="preserve">
+    <value>টাইলের আকার</value>
+  </data>
+  <data name="Try:" xml:space="preserve">
+    <value>চেষ্টা করুন:</value>
+  </data>
+  <data name="beach" xml:space="preserve">
+    <value>সমুদ্র সৈকত</value>
+  </data>
+  <data name="snow" xml:space="preserve">
+    <value>তুষার</value>
+  </data>
+  <data name="sunset" xml:space="preserve">
+    <value>সূর্যাস্ত</value>
+  </data>
+  <data name="dog" xml:space="preserve">
+    <value>কুকুর</value>
+  </data>
+  <data name="birthday cake" xml:space="preserve">
+    <value>জন্মদিনের কেক</value>
+  </data>
+  <data name="mountains" xml:space="preserve">
+    <value>পাহাড়</value>
+  </data>
+  <data name="Back to the library" xml:space="preserve">
+    <value>লাইব্রেরিতে ফিরে যান</value>
+  </data>
+  <data name="Copy and open" xml:space="preserve">
+    <value>কপি করুন ও খুলুন</value>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>আবার তৈরি করুন</value>
+  </data>
+  <data name="No cover letter yet." xml:space="preserve">
+    <value>এখনও কোনো কভার লেটার নেই।</value>
+  </data>
+  <data name="Select a job ad on the left." xml:space="preserve">
+    <value>বাম দিকে একটি চাকরির বিজ্ঞাপন নির্বাচন করুন।</value>
+  </data>
+  <data name="Running" xml:space="preserve">
+    <value>চলছে</value>
+  </data>
+  <data name="UI in {0} languages" xml:space="preserve">
+    <value>{0}টি ভাষায় UI</value>
+  </data>
+  <data name="Open Settings and choose a quick-start option." xml:space="preserve">
+    <value>সেটিংস খুলুন এবং একটি দ্রুত শুরুর বিকল্প বেছে নিন।</value>
+  </data>
+  <data name="Wait until the model in the sidebar is ready." xml:space="preserve">
+    <value>সাইডবারের মডেলটি প্রস্তুত না হওয়া পর্যন্ত অপেক্ষা করুন।</value>
+  </data>
+  <data name="Choose from queue" xml:space="preserve">
+    <value>সারি থেকে বেছে নিন</value>
+  </data>
+  <data name="Try SmartMediaOrganizer" xml:space="preserve">
+    <value>SmartMediaOrganizer চেষ্টা করুন</value>
+  </data>
+  <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
+    <value>আপনার PC-তে বিশ্লেষণ করা হয় - কোনো ক্লাউড অ্যাকাউন্ট নেই, কোনো সাবস্ক্রিপশন নেই</value>
+  </data>
+  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
+    <value>ইংরেজি, জার্মান, ইতালীয়, রুশ, আরবি এবং চীনা (ঐতিহ্যবাহী)</value>
+  </data>
+  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
+    <value>মূল্য - SmartMediaOrganizer</value>
+  </data>
+  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
+    <value>SmartMediaOrganizer চিরতরে আনলক করুন - সংস্করণ 1.x-এর মধ্যে সব আপডেটসহ।</value>
+  </data>
+  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>এখনও নিশ্চিত নন? সর্বোচ্চ ২টি কালেকশন এবং ৫০০টি ফটো ও ভিডিও দিয়ে SmartMediaOrganizer বিনামূল্যে চেষ্টা করুন। সীমায় পৌঁছালেও আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
   </data>
 </root>
