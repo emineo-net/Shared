@@ -20,6 +20,9 @@ Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Webs
   `&` als "and"/"und", Menüpfade mit `→` ("Setup → Personal data"), `> 3 GB` als "over 3 GB", Platzhalter als
   `[YourProject]`. In Keys einfache statt doppelte Anführungszeichen (`'{0}'`); in Werten ist `"` erlaubt.
   Key und `Loc["..."]`-Aufruf müssen zeichengenau gleich sein.
+- **Fremde CSS-/JS-Bibliotheken liegen nur in `wwwroot/lib`** (Versionen und Lizenzen in `lib/LICENSES.md`), nicht im
+  Host-Projekt und nicht per CDN. Die Hosts binden sie über `_content/RclShared/lib/...` ein. Ausnahme: `paddle.js` der
+  Website, das Paddle nur vom eigenen Server erlaubt.
 - **Keine Rechtstexte hier:** Impressum, Datenschutz, AGB und Widerruf liegen nur in der Website
   (`NetAi.LetterLoom.Web/Components/Pages/Legal`). Die Apps verlinken über `LegalLinks` dorthin.
 - **Sprachen** sind in allen Anwendungen gleich (`AppLocales.SupportedLanguages`).
