@@ -1,0 +1,4063 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+		Microsoft ResX Schema
+
+		Version 1.3
+
+		The primary goals of this format is to allow a simple XML format 
+		that is mostly human readable. The generation and parsing of the 
+		various data types are done through the TypeConverter classes 
+		associated with the data types.
+
+		Example:
+
+		... ado.net/XML headers & schema ...
+		<resheader name="resmimetype">text/microsoft-resx</resheader>
+		<resheader name="version">1.3</resheader>
+		<resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+		<resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+		<data name="Name1">this is my long string</data>
+		<data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+		<data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+			[base64 mime encoded serialized .NET Framework object]
+		</data>
+		<data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+			[base64 mime encoded string representing a byte array form of the .NET Framework object]
+		</data>
+
+		There are any number of "resheader" rows that contain simple 
+		name/value pairs.
+
+		Each data row contains a name, and value. The row also contains a 
+		type or mimetype. Type corresponds to a .NET class that support 
+		text/value conversion through the TypeConverter architecture. 
+		Classes that don't support this are serialized and stored with the 
+		mimetype set.
+
+		The mimetype is used for serialized objects, and tells the 
+		ResXResourceReader how to depersist the object. This is currently not 
+		extensible. For a given mimetype the value must be set accordingly:
+
+		Note - application/x-microsoft.net.object.binary.base64 is the format 
+		that the ResXResourceWriter will generate, however the reader can 
+		read any of the formats listed below.
+
+		mimetype: application/x-microsoft.net.object.binary.base64
+		value   : The object must be serialized with 
+			: System.Serialization.Formatters.Binary.BinaryFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.soap.base64
+		value   : The object must be serialized with 
+			: System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+			: and then encoded with base64 encoding.
+
+		mimetype: application/x-microsoft.net.object.bytearray.base64
+		value   : The object must be serialized into a byte array 
+			: using a System.ComponentModel.TypeConverter
+			: and then encoded with base64 encoding.
+	-->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>1.3</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.3500.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="[yes] is enough for certificates and tools. For experience questions, details such as project, company, and year help.">
+    <value>[da] je dovoljno za certifikate i alate. Za pitanja o iskustvu, detalji poput projekta, kompanije i godine pomažu.</value>
+  </data>
+  <data name="{0} answered - {1} irrelevant">
+    <value>{0} odgovoreno - {1} irelevantno</value>
+  </data>
+  <data name="{0} copied to clipboard.">
+    <value>{0} kopirano u međuspremnik.</value>
+  </data>
+  <data name="{0} could not be copied.">
+    <value>{0} nije moglo biti kopirano.</value>
+  </data>
+  <data name="{0} line(s) changed">
+    <value>{0} red(ova) promijenjeno</value>
+  </data>
+  <data name="{0} open question(s) found ({1} redundant filtered).">
+    <value>{0} otvorenih pitanja pronađeno ({1} redundantnih filtrirano).</value>
+  </data>
+  <data name="{0} open question(s) found.">
+    <value>{0} otvorenih pitanja pronađeno.</value>
+  </data>
+  <data name="{0} ready">
+    <value>{0} spremno</value>
+  </data>
+  <data name="{0} tag(s) confirmed, of which {1} were saved/updated in the skills table.">
+    <value>{0} oznaka(e) potvrđeno, od kojih je {1} sačuvano/ažurirano u tabeli vještina.</value>
+  </data>
+  <data name="{0} URL(s) added.">
+    <value>{0} URL-ova dodano.</value>
+  </data>
+  <data name="{0}x API - {1} Tokens">
+    <value>{0}x API - {1} Tokena</value>
+  </data>
+  <data name="{0} is still empty.">
+    <value>{0} je još uvijek prazno.</value>
+  </data>
+  <data name="{0} ready.">
+    <value>{0} spremno.</value>
+  </data>
+  <data name="Add">
+    <value>Dodaj</value>
+  </data>
+  <data name="Add new URLs">
+    <value>Dodaj nove URL-ove</value>
+  </data>
+  <data name="Add new job ads below.">
+    <value>Dodajte nove oglase za posao ispod.</value>
+  </data>
+  <data name="Add URLs">
+    <value>Dodaj URL-ove</value>
+  </data>
+  <data name="All letters">
+    <value>Sva pisma</value>
+  </data>
+  <data name="All remaining tags will be written to the skills table when you click OK.">
+    <value>Sve preostale oznake bit će upisane u tabelu vještina kada kliknete OK.</value>
+  </data>
+  <data name="Analysis failed: {0}">
+    <value>Analiza nije uspjela: {0}</value>
+  </data>
+  <data name="Analysis finished - {0} OK, {1} skipped.">
+    <value>Analiza završena - {0} OK, {1} preskočeno.</value>
+  </data>
+  <data name="Analyze (Coder, all)">
+    <value>Analiziraj (Coder, sve)</value>
+  </data>
+  <data name="Analyzing">
+    <value>Analiziram</value>
+  </data>
+  <data name="All files|*.*">
+    <value>Sve datoteke|*.*</value>
+  </data>
+  <data name="All of them are present in KnownSkills or the skills table.">
+    <value>Svi su prisutni u KnownSkills ili tabeli vještina.</value>
+  </data>
+  <data name="An error occurred during generation:">
+    <value>Došlo je do greške tokom generisanja:</value>
+  </data>
+  <data name="Analyzing CV against job ad...">
+    <value>Analiziram CV u odnosu na oglas za posao...</value>
+  </data>
+  <data name="ApiUrl is missing.">
+    <value>ApiUrl nedostaje.</value>
+  </data>
+  <data name="API endpoint not reachable or configuration invalid.">
+    <value>API endpoint nije dostupan ili je konfiguracija nevažeća.</value>
+  </data>
+  <data name="API: {0} - {1}">
+    <value>API: {0} - {1}</value>
+  </data>
+  <data name="Apply to CV">
+    <value>Primijeni na CV</value>
+  </data>
+  <data name="Automatically filtered ({0})">
+    <value>Automatski filtrirano ({0})</value>
+  </data>
+  <data name="Automatically tailor your CV to job ads.">
+    <value>Automatski prilagodite svoj CV oglasima za posao.</value>
+  </data>
+  <data name="Browser will open with the job ad...">
+    <value>Preglednik će se otvoriti s oglasom za posao...</value>
+  </data>
+  <data name="Cancel">
+    <value>Otkaži</value>
+  </data>
+  <data name="Click [Start gap analysis].">
+    <value>Kliknite [Pokreni analizu praznina].</value>
+  </data>
+  <data name="Click: copy letter">
+    <value>Kliknite: kopiraj pismo</value>
+  </data>
+  <data name="Click: copy Phase 1 prompt">
+    <value>Kliknite: kopiraj prompt faze 1</value>
+  </data>
+  <data name="Click: copy Phase 2 prompt">
+    <value>Kliknite: kopiraj prompt faze 2</value>
+  </data>
+  <data name="Coder">
+    <value>Coder</value>
+  </data>
+  <data name="Coder - {0}">
+    <value>Coder - {0}</value>
+  </data>
+  <data name="Copy cover letter and open in browser">
+    <value>Kopiraj propratno pismo i otvori u pregledniku</value>
+  </data>
+  <data name="Cover letter">
+    <value>Propratno pismo</value>
+  </data>
+  <data name="Cover letter copied to clipboard.">
+    <value>Propratno pismo kopirano u međuspremnik.</value>
+  </data>
+  <data name="Cover letters (General, all)">
+    <value>Propratna pisma (Opšte, sva)</value>
+  </data>
+  <data name="Create cover letter">
+    <value>Kreiraj propratno pismo</value>
+  </data>
+  <data name="Creating cover letter">
+    <value>Kreiram propratno pismo</value>
+  </data>
+  <data name="Current job ad">
+    <value>Trenutni oglas za posao</value>
+  </data>
+  <data name="CV">
+    <value>CV</value>
+  </data>
+  <data name="CV extended successfully.">
+    <value>CV uspješno prošireno.</value>
+  </data>
+  <data name="CV is empty.">
+    <value>CV je prazan.</value>
+  </data>
+  <data name="CV saved.">
+    <value>CV sačuvan.</value>
+  </data>
+  <data name="Delete">
+    <value>Izbriši</value>
+  </data>
+  <data name="Delete it first (if necessary) to regenerate it.">
+    <value>Prvo ga izbrišite (ako je potrebno) da biste ga ponovo generisali.</value>
+  </data>
+  <data name="Details see Setup → API usage">
+    <value>Detalji pogledajte u Setup → Korištenje API-ja</value>
+  </data>
+  <data name="Discard">
+    <value>Odbaci</value>
+  </data>
+  <data name="Error">
+    <value>Greška</value>
+  </data>
+  <data name="Error while executing:">
+    <value>Greška prilikom izvršavanja:</value>
+  </data>
+  <data name="Extend CV">
+    <value>Proširi CV</value>
+  </data>
+  <data name="Extend CV with answers">
+    <value>Proširi CV s odgovorima</value>
+  </data>
+  <data name="Extend failed: {0}">
+    <value>Proširenje nije uspjelo: {0}</value>
+  </data>
+  <data name="Extract">
+    <value>Izdvoji</value>
+  </data>
+  <data name="Extracted text appears here.">
+    <value>Izdvojeni tekst se pojavljuje ovdje.</value>
+  </data>
+  <data name="Extracting">
+    <value>Izdvajam</value>
+  </data>
+  <data name="Extracting job ad...">
+    <value>Izdvajam oglas za posao...</value>
+  </data>
+  <data name="Extraction failed: {0}">
+    <value>Izdvajanje nije uspjelo: {0}</value>
+  </data>
+  <data name="Extended CV">
+    <value>Prošireni CV</value>
+  </data>
+  <data name="Extended CV applied and saved.">
+    <value>Prošireni CV primijenjen i sačuvan.</value>
+  </data>
+  <data name="Extending CV...">
+    <value>Proširujem CV...</value>
+  </data>
+  <data name="Extended CV created - review and apply.">
+    <value>Prošireni CV kreiran - pregledajte i primijenite.</value>
+  </data>
+  <data name="Final Letter">
+    <value>Konačno pismo</value>
+  </data>
+  <data name="GGUF model|*.gguf">
+    <value>GGUF model|*.gguf</value>
+  </data>
+  <data name="General">
+    <value>Opšte</value>
+  </data>
+  <data name="General - {0}">
+    <value>Opšte - {0}</value>
+  </data>
+  <data name="Insert">
+    <value>Umetni</value>
+  </data>
+  <data name="Insert failed: {0}">
+    <value>Umetanje nije uspjelo: {0}</value>
+  </data>
+  <data name="Insufficient match between CV and job ad.">
+    <value>Nedovoljno podudaranje između CV-ja i oglasa za posao.</value>
+  </data>
+  <data name="Job ad">
+    <value>Oglas za posao</value>
+  </data>
+  <data name="Job ad (DB)">
+    <value>Oglas za posao (DB)</value>
+  </data>
+  <data name="Job ad added.">
+    <value>Oglas za posao dodan.</value>
+  </data>
+  <data name="Job ad does not match the profile.">
+    <value>Oglas za posao ne odgovara profilu.</value>
+  </data>
+  <data name="Job ad extracted.">
+    <value>Oglas za posao izdvojen.</value>
+  </data>
+  <data name="Job ad is empty.">
+    <value>Oglas za posao je prazan.</value>
+  </data>
+  <data name="No Windows ZIP found in llama-server release.">
+    <value>Nije pronađen Windows ZIP u llama-server izdanju.</value>
+  </data>
+  <data name="LanguageDescription">
+    <value>Odaberite jezik koji se koristi za sučelje aplikacije.</value>
+  </data>
+  <data name="LanguageRestartHint">
+    <value>Ponovo pokrenite aplikaciju da biste primijenili promjenu jezika.</value>
+  </data>
+  <data name="LanguageTitle">
+    <value>Jezik</value>
+  </data>
+  <data name="LLM Engine">
+    <value>LLM Engine</value>
+  </data>
+  <data name="Letter">
+    <value>Pismo</value>
+  </data>
+  <data name="Letters finished - {0} OK, {1} errors.">
+    <value>Pisma završena - {0} OK, {1} grešaka.</value>
+  </data>
+  <data name="LLM server is not running. Please start it in the sidebar.">
+    <value>LLM server ne radi. Molimo pokrenite ga u bočnoj traci.</value>
+  </data>
+  <data name="LLM server could not be started: {0}">
+    <value>LLM server nije mogao biti pokrenut: {0}</value>
+  </data>
+  <data name="llama-server not configured.">
+    <value>llama-server nije konfigurisan.</value>
+  </data>
+  <data name="llama-server.exe not found in ZIP.">
+    <value>llama-server.exe nije pronađen u ZIP-u.</value>
+  </data>
+  <data name="Mark as done">
+    <value>Označi kao završeno</value>
+  </data>
+  <data name="Mark as irrelevant">
+    <value>Označi kao irelevantno</value>
+  </data>
+  <data name="Marked as irrelevant - ignored when extending.">
+    <value>Označeno kao irelevantno - ignorisano prilikom proširenja.</value>
+  </data>
+  <data name="Match your CV against job ads and extend it in a targeted way.">
+    <value>Uskladite svoj CV s oglasima za posao i proširite ga na ciljan način.</value>
+  </data>
+  <data name="Missing skills - confirm">
+    <value>Nedostajuće vještine - potvrdi</value>
+  </data>
+  <data name="Missing skills:">
+    <value>Nedostajuće vještine:</value>
+  </data>
+  <data name="Model {0} could not be started: {1}">
+    <value>Model {0} nije mogao biti pokrenut: {1}</value>
+  </data>
+  <data name="Model {0} is running.">
+    <value>Model {0} radi.</value>
+  </data>
+  <data name="Model {0} is not configured.">
+    <value>Model {0} nije konfigurisan.</value>
+  </data>
+  <data name="Model '{0}' is not configured.">
+    <value>Model '{0}' nije konfigurisan.</value>
+  </data>
+  <data name="Model not found.">
+    <value>Model nije pronađen.</value>
+  </data>
+  <data name="Models">
+    <value>Modeli</value>
+  </data>
+  <data name="No analysis yet.">
+    <value>Još nema analize.</value>
+  </data>
+  <data name="No changes">
+    <value>Nema promjena</value>
+  </data>
+  <data name="No changes to apply.">
+    <value>Nema promjena za primjenu.</value>
+  </data>
+  <data name="No changes to the CV.">
+    <value>Nema promjena na CV-ju.</value>
+  </data>
+  <data name="No cover letter generated yet.">
+    <value>Još nije generisano propratno pismo.</value>
+  </data>
+  <data name="No cover letter will be generated.">
+    <value>Propratno pismo neće biti generisano.</value>
+  </data>
+  <data name="No cover letter yet. Please generate one first.">
+    <value>Još nema propratnog pisma. Molimo prvo generišite jedno.</value>
+  </data>
+  <data name="No entries with a Phase 2 prompt.">
+    <value>Nema unosa s promptom faze 2.</value>
+  </data>
+  <data name="No gaps found.">
+    <value>Nisu pronađene praznine.</value>
+  </data>
+  <data name="No gaps found - your CV matches the ad.">
+    <value>Nisu pronađene praznine - vaš CV odgovara oglasu.</value>
+  </data>
+  <data name="No pending entries for Phase 1.">
+    <value>Nema unosa na čekanju za fazu 1.</value>
+  </data>
+  <data name="No pending entries for analysis.">
+    <value>Nema unosa na čekanju za analizu.</value>
+  </data>
+  <data name="No questions will be asked - adapting the CV is not useful here.">
+    <value>Pitanja neće biti postavljena - prilagođavanje CV-ja ovdje nije korisno.</value>
+  </data>
+  <data name="No substantive changes - the topics are already in the CV.">
+    <value>Nema suštinskih promjena - teme su već u CV-ju.</value>
+  </data>
+  <data name="No text extracted.">
+    <value>Nije izdvojen nikakav tekst.</value>
+  </data>
+  <data name="No URLs in the queue yet.">
+    <value>Još nema URL-ova u redu čekanja.</value>
+  </data>
+  <data name="Not configured">
+    <value>Nije konfigurisano</value>
+  </data>
+  <data name="OK">
+    <value>OK</value>
+  </data>
+  <data name="One URL per line...">
+    <value>Jedan URL po liniji...</value>
+  </data>
+  <data name="One URL per line. Multiple URLs will be added at once.">
+    <value>Jedan URL po liniji. Više URL-ova će biti dodano odjednom.</value>
+  </data>
+  <data name="Open in browser (letter in clipboard)">
+    <value>Otvori u pregledniku (pismo u međuspremniku)</value>
+  </data>
+  <data name="Open questions">
+    <value>Otvorena pitanja</value>
+  </data>
+  <data name="Operation cancelled.">
+    <value>Operacija otkazana.</value>
+  </data>
+  <data name="Operation cancelled. No cover letter was created.">
+    <value>Operacija otkazana. Nije kreirano propratno pismo.</value>
+  </data>
+  <data name="Or paste the job ad here...">
+    <value>Ili zalijepite oglas za posao ovdje...</value>
+  </data>
+  <data name="Page not found.">
+    <value>Stranica nije pronađena.</value>
+  </data>
+  <data name="Partial match.">
+    <value>Djelimično podudaranje.</value>
+  </data>
+  <data name="Paste a job ad. It will be saved as a separate queue entry.">
+    <value>Zalijepite oglas za posao. Bit će sačuvan kao poseban unos u redu čekanja.</value>
+  </data>
+  <data name="Paste job ad">
+    <value>Zalijepi oglas za posao</value>
+  </data>
+  <data name="Paste job ad here...">
+    <value>Zalijepite oglas za posao ovdje...</value>
+  </data>
+  <data name="Pasted job ad - no link available.">
+    <value>Zalijepljen oglas za posao - link nije dostupan.</value>
+  </data>
+  <data name="Phase 0 - Match check">
+    <value>Faza 0 - Provjera podudaranja</value>
+  </data>
+  <data name="Phase 0 incorrectly reported the following skills as missing:">
+    <value>Faza 0 je pogrešno prijavila sljedeće vještine kao nedostajuće:</value>
+  </data>
+  <data name="Phase 1">
+    <value>Faza 1</value>
+  </data>
+  <data name="Phase 1 (all)">
+    <value>Faza 1 (sve)</value>
+  </data>
+  <data name="Phase 1 - Analysis">
+    <value>Faza 1 - Analiza</value>
+  </data>
+  <data name="Phase 1 finished - {0} OK, {1} skipped.">
+    <value>Faza 1 završena - {0} OK, {1} preskočeno.</value>
+  </data>
+  <data name="Phase 2">
+    <value>Faza 2</value>
+  </data>
+  <data name="Phase 2 - Prompt">
+    <value>Faza 2 - Prompt</value>
+  </data>
+  <data name="Please answer at least one relevant question.">
+    <value>Molimo odgovorite na barem jedno relevantno pitanje.</value>
+  </data>
+  <data name="Please enter at least one URL.">
+    <value>Molimo unesite barem jedan URL.</value>
+  </data>
+  <data name="Please enter a URL.">
+    <value>Molimo unesite URL.</value>
+  </data>
+  <data name="Please enter or extract a job ad first.">
+    <value>Molimo prvo unesite ili izdvojite oglas za posao.</value>
+  </data>
+  <data name="Please paste a job ad.">
+    <value>Molimo zalijepite oglas za posao.</value>
+  </data>
+  <data name="Press Ctrl+V to paste into the application form.">
+    <value>Pritisnite Ctrl+V da zalijepite u obrazac za prijavu.</value>
+  </data>
+  <data name="Queue ({0})">
+    <value>Red čekanja ({0})</value>
+  </data>
+  <data name="Raw LLM response (debug)">
+    <value>Sirovi LLM odgovor (debug)</value>
+  </data>
+  <data name="Ready">
+    <value>Spremno</value>
+  </data>
+  <data name="Really delete this URL?">
+    <value>Zaista izbrisati ovaj URL?</value>
+  </data>
+  <data name="Remove">
+    <value>Ukloni</value>
+  </data>
+  <data name="Remove tags with the x that you do not have.">
+    <value>Uklonite oznake s x koje nemate.</value>
+  </data>
+  <data name="Restore relevance">
+    <value>Vrati relevantnost</value>
+  </data>
+  <data name="Running - {0}">
+    <value>Radi - {0}</value>
+  </data>
+  <data name="Save">
+    <value>Sačuvaj</value>
+  </data>
+  <data name="Save failed: {0}">
+    <value>Čuvanje nije uspjelo: {0}</value>
+  </data>
+  <data name="ScrapeLabelBlocked">
+    <value>Blokirano od WAF-a</value>
+  </data>
+  <data name="ScrapeLabelCaptcha">
+    <value>Captcha izazov</value>
+  </data>
+  <data name="ScrapeLabelEmpty">
+    <value>Prazan ili kratak sadržaj</value>
+  </data>
+  <data name="ScrapeLabelGeo">
+    <value>Geo blokirano</value>
+  </data>
+  <data name="ScrapeLabelJsRequired">
+    <value>Potreban JavaScript</value>
+  </data>
+  <data name="ScrapeLabelNetwork">
+    <value>Mrežna greška</value>
+  </data>
+  <data name="ScrapeLabelRateLimited">
+    <value>Ograničen broj zahtjeva</value>
+  </data>
+  <data name="ScrapeLabelUnknown">
+    <value>Nepoznata greška</value>
+  </data>
+  <data name="Selected job">
+    <value>Odabrani posao</value>
+  </data>
+  <data name="Server terminated (ExitCode {0}).">
+    <value>Server prekinut (ExitCode {0}).</value>
+  </data>
+  <data name="Setup">
+    <value>Postavke</value>
+  </data>
+  <data name="SetupTitle">
+    <value>Postavke</value>
+  </data>
+  <data name="SetupSubtitle">
+    <value>Konfigurišite jezik, modele i korištenje API-ja.</value>
+  </data>
+  <data name="Setup incomplete. Please configure llama-server and models first.">
+    <value>Postavke nisu potpune. Molimo prvo konfigurišite llama-server i modele.</value>
+  </data>
+  <data name="Show details">
+    <value>Prikaži detalje</value>
+  </data>
+  <data name="Start">
+    <value>Pokreni</value>
+  </data>
+  <data name="Start failed: {0}">
+    <value>Pokretanje nije uspjelo: {0}</value>
+  </data>
+  <data name="Start gap analysis">
+    <value>Pokreni analizu praznina</value>
+  </data>
+  <data name="Starting {0}... (1-5 minutes)">
+    <value>Pokrećem {0}... (1-5 minuta)</value>
+  </data>
+  <data name="Starting {0} model... (may take 1-2 minutes)">
+    <value>Pokrećem model {0}... (može potrajati 1-2 minute)</value>
+  </data>
+  <data name="Starting {0}...">
+    <value>Pokrećem {0}...</value>
+  </data>
+  <data name="Starting LLM server...">
+    <value>Pokrećem LLM server...</value>
+  </data>
+  <data name="Starting...">
+    <value>Pokrećem...</value>
+  </data>
+  <data name="Stop">
+    <value>Zaustavi</value>
+  </data>
+  <data name="Stopped">
+    <value>Zaustavljeno</value>
+  </data>
+  <data name="Stopping...">
+    <value>Zaustavljam...</value>
+  </data>
+  <data name="Studio">
+    <value>Studio</value>
+  </data>
+  <data name="Switch failed: {0}">
+    <value>Promjena nije uspjela: {0}</value>
+  </data>
+  <data name="Switching to {0}...">
+    <value>Prebacujem na {0}...</value>
+  </data>
+  <data name="The ad describes a different role than your CV covers.">
+    <value>Oglas opisuje drugačiju ulogu od one koju pokriva vaš CV.</value>
+  </data>
+  <data name="The answers did not add any new information. This happens when the topics are already in the CV. The original CV remains unchanged.">
+    <value>Odgovori nisu dodali nikakve nove informacije. To se događa kada su teme već u CV-ju. Originalni CV ostaje nepromijenjen.</value>
+  </data>
+  <data name="The CV only partially matches the job ad.">
+    <value>CV se samo djelimično podudara s oglasom za posao.</value>
+  </data>
+  <data name="The job ad is too short ({0} words, at least {1} required).">
+    <value>Oglas za posao je prekratak ({0} riječi, potrebno je najmanje {1}).</value>
+  </data>
+  <data name="These questions were discarded because the skills they contain are already in the CV.">
+    <value>Ova pitanja su odbačena jer su vještine koje sadrže već u CV-ju.</value>
+  </data>
+  <data name="Timeout during startup.">
+    <value>Isteklo vrijeme tokom pokretanja.</value>
+  </data>
+  <data name="Tip: Open the ad in your browser, copy the text, and paste it via [Paste job ad].">
+    <value>Savjet: Otvorite oglas u pregledniku, kopirajte tekst i zalijepite ga putem [Zalijepi oglas za posao].</value>
+  </data>
+  <data name="Unknown match level: {0}">
+    <value>Nepoznat nivo podudaranja: {0}</value>
+  </data>
+  <data name="Use [Add URLs] or [Job ad] above.">
+    <value>Koristite [Dodaj URL-ove] ili [Oglas za posao] iznad.</value>
+  </data>
+  <data name="Vacancies">
+    <value>Pozicije</value>
+  </data>
+  <data name="WpfTree">
+    <value>WpfTree</value>
+  </data>
+  <data name="WPF .NET 11 File Explorer">
+    <value>WPF .NET 11 File Explorer</value>
+  </data>
+  <data name="Your CV covers all requirements.">
+    <value>Vaš CV pokriva sve zahtjeve.</value>
+  </data>
+  <data name="Your CV does not match the job ad">
+    <value>Vaš CV ne odgovara oglasu za posao</value>
+  </data>
+  <data name="Your answer... (any language is fine)">
+    <value>Vaš odgovor... (bilo koji jezik je u redu)</value>
+  </data>
+  <data name="(no URL)">
+    <value>(nema URL-a)</value>
+  </data>
+  <data name="(pasted job ad)">
+    <value>(zalijepljen oglas za posao)</value>
+  </data>
+  <data name="A cover letter already exists for this entry.">
+    <value>Propratno pismo već postoji za ovaj unos.</value>
+  </data>
+  <data name="Applied and saved.">
+    <value>Primijenjeno i sačuvano.</value>
+  </data>
+  <data name="Already in CV: {0}">
+    <value>Već u CV-ju: {0}</value>
+  </data>
+  <data name="DownloadFailed">
+    <value>Preuzimanje nije uspjelo</value>
+  </data>
+  <data name="filter by category (you must have tagged your pages to do this)">
+    <value>filtriraj po kategoriji (morate označiti svoje stranice da biste to učinili)</value>
+  </data>
+  <data name="GeneralModelTitle">
+    <value>Opšti model</value>
+  </data>
+  <data name="GeneralModelDescription">
+    <value>Konfigurišite model opšte namjene koji se koristi za analizu i pisanje.</value>
+  </data>
+  <data name="CoderModelTitle">
+    <value>Coder model</value>
+  </data>
+  <data name="CoderModelDescription">
+    <value>Konfigurišite model za kodiranje.</value>
+  </data>
+  <data name="LlamaServerTitle">
+    <value>llama-server</value>
+  </data>
+  <data name="LlamaServerDescription">
+    <value>Preuzmite i konfigurišite lokalni llama-server potreban za GGUF modele.</value>
+  </data>
+  <data name="LlamaServerDownload">
+    <value>Preuzmi llama-server</value>
+  </data>
+  <data name="PickExistingFile">
+    <value>Odaberi postojeću datoteku</value>
+  </data>
+  <data name="StatusReady">
+    <value>Spremno</value>
+  </data>
+  <data name="StatusIncomplete">
+    <value>Postavke nepotpune</value>
+  </data>
+  <data name="StatusMissing">
+    <value>Nedostaje</value>
+  </data>
+  <data name="RestartNow">
+    <value>Ponovo pokreni</value>
+  </data>
+  <data name="ModeLocalGguf">
+    <value>Lokalno (GGUF)</value>
+  </data>
+  <data name="ModeApi">
+    <value>API</value>
+  </data>
+  <data name="DownloadDefaultModel">
+    <value>Preuzmi zadani model ({0})</value>
+  </data>
+  <data name="PickOwnGguf">
+    <value>Odaberi vlastiti GGUF model</value>
+  </data>
+  <data name="ApiBaseUrl">
+    <value>API base URL</value>
+  </data>
+  <data name="ApiKeyOptional">
+    <value>API ključ (opcionalno)</value>
+  </data>
+  <data name="ApiModelName">
+    <value>API naziv modela</value>
+  </data>
+  <data name="PrivacyLabel">
+    <value>Privatnost:</value>
+  </data>
+  <data name="PrivacyWarningApi">
+    <value>Zahtjevi za pretragu, nazivi datoteka i metapodaci šalju se na {0}. Pregledajte politiku privatnosti tog provajdera.</value>
+  </data>
+  <data name="PrivacyProviderFallback">
+    <value>konfigurisani API provajder</value>
+  </data>
+  <data name="ModelsDirectoryTitle">
+    <value>Lokacija pohrane modela</value>
+  </data>
+  <data name="Change">
+    <value>Promijeni</value>
+  </data>
+  <data name="ModelsDirectoryCustom">
+    <value>Prilagođeni direktorij modela</value>
+  </data>
+  <data name="ResetToDefault">
+    <value>Vrati na zadano</value>
+  </data>
+  <data name="DefaultLabel">
+    <value>Zadano:</value>
+  </data>
+  <data name="ApiUsageTitle">
+    <value>Korištenje API-ja</value>
+  </data>
+  <data name="Reset">
+    <value>Resetuj</value>
+  </data>
+  <data name="ApiUsageDescription">
+    <value>Potrošnja tokena zabilježena za API zahtjeve modela.</value>
+  </data>
+  <data name="ApiUsageModel">
+    <value>Model</value>
+  </data>
+  <data name="ApiUsageRequests">
+    <value>Zahtjevi</value>
+  </data>
+  <data name="ApiUsagePrompt">
+    <value>Prompt tokeni</value>
+  </data>
+  <data name="ApiUsageCompletion">
+    <value>Completion tokeni</value>
+  </data>
+  <data name="ApiUsageTotal">
+    <value>Ukupno tokena</value>
+  </data>
+  <data name="ApiUsageSum">
+    <value>Ukupno</value>
+  </data>
+  <data name="LlamaServerInstalled">
+    <value>llama-server instaliran.</value>
+  </data>
+  <data name="LlamaServerPathSaved">
+    <value>Putanja llama-servera sačuvana.</value>
+  </data>
+  <data name="GeneralModelDownloaded">
+    <value>Opšti model preuzet.</value>
+  </data>
+  <data name="CoderModelDownloaded">
+    <value>Coder model preuzet.</value>
+  </data>
+  <data name="ModelPathSaved">
+    <value>Putanja modela sačuvana.</value>
+  </data>
+  <data name="ModelsDirectoryChanged">
+    <value>Direktorij modela promijenjen u {0}.</value>
+  </data>
+  <data name="ModelsDirectoryReset">
+    <value>Direktorij modela vraćen na zadano.</value>
+  </data>
+  <data name="ApiUsageReset">
+    <value>Korištenje API-ja resetovano.</value>
+  </data>
+  <data name="Restart failed: {0}">
+    <value>Ponovno pokretanje nije uspjelo: {0}</value>
+  </data>
+  <data name="LanguageChanged">
+    <value>Jezik promijenjen. Ponovo pokrenite aplikaciju da biste ga primijenili.</value>
+  </data>
+  <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
+    <value>Nema relevantnih praznina - {0} redundantnih pitanja automatski filtrirano.</value>
+  </data>
+  <data name="Pricing">
+    <value>Cijene</value>
+  </data>
+  <data name="Help and Info">
+    <value>Pomoć i informacije</value>
+  </data>
+  <data name="Processes">
+    <value>Procesi</value>
+  </data>
+  <data name="No processes over 3 GB RAM / 2 GB VRAM">
+    <value>Nema procesa preko 3 GB RAM / 2 GB VRAM</value>
+  </data>
+  <data name="End process">
+    <value>Prekini proces</value>
+  </data>
+  <data name="An error occurred">
+    <value>Došlo je do greške</value>
+  </data>
+  <data name="Retry">
+    <value>Pokušaj ponovo</value>
+  </data>
+  <data name="Report problem">
+    <value>Prijavi problem</value>
+  </data>
+  <data name="Really end process {0}?">
+    <value>Zaista prekinuti proces {0}?</value>
+  </data>
+  <data name="Process ended.">
+    <value>Proces prekinut.</value>
+  </data>
+  <data name="Process could not be ended.">
+    <value>Proces nije mogao biti prekinut.</value>
+  </data>
+  <data name="{0} of {1} answered">
+    <value>{0} od {1} odgovoreno</value>
+  </data>
+  <data name="Start setup wizard">
+    <value>Pokreni čarobnjak za postavke</value>
+  </data>
+  <data name="Hardware">
+    <value>Hardver</value>
+  </data>
+  <data name="CPU">
+    <value>CPU</value>
+  </data>
+  <data name="Threads">
+    <value>Niti</value>
+  </data>
+  <data name="RAM">
+    <value>RAM</value>
+  </data>
+  <data name="free">
+    <value>slobodno</value>
+  </data>
+  <data name="VRAM">
+    <value>VRAM</value>
+  </data>
+  <data name="Unknown">
+    <value>Nepoznato</value>
+  </data>
+  <data name="Drives">
+    <value>Diskovi</value>
+  </data>
+  <data name="No drives detected.">
+    <value>Nisu detektovani diskovi.</value>
+  </data>
+  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
+    <value>Vaš hardver zadovoljava zahtjeve Qwen3 30B (32+ GB RAM, 40+ GB slobodnog prostora). Preporuka: Lokalno - Qwen3 30B.</value>
+  </data>
+  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
+    <value>Qwen3 30B je prevelik, ali Qwen2.5 14B odgovara (16+ GB RAM, 18+ GB slobodnog prostora). Preporuka: Lokalno - Qwen2.5 14B.</value>
+  </data>
+  <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
+    <value>Lokalnim modelima nedostaje RAM-a ili slobodnog prostora. Preporuka: Vlastiti API model.</value>
+  </data>
+  <data name="Quick start">
+    <value>Brzi početak</value>
+  </data>
+  <data name="Choose a preconfigured variant. The wizard guides you through setup.">
+    <value>Odaberite unaprijed konfigurisanu varijantu. Čarobnjak vas vodi kroz postavke.</value>
+  </data>
+  <data name="Active">
+    <value>Aktivno</value>
+  </data>
+  <data name="Recommended">
+    <value>Preporučeno</value>
+  </data>
+  <data name="Local - Qwen3 30B">
+    <value>Lokalno - Qwen3 30B</value>
+  </data>
+  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
+    <value>Bolji kvalitet, više RAM/VRAM. Preporučeno za jak hardver.</value>
+  </data>
+  <data name="Best local results - no token costs - privacy">
+    <value>Najbolji lokalni rezultati - nema troškova tokena - privatnost</value>
+  </data>
+  <data name="40 GB disk - 32+ GB RAM - slower than API">
+    <value>40 GB disk - 32+ GB RAM - sporije od API-ja</value>
+  </data>
+  <data name="Hardware suitable">
+    <value>Hardver odgovara</value>
+  </data>
+  <data name="Hardware too weak">
+    <value>Hardver preslab</value>
+  </data>
+  <data name="Check again">
+    <value>Provjeri ponovo</value>
+  </data>
+  <data name="Select">
+    <value>Odaberi</value>
+  </data>
+  <data name="Local - Qwen2.5 14B">
+    <value>Lokalno - Qwen2.5 14B</value>
+  </data>
+  <data name="Faster, less memory. Recommended for mid-range hardware.">
+    <value>Brže, manje memorije. Preporučeno za hardver srednje klase.</value>
+  </data>
+  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
+    <value>Kao Qwen3 lokalno - nema troškova tokena - privatnost - manji i brži</value>
+  </data>
+  <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
+    <value>Ne baš tako savršena propratna pisma - 18 GB disk - 16+ GB RAM</value>
+  </data>
+  <data name="Own API model">
+    <value>Vlastiti API model</value>
+  </data>
+  <data name="Bring your own: OpenAI-compatible endpoint.">
+    <value>Donesite svoj: OpenAI-kompatibilan endpoint.</value>
+  </data>
+  <data name="No download - key + URL required">
+    <value>Nema preuzimanja - potrebni ključ + URL</value>
+  </data>
+  <data name="Fastest responses - no download - no local hardware required">
+    <value>Najbrži odgovori - nema preuzimanja - nije potreban lokalni hardver</value>
+  </data>
+  <data name="No privacy - costs money - internet/API key required">
+    <value>Nema privatnosti - košta - potreban internet/API ključ</value>
+  </data>
+  <data name="Always available">
+    <value>Uvijek dostupno</value>
+  </data>
+  <data name="Reconfigure">
+    <value>Rekonfiguriši</value>
+  </data>
+  <data name="Advanced settings">
+    <value>Napredne postavke</value>
+  </data>
+  <data name="Setup Wizard">
+    <value>Čarobnjak za postavke</value>
+  </data>
+  <data name="How do you want to run your LLM?">
+    <value>Kako želite pokretati svoj LLM?</value>
+  </data>
+  <data name="Local means: models run on this PC. API means: an external provider performs the calculation.">
+    <value>Lokalno znači: modeli rade na ovom PC-ju. API znači: vanjski provajder obavlja izračun.</value>
+  </data>
+  <data name="Local">
+    <value>Lokalno</value>
+  </data>
+  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
+    <value>Modeli rade na vašem PC-ju. Potpuna privatnost. Zahtijeva jak hardver.</value>
+  </data>
+  <data name="Bring your own API">
+    <value>Donesite svoj API</value>
+  </data>
+  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
+    <value>OpenAI-kompatibilan endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
+  </data>
+  <data name="Which model size?">
+    <value>Koja veličina modela?</value>
+  </data>
+  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
+    <value>Obje varijante rade lokalno. Veće znači bolji kvalitet, ali treba više RAM/VRAM-a.</value>
+  </data>
+  <data name="Large - Qwen3 30B">
+    <value>Veliko - Qwen3 30B</value>
+  </data>
+  <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
+    <value>Bolji kvalitet. Zahtijeva oko 40 GB pohrane, 32+ GB RAM-a.</value>
+  </data>
+  <data name="Small - Qwen2.5 14B">
+    <value>Malo - Qwen2.5 14B</value>
+  </data>
+  <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
+    <value>Brže, manje memorije. Zahtijeva oko 18 GB pohrane, 16+ GB RAM-a.</value>
+  </data>
+  <data name="API access">
+    <value>API pristup</value>
+  </data>
+  <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
+    <value>OpenAI-kompatibilni endpointi. Ključ se čuva lokalno i šalje samo ovom endpointu.</value>
+  </data>
+  <data name="Base URL">
+    <value>Base URL</value>
+  </data>
+  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
+    <value>Mora završavati s /. Primjeri: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
+  </data>
+  <data name="Optional for local endpoints.">
+    <value>Opcionalno za lokalne endpointe.</value>
+  </data>
+  <data name="Model name">
+    <value>Naziv modela</value>
+  </data>
+  <data name="Privacy:">
+    <value>Privatnost:</value>
+  </data>
+  <data name="CV and job ad content are sent to the specified provider.">
+    <value>Sadržaj CV-ja i oglasa za posao šalje se navedenom provajderu.</value>
+  </data>
+  <data name="Summary">
+    <value>Sažetak</value>
+  </data>
+  <data name="Local configuration">
+    <value>Lokalna konfiguracija</value>
+  </data>
+  <data name="Variant">
+    <value>Varijanta</value>
+  </data>
+  <data name="available">
+    <value>dostupno</value>
+  </data>
+  <data name="will be downloaded">
+    <value>bit će preuzeto</value>
+  </data>
+  <data name="Storage location">
+    <value>Lokacija pohrane</value>
+  </data>
+  <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
+    <value>Preuzimanje može biti 20-40 GB ovisno o modelu i može potrajati nekoliko minuta. U međuvremenu možete nastaviti koristiti aplikaciju.</value>
+  </data>
+  <data name="API configuration">
+    <value>API konfiguracija</value>
+  </data>
+  <data name="(not set)">
+    <value>(nije postavljeno)</value>
+  </data>
+  <data name="Model">
+    <value>Model</value>
+  </data>
+  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
+    <value>Tokom postavki endpoint se testira. Ako ne uspije, možete ispraviti detalje.</value>
+  </data>
+  <data name="Setup in progress...">
+    <value>Postavke u toku...</value>
+  </data>
+  <data name="You can close the window - the download continues in the background and resumes when reopened.">
+    <value>Možete zatvoriti prozor - preuzimanje se nastavlja u pozadini i nastavlja se kada ga ponovo otvorite.</value>
+  </data>
+  <data name="Done!">
+    <value>Gotovo!</value>
+  </data>
+  <data name="The local models are set up. You can start them from the sidebar.">
+    <value>Lokalni modeli su postavljeni. Možete ih pokrenuti iz bočne trake.</value>
+  </data>
+  <data name="The API is set up. The endpoint was tested successfully.">
+    <value>API je postavljen. Endpoint je uspješno testiran.</value>
+  </data>
+  <data name="Next">
+    <value>Dalje</value>
+  </data>
+  <data name="Back">
+    <value>Nazad</value>
+  </data>
+  <data name="Download and set up">
+    <value>Preuzmi i postavi</value>
+  </data>
+  <data name="Test and save">
+    <value>Testiraj i sačuvaj</value>
+  </data>
+  <data name="Continue in background">
+    <value>Nastavi u pozadini</value>
+  </data>
+  <data name="Done">
+    <value>Gotovo</value>
+  </data>
+  <data name="Preparing...">
+    <value>Pripremam...</value>
+  </data>
+  <data name="Setup failed: {0}">
+    <value>Postavke nisu uspjele: {0}</value>
+  </data>
+  <data name="Downloading llama-server...">
+    <value>Preuzimam llama-server...</value>
+  </data>
+  <data name="Downloading general model...">
+    <value>Preuzimam opšti model...</value>
+  </data>
+  <data name="Downloading coder model...">
+    <value>Preuzimam coder model...</value>
+  </data>
+  <data name="Testing API endpoint...">
+    <value>Testiram API endpoint...</value>
+  </data>
+  <data name="Endpoint not reachable. Check URL, key, and model name.">
+    <value>Endpoint nije dostupan. Provjerite URL, ključ i naziv modela.</value>
+  </data>
+  <data name="About">
+    <value>O aplikaciji</value>
+  </data>
+  <data name="About LetterLoom">
+    <value>O LetterLoom-u</value>
+  </data>
+  <data name="Cover letters that convince. One-time EUR 39, no subscription trap.">
+    <value>Propratna pisma koja uvjeravaju. Jednokratno 39 EUR, bez zamke pretplate.</value>
+  </data>
+  <data name="Product">
+    <value>Proizvod</value>
+  </data>
+  <data name="Legal">
+    <value>Pravno</value>
+  </data>
+  <data name="Contact">
+    <value>Kontakt</value>
+  </data>
+  <data name="Contact form">
+    <value>Kontakt forma</value>
+  </data>
+  <data name="Toggle light / dark">
+    <value>Prebaci svijetlo / tamno</value>
+  </data>
+  <data name="Switch color scheme">
+    <value>Promijeni shemu boja</value>
+  </data>
+  <data name="LetterLoom is a Windows application that creates cover letters that really match the job ad - without cliches, without copy-paste, without monthly costs.">
+    <value>LetterLoom je Windows aplikacija koja kreira propratna pisma koja se zaista podudaraju s oglasom za posao - bez klišea, bez copy-pastea, bez mjesečnih troškova.</value>
+  </data>
+  <data name="Who is LetterLoom for?">
+    <value>Za koga je LetterLoom?</value>
+  </data>
+  <data name="For applicants who don't want to spend their time writing the same cover letters over and over. LetterLoom compares the job ad with your CV, identifies missing qualifications, and formulates an individual cover letter.">
+    <value>Za kandidate koji ne žele trošiti vrijeme na pisanje istih propratnih pisama iznova i iznova. LetterLoom upoređuje oglas za posao s vašim CV-jem, identificira nedostajuće kvalifikacije i formulira individualno propratno pismo.</value>
+  </data>
+  <data name="Local or API - you decide">
+    <value>Lokalno ili API - vi odlučujete</value>
+  </data>
+  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
+    <value>LetterLoom može raditi potpuno lokalno s modelima kao što su Qwen3 30B ili Qwen2.5 14B na vašem računaru - bez napuštanja podataka aplikacije s uređaja. Alternativno, možete povezati bilo koji OpenAI-kompatibilni endpoint.</value>
+  </data>
+  <data name="Technology">
+    <value>Tehnologija</value>
+  </data>
+  <data name="Local LLMs via llama.cpp (llama-server)">
+    <value>Lokalni LLM-ovi putem llama.cpp (llama-server)</value>
+  </data>
+  <data name="SQLite for local data">
+    <value>SQLite za lokalne podatke</value>
+  </data>
+  <data name="Questions, feedback, or a problem? Write to us at">
+    <value>Pitanja, povratne informacije ili problem? Pišite nam na</value>
+  </data>
+  <data name="Page not found - LetterLoom">
+    <value>Stranica nije pronađena - LetterLoom</value>
+  </data>
+  <data name="The requested page does not exist.">
+    <value>Tražena stranica ne postoji.</value>
+  </data>
+  <data name="Back to home">
+    <value>Nazad na početnu</value>
+  </data>
+  <data name="cover letters that really fit">
+    <value>propratna pisma koja zaista odgovaraju</value>
+  </data>
+  <data name="AI-powered applications">
+    <value>Aplikacije pokretane umjetnom inteligencijom</value>
+  </data>
+  <data name="Cover letters that">
+    <value>Propratna pisma koja</value>
+  </data>
+  <data name="really fit">
+    <value>zaista odgovaraju</value>
+  </data>
+  <data name="LetterLoom analyzes the job ad, compares it with your CV, and creates an individual, professional cover letter - locally on your PC or via your own API.">
+    <value>LetterLoom analizira oglas za posao, upoređuje ga s vašim CV-jem i kreira individualno, profesionalno propratno pismo - lokalno na vašem PC-ju ili putem vašeg API-ja.</value>
+  </data>
+  <data name="Download for free">
+    <value>Preuzmi besplatno</value>
+  </data>
+  <data name="View price - EUR 39">
+    <value>Pogledaj cijenu - 39 EUR</value>
+  </data>
+  <data name="Windows 10/11 - try 5 cover letters for free - no registration required">
+    <value>Windows 10/11 - isprobajte 5 propratnih pisama besplatno - nije potrebna registracija</value>
+  </data>
+  <data name="Watch demo video">
+    <value>Pogledaj demo video</value>
+  </data>
+  <data name="Sample cover letter">
+    <value>Primjer propratnog pisma</value>
+  </data>
+  <data name="Watch demo">
+    <value>Pogledaj demo</value>
+  </data>
+  <data name="LetterLoom at a glance">
+    <value>LetterLoom na prvi pogled</value>
+  </data>
+  <data name="5 cover letters free">
+    <value>5 propratnih pisama besplatno</value>
+  </data>
+  <data name="full length, no restrictions">
+    <value>pune dužine, bez ograničenja</value>
+  </data>
+  <data name="EUR 39 one-time">
+    <value>39 EUR jednokratno</value>
+  </data>
+  <data name="no subscription, no hidden costs">
+    <value>bez pretplate, bez skrivenih troškova</value>
+  </data>
+  <data name="8 GB VRAM is enough">
+    <value>8 GB VRAM-a je dovoljno</value>
+  </data>
+  <data name="or even without a GPU">
+    <value>ili čak i bez GPU-a</value>
+  </data>
+  <data name="4 languages">
+    <value>4 jezika</value>
+  </data>
+  <data name="Cover letters in the job's language">
+    <value>Propratna pisma na jeziku posla</value>
+  </data>
+  <data name="Page navigation">
+    <value>Navigacija stranice</value>
+  </data>
+  <data name="Features">
+    <value>Karakteristike</value>
+  </data>
+  <data name="Try for free">
+    <value>Isprobaj besplatno</value>
+  </data>
+  <data name="How it works">
+    <value>Kako funkcioniše</value>
+  </data>
+  <data name="Insights">
+    <value>Uvidi</value>
+  </data>
+  <data name="Local vs. API">
+    <value>Lokalno vs. API</value>
+  </data>
+  <data name="Everything you need for a convincing application">
+    <value>Sve što vam treba za uvjerljivu prijavu</value>
+  </data>
+  <data name="No more copy-paste. LetterLoom does the matching and writes the cover letter.">
+    <value>Nema više copy-pastea. LetterLoom radi podudaranje i piše propratno pismo.</value>
+  </data>
+  <data name="Insert job ad">
+    <value>Umetni oglas za posao</value>
+  </data>
+  <data name="Paste a URL or the ad text - LetterLoom automatically extracts the requirements.">
+    <value>Zalijepite URL ili tekst oglasa - LetterLoom automatski izdvaja zahtjeve.</value>
+  </data>
+  <data name="Match CV">
+    <value>Uskladi CV</value>
+  </data>
+  <data name="The CV is checked against the job. Missing skills are identified and can be added.">
+    <value>CV se provjerava u odnosu na posao. Nedostajuće vještine se identificiraju i mogu se dodati.</value>
+  </data>
+  <data name="Generate cover letter">
+    <value>Generiši propratno pismo</value>
+  </data>
+  <data name="In the language of the job ad, without cliches, with the most relevant projects.">
+    <value>Na jeziku oglasa za posao, bez klišea, s najrelevantnijim projektima.</value>
+  </data>
+  <data name="Local or API">
+    <value>Lokalno ili API</value>
+  </data>
+  <data name="Full control: local models on your PC or your own OpenAI-compatible endpoint.">
+    <value>Potpuna kontrola: lokalni modeli na vašem PC-ju ili vlastiti OpenAI-kompatibilni endpoint.</value>
+  </data>
+  <data name="Try first, then decide">
+    <value>Prvo isprobajte, onda odlučite</value>
+  </data>
+  <data name="Download LetterLoom and create your first">
+    <value>Preuzmite LetterLoom i kreirajte svojih prvih</value>
+  </data>
+  <data name="5 cover letters for free and in full length">
+    <value>5 propratnih pisama besplatno i u punoj dužini</value>
+  </data>
+  <data name="The app remains fully usable afterwards - from the 6th cover letter onwards, the result is only displayed as a">
+    <value>Aplikacija ostaje potpuno upotrebljiva nakon toga - od 6. propratnog pisma nadalje, rezultat se prikazuje samo kao</value>
+  </data>
+  <data name="shortened preview image with watermark">
+    <value>skraćena slika pregleda s vodenim žigom</value>
+  </data>
+  <data name="This way you can see at your leisure what LetterLoom can do and then decide whether you want to unlock the full version for a one-time EUR 39.">
+    <value>Na taj način možete bez žurbe vidjeti što LetterLoom može i onda odlučiti želite li otključati punu verziju za jednokratnih 39 EUR.</value>
+  </data>
+  <data name="Download now">
+    <value>Preuzmi sada</value>
+  </data>
+  <data name="From job ad to finished cover letter - in under a minute.">
+    <value>Od oglasa za posao do gotovog propratnog pisma - za manje od minute.</value>
+  </data>
+  <data name="Your browser cannot play this video.">
+    <value>Vaš preglednik ne može reproducirati ovaj video.</value>
+  </data>
+  <data name="Download video">
+    <value>Preuzmi video</value>
+  </data>
+  <data name="Short video without sound. Names and sample data are fictional, waiting times are shortened.">
+    <value>Kratki video bez zvuka. Imena i primjeri podataka su izmišljeni, vremena čekanja su skraćena.</value>
+  </data>
+  <data name="Paste a URL or ad text. LetterLoom extracts the relevant content.">
+    <value>Zalijepite URL ili tekst oglasa. LetterLoom izdvaja relevantan sadržaj.</value>
+  </data>
+  <data name="LetterLoom checks which requirements your CV meets - and which are missing.">
+    <value>LetterLoom provjerava koje zahtjeve vaš CV ispunjava - a koji nedostaju.</value>
+  </data>
+  <data name="Get cover letter">
+    <value>Preuzmi propratno pismo</value>
+  </data>
+  <data name="In the language of the job, with your strongest projects - copyable directly into the application form.">
+    <value>Na jeziku posla, s vašim najjačim projektima - kopirajte direktno u obrazac za prijavu.</value>
+  </data>
+  <data name="A look into the app">
+    <value>Pogled u aplikaciju</value>
+  </data>
+  <data name="This is what the workflow in LetterLoom looks like - from job ad to finished cover letter.">
+    <value>Ovako izgleda tok rada u LetterLoom-u - od oglasa za posao do gotovog propratnog pisma.</value>
+  </data>
+  <data name="Vacancy view">
+    <value>Prikaz pozicije</value>
+  </data>
+  <data name="Vacancy view with job ad, phases 1 and 2, and generated cover letter">
+    <value>Prikaz pozicije s oglasom za posao, fazama 1 i 2, i generisanim propratnim pismom</value>
+  </data>
+  <data name="Job ad and cover letter">
+    <value>Oglas za posao i propratno pismo</value>
+  </data>
+  <data name="Paste a URL or ad text - LetterLoom detects phases and generates the cover letter.">
+    <value>Zalijepite URL ili tekst oglasa - LetterLoom detektuje faze i generiše propratno pismo.</value>
+  </data>
+  <data name="CV gap analysis">
+    <value>Analiza praznina u CV-ju</value>
+  </data>
+  <data name="CV gap analysis with missing skills and open questions">
+    <value>Analiza praznina u CV-ju s nedostajućim vještinama i otvorenim pitanjima</value>
+  </data>
+  <data name="CV matching with open questions">
+    <value>Usklađivanje CV-ja s otvorenim pitanjima</value>
+  </data>
+  <data name="Missing skills are identified and can be added in one step.">
+    <value>Nedostajuće vještine se identificiraju i mogu se dodati u jednom koraku.</value>
+  </data>
+  <data name="Setup wizard with hardware check and preset selection">
+    <value>Čarobnjak za postavke s provjerom hardvera i odabirom predloška</value>
+  </data>
+  <data name="Hardware check, preset selection, and model download - in a guided process.">
+    <value>Provjera hardvera, odabir predloška i preuzimanje modela - u vođenom procesu.</value>
+  </data>
+  <data name="The screenshots are from version 1.0 and show fictional sample data.">
+    <value>Snimci ekrana su iz verzije 1.0 i prikazuju izmišljene primjere podataka.</value>
+  </data>
+  <data name="Local AI or your own API - you decide">
+    <value>Lokalna AI ili vaš vlastiti API - vi odlučujete</value>
+  </data>
+  <data name="LetterLoom supports both paths. Both have strengths and weaknesses - the setup wizard helps you make the right choice.">
+    <value>LetterLoom podržava oba puta. Oba imaju prednosti i nedostatke - čarobnjak za postavke vam pomaže da napravite pravi izbor.</value>
+  </data>
+  <data name="Local AI">
+    <value>Lokalna AI</value>
+  </data>
+  <data name="Models run directly on your PC. Full privacy.">
+    <value>Modeli rade direktno na vašem PC-ju. Potpuna privatnost.</value>
+  </data>
+  <data name="Maximum privacy">
+    <value>Maksimalna privatnost</value>
+  </data>
+  <data name="Your CV and job ad never leave your computer. No data transfer to third parties.">
+    <value>Vaš CV i oglas za posao nikada ne napuštaju vaš računar. Nema prijenosa podataka trećim stranama.</value>
+  </data>
+  <data name="No ongoing costs">
+    <value>Nema tekućih troškova</value>
+  </data>
+  <data name="No token fees. Unlimited use after purchase.">
+    <value>Nema naknada za tokene. Neograničeno korištenje nakon kupovine.</value>
+  </data>
+  <data name="Works offline">
+    <value>Radi offline</value>
+  </data>
+  <data name="No internet, no API key, no sign-up required.">
+    <value>Nije potreban internet, API ključ, ni registracija.</value>
+  </data>
+  <data name="Some hardware required">
+    <value>Potreban je određeni hardver</value>
+  </data>
+  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
+    <value>Lokalni modeli rade glatko sa samo 8 GB VRAM-a i 16 GB RAM-a - također radi i bez GPU-a, samo sporije.</value>
+  </data>
+  <data name="Slower">
+    <value>Sporije</value>
+  </data>
+  <data name="A cover letter takes 1-5 minutes depending on hardware.">
+    <value>Propratno pismo traje 1-5 minuta ovisno o hardveru.</value>
+  </data>
+  <data name="Your own API">
+    <value>Vaš vlastiti API</value>
+  </data>
+  <data name="OpenAI-compatible endpoint. Bring your own.">
+    <value>OpenAI-kompatibilni endpoint. Donesite svoj.</value>
+  </data>
+  <data name="Very fast">
+    <value>Vrlo brzo</value>
+  </data>
+  <data name="Cover letter in seconds instead of minutes.">
+    <value>Propratno pismo u sekundama umjesto minuta.</value>
+  </data>
+  <data name="No hardware required">
+    <value>Nije potreban hardver</value>
+  </data>
+  <data name="Runs on any PC with an internet connection.">
+    <value>Radi na bilo kojem PC-ju s internet konekcijom.</value>
+  </data>
+  <data name="Highest quality possible">
+    <value>Najviši mogući kvalitet</value>
+  </data>
+  <data name="GPT-4, Claude, or other strong models.">
+    <value>GPT-4, Claude ili drugi jaki modeli.</value>
+  </data>
+  <data name="Token costs">
+    <value>Troškovi tokena</value>
+  </data>
+  <data name="Depending on the provider, cents to euros per cover letter.">
+    <value>Ovisno o provajderu, centi do eura po propratnom pismu.</value>
+  </data>
+  <data name="Data goes to provider">
+    <value>Podaci idu provajderu</value>
+  </data>
+  <data name="CV and ad are sent to the API endpoint.">
+    <value>CV i oglas se šalju API endpointu.</value>
+  </data>
+  <data name="Internet + API key required">
+    <value>Potrebni internet + API ključ</value>
+  </data>
+  <data name="No connection, no generation.">
+    <value>Nema konekcije, nema generisanja.</value>
+  </data>
+  <data name="Our recommendation:">
+    <value>Naša preporuka:</value>
+  </data>
+  <data name="Local AI runs with just">
+    <value>Lokalna AI radi sa samo</value>
+  </data>
+  <data name="(or even without a GPU, just slower) and">
+    <value>(ili čak i bez GPU-a, samo sporije) i</value>
+  </data>
+  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
+    <value>Oni s 32 GB RAM-a i 20 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za postavke automatski detektuje vaš hardver i predlaže pravi predložak.</value>
+  </data>
+  <data name="Why not just ChatGPT?">
+    <value>Zašto ne samo ChatGPT?</value>
+  </data>
+  <data name="Writing manually, using ChatGPT, or LetterLoom - an honest comparison.">
+    <value>Ručno pisanje, korištenje ChatGPT-a ili LetterLoom - iskreno poređenje.</value>
+  </data>
+  <data name="Manual">
+    <value>Ručno</value>
+  </data>
+  <data name="Time per cover letter">
+    <value>Vrijeme po propratnom pismu</value>
+  </data>
+  <data name="30-60 min">
+    <value>30-60 min</value>
+  </data>
+  <data name="5-15 min">
+    <value>5-15 min</value>
+  </data>
+  <data name="1-3 min">
+    <value>1-3 min</value>
+  </data>
+  <data name="Automatic CV matching">
+    <value>Automatsko usklađivanje CV-ja</value>
+  </data>
+  <data name="Detection of missing skills">
+    <value>Detekcija nedostajućih vještina</value>
+  </data>
+  <data name="Cover letters without cliches">
+    <value>Propratna pisma bez klišea</value>
+  </data>
+  <data name="hard">
+    <value>teško</value>
+  </data>
+  <data name="varies">
+    <value>varira</value>
+  </data>
+  <data name="Data stays local">
+    <value>Podaci ostaju lokalni</value>
+  </data>
+  <data name="no (server)">
+    <value>ne (server)</value>
+  </data>
+  <data name="optional">
+    <value>opcionalno</value>
+  </data>
+  <data name="Costs">
+    <value>Troškovi</value>
+  </data>
+  <data name="EUR 0">
+    <value>0 EUR</value>
+  </data>
+  <data name="EUR 0-20/month">
+    <value>0-20 EUR/mjesečno</value>
+  </data>
+  <data name="Try before">
+    <value>Isprobaj prije</value>
+  </data>
+  <data name="Build the prompt yourself">
+    <value>Sami sastavite prompt</value>
+  </data>
+  <data name="ChatGPT can deliver good cover letters - if you write the right prompts. LetterLoom handles the entire workflow: insert ad, match CV, write cover letter. Fully local if desired, without your data ever hitting a server.">
+    <value>ChatGPT može dati dobra propratna pisma - ako napišete prave promptove. LetterLoom obrađuje cijeli tok rada: umetni oglas, uskladi CV, napiši propratno pismo. Potpuno lokalno ako želite, bez da vaši podaci ikada dođu na server.</value>
+  </data>
+  <data name="Installation and setup">
+    <value>Instalacija i postavke</value>
+  </data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
+    <value>Spremno za korištenje za nekoliko minuta. Radi sa samo 8 GB VRAM-a (ili bez GPU-a). Čarobnjak za postavke vas vodi korak po korak kroz konfiguraciju - uključujući provjeru hardvera i preuzimanje modela.</value>
+  </data>
+  <data name="Download and start">
+    <value>Preuzmi i pokreni</value>
+  </data>
+  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
+    <value>Pokrenite Windows instalater. LetterLoom zahtijeva .NET 11 (automatski se instalira ako je potrebno).</value>
+  </data>
+  <data name="Run setup wizard">
+    <value>Pokreni čarobnjak za postavke</value>
+  </data>
+  <data name="The wizard detects your hardware (CPU, RAM, VRAM, storage) and suggests the right preset.">
+    <value>Čarobnjak detektuje vaš hardver (CPU, RAM, VRAM, pohranu) i predlaže pravi predložak.</value>
+  </data>
+  <data name="Configure models">
+    <value>Konfiguriši modele</value>
+  </data>
+  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
+    <value>Lokalni modeli se preuzimaju automatski - ili vi navedete svoj API endpoint.</value>
+  </data>
+  <data name="Get started">
+    <value>Započnite</value>
+  </data>
+  <data name="Insert CV, insert job ad, generate cover letter. Done.">
+    <value>Umetni CV, umetni oglas za posao, generiši propratno pismo. Gotovo.</value>
+  </data>
+  <data name="Recommended for strong PCs">
+    <value>Preporučeno za jake PC-je</value>
+  </data>
+  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
+    <value>Najbolji lokalni kvalitet. Također radi s 8 GB VRAM-a - sporije, ali potpuno funkcionalno.</value>
+  </data>
+  <data name="For mid-range hardware">
+    <value>Za hardver srednje klase</value>
+  </data>
+  <data name="Faster and less demanding. Good quality for most applications.">
+    <value>Brže i manje zahtjevno. Dobar kvalitet za većinu prijava.</value>
+  </data>
+  <data name="For weaker PCs">
+    <value>Za slabije PC-je</value>
+  </data>
+  <data name="Bring your own: OpenAI-compatible endpoint. No local hardware required.">
+    <value>Donesite svoj: OpenAI-kompatibilni endpoint. Nije potreban lokalni hardver.</value>
+  </data>
+  <data name="Internet connection">
+    <value>Internet konekcija</value>
+  </data>
+  <data name="API key">
+    <value>API ključ</value>
+  </data>
+  <data name="Maximum speed">
+    <value>Maksimalna brzina</value>
+  </data>
+  <data name="System requirements">
+    <value>Sistemski zahtjevi</value>
+  </data>
+  <data name="Minimum">
+    <value>Minimum</value>
+  </data>
+  <data name="Windows 10 (64-bit) or newer">
+    <value>Windows 10 (64-bit) ili noviji</value>
+  </data>
+  <data name="4 CPU cores">
+    <value>4 CPU jezgre</value>
+  </data>
+  <data name="10 GB free disk space">
+    <value>10 GB slobodnog prostora na disku</value>
+  </data>
+  <data name="Internet (for download and API mode)">
+    <value>Internet (za preuzimanje i API način rada)</value>
+  </data>
+  <data name="Windows 11 (64-bit)">
+    <value>Windows 11 (64-bit)</value>
+  </data>
+  <data name="8+ CPU cores">
+    <value>8+ CPU jezgri</value>
+  </data>
+  <data name="20 GB free disk space (for Qwen3 30B)">
+    <value>20 GB slobodnog prostora na disku (za Qwen3 30B)</value>
+  </data>
+  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
+    <value>.NET 11 se instalira automatski ako je potrebno. Bez namjenskog GPU-a, lokalni modeli također rade - samo sporije. Za maksimalnu brzinu, API endpoint također radi na slabijem hardveru.</value>
+  </data>
+  <data name="Local storage">
+    <value>Lokalna pohrana</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
+    <value>Svi podaci (CV, propratna pisma, postavke) čuvaju se u lokalnoj SQLite bazi podataka na vašem PC-ju.</value>
+  </data>
+  <data name="Switch anytime">
+    <value>Prebacivanje u svakom trenutku</value>
+  </data>
+  <data name="You can switch between local and API without reinstalling the app.">
+    <value>Možete se prebacivati između lokalnog i API-ja bez ponovne instalacije aplikacije.</value>
+  </data>
+  <data name="Frequently asked questions">
+    <value>Često postavljana pitanja</value>
+  </data>
+  <data name="Everything you want to know before buying.">
+    <value>Sve što želite znati prije kupovine.</value>
+  </data>
+  <data name="Is LetterLoom really free to try?">
+    <value>Je li LetterLoom zaista besplatan za isprobavanje?</value>
+  </data>
+  <data name="Yes. You can download LetterLoom and create the first">
+    <value>Da. Možete preuzeti LetterLoom i kreirati prvih</value>
+  </data>
+  <data name="completely and without restrictions">
+    <value>potpuno i bez ograničenja</value>
+  </data>
+  <data name=". From the 6th cover letter onwards, the result is displayed as a shortened preview image with watermark - but the app remains fully usable. This way you can calmly check whether LetterLoom is right for you.">
+    <value>. Od 6. propratnog pisma nadalje, rezultat se prikazuje kao skraćena slika pregleda s vodenim žigom - ali aplikacija ostaje potpuno upotrebljiva. Na taj način možete mirno provjeriti odgovara li vam LetterLoom.</value>
+  </data>
+  <data name="Do I need a strong graphics card?">
+    <value>Trebam li jaku grafičku karticu?</value>
+  </data>
+  <data name="No. The local models run smoothly with">
+    <value>Ne. Lokalni modeli rade glatko sa</value>
+  </data>
+  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
+    <value>. Također radi potpuno bez namjenskog GPU-a - tada propratno pismo traje malo duže. Ako želite maksimalnu brzinu, možete umjesto toga povezati vlastiti API (OpenAI, OpenRouter, Ollama ...) i ne trebate nikakvu lokalnu računarsku snagu.</value>
+  </data>
+  <data name="Where does my data go (CV, job ad, cover letter)?">
+    <value>Gdje idu moji podaci (CV, oglas za posao, propratno pismo)?</value>
+  </data>
+  <data name="With local use, your data">
+    <value>U lokalnom korištenju, vaši podaci</value>
+  </data>
+  <data name="never leaves your PC">
+    <value>nikada ne napuštaju vaš PC</value>
+  </data>
+  <data name="What is the difference from ChatGPT?">
+    <value>Koja je razlika u odnosu na ChatGPT?</value>
+  </data>
+  <data name="LetterLoom is">
+    <value>LetterLoom je</value>
+  </data>
+  <data name="built specifically for applications">
+    <value>napravljen posebno za prijave</value>
+  </data>
+  <data name=": It automatically compares your CV with the job ad, identifies missing qualifications, filters out redundant skills, and formulates the cover letter according to fixed anti-cliche rules. With ChatGPT, you have to orchestrate these steps yourself each time and write the prompt yourself. LetterLoom does this in one workflow - and optionally locally, without data transfer. A direct comparison can be found in the section above.">
+    <value>: Automatski upoređuje vaš CV s oglasom za posao, identificira nedostajuće kvalifikacije, filtrira redundantne vještine i formulira propratno pismo prema fiksnim pravilima protiv klišea. S ChatGPT-om morate sami orkestrirati ove korake svaki put i sami napisati prompt. LetterLoom to radi u jednom toku rada - i opcionalno lokalno, bez prijenosa podataka. Direktno poređenje možete pronaći u gornjem odjeljku.</value>
+  </data>
+  <data name="In which languages does LetterLoom work?">
+    <value>Na kojim jezicima radi LetterLoom?</value>
+  </data>
+  <data name="The user interface is available in">
+    <value>Korisničko sučelje je dostupno na</value>
+  </data>
+  <data name=". The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set.">
+    <value>. Generisano propratno pismo automatski koristi jezik oglasa za posao - bez obzira na to koji je jezik sučelja postavljen.</value>
+  </data>
+  <data name="Can I use the license on multiple PCs?">
+    <value>Mogu li koristiti licencu na više PC-jeva?</value>
+  </data>
+  <data name="A license is valid for">
+    <value>Licenca važi za</value>
+  </data>
+  <data name="one computer">
+    <value>jedan računar</value>
+  </data>
+  <data name=". If you want to install LetterLoom on a new PC, write to us via">
+    <value>. Ako želite instalirati LetterLoom na novi PC, pišite nam putem</value>
+  </data>
+  <data name="- we'll help with the transfer.">
+    <value>- pomoći ćemo s prijenosom.</value>
+  </data>
+  <data name="Is there a refund?">
+    <value>Postoji li povrat novca?</value>
+  </data>
+  <data name="The purchase is processed via Paddle (Merchant of Record). Statutory withdrawal rules apply - details can be found in our">
+    <value>Kupovina se obrađuje putem Paddlea (Merchant of Record). Primjenjuju se zakonska pravila o odustanku - detalji se mogu naći u našoj</value>
+  </data>
+  <data name="withdrawal policy">
+    <value>politici odustanka</value>
+  </data>
+  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom with 5 cover letters for free beforehand, we recommend using the trial before purchasing.">
+    <value>. Za potrošače se primjenjuje 14-dnevno pravo na odustanak. Budući da LetterLoom možete prethodno testirati s 5 propratnih pisama besplatno, preporučujemo korištenje probnog perioda prije kupovine.</value>
+  </data>
+  <data name="Do I get updates for free?">
+    <value>Dobijam li ažuriranja besplatno?</value>
+  </data>
+  <data name="Yes. Updates within the current major version (1.x) are">
+    <value>Da. Ažuriranja unutar trenutne glavne verzije (1.x) su</value>
+  </data>
+  <data name="Free">
+    <value>Besplatna</value>
+  </data>
+  <data name=". Should a new major version ever appear, we will inform you in advance by email.">
+    <value>. Ako se ikada pojavi nova glavna verzija, unaprijed ćemo vas obavijestiti e-poštom.</value>
+  </data>
+  <data name="Your question isn't listed?">
+    <value>Vaše pitanje nije navedeno?</value>
+  </data>
+  <data name="- we usually respond within 1-2 business days.">
+    <value>- obično odgovaramo u roku od 1-2 radna dana.</value>
+  </data>
+  <data name="One-time EUR 39. No subscription.">
+    <value>Jednokratno 39 EUR. Bez pretplate.</value>
+  </data>
+  <data name="After the first 5 free cover letters, you can unlock LetterLoom at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment.">
+    <value>Nakon prvih 5 besplatnih propratnih pisama, LetterLoom možete otključati u bilo kojem trenutku jednokratnim plaćanjem - uključujući sva ažuriranja unutar glavne verzije. Nema mjesečnih troškova, nema ugovorne obaveze.</value>
+  </data>
+  <data name="Price details">
+    <value>Detalji cijene</value>
+  </data>
+  <data name="Ready to try it out?">
+    <value>Spremni za isprobavanje?</value>
+  </data>
+  <data name="Download LetterLoom and create your first 5 cover letters for free.">
+    <value>Preuzmite LetterLoom i kreirajte svojih prvih 5 propratnih pisama besplatno.</value>
+  </data>
+  <data name="Free beta (cloud)">
+    <value>Besplatna beta (cloud)</value>
+  </data>
+  <data name="Free during the beta: hosted AI model, no API key needed.">
+    <value>Besplatno tokom bete: hostirani AI model, nije potreban API ključ.</value>
+  </data>
+  <data name="No download - no API key - no setup">
+    <value>Nema preuzimanja - nema API ključa - nema postavki</value>
+  </data>
+  <data name="Free - one click - no local hardware required">
+    <value>Besplatno - jedan klik - nije potreban lokalni hardver</value>
+  </data>
+  <data name="No privacy - free model, may be slow or rate-limited - internet required">
+    <value>Nema privatnosti - besplatan model, može biti spor ili ograničen - potreban internet</value>
+  </data>
+  <data name="Free beta model activated.">
+    <value>Besplatni beta model aktiviran.</value>
+  </data>
+  <data name="Recent messages">
+    <value>Nedavne poruke</value>
+  </data>
+  <data name="Clear">
+    <value>Očisti</value>
+  </data>
+  <data name="Close">
+    <value>Zatvori</value>
+  </data>
+  <data name="No messages yet.">
+    <value>Još nema poruka.</value>
+  </data>
+  <data name="The connection to the model was interrupted. Please try again.">
+    <value>Veza s modelom je prekinuta. Molimo pokušajte ponovo.</value>
+  </data>
+  <data name="The model service is busy or its request limit has been reached (HTTP {0}). Please try again later. Details: {1}">
+    <value>Servis modela je zauzet ili je dostignut limit zahtjeva (HTTP {0}). Molimo pokušajte kasnije. Detalji: {1}</value>
+  </data>
+  <data name="The model service returned an error (HTTP {0}): {1}">
+    <value>Servis modela je vratio grešku (HTTP {0}): {1}</value>
+  </data>
+  <data name="The model returned an error: {0}">
+    <value>Model je vratio grešku: {0}</value>
+  </data>
+  <data name="The model returned no text (finish_reason: {0}, model: {1}). Please try again.">
+    <value>Model nije vratio nikakav tekst (finish_reason: {0}, model: {1}). Molimo pokušajte ponovo.</value>
+  </data>
+  <data name="Port {0} is already in use by another program. Close it and try again.">
+    <value>Port {0} već koristi drugi program. Zatvorite ga i pokušajte ponovo.</value>
+  </data>
+  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
+    <value>Endpoint ne nudi model '{0}'. Provjerite naziv modela.</value>
+  </data>
+  <data name="Download incomplete ({0} of {1} bytes). Please try again.">
+    <value>Preuzimanje nepotpuno ({0} od {1} bajtova). Molimo pokušajte ponovo.</value>
+  </data>
+  <data name="Unsaved changes">
+    <value>Nesačuvane promjene</value>
+  </data>
+  <data name="The model response could not be read.">
+    <value>Odgovor modela nije mogao biti pročitan.</value>
+  </data>
+  <data name="No questions could be extracted. Please run the analysis again; the raw response is shown below.">
+    <value>Nije bilo moguće izdvojiti pitanja. Molimo ponovo pokrenite analizu; sirovi odgovor je prikazan ispod.</value>
+  </data>
+  <data name="The model response could not be read. Please run the analysis again (raw response below).">
+    <value>Odgovor modela nije mogao biti pročitan. Molimo ponovo pokrenite analizu (sirovi odgovor ispod).</value>
+  </data>
+  <data name="{0} line(s) added, {1} removed">
+    <value>{0} red(ova) dodano, {1} uklonjeno</value>
+  </data>
+  <data name="The model output was cut off (token limit). The extended CV is probably incomplete.">
+    <value>Izlaz modela je prekinut (ograničenje tokena). Prošireni CV je vjerovatno nepotpun.</value>
+  </data>
+  <data name="The extended CV removes or changes {0} line(s) of your CV or is noticeably shorter. Content may be missing - please review before applying.">
+    <value>Prošireni CV uklanja ili mijenja {0} red(ova) vašeg CV-ja ili je primjetno kraći. Sadržaj može nedostajati - molimo pregledajte prije primjene.</value>
+  </data>
+  <data name="I have reviewed the extended CV and want to apply it anyway.">
+    <value>Pregledao/la sam prošireni CV i želim ga ipak primijeniti.</value>
+  </data>
+  <data name="Please confirm that content may be missing before applying.">
+    <value>Molimo potvrdite da sadržaj može nedostajati prije primjene.</value>
+  </data>
+  <data name="Move back to open questions">
+    <value>Vrati na otvorena pitanja</value>
+  </data>
+  <data name="Restore">
+    <value>Vrati</value>
+  </data>
+  <data name="{0} line(s) are not valid http(s) URLs and were not added:">
+    <value>{0} red(ova) nisu važeći http(s) URL-ovi i nisu dodani:</value>
+  </data>
+  <data name="Job ad text saved for this entry. You can now create the cover letter.">
+    <value>Tekst oglasa za posao sačuvan za ovaj unos. Sada možete kreirati propratno pismo.</value>
+  </data>
+  <data name="Batch cancelled - {0} OK, {1} skipped, {2} not processed.">
+    <value>Serija otkazana - {0} OK, {1} preskočeno, {2} nije obrađeno.</value>
+  </data>
+  <data name="Cancelling...">
+    <value>Otkazujem...</value>
+  </data>
+  <data name="The cover letter could not be copied to the clipboard.">
+    <value>Propratno pismo nije moglo biti kopirano u međuspremnik.</value>
+  </data>
+  <data name="Please copy the cover letter manually from the list.">
+    <value>Molimo ručno kopirajte propratno pismo iz liste.</value>
+  </data>
+  <data name="All of them are already in your skills table.">
+    <value>Svi su već u vašoj tabeli vještina.</value>
+  </data>
+  <data name="Stop after the current step">
+    <value>Zaustavi nakon trenutnog koraka</value>
+  </data>
+  <data name="Paste job ad text">
+    <value>Zalijepi tekst oglasa za posao</value>
+  </data>
+  <data name="Paste the job ad text copied from your browser. It will be stored for the selected entry.">
+    <value>Zalijepite tekst oglasa za posao kopiran iz vašeg preglednika. Bit će pohranjen za odabrani unos.</value>
+  </data>
+  <data name="Full cover letter only with a license.">
+    <value>Potpuno propratno pismo samo s licencom.</value>
+  </data>
+  <data name="Without a license key, only a partially redacted preview is shown.">
+    <value>Bez ključa licence prikazuje se samo djelimično redigovan pregled.</value>
+  </data>
+  <data name="Buy license online">
+    <value>Kupi licencu online</value>
+  </data>
+  <data name="Enter license key">
+    <value>Unesi ključ licence</value>
+  </data>
+  <data name="Copying the cover letter requires a license. You can buy one online.">
+    <value>Kopiranje propratnog pisma zahtijeva licencu. Možete je kupiti online.</value>
+  </data>
+  <data name="Browser could not be opened: {0}">
+    <value>Preglednik nije mogao biti otvoren: {0}</value>
+  </data>
+  <data name="Create cover letter via cloud ({0} of {1} left today)">
+    <value>Kreiraj propratno pismo putem clouda ({0} od {1} preostalo danas)</value>
+  </data>
+  <data name="Without a license you can create {0} cover letters per day via the cloud.">
+    <value>Bez licence možete kreirati {0} propratnih pisama dnevno putem clouda.</value>
+  </data>
+  <data name="Until you set up your own model in Setup, you can create {0} cover letters per day via the cloud.">
+    <value>Dok ne postavite vlastiti model u Postavkama, možete kreirati {0} propratnih pisama dnevno putem clouda.</value>
+  </data>
+  <data name="You have used today's {0} cloud cover letters. Try again tomorrow or buy a license.">
+    <value>Iskoristili ste današnjih {0} cloud propratnih pisama. Pokušajte sutra ili kupite licencu.</value>
+  </data>
+  <data name="Creating cover letter via cloud...">
+    <value>Kreiram propratno pismo putem clouda...</value>
+  </data>
+  <data name="Cover letter created via cloud. {0} of {1} left today.">
+    <value>Propratno pismo kreirano putem clouda. {0} od {1} preostalo danas.</value>
+  </data>
+  <data name="Free trial">
+    <value>Besplatna proba</value>
+  </data>
+  <data name="{0} free cover letters every day">
+    <value>{0} besplatnih propratnih pisama svaki dan</value>
+  </data>
+  <data name="Click [Free trial] next to a job ad.">
+    <value>Kliknite [Besplatna proba] pored oglasa za posao.</value>
+  </data>
+  <data name="{0} of {1} left today">
+    <value>{0} od {1} preostalo danas</value>
+  </data>
+  <data name="Free trial via the cloud">
+    <value>Besplatna proba putem clouda</value>
+  </data>
+  <data name="The free trial is not reliable.">
+    <value>Besplatna proba nije pouzdana.</value>
+  </data>
+  <data name="It uses a free AI model (openrouter/free). OpenRouter decides which model answers, so quality varies from run to run.">
+    <value>Koristi besplatan AI model (openrouter/free). OpenRouter odlučuje koji model odgovara, pa kvalitet varira od pokretanja do pokretanja.</value>
+  </data>
+  <data name="The model may be slow, overloaded or not respond at all.">
+    <value>Model može biti spor, preopterećen ili uopće ne odgovoriti.</value>
+  </data>
+  <data name="Your job ad and CV are sent to the cloud for processing.">
+    <value>Vaš oglas za posao i CV se šalju u cloud na obradu.</value>
+  </data>
+  <data name="A trial only counts if a cover letter is actually created.">
+    <value>Proba se računa samo ako je propratno pismo zaista kreirano.</value>
+  </data>
+  <data name="For reliable results, use a license with your own local model or API key.">
+    <value>Za pouzdane rezultate koristite licencu s vlastitim lokalnim modelom ili API ključem.</value>
+  </data>
+  <data name="Start anyway ({0} of {1} left today)">
+    <value>Ipak pokreni ({0} od {1} preostalo danas)</value>
+  </data>
+  <data name="The free model did not return a cover letter. This trial was not counted - please try again later.">
+    <value>Besplatni model nije vratio propratno pismo. Ova proba nije uračunata - molimo pokušajte kasnije.</value>
+  </data>
+  <data name="The model is not configured.">
+    <value>Model nije konfigurisan.</value>
+  </data>
+  <data name="The model is not configured. Please set it up under Setup.">
+    <value>Model nije konfigurisan. Molimo postavite ga u Postavkama.</value>
+  </data>
+  <data name="Language model">
+    <value>Jezički model</value>
+  </data>
+  <data name="One model is used for both the job ad analysis and the cover letter.">
+    <value>Jedan model se koristi i za analizu oglasa za posao i za propratno pismo.</value>
+  </data>
+  <data name="Model downloaded.">
+    <value>Model preuzet.</value>
+  </data>
+  <data name="20 GB disk - 32+ GB RAM - slower than API">
+    <value>20 GB disk - 32+ GB RAM - sporije od API-ja</value>
+  </data>
+  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
+    <value>Ne baš tako savršena propratna pisma - 10 GB disk - 16+ GB RAM</value>
+  </data>
+  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
+    <value>Bolji kvalitet. Zahtijeva oko 20 GB pohrane, 32+ GB RAM-a.</value>
+  </data>
+  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
+    <value>Brže, manje memorije. Zahtijeva oko 10 GB pohrane, 16+ GB RAM-a.</value>
+  </data>
+  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
+    <value>Preuzimanje može biti 10-20 GB ovisno o modelu i može potrajati nekoliko minuta. U međuvremenu možete nastaviti koristiti aplikaciju.</value>
+  </data>
+  <data name="Downloading model...">
+    <value>Preuzimam model...</value>
+  </data>
+  <data name="Use Phase 1 and Phase 2 to create your cover letter.">
+    <value>Koristite fazu 1 i fazu 2 za kreiranje propratnog pisma.</value>
+  </data>
+  <data name="Create all cover letters">
+    <value>Kreiraj sva propratna pisma</value>
+  </data>
+  <data name="No open entries without a cover letter.">
+    <value>Nema otvorenih unosa bez propratnog pisma.</value>
+  </data>
+  <data name="Cover letters finished - {0} created, {1} skipped.">
+    <value>Propratna pisma završena - {0} kreirano, {1} preskočeno.</value>
+  </data>
+  <data name="Practical AI tools for Windows and .NET. Fair one-time prices and open source under MIT." xml:space="preserve">
+		<value>Praktični AI alati za Windows i .NET. Poštene jednokratne cijene i open source pod MIT licencom.</value>
+	</data>
+  <data name="Apps" xml:space="preserve">
+		<value>Aplikacije</value>
+	</data>
+  <data name="Activate license" xml:space="preserve">
+		<value>Aktiviraj licencu</value>
+	</data>
+  <data name="Open source" xml:space="preserve">
+		<value>Otvoreni kod</value>
+	</data>
+  <data name="Imprint" xml:space="preserve">
+		<value>Impressum</value>
+	</data>
+  <data name="Privacy" xml:space="preserve">
+		<value>Privatnost</value>
+	</data>
+  <data name="Terms and Conditions" xml:space="preserve">
+		<value>Uslovi korištenja</value>
+	</data>
+  <data name="Right of withdrawal" xml:space="preserve">
+		<value>Pravo na odustanak</value>
+	</data>
+  <data name="Home" xml:space="preserve">
+		<value>Početna</value>
+	</data>
+  <data name="Try LetterLoom" xml:space="preserve">
+		<value>Isprobaj LetterLoom</value>
+	</data>
+  <data name="Download" xml:space="preserve">
+		<value>Preuzmi</value>
+	</data>
+  <data name="Practical AI tools for Windows and .NET" xml:space="preserve">
+		<value>Praktični AI alati za Windows i .NET</value>
+	</data>
+  <data name="Practical AI tools that" xml:space="preserve">
+		<value>Praktični AI alati koji</value>
+	</data>
+  <data name="run on your terms" xml:space="preserve">
+		<value>rade po vašim uslovima</value>
+	</data>
+  <data name="Desktop apps for everyday tasks and open-source tools for .NET developers. Local AI where possible, your own API where you prefer - and fair prices without subscriptions." xml:space="preserve">
+		<value>Desktop aplikacije za svakodnevne zadatke i open-source alati za .NET programere. Lokalna AI gdje je moguće, vaš vlastiti API gdje više volite - i poštene cijene bez pretplata.</value>
+	</data>
+  <data name="Explore the apps" xml:space="preserve">
+		<value>Istražite aplikacije</value>
+	</data>
+  <data name="Windows applications you can try for free and unlock with a one-time payment." xml:space="preserve">
+		<value>Windows aplikacije koje možete isprobati besplatno i otključati jednokratnim plaćanjem.</value>
+	</data>
+  <data name="Open source for .NET developers" xml:space="preserve">
+		<value>Otvoreni kod za .NET programere</value>
+	</data>
+  <data name="Build tools under the MIT license. Free to use, free to change, available on NuGet and GitHub." xml:space="preserve">
+		<value>Alati za izgradnju pod MIT licencom. Besplatni za korištenje, besplatni za mijenjanje, dostupni na NuGetu i GitHubu.</value>
+	</data>
+  <data name="How NetAi builds software" xml:space="preserve">
+		<value>Kako NetAi gradi softver</value>
+	</data>
+  <data name="Local first" xml:space="preserve">
+		<value>Lokalno prvo</value>
+	</data>
+  <data name="Every AI tool can run against a local model, so your data can stay on your machine." xml:space="preserve">
+		<value>Svaki AI alat može raditi s lokalnim modelom, tako da vaši podaci mogu ostati na vašem računaru.</value>
+	</data>
+  <data name="Any OpenAI-compatible endpoint" xml:space="preserve">
+		<value>Bilo koji OpenAI-kompatibilni endpoint</value>
+	</data>
+  <data name="Ollama, LM Studio, llama.cpp or a hosted API - you choose the model." xml:space="preserve">
+		<value>Ollama, LM Studio, llama.cpp ili hostirani API - vi birate model.</value>
+	</data>
+  <data name="No subscriptions" xml:space="preserve">
+		<value>Bez pretplata</value>
+	</data>
+  <data name="Paid apps are a one-time purchase. Try them first, pay only if they help you." xml:space="preserve">
+		<value>Plaćene aplikacije su jednokratna kupovina. Prvo ih isprobajte, platite samo ako vam pomažu.</value>
+	</data>
+  <data name="Built with .NET" xml:space="preserve">
+		<value>Izgrađeno s .NET-om</value>
+	</data>
+  <data name="Questions or ideas?" xml:space="preserve">
+		<value>Pitanja ili ideje?</value>
+	</data>
+  <data name="Feedback, bug reports and feature requests are welcome." xml:space="preserve">
+		<value>Povratne informacije, prijave grešaka i zahtjevi za funkcije su dobrodošli.</value>
+	</data>
+  <data name="Activate LetterLoom" xml:space="preserve">
+		<value>Aktiviraj LetterLoom</value>
+	</data>
+  <data name="You have received a license key? Here is how to unlock the full version." xml:space="preserve">
+		<value>Dobili ste ključ licence? Evo kako otključati punu verziju.</value>
+	</data>
+  <data name="Find your license key" xml:space="preserve">
+		<value>Pronađite svoj ključ licence</value>
+	</data>
+  <data name="After purchase, Paddle sends the key by email. It looks like this:" xml:space="preserve">
+		<value>Nakon kupovine, Paddle šalje ključ e-poštom. Izgleda ovako:</value>
+	</data>
+  <data name="Open the license dialog" xml:space="preserve">
+		<value>Otvorite dijalog za licencu</value>
+	</data>
+  <data name="Start LetterLoom and choose" xml:space="preserve">
+		<value>Pokrenite LetterLoom i odaberite</value>
+	</data>
+  <data name="Help → Enter license" xml:space="preserve">
+		<value>Pomoć → Unesi licencu</value>
+	</data>
+  <data name="from the menu." xml:space="preserve">
+		<value>iz menija.</value>
+	</data>
+  <data name="Paste and confirm" xml:space="preserve">
+		<value>Zalijepi i potvrdi</value>
+	</data>
+  <data name="Paste the key, click 'Activate' - and all features are unlocked immediately. No internet connection required for activation." xml:space="preserve">
+		<value>Zalijepite ključ, kliknite 'Aktiviraj' - i sve funkcije su odmah otključane. Nije potrebna internet konekcija za aktivaciju.</value>
+	</data>
+  <data name="Tip:" xml:space="preserve">
+		<value>Savjet:</value>
+	</data>
+  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
+		<value>Licencu možete koristiti na jednom PC-ju. Ako je želite prenijeti na novi računar, kontaktirajte nas putem</value>
+	</data>
+  <data name="Troubleshooting" xml:space="preserve">
+		<value>Rješavanje problema</value>
+	</data>
+  <data name="'Invalid license' - check for typos, the key contains no spaces." xml:space="preserve">
+		<value>'Nevažeća licenca' - provjerite ima li grešaka u kucanju, ključ ne sadrži razmake.</value>
+	</data>
+  <data name="No email received? Check the spam folder or contact us." xml:space="preserve">
+		<value>Niste primili e-poštu? Provjerite mapu za neželjenu poštu ili nas kontaktirajte.</value>
+	</data>
+  <data name="License lost? Write to us - we'll resend it." xml:space="preserve">
+		<value>Izgubili ste licencu? Pišite nam - poslat ćemo je ponovo.</value>
+	</data>
+  <data name="Or download the portable version (no installation required)" xml:space="preserve">
+		<value>Ili preuzmite prenosivu verziju (nije potrebna instalacija)</value>
+	</data>
+  <data name="Portable version" xml:space="preserve">
+		<value>Prenosiva verzija</value>
+	</data>
+  <data name="EUR0" xml:space="preserve">
+		<value>0 EUR</value>
+	</data>
+  <data name="EUR0-20/month" xml:space="preserve">
+		<value>0-20 EUR/mjesečno</value>
+	</data>
+  <data name="The generated cover letter automatically uses the language of the job ad - regardless of which UI language is set." xml:space="preserve">
+		<value>Generisano propratno pismo automatski koristi jezik oglasa za posao - bez obzira na to koji je jezik sučelja postavljen.</value>
+	</data>
+  <data name="5 cover letters for free" xml:space="preserve">
+		<value>5 propratnih pisama besplatno</value>
+	</data>
+  <data name="Pricing - LetterLoom" xml:space="preserve">
+		<value>Cijene - LetterLoom</value>
+	</data>
+  <data name="Unlock LetterLoom forever - including all updates within version 1.x." xml:space="preserve">
+		<value>Otključajte LetterLoom zauvijek - uključujući sva ažuriranja unutar verzije 1.x.</value>
+	</data>
+  <data name="Full version" xml:space="preserve">
+		<value>Puna verzija</value>
+	</data>
+  <data name="one-time" xml:space="preserve">
+		<value>jednokratno</value>
+	</data>
+  <data name="No subscription. No hidden costs." xml:space="preserve">
+		<value>Bez pretplate. Bez skrivenih troškova.</value>
+	</data>
+  <data name="Unlimited cover letters" xml:space="preserve">
+		<value>Neograničeno propratnih pisama</value>
+	</data>
+  <data name="All updates within version 1.x" xml:space="preserve">
+		<value>Sva ažuriranja unutar verzije 1.x</value>
+	</data>
+  <data name="Local AI or your own API" xml:space="preserve">
+		<value>Lokalna AI ili vaš vlastiti API</value>
+	</data>
+  <data name="License for one PC" xml:space="preserve">
+		<value>Licenca za jedan PC</value>
+	</data>
+  <data name="14-day right of withdrawal" xml:space="preserve">
+		<value>14-dnevno pravo na odustanak</value>
+	</data>
+  <data name="Buy now for EUR 39" xml:space="preserve">
+		<value>Kupi sada za 39 EUR</value>
+	</data>
+  <data name="Checkout is not configured yet." xml:space="preserve">
+		<value>Naplata još nije konfigurisana.</value>
+	</data>
+  <data name="Secure payment via Paddle. The license key is sent by email immediately after purchase." xml:space="preserve">
+		<value>Sigurno plaćanje putem Paddlea. Ključ licence se šalje e-poštom odmah nakon kupovine.</value>
+	</data>
+  <data name="Not sure yet? Download LetterLoom and create 5 cover letters for free before you decide." xml:space="preserve">
+		<value>Niste sigurni? Preuzmite LetterLoom i kreirajte 5 propratnih pisama besplatno prije nego što odlučite.</value>
+	</data>
+  <data name="Page not found - NetAi" xml:space="preserve">
+		<value>Stranica nije pronađena - NetAi</value>
+	</data>
+  <data name="Page not found" xml:space="preserve">
+		<value>Stranica nije pronađena</value>
+	</data>
+  <data name="Open source - NetAi" xml:space="preserve">
+		<value>Otvoreni kod - NetAi</value>
+	</data>
+  <data name="Found a bug or have an idea? Open an issue on GitHub." xml:space="preserve">
+		<value>Pronašli ste grešku ili imate ideju? Otvorite issue na GitHubu.</value>
+	</data>
+  <data name="All repositories on GitHub" xml:space="preserve">
+		<value>Svi repozitoriji na GitHubu</value>
+	</data>
+  <data name="Pricing - NetAi" xml:space="preserve">
+		<value>Cijene - NetAi</value>
+	</data>
+  <data name="One-time purchases, no subscriptions. Every app can be tried for free first." xml:space="preserve">
+		<value>Jednokratne kupovine, bez pretplata. Svaka aplikacija se prvo može isprobati besplatno.</value>
+	</data>
+  <data name="Buy now" xml:space="preserve">
+		<value>Kupi sada</value>
+	</data>
+  <data name="Learn more" xml:space="preserve">
+		<value>Saznaj više</value>
+	</data>
+  <data name="Coming soon" xml:space="preserve">
+		<value>Uskoro</value>
+	</data>
+  <data name="Pricing will be announced at launch." xml:space="preserve">
+		<value>Cijene će biti objavljene prilikom lansiranja.</value>
+	</data>
+  <data name="Secure payment via Paddle (Merchant of Record). The license key is sent by email immediately after purchase." xml:space="preserve">
+		<value>Sigurno plaćanje putem Paddlea (Merchant of Record). Ključ licence se šalje e-poštom odmah nakon kupovine.</value>
+	</data>
+  <data name="Looking for developer tools? Our open-source projects are free under the MIT license." xml:space="preserve">
+		<value>Tražite razvojne alate? Naši open-source projekti su besplatni pod MIT licencom.</value>
+	</data>
+  <data name="Thank you for your purchase - LetterLoom" xml:space="preserve">
+		<value>Hvala na kupovini - LetterLoom</value>
+	</data>
+  <data name="Thank you for your purchase!" xml:space="preserve">
+		<value>Hvala na kupovini!</value>
+	</data>
+  <data name="Your license key is on its way. Paddle will send it to the email address you provided during checkout - usually within a few minutes." xml:space="preserve">
+		<value>Vaš ključ licence je na putu. Paddle će ga poslati na email adresu koju ste naveli tokom naplate - obično u roku od nekoliko minuta.</value>
+	</data>
+  <data name="Download LetterLoom" xml:space="preserve">
+		<value>Preuzmi LetterLoom</value>
+	</data>
+  <data name="How to activate" xml:space="preserve">
+		<value>Kako aktivirati</value>
+	</data>
+  <data name="What happens next?" xml:space="preserve">
+		<value>Šta slijedi?</value>
+	</data>
+  <data name="Check your inbox for an email from Paddle with your license key." xml:space="preserve">
+		<value>Provjerite inbox za email od Paddlea s vašim ključem licence.</value>
+	</data>
+  <data name="Open LetterLoom and go to Help → Enter license." xml:space="preserve">
+		<value>Otvorite LetterLoom i idite na Pomoć → Unesi licencu.</value>
+	</data>
+  <data name="Paste the key and confirm - all features are unlocked immediately." xml:space="preserve">
+		<value>Zalijepite ključ i potvrdite - sve funkcije su odmah otključane.</value>
+	</data>
+  <data name="No email received? Check your spam folder or contact us via" xml:space="preserve">
+		<value>Niste primili email? Provjerite mapu za neželjenu poštu ili nas kontaktirajte putem</value>
+	</data>
+  <data name="The problem" xml:space="preserve">
+		<value>Problem</value>
+	</data>
+  <data name="You add a new string to Resources.resx, and from then on Resources.de.resx and Resources.fr.resx are out of date. Nobody notices until a user sees English text in the middle of a German screen. Translating by hand, or copying strings into a chat window, is slow and easy to forget." xml:space="preserve">
+		<value>Dodate novi string u Resources.resx, i od tada su Resources.de.resx i Resources.fr.resx zastarjeli. Nitko ne primijeti dok korisnik ne vidi engleski tekst usred njemačkog ekrana. Prevođenje ručno ili kopiranje stringova u chat prozor je sporo i lako se zaboravi.</value>
+	</data>
+  <data name="What it does" xml:space="preserve">
+		<value>Šta radi</value>
+	</data>
+  <data name="Creates" xml:space="preserve">
+		<value>Kreira</value>
+	</data>
+  <data name="a satellite file (a .resx for one language) for every language you list, if it is missing." xml:space="preserve">
+		<value>satelitsku datoteku (.resx za jedan jezik) za svaki jezik koji navedete, ako nedostaje.</value>
+	</data>
+  <data name="Fills only gaps:" xml:space="preserve">
+		<value>Popunjava samo praznine:</value>
+	</data>
+  <data name="empty or missing entries. Existing translations are never sent and never overwritten." xml:space="preserve">
+		<value>prazne ili nedostajuće unose. Postojeći prijevodi se nikada ne šalju i nikada ne prepisuju.</value>
+	</data>
+  <data name="Keeps placeholders intact:" xml:space="preserve">
+		<value>Čuva placeholdere netaknutim:</value>
+	</data>
+  <data name="a translation whose {0}, {name} or %s differs from the source is discarded and retried on the next build." xml:space="preserve">
+		<value>prijevod čiji se {0}, {name} ili %s razlikuje od izvora se odbacuje i ponovo pokušava pri sljedećem build-u.</value>
+	</data>
+  <data name="Translates in context:" xml:space="preserve">
+		<value>Prevodi u kontekstu:</value>
+	</data>
+  <data name="your project description and each entry's comment are passed to the model." xml:space="preserve">
+		<value>opis vašeg projekta i komentar svakog unosa se prosljeđuju modelu.</value>
+	</data>
+  <data name="Works with any OpenAI-compatible endpoint:" xml:space="preserve">
+		<value>Radi s bilo kojim OpenAI-kompatibilnim endpointom:</value>
+	</data>
+  <data name="a local server (Ollama, LM Studio, llama.cpp) or a hosted API." xml:space="preserve">
+		<value>lokalni server (Ollama, LM Studio, llama.cpp) ili hostirani API.</value>
+	</data>
+  <data name="Example" xml:space="preserve">
+		<value>Primjer</value>
+	</data>
+  <data name="Your neutral Resources.resx contains Save and Total: {0}, and your settings list German as a target language. You run dotnet build:" xml:space="preserve">
+		<value>Vaš neutralni Resources.resx sadrži Save i Total: {0}, a vaše postavke navode njemački kao ciljni jezik. Pokrenete dotnet build:</value>
+	</data>
+  <data name="Resources.de.resx now exists and contains, for example, Speichern and Gesamt: {0}. The new file is embedded in the same build." xml:space="preserve">
+		<value>Resources.de.resx sada postoji i sadrži, na primjer, Speichern i Gesamt: {0}. Nova datoteka je ugrađena u isti build.</value>
+	</data>
+  <data name="Add the package to the project that owns the .resx files:" xml:space="preserve">
+		<value>Dodajte paket projektu koji posjeduje .resx datoteke:</value>
+	</data>
+  <data name="Build once. This creates aitranssettings.json and its JSON schema in the project folder." xml:space="preserve">
+		<value>Izgradite jednom. Ovo kreira aitranssettings.json i njegovu JSON shemu u mapi projekta.</value>
+	</data>
+  <data name="Set your languages and endpoint in aitranssettings.json, for example for a local Ollama server:" xml:space="preserve">
+		<value>Postavite svoje jezike i endpoint u aitranssettings.json, na primjer za lokalni Ollama server:</value>
+	</data>
+  <data name="Make sure the model server is running, then build again." xml:space="preserve">
+		<value>Uvjerite se da model server radi, zatim ponovo izgradite.</value>
+	</data>
+  <data name="Privacy and limitations" xml:space="preserve">
+		<value>Privatnost i ograničenja</value>
+	</data>
+  <data name="The source texts and comments of missing entries are sent to the configured endpoint. With a local server, nothing leaves your machine." xml:space="preserve">
+		<value>Izvorni tekstovi i komentari nedostajućih unosa šalju se konfigurisanom endpointu. S lokalnim serverom, ništa ne napušta vaš računar.</value>
+	</data>
+  <data name="If translations are missing and the endpoint cannot be reached, the build fails. To skip it for one build, set the MSBuild property ResxTranslatorEnabled to false." xml:space="preserve">
+		<value>Ako prijevodi nedostaju i endpoint nije dostupan, build ne uspijeva. Da biste ga preskočili za jedan build, postavite MSBuild svojstvo ResxTranslatorEnabled na false.</value>
+	</data>
+  <data name="Machine translations can be wrong. Review the changes before you commit them." xml:space="preserve">
+		<value>Mašinski prijevodi mogu biti pogrešni. Pregledajte promjene prije nego što ih commitujete.</value>
+	</data>
+  <data name="Full documentation and configuration reference in the README on GitHub." xml:space="preserve">
+		<value>Potpuna dokumentacija i referenca konfiguracije u README-u na GitHubu.</value>
+	</data>
+  <data name="You know which methods need tests, but writing them keeps losing to other work. Template generators produce tests that assert nothing. If you ask an LLM directly, you get invented types, wrong usings and code that does not build. NetAI.TestGenerator gives the model a fixed test skeleton and only keeps tests that compile." xml:space="preserve">
+		<value>Znate koje metode trebaju testove, ali pisanje istih uvijek gubi bitku s drugim poslom. Generator predložaka proizvodi testove koji ne provjeravaju ništa. Ako direktno pitate LLM, dobijate izmišljene tipove, pogrešne using-e i kod koji se ne kompajlira. NetAI.TestGenerator daje modelu fiksni kostur testa i zadržava samo testove koji se kompajliraju.</value>
+	</data>
+  <data name="Checks every method" xml:space="preserve">
+		<value>Provjerava svaku metodu</value>
+	</data>
+  <data name="and tells you if it can be tested directly, only through reflection, or needs refactoring first, and why." xml:space="preserve">
+		<value>i govori vam može li se testirati direktno, samo putem refleksije ili je potrebno prvo refaktorisanje, i zašto.</value>
+	</data>
+  <data name="Writes tests" xml:space="preserve">
+		<value>Piše testove</value>
+	</data>
+  <data name="for xUnit, NUnit or MSTest, with Moq, NSubstitute or FakeItEasy, and adds missing usings and NuGet packages." xml:space="preserve">
+		<value>za xUnit, NUnit ili MSTest, s Moq, NSubstitute ili FakeItEasy, i dodaje nedostajuće using-e i NuGet pakete.</value>
+	</data>
+  <data name="Keeps only tests that compile:" xml:space="preserve">
+		<value>Zadržava samo testove koji se kompajliraju:</value>
+	</data>
+  <data name="build errors go back to the model for repair, and anything still broken is discarded." xml:space="preserve">
+		<value>greške builda se vraćaju modelu na popravak, a sve što je još uvijek pokvareno se odbacuje.</value>
+	</data>
+  <data name="Skips methods that already have tests," xml:space="preserve">
+		<value>Preskače metode koje već imaju testove,</value>
+	</data>
+  <data name="so you can run it again at any time." xml:space="preserve">
+		<value>tako da ga možete ponovo pokrenuti u bilo kojem trenutku.</value>
+	</data>
+  <data name="Runs on every build" xml:space="preserve">
+		<value>Radi pri svakom buildu</value>
+	</data>
+  <data name="if you want it to (NuGet package) or on demand (netai command line)." xml:space="preserve">
+		<value>ako to želite (NuGet paket) ili na zahtjev (netai komandna linija).</value>
+	</data>
+  <data name="For a Calculator class with a Divide method, you run:" xml:space="preserve">
+		<value>Za klasu Calculator s metodom Divide, pokrećete:</value>
+	</data>
+  <data name="You get tests/UnitTests/MyApp.Tests/CalculatorTests.cs, already compiled against your code. A typical result; the exact content depends on your model:" xml:space="preserve">
+		<value>Dobijate tests/UnitTests/MyApp.Tests/CalculatorTests.cs, već kompajliran uz vaš kod. Tipičan rezultat; tačan sadržaj zavisi od vašeg modela:</value>
+	</data>
+  <data name="You need the .NET 11 SDK, a .sln or .slnx file above your project, and an OpenAI-compatible LLM endpoint." xml:space="preserve">
+		<value>Potreban vam je .NET 11 SDK, .sln ili .slnx datoteka iznad vašeg projekta i OpenAI-kompatibilni LLM endpoint.</value>
+	</data>
+  <data name="Add the package to the project you want tests for:" xml:space="preserve">
+		<value>Dodajte paket projektu za koji želite testove:</value>
+	</data>
+  <data name="Build once. This creates aisettings.json next to your project." xml:space="preserve">
+		<value>Izgradite jednom. Ovo kreira aisettings.json pored vašeg projekta.</value>
+	</data>
+  <data name="Point aiConfiguration in aisettings.json at your model, for example a local Ollama server:" xml:space="preserve">
+		<value>Usmjerite aiConfiguration u aisettings.json na vaš model, na primjer lokalni Ollama server:</value>
+	</data>
+  <data name="Build again. New tests appear in tests/UnitTests/[YourProject].Tests." xml:space="preserve">
+		<value>Ponovo izgradite. Novi testovi se pojavljuju u tests/UnitTests/[YourProject].Tests.</value>
+	</data>
+  <data name="The source code of each method under test is sent to the configured endpoint. With a local server, nothing leaves your machine." xml:space="preserve">
+		<value>Izvorni kod svake testirane metode šalje se konfigurisanom endpointu. S lokalnim serverom, ništa ne napušta vaš računar.</value>
+	</data>
+  <data name="C# only. Your project needs a .sln or .slnx file in a parent folder." xml:space="preserve">
+		<value>Samo C#. Vaš projekt treba .sln ili .slnx datoteku u nadređenoj mapi.</value>
+	</data>
+  <data name="Test quality depends on the model. Read the generated tests before you rely on them." xml:space="preserve">
+		<value>Kvalitet testova zavisi od modela. Pročitajte generisane testove prije nego što se pouzdate u njih.</value>
+	</data>
+  <data name="Full documentation, CLI options and configuration reference in the README on GitHub." xml:space="preserve">
+		<value>Potpuna dokumentacija, CLI opcije i referenca konfiguracije u README-u na GitHubu.</value>
+	</data>
+  <data name="View on GitHub" xml:space="preserve">
+		<value>Pogledaj na GitHubu</value>
+	</data>
+  <data name="Not available yet." xml:space="preserve">
+		<value>Još nije dostupno.</value>
+	</data>
+  <data name="Tailored cover letters from a job ad and your CV." xml:space="preserve">
+		<value>Prilagođena propratna pisma iz oglasa za posao i vašeg CV-ja.</value>
+	</data>
+  <data name="LetterLoom compares the job ad with your CV, shows missing skills and writes a cover letter for that specific role - with local AI on your PC or your own API." xml:space="preserve">
+		<value>LetterLoom upoređuje oglas za posao s vašim CV-jem, prikazuje nedostajuće vještine i piše propratno pismo za tu specifičnu ulogu - s lokalnom AI na vašem PC-ju ili vašim vlastitim API-jem.</value>
+	</data>
+  <data name="Fills in the missing translations of your .resx files every time you build." xml:space="preserve">
+		<value>Popunjava nedostajuće prijevode vaših .resx datoteka pri svakom buildu.</value>
+	</data>
+  <data name="An MSBuild task that creates missing language files and translates only the gaps with any OpenAI-compatible LLM - placeholders stay intact, existing translations are never touched." xml:space="preserve">
+		<value>MSBuild zadatak koji kreira nedostajuće jezičke datoteke i prevodi samo praznine s bilo kojim OpenAI-kompatibilnim LLM-om - placeholderi ostaju netaknuti, postojeći prijevodi se nikada ne diraju.</value>
+	</data>
+  <data name="Unit tests for your C# code that already compile, written by an LLM." xml:space="preserve">
+		<value>Unit testovi za vaš C# kod koji se već kompajliraju, koje piše LLM.</value>
+	</data>
+  <data name="Analyses your code with the C# compiler, gives the model a fixed test skeleton and keeps only tests that build - from your build (NuGet) or from the netai command line." xml:space="preserve">
+		<value>Analizira vaš kod s C# kompajlerom, daje modelu fiksni kostur testa i zadržava samo testove koji se grade - iz vašeg builda (NuGet) ili iz netai komandne linije.</value>
+	</data>
+  <data name="Fit check and missing skills before you write" xml:space="preserve">
+		<value>Provjera podudaranja i nedostajućih vještina prije nego što pišete</value>
+	</data>
+  <data name="Gap questions extend your CV" xml:space="preserve">
+		<value>Pitanja o prazninama proširuju vaš CV</value>
+	</data>
+  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
+		<value>Lokalna AI, besplatni beta cloud ili vaš vlastiti API</value>
+	</data>
+  <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
+		<value>5 propratnih pisama besplatno, zatim 39 EUR jednokratno</value>
+	</data>
+  <data name="Creates missing satellite .resx files" xml:space="preserve">
+		<value>Kreira nedostajuće satelitske .resx datoteke</value>
+	</data>
+  <data name="Translates only empty or missing entries" xml:space="preserve">
+		<value>Prevodi samo prazne ili nedostajuće unose</value>
+	</data>
+  <data name="Discards translations with broken placeholders" xml:space="preserve">
+		<value>Odbacuje prijevode s pokvarenim placeholderima</value>
+	</data>
+  <data name="Local server or hosted API" xml:space="preserve">
+		<value>Lokalni server ili hostirani API</value>
+	</data>
+  <data name="xUnit, NUnit or MSTest with Moq, NSubstitute or FakeItEasy" xml:space="preserve">
+		<value>xUnit, NUnit ili MSTest s Moq, NSubstitute ili FakeItEasy</value>
+	</data>
+  <data name="Build errors go back to the model for repair" xml:space="preserve">
+		<value>Greške builda se vraćaju modelu na popravak</value>
+	</data>
+  <data name="Skips methods that already have tests" xml:space="preserve">
+		<value>Preskače metode koje već imaju testove</value>
+	</data>
+  <data name="Runs on every build or on demand" xml:space="preserve">
+		<value>Radi pri svakom buildu ili na zahtjev</value>
+	</data>
+  <data name="Windows 10/11 - try it for free - no registration required" xml:space="preserve">
+		<value>Windows 10/11 - isprobajte besplatno - nije potrebna registracija</value>
+	</data>
+  <data name="2 cloud cover letters per day included" xml:space="preserve">
+		<value>Uključena 2 cloud propratna pisma dnevno</value>
+	</data>
+  <data name="Download LetterLoom and use it without a license for as long as you like. Without a license, every cover letter is shown as a" xml:space="preserve">
+		<value>Preuzmite LetterLoom i koristite ga bez licence koliko god želite. Bez licence, svako propratno pismo se prikazuje kao</value>
+	</data>
+  <data name="partially redacted preview image with watermark" xml:space="preserve">
+		<value>djelimično redigovana slika pregleda s vodenim žigom</value>
+	</data>
+  <data name="In addition, you can create" xml:space="preserve">
+		<value>Dodatno, možete kreirati</value>
+	</data>
+  <data name="2 cover letters per day via the free cloud" xml:space="preserve">
+		<value>2 propratna pisma dnevno putem besplatnog clouda</value>
+	</data>
+  <data name="- no API key, no local model needed. This way you can see what LetterLoom can do and then decide whether you want to unlock the full text for a one-time EUR 39." xml:space="preserve">
+		<value>- nije potreban API ključ ni lokalni model. Na taj način možete vidjeti što LetterLoom može i onda odlučiti želite li otključati puni tekst za jednokratnih 39 EUR.</value>
+	</data>
+  <data name="Free preview, no time limit" xml:space="preserve">
+		<value>Besplatan pregled, bez vremenskog ograničenja</value>
+	</data>
+  <data name="Yes. You can download LetterLoom and use it without a time limit. Without a license, cover letters are shown as a" xml:space="preserve">
+		<value>Da. Možete preuzeti LetterLoom i koristiti ga bez vremenskog ograničenja. Bez licence, propratna pisma se prikazuju kao</value>
+	</data>
+  <data name="partially redacted preview with watermark" xml:space="preserve">
+		<value>djelimično redigovan pregled s vodenim žigom</value>
+	</data>
+  <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
+		<value>, a kopiranje punog teksta je zaključano. Besplatni cloud vam omogućava kreiranje 2 propratna pisma dnevno bez vlastitog modela. Koristi besplatne hostirane modele, pa brzina i kvalitet mogu varirati. S licencom za 39 EUR dobijate puni tekst.</value>
+	</data>
+  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
+		<value>. Za potrošače se primjenjuje 14-dnevno pravo na odustanak. Budući da LetterLoom možete prethodno testirati besplatno, preporučujemo korištenje probnog perioda prije kupovine.</value>
+	</data>
+  <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
+		<value>Testirajte LetterLoom koliko god želite i otključajte puna propratna pisma u bilo kojem trenutku jednokratnim plaćanjem - uključujući sva ažuriranja unutar glavne verzije. Nema mjesečnih troškova, nema ugovorne obaveze.</value>
+	</data>
+  <data name="Download LetterLoom and try it for free - no registration, no time limit." xml:space="preserve">
+		<value>Preuzmite LetterLoom i isprobajte besplatno - bez registracije, bez vremenskog ograničenja.</value>
+	</data>
+  <data name="Not sure yet? Download LetterLoom and try it for free before you decide: a redacted preview of every cover letter and 2 cloud cover letters per day." xml:space="preserve">
+		<value>Niste sigurni? Preuzmite LetterLoom i isprobajte besplatno prije nego što odlučite: redigovani pregled svakog propratnog pisma i 2 cloud propratna pisma dnevno.</value>
+	</data>
+  <data name="Free to try, full text for EUR 39 one-time" xml:space="preserve">
+		<value>Besplatno za isprobavanje, puni tekst za 39 EUR jednokratno</value>
+	</data>
+  <data name="find any photo or video" xml:space="preserve">
+		<value>pronađite bilo koju fotografiju ili video</value>
+	</data>
+  <data name="Find your photos and videos" xml:space="preserve">
+		<value>Pronađite svoje fotografije i video zapise</value>
+	</data>
+  <data name="the way you remember them" xml:space="preserve">
+		<value>onako kako ih pamtite</value>
+	</data>
+  <data name="Find any photo or video by who is in it, when and where it was taken, and what it shows." xml:space="preserve">
+		<value>Pronađite bilo koju fotografiju ili video po tome ko je na njoj, kada i gdje je snimljena i šta prikazuje.</value>
+	</data>
+  <data name="Search your photos and videos the way you would describe them. Faces, content and places are analyzed on your PC; an AI model is optional." xml:space="preserve">
+		<value>Pretražujte svoje fotografije i video zapise onako kako biste ih opisali. Lica, sadržaj i mjesta se analiziraju na vašem PC-ju; AI model je opcionalan.</value>
+	</data>
+  <data name="Search by person, place, date and content" xml:space="preserve">
+		<value>Pretraga po osobi, mjestu, datumu i sadržaju</value>
+	</data>
+  <data name="Face recognition runs on your PC" xml:space="preserve">
+		<value>Prepoznavanje lica radi na vašem PC-ju</value>
+	</data>
+  <data name="Sorts videos, recognizes series and movies" xml:space="preserve">
+		<value>Sortira video zapise, prepoznaje serije i filmove</value>
+	</data>
+  <data name="Free for up to 500 files, unlimited for EUR 39 one-time" xml:space="preserve">
+		<value>Besplatno za do 500 datoteka, neograničeno za 39 EUR jednokratno</value>
+	</data>
+  <data name="The download will be available here shortly." xml:space="preserve">
+		<value>Preuzimanje će uskoro biti dostupno ovdje.</value>
+	</data>
+  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
+		<value>Windows 10 (verzija 1809) ili noviji - vaše datoteke ostaju netaknute</value>
+	</data>
+  <data name="Press Ctrl+K and type:" xml:space="preserve">
+		<value>Pritisnite Ctrl+K i unesite:</value>
+	</data>
+  <data name="Sabine on summer vacation" xml:space="preserve">
+		<value>Sabine na ljetnom odmoru</value>
+	</data>
+  <data name="Once you have named Sabine's face, the app shows what it understood: the person, the summer months and the content. Below that, it lists the matching photos and videos. If nothing fits well, it tells you and offers the closest items." xml:space="preserve">
+		<value>Kada imenujete Sabinino lice, aplikacija pokazuje šta je razumjela: osobu, ljetne mjesece i sadržaj. Ispod toga navodi odgovarajuće fotografije i video zapise. Ako ništa ne odgovara dobro, obavještava vas i nudi najbliže stavke.</value>
+	</data>
+  <data name="Finds content" xml:space="preserve">
+		<value>Pronalazi sadržaj</value>
+	</data>
+  <data name="Type what you want to see, such as 'snow 2021', in your own language." xml:space="preserve">
+		<value>Upišite ono što želite vidjeti, kao što je 'snijeg 2021', na svom jeziku.</value>
+	</data>
+  <data name="Finds people" xml:space="preserve">
+		<value>Pronalazi osobe</value>
+	</data>
+  <data name="Similar faces are grouped. You name a group and confirm further suggestions." xml:space="preserve">
+		<value>Slična lica su grupisana. Imenujete grupu i potvrđujete dalje prijedloge.</value>
+	</data>
+  <data name="Finds places" xml:space="preserve">
+		<value>Pronalazi mjesta</value>
+	</data>
+  <data name="The GPS position stored in a file becomes a place name, so 'Rome' finds your Rome photos." xml:space="preserve">
+		<value>GPS pozicija pohranjena u datoteci postaje naziv mjesta, tako da 'Rim' pronalazi vaše fotografije iz Rima.</value>
+	</data>
+  <data name="Sorts your videos" xml:space="preserve">
+		<value>Sortira vaše video zapise</value>
+	</data>
+  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
+		<value>Epizode, filmovi, kratki videozapisi, dokumentarci i vaše vlastite snimke se drže odvojeno.</value>
+	</data>
+  <data name="Recognizes series and movies" xml:space="preserve">
+		<value>Prepoznaje serije i filmove</value>
+	</data>
+  <data name="Adds the title, season and episode. This works best with an AI model." xml:space="preserve">
+		<value>Dodaje naslov, sezonu i epizodu. Ovo najbolje radi s AI modelom.</value>
+	</data>
+  <data name="Download and run the installer or the portable version." xml:space="preserve">
+		<value>Preuzmite i pokrenite instalater ili prenosivu verziju.</value>
+	</data>
+  <data name="On the Images page, click 'Download AI components'. This is a one-time download of roughly half a gigabyte." xml:space="preserve">
+		<value>Na stranici Slike, kliknite 'Preuzmi AI komponente'. Ovo je jednokratno preuzimanje od otprilike pola gigabajta.</value>
+	</data>
+  <data name="Drag a folder onto the window or add it under Collections. Subfolders are included." xml:space="preserve">
+		<value>Prevucite mapu na prozor ili je dodajte pod Kolekcije. Podmape su uključene.</value>
+	</data>
+  <data name="When the analysis is done, open the People tab and name a few faces." xml:space="preserve">
+		<value>Kada analiza završi, otvorite karticu Osobe i imenujte nekoliko lica.</value>
+	</data>
+  <data name="Press Ctrl+K and search." xml:space="preserve">
+		<value>Pritisnite Ctrl+K i pretražite.</value>
+	</data>
+  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
+		<value>Opcionalno: odaberite AI model u Postavkama. Aplikacija tada razumije složenije pretrage i prepoznaje više video zapisa. Pretraga radi i bez toga.</value>
+	</data>
+  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
+		<value>Nema interneta na tom PC-ju? Raspakujte offline paket pored setup datoteke prije nego što ga pokrenete.</value>
+	</data>
+  <data name="Download offline package" xml:space="preserve">
+		<value>Preuzmi offline paket</value>
+	</data>
+  <data name="When you reach the free limit, everything already in your library stays available." xml:space="preserve">
+		<value>Kada dostignete besplatno ograničenje, sve što je već u vašoj biblioteci ostaje dostupno.</value>
+	</data>
+  <data name="Free version" xml:space="preserve">
+		<value>Besplatna verzija</value>
+	</data>
+  <data name="Up to 2 collections (folders you add)" xml:space="preserve">
+		<value>Do 2 kolekcije (mape koje dodate)</value>
+	</data>
+  <data name="500 photos and videos in total" xml:space="preserve">
+		<value>500 fotografija i video zapisa ukupno</value>
+	</data>
+  <data name="Unlimited collections, photos and videos" xml:space="preserve">
+		<value>Neograničeno kolekcija, fotografija i video zapisa</value>
+	</data>
+  <data name="Lifetime license for one user" xml:space="preserve">
+		<value>Doživotna licenca za jednog korisnika</value>
+	</data>
+  <data name="All updates within the same major version" xml:space="preserve">
+		<value>Sva ažuriranja unutar iste glavne verzije</value>
+	</data>
+  <data name="Your files stay untouched." xml:space="preserve">
+		<value>Vaše datoteke ostaju netaknute.</value>
+	</data>
+  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
+		<value>Aplikacija ih ne pomjera, ne preimenuje niti mijenja; ona vodi vlastitu biblioteku.</value>
+	</data>
+  <data name="Local by default." xml:space="preserve">
+		<value>Lokalno po defaultu.</value>
+	</data>
+  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
+		<value>Prepoznavanje lica, pretraga sadržaja i nazivi mjesta rade na vašem PC-ju.</value>
+	</data>
+  <data name="Online AI model, only if you set one up:" xml:space="preserve">
+		<value>Online AI model, samo ako ga postavite:</value>
+	</data>
+  <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
+		<value>Provajder prima vaš tekst pretrage i, za prepoznavanje datoteka, detalje kao što su nazivi datoteka i mapa, opisi i početak titlova. Novi video zapisi se automatski šalju nakon svakog skeniranja; to možete isključiti u Postavkama. Statične slike se šalju samo ako to uključite.</value>
+	</data>
+  <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
+		<value>Web pretraga, samo s vašim vlastitim Brave Search ili Tavily ključem:</value>
+	</data>
+  <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
+		<value>Servis prima pojmove pretrage sastavljene od naslova, imena izvođača, opisa i ključnih riječi.</value>
+	</data>
+  <data name="Names of people:" xml:space="preserve">
+		<value>Imena osoba:</value>
+	</data>
+  <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
+		<value>Vaša lista privatnih osoba se ne šalje online servisima. Ime se ipak može poslati ako ga upišete u pretragu s online modelom ili ako se pojavi u nazivu datoteke, nazivu mape ili opisu. Za osobe označene kao javne, aplikacija može potražiti datum rođenja na Wikidati.</value>
+	</data>
+  <data name="Hardware:" xml:space="preserve">
+		<value>Hardver:</value>
+	</data>
+  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
+		<value>Lokalni AI model treba najmanje 16 GB memorije i 10-20 GB slobodnog prostora na disku. Neki također trebaju odgovarajuću grafičku karticu i zasebnu Strata aplikaciju. Postavke provjeravaju vaš PC i pokazuju šta odgovara.</value>
+	</data>
+  <data name="Recognition makes mistakes." xml:space="preserve">
+		<value>Prepoznavanje pravi greške.</value>
+	</data>
+  <data name="You can correct names, titles and video types by hand." xml:space="preserve">
+		<value>Možete ručno ispraviti imena, naslove i tipove video zapisa.</value>
+	</data>
+  <data name="Interface languages:" xml:space="preserve">
+		<value>Jezici sučelja:</value>
+	</data>
+  <data name="Local - Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>Lokalno - Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Runs with the separate Strata app. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>Radi sa zasebnom Strata aplikacijom. Koristi grafičku karticu, ostatak radi iz RAM-a.</value>
+	</data>
+  <data name="NVIDIA RTX or recent AMD card, 4+ GB VRAM (12 GB recommended)" xml:space="preserve">
+		<value>NVIDIA RTX ili novija AMD kartica, 4+ GB VRAM-a (preporučeno 12 GB)</value>
+	</data>
+  <data name="For RTX and recent AMD cards" xml:space="preserve">
+		<value>Za RTX i novije AMD kartice</value>
+	</data>
+  <data name="Coming with the next update" xml:space="preserve">
+		<value>Dolazi s sljedećim ažuriranjem</value>
+	</data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+		<value>. CV, oglasi za posao i propratna pisma se čuvaju u lokalnoj SQLite bazi podataka na vašem tvrdom disku. Nema registracije ni telemetrije. Ako koristite besplatni cloud ili povežete vlastiti API, CV i oglas za posao se šalju tom AI provajderu.</value>
+	</data>
+  <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
+		<value>Engleski, ruski, arapski i tradicionalni kineski</value>
+	</data>
+  <data name="The four setup variants" xml:space="preserve">
+		<value>Četiri varijante postavki</value>
+	</data>
+  <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
+		<value>Desktop aplikacije i biblioteke napisane u C#, s WPF-om i Blazorom.</value>
+	</data>
+  <data name="Forgot password" xml:space="preserve">
+		<value>Zaboravljena lozinka</value>
+	</data>
+  <data name="Forgot password?" xml:space="preserve">
+		<value>Zaboravili ste lozinku?</value>
+	</data>
+  <data name="Reset password" xml:space="preserve">
+		<value>Resetuj lozinku</value>
+	</data>
+  <data name="If the email address exists, a reset link has been sent." xml:space="preserve">
+		<value>Ako email adresa postoji, poslan je link za resetovanje.</value>
+	</data>
+  <data name="Email address" xml:space="preserve">
+		<value>Email adresa</value>
+	</data>
+  <data name="Request link" xml:space="preserve">
+		<value>Zatraži link</value>
+	</data>
+  <data name="Back to sign in" xml:space="preserve">
+		<value>Nazad na prijavu</value>
+	</data>
+  <data name="Sign in" xml:space="preserve">
+		<value>Prijavi se</value>
+	</data>
+  <data name="Sign in here" xml:space="preserve">
+		<value>Prijavite se ovdje</value>
+	</data>
+  <data name="Password" xml:space="preserve">
+		<value>Lozinka</value>
+	</data>
+  <data name="Stay signed in" xml:space="preserve">
+		<value>Ostani prijavljen</value>
+	</data>
+  <data name="Don't have an account yet?" xml:space="preserve">
+		<value>Još nemate račun?</value>
+	</data>
+  <data name="Register now" xml:space="preserve">
+		<value>Registrujte se sada</value>
+	</data>
+  <data name="Register" xml:space="preserve">
+		<value>Registruj se</value>
+	</data>
+  <data name="Create account" xml:space="preserve">
+		<value>Kreiraj račun</value>
+	</data>
+  <data name="Confirm password" xml:space="preserve">
+		<value>Potvrdi lozinku</value>
+	</data>
+  <data name="Already have an account?" xml:space="preserve">
+		<value>Već imate račun?</value>
+	</data>
+  <data name="Set new password" xml:space="preserve">
+		<value>Postavi novu lozinku</value>
+	</data>
+  <data name="Create new password" xml:space="preserve">
+		<value>Kreiraj novu lozinku</value>
+	</data>
+  <data name="New password" xml:space="preserve">
+		<value>Nova lozinka</value>
+	</data>
+  <data name="Change password" xml:space="preserve">
+		<value>Promijeni lozinku</value>
+	</data>
+  <data name="Password changed. Redirecting..." xml:space="preserve">
+		<value>Lozinka promijenjena. Preusmjeravam...</value>
+	</data>
+  <data name="Current password" xml:space="preserve">
+		<value>Trenutna lozinka</value>
+	</data>
+  <data name="Confirm new password" xml:space="preserve">
+		<value>Potvrdi novu lozinku</value>
+	</data>
+  <data name="Update" xml:space="preserve">
+		<value>Ažuriraj</value>
+	</data>
+  <data name="My profile" xml:space="preserve">
+		<value>Moj profil</value>
+	</data>
+  <data name="Edit profile" xml:space="preserve">
+		<value>Uredi profil</value>
+	</data>
+  <data name="Profile updated!" xml:space="preserve">
+		<value>Profil ažuriran!</value>
+	</data>
+  <data name="First name" xml:space="preserve">
+		<value>Ime</value>
+	</data>
+  <data name="Last name" xml:space="preserve">
+		<value>Prezime</value>
+	</data>
+  <data name="Questions, feedback, or a problem? Write to us - we usually respond within 1-2 business days." xml:space="preserve">
+		<value>Pitanja, povratne informacije ili problem? Pišite nam - obično odgovaramo u roku od 1-2 radna dana.</value>
+	</data>
+  <data name="Thank you! Your message has been sent." xml:space="preserve">
+		<value>Hvala! Vaša poruka je poslana.</value>
+	</data>
+  <data name="Website (please leave empty)" xml:space="preserve">
+		<value>Web stranica (molimo ostavite prazno)</value>
+	</data>
+  <data name="Name" xml:space="preserve">
+		<value>Ime</value>
+	</data>
+  <data name="Email" xml:space="preserve">
+		<value>Email</value>
+	</data>
+  <data name="Subject" xml:space="preserve">
+		<value>Tema</value>
+	</data>
+  <data name="Message" xml:space="preserve">
+		<value>Poruka</value>
+	</data>
+  <data name="Sending..." xml:space="preserve">
+		<value>Šaljem...</value>
+	</data>
+  <data name="Send message" xml:space="preserve">
+		<value>Pošalji poruku</value>
+	</data>
+  <data name="Please wait a moment and try again." xml:space="preserve">
+		<value>Molimo sačekajte trenutak i pokušajte ponovo.</value>
+	</data>
+  <data name="The message could not be sent." xml:space="preserve">
+		<value>Poruka nije mogla biti poslana.</value>
+	</data>
+  <data name="The message could not be sent: {0}" xml:space="preserve">
+		<value>Poruka nije mogla biti poslana: {0}</value>
+	</data>
+  <data name="Server error: {0}" xml:space="preserve">
+		<value>Greška servera: {0}</value>
+	</data>
+  <data name="Please enter your name." xml:space="preserve">
+		<value>Molimo unesite svoje ime.</value>
+	</data>
+  <data name="The name must be 2-100 characters long." xml:space="preserve">
+		<value>Ime mora imati 2-100 znakova.</value>
+	</data>
+  <data name="Please enter your email address." xml:space="preserve">
+		<value>Molimo unesite svoju email adresu.</value>
+	</data>
+  <data name="Please enter a valid email address." xml:space="preserve">
+		<value>Molimo unesite važeću email adresu.</value>
+	</data>
+  <data name="The email address must not exceed 200 characters." xml:space="preserve">
+		<value>Email adresa ne smije prelaziti 200 znakova.</value>
+	</data>
+  <data name="Please enter a subject." xml:space="preserve">
+		<value>Molimo unesite temu.</value>
+	</data>
+  <data name="The subject must not exceed 150 characters." xml:space="preserve">
+		<value>Tema ne smije prelaziti 150 znakova.</value>
+	</data>
+  <data name="Please enter a message." xml:space="preserve">
+		<value>Molimo unesite poruku.</value>
+	</data>
+  <data name="The message must be 10-4000 characters long." xml:space="preserve">
+		<value>Poruka mora imati 10-4000 znakova.</value>
+	</data>
+  <data name="Please enter a password." xml:space="preserve">
+		<value>Molimo unesite lozinku.</value>
+	</data>
+  <data name="The password must be at least 6 characters long." xml:space="preserve">
+		<value>Lozinka mora imati najmanje 6 znakova.</value>
+	</data>
+  <data name="Please confirm your password." xml:space="preserve">
+		<value>Molimo potvrdite svoju lozinku.</value>
+	</data>
+  <data name="The passwords do not match." xml:space="preserve">
+		<value>Lozinke se ne podudaraju.</value>
+	</data>
+  <data name="The Paddle checkout could not be loaded. Please check your internet connection." xml:space="preserve">
+		<value>Paddle naplata nije mogla biti učitana. Molimo provjerite svoju internet konekciju.</value>
+	</data>
+  <data name="Purchasing is not available yet. Please try again later." xml:space="preserve">
+		<value>Kupovina još nije dostupna. Molimo pokušajte kasnije.</value>
+	</data>
+  <data name="The checkout could not be opened. Please try again later." xml:space="preserve">
+		<value>Naplata nije mogla biti otvorena. Molimo pokušajte kasnije.</value>
+	</data>
+  <data name="Made with .NET 11 and Blazor WASM" xml:space="preserve">
+		<value>Napravljeno s .NET 11 i Blazor WASM</value>
+	</data>
+  <data name="FAQ" xml:space="preserve">
+		<value>FAQ</value>
+	</data>
+  <data name="e.g." xml:space="preserve">
+		<value>npr.</value>
+	</data>
+  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
+    <value>Oni s 32 GB RAM-a i 44 GB slobodnog prostora mogu koristiti veći Qwen3 30B i dobiti još bolja propratna pisma. Za maksimalnu brzinu bez vlastitog hardvera prikladan je API endpoint (npr. OpenAI, OpenRouter, Azure OpenAI ili lokalni Ollama). Čarobnjak za postavke automatski detektuje vaš hardver i predlaže pravi predložak.</value>
+  </data>
+  <data name="The three setup variants">
+    <value>Tri varijante postavki</value>
+  </data>
+  <data name="18 GB free disk space">
+    <value>18 GB slobodnog prostora na disku</value>
+  </data>
+  <data name="44 GB free disk space (for Qwen3 30B)">
+    <value>44 GB slobodnog prostora na disku (za Qwen3 30B)</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
+    <value>. CV, oglasi za posao i propratna pisma se čuvaju u lokalnoj SQLite bazi podataka na vašem tvrdom disku. Nema cloud konekcije, nema registracije i nema telemetrije. Samo ako dobrovoljno povežete API, sadržaj se šalje endpointu po vašem izboru.</value>
+  </data>
+  <data name="German, English, Italian, and Russian">
+    <value>Njemački, engleski, italijanski i ruski</value>
+  </data>
+  <data name="Desktop apps and libraries written in C# on .NET 11, with WPF and Blazor." xml:space="preserve">
+		<value>Desktop aplikacije i biblioteke napisane u C# na .NET 11, s WPF-om i Blazorom.</value>
+	</data>
+  <data name="Sort photos and videos by the people in them." xml:space="preserve">
+		<value>Sortirajte fotografije i video zapise po osobama na njima.</value>
+	</data>
+  <data name="Face recognition for your photo and video collection, processed locally on your PC." xml:space="preserve">
+		<value>Prepoznavanje lica za vašu kolekciju fotografija i video zapisa, obrađeno lokalno na vašem PC-ju.</value>
+	</data>
+  <data name="License" xml:space="preserve">
+		<value>Licenca</value>
+	</data>
+  <data name="Homepage" xml:space="preserve">
+		<value>Početna stranica</value>
+	</data>
+  <data name="Documentation, feedback, changelog and legal." xml:space="preserve">
+		<value>Dokumentacija, povratne informacije, changelog i pravno.</value>
+	</data>
+  <data name="Getting started" xml:space="preserve">
+		<value>Početak rada</value>
+	</data>
+  <data name="Open Setup and choose a preset (Local Large, Local Small or Your own API)." xml:space="preserve">
+		<value>Otvorite Postavke i odaberite predložak (Lokalno veliko, Lokalno malo ili Vaš vlastiti API).</value>
+	</data>
+  <data name="Wait until both models show a green checkmark." xml:space="preserve">
+		<value>Sačekajte dok oba modela ne pokažu zelenu kvačicu.</value>
+	</data>
+  <data name="Start the LLM engine in the sidebar." xml:space="preserve">
+		<value>Pokrenite LLM engine u bočnoj traci.</value>
+	</data>
+  <data name="On Vacancies, add a URL or paste a job ad." xml:space="preserve">
+		<value>U Pozicijama dodajte URL ili zalijepite oglas za posao.</value>
+	</data>
+  <data name="Open Setup" xml:space="preserve">
+		<value>Otvori Postavke</value>
+	</data>
+  <data name="Feedback and error reporting" xml:space="preserve">
+		<value>Povratne informacije i prijava grešaka</value>
+	</data>
+  <data name="Found a bug? Missing a feature? Please send us a short message." xml:space="preserve">
+		<value>Pronašli ste grešku? Nedostaje funkcija? Molimo pošaljite nam kratku poruku.</value>
+	</data>
+  <data name="Send email" xml:space="preserve">
+		<value>Pošalji email</value>
+	</data>
+  <data name="Copy diagnostics" xml:space="preserve">
+		<value>Kopiraj dijagnostiku</value>
+	</data>
+  <data name="Diagnostics contain version, OS, model status and the last log lines - no CV or job-ad data." xml:space="preserve">
+		<value>Dijagnostika sadrži verziju, OS, status modela i posljednje linije loga - bez podataka iz CV-ja ili oglasa za posao.</value>
+	</data>
+  <data name="Changelog" xml:space="preserve">
+		<value>Changelog</value>
+	</data>
+  <data name="First release." xml:space="preserve">
+		<value>Prvo izdanje.</value>
+	</data>
+  <data name="Full changelog" xml:space="preserve">
+		<value>Potpuni changelog</value>
+	</data>
+  <data name="Privacy Policy" xml:space="preserve">
+		<value>Politika privatnosti</value>
+	</data>
+  <data name="Diagnostic copied to clipboard." xml:space="preserve">
+		<value>Dijagnostika kopirana u međuspremnik.</value>
+	</data>
+  <data name="Import CV from file" xml:space="preserve">
+		<value>Uvezi CV iz datoteke</value>
+	</data>
+  <data name="Paste your CV here or use [Import CV from file] to load a PDF/DOCX/TXT." xml:space="preserve">
+		<value>Zalijepite svoj CV ovdje ili koristite [Uvezi CV iz datoteke] za učitavanje PDF/DOCX/TXT.</value>
+	</data>
+  <data name="Choose a file (.txt, .pdf, .docx) with your existing CV. The text will be extracted, then optionally structured by the AI into the standard markdown format." xml:space="preserve">
+		<value>Odaberite datoteku (.txt, .pdf, .docx) sa svojim postojećim CV-jem. Tekst će biti izdvojen, zatim opcionalno strukturiran od strane AI-ja u standardni markdown format.</value>
+	</data>
+  <data name="Browse..." xml:space="preserve">
+		<value>Pregledaj...</value>
+	</data>
+  <data name="Raw text extracted ({0} chars). Click [Structure with AI] to convert it into the standard markdown format." xml:space="preserve">
+		<value>Sirovi tekst izdvojen ({0} znakova). Kliknite [Strukturiraj s AI] da biste ga pretvorili u standardni markdown format.</value>
+	</data>
+  <data name="Review the structured CV below, then click [Apply to CV] to save it." xml:space="preserve">
+		<value>Pregledajte strukturirani CV ispod, zatim kliknite [Primijeni na CV] da biste ga sačuvali.</value>
+	</data>
+  <data name="Structure with AI" xml:space="preserve">
+		<value>Strukturiraj s AI</value>
+	</data>
+  <data name="No text extracted from the file." xml:space="preserve">
+		<value>Nije izdvojen nikakav tekst iz datoteke.</value>
+	</data>
+  <data name="Read failed: {0}" xml:space="preserve">
+		<value>Čitanje nije uspjelo: {0}</value>
+	</data>
+  <data name="Structuring failed - no output." xml:space="preserve">
+		<value>Strukturiranje nije uspjelo - nema izlaza.</value>
+	</data>
+  <data name="Structuring failed: {0}" xml:space="preserve">
+		<value>Strukturiranje nije uspjelo: {0}</value>
+	</data>
+  <data name="Imported CV applied and saved." xml:space="preserve">
+		<value>Uvezeni CV primijenjen i sačuvan.</value>
+	</data>
+  <data name="The extracted text is too short ({0} words, at least {1} required)." xml:space="preserve">
+		<value>Izdvojeni tekst je prekratak ({0} riječi, potrebno je najmanje {1}).</value>
+	</data>
+  <data name="Activate the full version of LetterLoom." xml:space="preserve">
+		<value>Aktivirajte punu verziju LetterLoom-a.</value>
+	</data>
+  <data name="Pro license active" xml:space="preserve">
+		<value>Pro licenca aktivna</value>
+	</data>
+  <data name="All features are unlocked on this PC." xml:space="preserve">
+		<value>Sve funkcije su otključane na ovom PC-ju.</value>
+	</data>
+  <data name="License ID" xml:space="preserve">
+		<value>ID licence</value>
+	</data>
+  <data name="Customer" xml:space="preserve">
+		<value>Kupac</value>
+	</data>
+  <data name="Tier" xml:space="preserve">
+		<value>Nivo</value>
+	</data>
+  <data name="Issued" xml:space="preserve">
+		<value>Izdato</value>
+	</data>
+  <data name="Expires" xml:space="preserve">
+		<value>Ističe</value>
+	</data>
+  <data name="Never" xml:space="preserve">
+		<value>Nikada</value>
+	</data>
+  <data name="Actions" xml:space="preserve">
+		<value>Radnje</value>
+	</data>
+  <data name="Deactivating removes the license from this PC. You can activate it again at any time." xml:space="preserve">
+		<value>Deaktiviranje uklanja licencu s ovog PC-ja. Možete je ponovo aktivirati u bilo kojem trenutku.</value>
+	</data>
+  <data name="Deactivate on this PC" xml:space="preserve">
+		<value>Deaktiviraj na ovom PC-ju</value>
+	</data>
+  <data name="Paste your license key here. You can find it in the email you received after purchase." xml:space="preserve">
+		<value>Zalijepite svoj ključ licence ovdje. Možete ga pronaći u emailu koji ste primili nakon kupovine.</value>
+	</data>
+  <data name="Activate" xml:space="preserve">
+		<value>Aktiviraj</value>
+	</data>
+  <data name="Buy license" xml:space="preserve">
+		<value>Kupi licencu</value>
+	</data>
+  <data name="Where do I get a license?" xml:space="preserve">
+		<value>Gdje mogu dobiti licencu?</value>
+	</data>
+  <data name="Open the pricing page and complete the purchase via Paddle." xml:space="preserve">
+		<value>Otvorite stranicu s cijenama i završite kupovinu putem Paddlea.</value>
+	</data>
+  <data name="You will receive an email with your license key (usually within a few minutes)." xml:space="preserve">
+		<value>Primit ćete email sa svojim ključem licence (obično u roku od nekoliko minuta).</value>
+	</data>
+  <data name="Copy the key and paste it in the field above." xml:space="preserve">
+		<value>Kopirajte ključ i zalijepite ga u polje iznad.</value>
+	</data>
+  <data name="Click 'Activate' – done." xml:space="preserve">
+		<value>Kliknite 'Aktiviraj' – gotovo.</value>
+	</data>
+  <data name="License activated successfully." xml:space="preserve">
+		<value>Licenca uspješno aktivirana.</value>
+	</data>
+  <data name="Activation failed." xml:space="preserve">
+		<value>Aktivacija nije uspjela.</value>
+	</data>
+  <data name="Deactivate the license on this PC?" xml:space="preserve">
+		<value>Deaktivirati licencu na ovom PC-ju?</value>
+	</data>
+  <data name="License deactivated." xml:space="preserve">
+		<value>Licenca deaktivirana.</value>
+	</data>
+  <data name="The license key format is invalid. Please check for typos." xml:space="preserve">
+		<value>Format ključa licence je nevažeći. Molimo provjerite ima li grešaka u kucanju.</value>
+	</data>
+  <data name="The license key is invalid or has been tampered with." xml:space="preserve">
+		<value>Ključ licence je nevažeći ili je mijenjan.</value>
+	</data>
+  <data name="This license is for a different product." xml:space="preserve">
+		<value>Ova licenca je za drugi proizvod.</value>
+	</data>
+  <data name="This license has expired." xml:space="preserve">
+		<value>Ova licenca je istekla.</value>
+	</data>
+  <data name="An error occurred while verifying the license." xml:space="preserve">
+		<value>Došlo je do greške prilikom provjere licence.</value>
+	</data>
+  <data name="Unknown error." xml:space="preserve">
+		<value>Nepoznata greška.</value>
+	</data>
+  <data name="One-time payment. No subscription. No hidden costs." xml:space="preserve">
+		<value>Jednokratno plaćanje. Bez pretplate. Bez skrivenih troškova.</value>
+	</data>
+  <data name="One-time payment, incl. VAT" xml:space="preserve">
+		<value>Jednokratno plaćanje, uklj. PDV</value>
+	</data>
+  <data name="Buy now in browser" xml:space="preserve">
+		<value>Kupi sada u pregledniku</value>
+	</data>
+  <data name="The checkout opens in your default browser. After purchase you will receive the license key by email." xml:space="preserve">
+		<value>Naplata se otvara u vašem zadanom pregledniku. Nakon kupovine primit ćete ključ licence e-poštom.</value>
+	</data>
+  <data name="What you get" xml:space="preserve">
+		<value>Šta dobijate</value>
+	</data>
+  <data name="Local LLM support (no API costs)" xml:space="preserve">
+		<value>Podrška za lokalne LLM-ove (nema troškova API-ja)</value>
+	</data>
+  <data name="Bring your own API keys" xml:space="preserve">
+		<value>Donesite svoje API ključeve</value>
+	</data>
+  <data name="German, English, Italian, Russian UI" xml:space="preserve">
+		<value>Njemačko, englesko, italijansko, rusko sučelje</value>
+	</data>
+  <data name="Already have a license?" xml:space="preserve">
+		<value>Već imate licencu?</value>
+	</data>
+  <data name="Open the license dialog to activate the full version." xml:space="preserve">
+		<value>Otvorite dijalog za licencu da biste aktivirali punu verziju.</value>
+	</data>
+  <data name="Runs with the Strata engine. Uses the graphics card, the rest runs from RAM." xml:space="preserve">
+		<value>Radi sa Strata engineom. Koristi grafičku karticu, ostatak radi iz RAM-a.</value>
+	</data>
+  <data name="No token costs - privacy - fast on 12 GB graphics cards" xml:space="preserve">
+		<value>Nema troškova tokena - privatnost - brzo na grafičkim karticama od 12 GB</value>
+	</data>
+  <data name="Strata must be installed - 11 GB disk - NVIDIA RTX or recent AMD card" xml:space="preserve">
+		<value>Strata mora biti instalirana - 11 GB disk - NVIDIA RTX ili novija AMD kartica</value>
+	</data>
+  <data name="Personal data" xml:space="preserve">
+		<value>Lični podaci</value>
+	</data>
+  <data name="Used in the signature of every generated cover letter. These values belong to you as the user, not to the app vendor." xml:space="preserve">
+		<value>Koristi se u potpisu svakog generisanog propratnog pisma. Ove vrijednosti pripadaju vama kao korisniku, a ne prodavaču aplikacije.</value>
+	</data>
+  <data name="Please fill in all three fields - otherwise cover letters will have an empty signature." xml:space="preserve">
+		<value>Molimo popunite sva tri polja - inače će propratna pisma imati prazan potpis.</value>
+	</data>
+  <data name="Your full name" xml:space="preserve">
+		<value>Vaše puno ime</value>
+	</data>
+  <data name="City" xml:space="preserve">
+		<value>Grad</value>
+	</data>
+  <data name="City (no street)" xml:space="preserve">
+		<value>Grad (bez ulice)</value>
+	</data>
+  <data name="Strata engine" xml:space="preserve">
+		<value>Strata engine</value>
+	</data>
+  <data name="Strata runs .strata models such as Inkling 2 Mini. Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe or control\bin\strata.cmd from the Strata folder. On the first start Strata downloads its engine package, which can take several minutes." xml:space="preserve">
+		<value>Strata pokreće .strata modele kao što je Inkling 2 Mini. Prvo instalirajte Strata aplikaciju; automatski se detektuje. U suprotnom odaberite strata-desktop.exe ili control\bin\strata.cmd iz Strata mape. Pri prvom pokretanju Strata preuzima svoj engine paket, što može potrajati nekoliko minuta.</value>
+	</data>
+  <data name="Select Strata" xml:space="preserve">
+		<value>Odaberi Strata</value>
+	</data>
+  <data name="Local (Strata)" xml:space="preserve">
+		<value>Lokalno (Strata)</value>
+	</data>
+  <data name="Download Inkling 2 Mini SQ-10 ({0})" xml:space="preserve">
+		<value>Preuzmi Inkling 2 Mini SQ-10 ({0})</value>
+	</data>
+  <data name="Select own .strata file" xml:space="preserve">
+		<value>Odaberi vlastitu .strata datoteku</value>
+	</data>
+  <data name="Path to Strata saved." xml:space="preserve">
+		<value>Putanja do Strata sačuvana.</value>
+	</data>
+  <data name="Strata model|*.strata" xml:space="preserve">
+		<value>Strata model|*.strata</value>
+	</data>
+  <data name="Show as image with watermark" xml:space="preserve">
+		<value>Prikaži kao sliku s vodenim žigom</value>
+	</data>
+  <data name="Preview" xml:space="preserve">
+		<value>Pregled</value>
+	</data>
+  <data name="Preview with watermark" xml:space="preserve">
+		<value>Pregled s vodenim žigom</value>
+	</data>
+  <data name="Download image" xml:space="preserve">
+		<value>Preuzmi sliku</value>
+	</data>
+  <data name="Cover letter preview" xml:space="preserve">
+		<value>Pregled propratnog pisma</value>
+	</data>
+  <data name="Image could not be created." xml:space="preserve">
+		<value>Slika nije mogla biti kreirana.</value>
+	</data>
+  <data name="Image could not be created: {0}" xml:space="preserve">
+		<value>Slika nije mogla biti kreirana: {0}</value>
+	</data>
+  <data name="Image downloaded." xml:space="preserve">
+		<value>Slika preuzeta.</value>
+	</data>
+  <data name="Your personal data (name, email, city) is not set. Please fill it in under Setup → Personal data." xml:space="preserve">
+		<value>Vaši lični podaci (ime, email, grad) nisu postavljeni. Molimo popunite ih u Postavkama → Lični podaci.</value>
+	</data>
+  <data name="Your CV is empty. Please fill it in on the CV page or import an existing CV first." xml:space="preserve">
+		<value>Vaš CV je prazan. Molimo popunite ga na stranici CV ili prvo uvezite postojeći CV.</value>
+	</data>
+  <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
+		<value>Inkling 2 Mini (Strata)</value>
+	</data>
+  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
+		<value>Zahtijeva Strata engine. Oko 11 GB pohrane, preporučeno 12 GB VRAM-a (od 4 GB s RAM-om).</value>
+	</data>
+  <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
+		<value>Prvo instalirajte Strata aplikaciju; automatski se detektuje. U suprotnom odaberite strata-desktop.exe. Pri prvom pokretanju Strata preuzima svoj engine paket.</value>
+	</data>
+  <data name="llama-server" xml:space="preserve">
+		<value>llama-server</value>
+	</data>
+  <data name="({0} chars)" xml:space="preserve">
+		<value>({0} znakova)</value>
+	</data>
+  <data name="CV files" xml:space="preserve">
+		<value>CV datoteke</value>
+	</data>
+  <data name="Text files" xml:space="preserve">
+		<value>Tekstualne datoteke</value>
+	</data>
+  <data name="PDF files" xml:space="preserve">
+		<value>PDF datoteke</value>
+	</data>
+  <data name="Word files" xml:space="preserve">
+		<value>Word datoteke</value>
+	</data>
+  <data name="File path is empty." xml:space="preserve">
+		<value>Putanja datoteke je prazna.</value>
+	</data>
+  <data name="File not found: {0}" xml:space="preserve">
+		<value>Datoteka nije pronađena: {0}</value>
+	</data>
+  <data name="The legacy .doc format is not supported. Please open the file in Word and save it as .docx first." xml:space="preserve">
+		<value>Stari .doc format nije podržan. Molimo otvorite datoteku u Wordu i prvo je sačuvajte kao .docx.</value>
+	</data>
+  <data name="File type '{0}' is not supported. Supported: .txt, .pdf, .docx" xml:space="preserve">
+		<value>Tip datoteke '{0}' nije podržan. Podržano: .txt, .pdf, .docx</value>
+	</data>
+  <data name="Disk" xml:space="preserve">
+		<value>Disk</value>
+	</data>
+  <data name="API URL is missing." xml:space="preserve">
+		<value>API URL nedostaje.</value>
+	</data>
+  <data name="From:" xml:space="preserve">
+		<value>Od:</value>
+	</data>
+  <data name="API endpoint unreachable or configuration invalid." xml:space="preserve">
+		<value>API endpoint nedostupan ili je konfiguracija nevažeća.</value>
+	</data>
+  <data name="Out-of-memory fallback also failed: {0}" xml:space="preserve">
+		<value>Rezervni način zbog nedostatka memorije također nije uspio: {0}</value>
+	</data>
+  <data name="Strata engine not configured." xml:space="preserve">
+		<value>Strata engine nije konfigurisan.</value>
+	</data>
+  <data name="Strata could not be started (exit code {0})." xml:space="preserve">
+		<value>Strata nije mogla biti pokrenuta (exit code {0}).</value>
+	</data>
+  <data name="If the email exists, a reset link has been sent." xml:space="preserve">
+		<value>Ako email postoji, poslan je link za resetovanje.</value>
+	</data>
+  <data name="Back to login" xml:space="preserve">
+		<value>Nazad na prijavu</value>
+	</data>
+  <data name="Email is required." xml:space="preserve">
+		<value>Email je obavezan.</value>
+	</data>
+  <data name="Invalid email address." xml:space="preserve">
+		<value>Nevažeća email adresa.</value>
+	</data>
+  <data name="Login" xml:space="preserve">
+		<value>Prijava</value>
+	</data>
+  <data name="Log in" xml:space="preserve">
+		<value>Prijavi se</value>
+	</data>
+  <data name="No account yet?" xml:space="preserve">
+		<value>Još nemate račun?</value>
+	</data>
+  <data name="Password is required." xml:space="preserve">
+		<value>Lozinka je obavezna.</value>
+	</data>
+  <data name="Log in here" xml:space="preserve">
+		<value>Prijavite se ovdje</value>
+	</data>
+  <data name="Please confirm the password." xml:space="preserve">
+		<value>Molimo potvrdite lozinku.</value>
+	</data>
+  <data name="Passwords do not match." xml:space="preserve">
+		<value>Lozinke se ne podudaraju.</value>
+	</data>
+  <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
+		<value>Pitanja, povratne informacije ili problem? Pišite nam - obično odgovaramo u roku od 1-2 radna dana.</value>
+	</data>
+  <data name="Thank you! Your message has been submitted." xml:space="preserve">
+		<value>Hvala! Vaša poruka je poslana.</value>
+	</data>
+  <data name="Sending ..." xml:space="preserve">
+		<value>Šaljem ...</value>
+	</data>
+  <data name="Please choose a subject." xml:space="preserve">
+		<value>Molimo odaberite temu.</value>
+	</data>
+  <data name="ScrapeHintRateLimited" xml:space="preserve">
+		<value>Stranica ograničava zahtjeve (HTTP 429). Molimo sačekajte malo i pokušajte ponovo.</value>
+	</data>
+  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+		<value>LinkedIn blokira automatski pristup. Molimo otvorite oglas u pregledniku i zalijepite njegov tekst.</value>
+	</data>
+  <data name="ScrapeHintCaptcha" xml:space="preserve">
+		<value>Stranica zahtijeva captcha. Molimo otvorite oglas u pregledniku i zalijepite njegov tekst.</value>
+	</data>
+  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+		<value>Stranica je zaštićena od {0} i blokira automatski pristup. Molimo otvorite oglas u pregledniku i zalijepite njegov tekst.</value>
+	</data>
+  <data name="ScrapeHintForbidden" xml:space="preserve">
+		<value>Stranica je odbila pristup (HTTP 403). Molimo otvorite oglas u pregledniku i zalijepite njegov tekst.</value>
+	</data>
+  <data name="ScrapeHintJsRequired" xml:space="preserve">
+		<value>Stranica radi samo s JavaScriptom i ne može se automatski pročitati. Molimo otvorite oglas u pregledniku i zalijepite njegov tekst.</value>
+	</data>
+  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+		<value>Stranica sadrži premalo teksta. Molimo provjerite URL ili ručno zalijepite tekst oglasa.</value>
+	</data>
+  <data name="ScrapeHintHttpError" xml:space="preserve">
+		<value>Stranica je vratila grešku (HTTP {0}). Molimo provjerite URL ili pokušajte kasnije.</value>
+	</data>
+  <data name="ScrapeHintNetworkError" xml:space="preserve">
+		<value>Stranica nije mogla biti učitana: {0}</value>
+	</data>
+  <data name="ScrapeHintParseError" xml:space="preserve">
+		<value>Sadržaj stranice nije mogao biti pročitan: {0}</value>
+	</data>
+  <data name="Please enter your current password." xml:space="preserve">
+		<value>Molimo unesite svoju trenutnu lozinku.</value>
+	</data>
+  <data name="Please enter a new password." xml:space="preserve">
+		<value>Molimo unesite novu lozinku.</value>
+	</data>
+  <data name="Please enter your first name." xml:space="preserve">
+		<value>Molimo unesite svoje ime.</value>
+	</data>
+  <data name="Please enter your last name." xml:space="preserve">
+		<value>Molimo unesite svoje prezime.</value>
+	</data>
+  <data name="Distributor">
+    <value>Distributer</value>
+  </data>
+  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
+    <value>Vaš hardver zadovoljava zahtjeve Qwen3 30B (32+ GB RAM, 20+ GB slobodnog prostora). Preporuka: Lokalno - Qwen3 30B.</value>
+  </data>
+  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
+    <value>Qwen3 30B je prevelik, ali Qwen2.5 14B odgovara (16+ GB RAM, 10+ GB slobodnog prostora). Preporuka: Lokalno - Qwen2.5 14B.</value>
+  </data>
+  <data name="Download cancelled." xml:space="preserve">
+		<value>Preuzimanje otkazano.</value>
+	</data>
+  <data name="The download stopped receiving data. Start it again to resume." xml:space="preserve">
+		<value>Preuzimanje je prestalo primati podatke. Pokrenite ga ponovo za nastavak.</value>
+	</data>
+  <data name="Settings" xml:space="preserve">
+		<value>Postavke</value>
+	</data>
+  <data name="Options that change how the app behaves. Installation, models and keys are on the Setup page." xml:space="preserve">
+		<value>Opcije koje mijenjaju ponašanje aplikacije. Instalacija, modeli i ključevi su na stranici Postavke.</value>
+	</data>
+  <data name="Faces and persons" xml:space="preserve">
+		<value>Lica i osobe</value>
+	</data>
+  <data name="Use performers from the web search for face suggestions" xml:space="preserve">
+		<value>Koristi izvođače iz web pretrage za prijedloge lica</value>
+	</data>
+  <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
+		<value>Imena izvođača se računaju kao nagovještaji imena poput opisa. Ako video ima tačno jednu nepoznatu osobu i tačno jedan izvođač još nije osoba, ta osoba se kreira i predlaže. Osoba koju izbrišete neće biti ponovo kreirana.</value>
+	</data>
+  <data name="Recompute face suggestions after a web search" xml:space="preserve">
+		<value>Ponovo izračunaj prijedloge lica nakon web pretrage</value>
+	</data>
+  <data name="A few seconds after a web search result was saved, the face suggestions are computed again." xml:space="preserve">
+		<value>Nekoliko sekundi nakon što je rezultat web pretrage sačuvan, prijedlozi lica se ponovo izračunavaju.</value>
+	</data>
+  <data name="Average a person's face over all frames of a video" xml:space="preserve">
+		<value>Usrednji lice osobe po svim kadrovima videa</value>
+	</data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'AI and models' for existing videos." xml:space="preserve">
+		<value>U suprotnom se koristi najbolji pojedinačni kadar. Primjenjuje se na video zapise analizirane od sada; za postojeće video zapise koristite 'Ponovo analiziraj lica u svim video zapisima' na stranici 'AI i modeli'.</value>
+	</data>
+  <data name="A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key." xml:space="preserve">
+		<value>Lokalni API (npr. llama-server, Ollama ili LM Studio na ovom PC-ju) obično ne treba API ključ.</value>
+	</data>
+  <data name="Search" xml:space="preserve">
+		<value>Pretraga</value>
+	</data>
+  <data name="Search photos and videos, e.g. 'Sabine on summer vacation' or 'birthday Tom 2021'" xml:space="preserve">
+		<value>Pretražite fotografije i video zapise, npr. 'Sabine na ljetnom odmoru' ili 'rođendan Tom 2021'</value>
+	</data>
+  <data name="Finds photos and videos by people, time, place and content." xml:space="preserve">
+		<value>Pronalazi fotografije i video zapise po osobama, vremenu, mjestu i sadržaju.</value>
+	</data>
+  <data name="Searching…" xml:space="preserve">
+		<value>Pretražujem…</value>
+	</data>
+  <data name="No clear match." xml:space="preserve">
+		<value>Nema jasnog podudaranja.</value>
+	</data>
+  <data name="Show the closest items" xml:space="preserve">
+		<value>Prikaži najbliže stavke</value>
+	</data>
+  <data name="The app is optimized for {0}. Other models work too, but results and speed may vary." xml:space="preserve">
+		<value>Aplikacija je optimizirana za {0}. Drugi modeli također rade, ali rezultati i brzina mogu varirati.</value>
+	</data>
+  <data name="Country names: Unicode CLDR (unicode.org), Unicode License V3." xml:space="preserve">
+		<value>Nazivi država: Unicode CLDR (unicode.org), Unicode License V3.</value>
+	</data>
+  <data name="Collections" xml:space="preserve">
+		<value>Kolekcije</value>
+	</data>
+  <data name="All your collections in one place. Each one adds its images and videos to the library." xml:space="preserve">
+		<value>Sve vaše kolekcije na jednom mjestu. Svaka dodaje svoje slike i video zapise u biblioteku.</value>
+	</data>
+  <data name="Category for new collections" xml:space="preserve">
+		<value>Kategorija za nove kolekcije</value>
+	</data>
+  <data name="Uncategorized" xml:space="preserve">
+		<value>Nekategorizirano</value>
+	</data>
+  <data name="Add collection" xml:space="preserve">
+		<value>Dodaj kolekciju</value>
+	</data>
+  <data name="Checking..." xml:space="preserve">
+		<value>Provjeravam...</value>
+	</data>
+  <data name="{0} collections" xml:space="preserve">
+		<value>{0} kolekcija</value>
+	</data>
+  <data name="Show categories" xml:space="preserve">
+		<value>Prikaži kategorije</value>
+	</data>
+  <data name="Rename" xml:space="preserve">
+		<value>Preimenuj</value>
+	</data>
+  <data name="Delete category" xml:space="preserve">
+		<value>Izbriši kategoriju</value>
+	</data>
+  <data name="New category" xml:space="preserve">
+		<value>Nova kategorija</value>
+	</data>
+  <data name="Add a collection to start. Subfolders are included." xml:space="preserve">
+		<value>Dodajte kolekciju za početak. Podmape su uključene.</value>
+	</data>
+  <data name="No collections in this category." xml:space="preserve">
+		<value>Nema kolekcija u ovoj kategoriji.</value>
+	</data>
+  <data name="Folder not found" xml:space="preserve">
+		<value>Mapa nije pronađena</value>
+	</data>
+  <data name="Category" xml:space="preserve">
+		<value>Kategorija</value>
+	</data>
+  <data name="All categories are hidden by the filter." xml:space="preserve">
+		<value>Sve kategorije su sakrivene filterom.</value>
+	</data>
+  <data name="Collection added. Its images and videos are being indexed." xml:space="preserve">
+		<value>Kolekcija dodana. Njene slike i video zapisi se indeksiraju.</value>
+	</data>
+  <data name="Rescanning '{0}'..." xml:space="preserve">
+		<value>Ponovo skeniram '{0}'...</value>
+	</data>
+  <data name="A category with this name already exists." xml:space="preserve">
+		<value>Kategorija s ovim imenom već postoji.</value>
+	</data>
+  <data name="Delete the category '{0}'? Its collections stay and become uncategorized." xml:space="preserve">
+		<value>Izbrisati kategoriju '{0}'? Njene kolekcije ostaju i postaju nekategorizirane.</value>
+	</data>
+  <data name="Last check: {0}" xml:space="preserve">
+		<value>Zadnja provjera: {0}</value>
+	</data>
+  <data name="Not checked yet" xml:space="preserve">
+		<value>Još nije provjereno</value>
+	</data>
+  <data name="Change the category filter on the Collections page" xml:space="preserve">
+		<value>Promijenite filter kategorije na stranici Kolekcije</value>
+	</data>
+  <data name="{0} hidden by the collection filter" xml:space="preserve">
+		<value>{0} sakriveno filterom kolekcije</value>
+	</data>
+  <data name="All folders are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Sve mape su sakrivene filterom kategorije na stranici Kolekcije.</value>
+	</data>
+  <data name="Open Collections" xml:space="preserve">
+		<value>Otvori Kolekcije</value>
+	</data>
+  <data name="Free version limit reached" xml:space="preserve">
+		<value>Dostignuto ograničenje besplatne verzije</value>
+	</data>
+  <data name="The free version holds up to {0} collections with {1} images and videos in total." xml:space="preserve">
+		<value>Besplatna verzija drži do {0} kolekcija s ukupno {1} slika i video zapisa.</value>
+	</data>
+  <data name="Everything already in your library stays available." xml:space="preserve">
+		<value>Sve što je već u vašoj biblioteci ostaje dostupno.</value>
+	</data>
+  <data name="Unlimited collections, images and videos" xml:space="preserve">
+		<value>Neograničeno kolekcija, slika i video zapisa</value>
+	</data>
+  <data name="Not now" xml:space="preserve">
+		<value>Ne sada</value>
+	</data>
+  <data name="Get the full version" xml:space="preserve">
+		<value>Nabavi punu verziju</value>
+	</data>
+  <data name="Free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>Besplatna verzija: {0} od {1} kolekcija, {2} od {3} datoteka.</value>
+	</data>
+  <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
+		<value>Dostignuto ograničenje besplatne verzije: {0} datoteka nije dodano.</value>
+	</data>
+  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0} datoteka i {1} osoba organizirano. Uživate li u SmartMediaOrganizeru?</value>
+	</data>
+  <data name="The full version has no limits and supports further development." xml:space="preserve">
+		<value>Puna verzija nema ograničenja i podržava daljnji razvoj.</value>
+	</data>
+  <data name="You are using the free version: {0} of {1} collections, {2} of {3} files." xml:space="preserve">
+		<value>Koristite besplatnu verziju: {0} od {1} kolekcija, {2} od {3} datoteka.</value>
+	</data>
+  <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
+		<value>Puna verzija uklanja ova ograničenja. Sve što je već u vašoj biblioteci ostaje dostupno u oba slučaja.</value>
+	</data>
+  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+		<value>Englesko, njemačko, rusko, arapsko i kinesko (tradicionalno) sučelje</value>
+	</data>
+  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
+		<value>{0} datoteka organizirano. Uživate li u SmartMediaOrganizeru?</value>
+	</data>
+  <data name="Search photos and videos" xml:space="preserve">
+		<value>Pretraži fotografije i video zapise</value>
+	</data>
+  <data name="Indexing" xml:space="preserve">
+		<value>Indeksiranje</value>
+	</data>
+  <data name="Minimize" xml:space="preserve">
+		<value>Minimiziraj</value>
+	</data>
+  <data name="Maximize" xml:space="preserve">
+		<value>Maksimiziraj</value>
+	</data>
+  <data name="Expand sidebar" xml:space="preserve">
+		<value>Proširi bočnu traku</value>
+	</data>
+  <data name="Collapse sidebar" xml:space="preserve">
+		<value>Skupi bočnu traku</value>
+	</data>
+  <data name="{0} of {1} done" xml:space="preserve">
+		<value>{0} od {1} završeno</value>
+	</data>
+  <data name="Hide until the next start" xml:space="preserve">
+		<value>Sakrij do sljedećeg pokretanja</value>
+	</data>
+  <data name="Optional (badge)" xml:space="preserve">
+		<value>Opcionalno</value>
+	</data>
+  <data name="Download the AI components" xml:space="preserve">
+		<value>Preuzmi AI komponente</value>
+	</data>
+  <data name="Face recognition, content search and video tools. Everything runs locally on this PC. One-time download of about {0} MB." xml:space="preserve">
+		<value>Prepoznavanje lica, pretraga sadržaja i video alati. Sve radi lokalno na ovom PC-ju. Jednokratno preuzimanje od oko {0} MB.</value>
+	</data>
+  <data name="Add your first collection" xml:space="preserve">
+		<value>Dodajte svoju prvu kolekciju</value>
+	</data>
+  <data name="Pick a folder: its images and videos are added automatically, subfolders included." xml:space="preserve">
+		<value>Odaberite mapu: njene slike i video zapisi se automatski dodaju, uključujući podmape.</value>
+	</data>
+  <data name="Add a web search key" xml:space="preserve">
+		<value>Dodaj ključ za web pretragu</value>
+	</data>
+  <data name="Add a TMDb key" xml:space="preserve">
+		<value>Dodaj TMDb ključ</value>
+	</data>
+  <data name="Set up an AI model" xml:space="preserve">
+		<value>Postavi AI model</value>
+	</data>
+  <data name="or drop a folder onto the window" xml:space="preserve">
+		<value>ili prevucite mapu na prozor</value>
+	</data>
+  <data name="Previous" xml:space="preserve">
+		<value>Prethodno</value>
+	</data>
+  <data name="Drop a folder to add it as a collection." xml:space="preserve">
+		<value>Prevucite mapu da biste je dodali kao kolekciju.</value>
+	</data>
+  <data name="{0} collections added. Their images and videos are being indexed." xml:space="preserve">
+		<value>{0} kolekcija dodano. Njihove slike i video zapisi se indeksiraju.</value>
+	</data>
+  <data name="AI status" xml:space="preserve">
+		<value>AI status</value>
+	</data>
+  <data name="AI error" xml:space="preserve">
+		<value>AI greška</value>
+	</data>
+  <data name="AI not set up" xml:space="preserve">
+		<value>AI nije postavljen</value>
+	</data>
+  <data name="AI ready" xml:space="preserve">
+		<value>AI spreman</value>
+	</data>
+  <data name="AI stopped" xml:space="preserve">
+		<value>AI zaustavljen</value>
+	</data>
+  <data name="Keyboard shortcuts" xml:space="preserve">
+		<value>Prečice na tastaturi</value>
+	</data>
+  <data name="Shortcuts" xml:space="preserve">
+		<value>Prečice</value>
+	</data>
+  <data name="Collapse or expand the sidebar" xml:space="preserve">
+		<value>Skupi ili proširi bočnu traku</value>
+	</data>
+  <data name="Previous / next file in the detail view" xml:space="preserve">
+		<value>Prethodna / sljedeća datoteka u prikazu detalja</value>
+	</data>
+  <data name="Close dialog" xml:space="preserve">
+		<value>Zatvori dijalog</value>
+	</data>
+  <data name="Design: {0} (click to change)" xml:space="preserve">
+		<value>Dizajn: {0} (kliknite za promjenu)</value>
+	</data>
+  <data name="Light" xml:space="preserve">
+		<value>Svijetlo</value>
+	</data>
+  <data name="Dark" xml:space="preserve">
+		<value>Tamno</value>
+	</data>
+  <data name="Like Windows" xml:space="preserve">
+		<value>Kao Windows</value>
+	</data>
+  <data name="Appearance" xml:space="preserve">
+		<value>Izgled</value>
+	</data>
+  <data name="Design" xml:space="preserve">
+		<value>Dizajn</value>
+	</data>
+  <data name="Also in the title bar. Like Windows follows the light or dark mode set in Windows." xml:space="preserve">
+		<value>Također u naslovnoj traci. Kao Windows prati svijetli ili tamni način rada postavljen u Windowsu.</value>
+	</data>
+  <data name="This folder overlaps with the collection {0}. Collections cannot be nested." xml:space="preserve">
+		<value>Ova mapa se preklapa s kolekcijom {0}. Kolekcije ne mogu biti ugniježđene.</value>
+	</data>
+  <data name="Another model download is already running." xml:space="preserve">
+		<value>Drugo preuzimanje modela je već u toku.</value>
+	</data>
+  <data name="Ignore {0} faces? They will no longer be suggested." xml:space="preserve">
+		<value>Ignorisati {0} lica? Više neće biti predlagana.</value>
+	</data>
+  <data name="AI components: {0} ({1} of {2})" xml:space="preserve">
+		<value>AI komponente: {0} ({1} od {2})</value>
+	</data>
+  <data name="AI components" xml:space="preserve">
+		<value>AI komponente</value>
+	</data>
+  <data name="AI engine (llama-server)" xml:space="preserve">
+		<value>AI engine (llama-server)</value>
+	</data>
+  <data name="AI model: {0}" xml:space="preserve">
+		<value>AI model: {0}</value>
+	</data>
+  <data name="Downloading (click for Setup):" xml:space="preserve">
+		<value>Preuzimanje (kliknite za Postavke):</value>
+	</data>
+  <data name="From the folder {0}" xml:space="preserve">
+		<value>Iz mape {0}</value>
+	</data>
+  <data name="Set by hand" xml:space="preserve">
+		<value>Ručno postavljeno</value>
+	</data>
+  <data name="Confidence: {0:P0}" xml:space="preserve">
+		<value>Pouzdanost: {0:P0}</value>
+	</data>
+  <data name="Episode" xml:space="preserve">
+		<value>Epizoda</value>
+	</data>
+  <data name="Movie" xml:space="preserve">
+		<value>Film</value>
+	</data>
+  <data name="Short video" xml:space="preserve">
+		<value>Kratki video</value>
+	</data>
+  <data name="Own recording" xml:space="preserve">
+		<value>Vlastita snimka</value>
+	</data>
+  <data name="Documentary" xml:space="preserve">
+		<value>Dokumentarac</value>
+	</data>
+  <data name="Animation" xml:space="preserve">
+		<value>Animacija</value>
+	</data>
+  <data name="Adult" xml:space="preserve">
+		<value>Za odrasle</value>
+	</data>
+  <data name="No people" xml:space="preserve">
+		<value>Nema ljudi</value>
+	</data>
+  <data name="Classification" xml:space="preserve">
+		<value>Klasifikacija</value>
+	</data>
+  <data name="The automatic classification leaves the values set by hand alone." xml:space="preserve">
+		<value>Automatska klasifikacija ostavlja ručno postavljene vrijednosti na miru.</value>
+	</data>
+  <data name="Not classified yet. This happens in the background after indexing." xml:space="preserve">
+		<value>Još nije klasificirano. To se događa u pozadini nakon indeksiranja.</value>
+	</data>
+  <data name="Probably {0}" xml:space="preserve">
+		<value>Vjerovatno {0}</value>
+	</data>
+  <data name="Open" xml:space="preserve">
+		<value>Otvori</value>
+	</data>
+  <data name="Why?" xml:space="preserve">
+		<value>Zašto?</value>
+	</data>
+  <data name="Edit" xml:space="preserve">
+		<value>Uredi</value>
+	</data>
+  <data name="Forget the values set by hand and classify this video again in the background." xml:space="preserve">
+		<value>Zaboravi ručno postavljene vrijednosti i ponovo klasificiraj ovaj video u pozadini.</value>
+	</data>
+  <data name="Back to automatic" xml:space="preserve">
+		<value>Nazad na automatsko</value>
+	</data>
+  <data name="Classify again" xml:space="preserve">
+		<value>Klasificiraj ponovo</value>
+	</data>
+  <data name="Type" xml:space="preserve">
+		<value>Tip</value>
+	</data>
+  <data name="Real people visible" xml:space="preserve">
+		<value>Vidljivi stvarni ljudi</value>
+	</data>
+  <data name="Projection" xml:space="preserve">
+		<value>Projekcija</value>
+	</data>
+  <data name="Stereo" xml:space="preserve">
+		<value>Stereo</value>
+	</data>
+  <data name="2D" xml:space="preserve">
+		<value>2D</value>
+	</data>
+  <data name="Mono" xml:space="preserve">
+		<value>Mono</value>
+	</data>
+  <data name="Side by side" xml:space="preserve">
+		<value>Jedan pored drugog</value>
+	</data>
+  <data name="Top-bottom" xml:space="preserve">
+		<value>Odozgo-odozdo</value>
+	</data>
+  <data name="Yes" xml:space="preserve">
+		<value>Da</value>
+	</data>
+  <data name="No" xml:space="preserve">
+		<value>Ne</value>
+	</data>
+  <data name="taken from the folder {0}" xml:space="preserve">
+		<value>preuzeto iz mape {0}</value>
+	</data>
+  <data name="entered manually" xml:space="preserve">
+		<value>ručno uneseno</value>
+	</data>
+  <data name="file name" xml:space="preserve">
+		<value>naziv datoteke</value>
+	</data>
+  <data name="folder names" xml:space="preserve">
+		<value>nazivi mapa</value>
+	</data>
+  <data name="video metadata" xml:space="preserve">
+		<value>metapodaci videa</value>
+	</data>
+  <data name="library data" xml:space="preserve">
+		<value>podaci biblioteke</value>
+	</data>
+  <data name="image analysis" xml:space="preserve">
+		<value>analiza slike</value>
+	</data>
+  <data name="AI" xml:space="preserve">
+		<value>AI</value>
+	</data>
+  <data name="Show only videos of this type" xml:space="preserve">
+		<value>Prikaži samo video zapise ovog tipa</value>
+	</data>
+  <data name="All types" xml:space="preserve">
+		<value>Svi tipovi</value>
+	</data>
+  <data name="Episodes" xml:space="preserve">
+		<value>Epizode</value>
+	</data>
+  <data name="Movies" xml:space="preserve">
+		<value>Filmovi</value>
+	</data>
+  <data name="Short videos" xml:space="preserve">
+		<value>Kratki videozapisi</value>
+	</data>
+  <data name="Own recordings" xml:space="preserve">
+		<value>Vlastite snimke</value>
+	</data>
+  <data name="Documentaries" xml:space="preserve">
+		<value>Dokumentarci</value>
+	</data>
+  <data name="Not adult" xml:space="preserve">
+		<value>Nije za odrasle</value>
+	</data>
+  <data name="Not classified" xml:space="preserve">
+		<value>Nije klasificirano</value>
+	</data>
+  <data name="Classifying: {0} / {1}" xml:space="preserve">
+		<value>Klasificiram: {0} / {1}</value>
+	</data>
+  <data name="Folders in which all classified videos agree" xml:space="preserve">
+		<value>Mape u kojima se svi klasificirani video zapisi slažu</value>
+	</data>
+  <data name="All videos" xml:space="preserve">
+		<value>Svi video zapisi</value>
+	</data>
+  <data name="and {0} more folders" xml:space="preserve">
+		<value>i još {0} mapa</value>
+	</data>
+  <data name="Classify the videos again" xml:space="preserve">
+		<value>Ponovo klasificiraj video zapise</value>
+	</data>
+  <data name="The videos of '{0}' are classified again in the background." xml:space="preserve">
+		<value>Video zapisi iz '{0}' se ponovo klasificiraju u pozadini.</value>
+	</data>
+  <data name="Video classification" xml:space="preserve">
+		<value>Klasifikacija video zapisa</value>
+	</data>
+  <data name="Videos are sorted by type (episode, movie, short video, own recording), documentary, animation, adult, real people and 2D/VR. File and folder names, video metadata and what the library already knows are used." xml:space="preserve">
+		<value>Video zapisi se sortiraju po tipu (epizoda, film, kratki video, vlastita snimka), dokumentarac, animacija, za odrasle, stvarni ljudi i 2D/VR. Koriste se nazivi datoteka i mapa, metapodaci videa i ono što biblioteka već zna.</value>
+	</data>
+  <data name="Folder verdict from this many matching videos" xml:space="preserve">
+		<value>Presuda mape iz ovog broja odgovarajućih video zapisa</value>
+	</data>
+  <data name="When this many classified videos below a folder all agree (e.g. all movies) and none disagrees, the folder's other videos get the same value. Recommended: 7 to 10." xml:space="preserve">
+		<value>Kada se ovaj broj klasificiranih video zapisa ispod mape svi slažu (npr. svi filmovi) i nijedan se ne protivi, ostali video zapisi u mapi dobijaju istu vrijednost. Preporučeno: 7 do 10.</value>
+	</data>
+  <data name="Own terms (studios, folder names): file {0}, same format as the built-in list." xml:space="preserve">
+		<value>Vlastiti pojmovi (studiji, nazivi mapa): datoteka {0}, isti format kao ugrađena lista.</value>
+	</data>
+  <data name="Classify all videos again" xml:space="preserve">
+		<value>Ponovo klasificiraj sve video zapise</value>
+	</data>
+  <data name="{0} videos are classified again in the background." xml:space="preserve">
+		<value>{0} video zapisa se ponovo klasificira u pozadini.</value>
+	</data>
+  <data name="Videos skipped because the folder verdict already covers them: {0}" xml:space="preserve">
+		<value>Video zapisi preskočeni jer ih presuda mape već pokriva: {0}</value>
+	</data>
+  <data name="Analyzing frames: {0} videos ({1} skipped)" xml:space="preserve">
+		<value>Analiziram kadrove: {0} video zapisa ({1} preskočeno)</value>
+	</data>
+  <data name="Looks at 8 frames of every video whose type is still open (people, animation, adult, VR). Stops early in a folder once enough videos agree." xml:space="preserve">
+		<value>Pregleda 8 kadrova svakog videa čiji je tip još otvoren (ljudi, animacija, za odrasle, VR). Rano se zaustavlja u mapi kada se dovoljno video zapisa složi.</value>
+	</data>
+  <data name="Analyze frames" xml:space="preserve">
+		<value>Analiziraj kadrove</value>
+	</data>
+  <data name="Analyze frames automatically after indexing" xml:space="preserve">
+		<value>Automatski analiziraj kadrove nakon indeksiranja</value>
+	</data>
+  <data name="Otherwise start it with 'Analyze frames' on the Videos page. It takes a few seconds per video; everything stays on this PC." xml:space="preserve">
+		<value>U suprotnom ga pokrenite s 'Analiziraj kadrove' na stranici Video zapisi. Traje nekoliko sekundi po videu; sve ostaje na ovom PC-ju.</value>
+	</data>
+  <data name="Adult content detection (optional)" xml:space="preserve">
+		<value>Detekcija sadržaja za odrasle (opcionalno)</value>
+	</data>
+  <data name="Improves the adult classification of videos. Without it, the content search model (CLIP) is used." xml:space="preserve">
+		<value>Poboljšava klasifikaciju video zapisa za odrasle. Bez toga se koristi model za pretragu sadržaja (CLIP).</value>
+	</data>
+  <data name="Download ({0} MB)" xml:space="preserve">
+		<value>Preuzmi ({0} MB)</value>
+	</data>
+  <data name="Adult content detection: Falconsai nsfw_image_detection (Apache-2.0)." xml:space="preserve">
+		<value>Detekcija sadržaja za odrasle: Falconsai nsfw_image_detection (Apache-2.0).</value>
+	</data>
+  <data name="Adult content detection installed. It is used the next time frames are analyzed." xml:space="preserve">
+		<value>Detekcija sadržaja za odrasle instalirana. Koristit će se sljedeći put kada se analiziraju kadrovi.</value>
+	</data>
+  <data name="Ask the AI model about videos that are still open" xml:space="preserve">
+		<value>Pitaj AI model o video zapisima koji su još otvoreni</value>
+	</data>
+  <data name="Runs with 'Analyze frames', only for what names, metadata and frames left open. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
+		<value>Radi s 'Analiziraj kadrove', samo za ono što su nazivi, metapodaci i kadrovi ostavili otvorenim. Šalje naziv datoteke, mape i pronađene činjenice kao tekst, bez slika. S online modelom, imena izvođača se izostavljaju.</value>
+	</data>
+  <data name="Ignored - click to restore this face" xml:space="preserve">
+		<value>Ignorisano - kliknite da vratite ovo lice</value>
+	</data>
+  <data name="Face ignored." xml:space="preserve">
+		<value>Lice ignorisano.</value>
+	</data>
+  <data name="Undo" xml:space="preserve">
+		<value>Poništi</value>
+	</data>
+  <data name="Ignored faces ({0})" xml:space="preserve">
+		<value>Ignorisana lica ({0})</value>
+	</data>
+  <data name="Ignored" xml:space="preserve">
+		<value>Ignorisano</value>
+	</data>
+  <data name="The face is unknown again and can be named." xml:space="preserve">
+		<value>Lice je ponovo nepoznato i može se imenovati.</value>
+	</data>
+  <data name="double-click to show the person" xml:space="preserve">
+		<value>dvoklik za prikaz osobe</value>
+	</data>
+  <data name="Unknown error" xml:space="preserve">
+		<value>Nepoznata greška</value>
+	</data>
+  <data name="The AI model could not be started: {0} Check the model on the page 'AI and models'." xml:space="preserve">
+		<value>AI model nije mogao biti pokrenut: {0} Provjerite model na stranici 'AI i modeli'.</value>
+	</data>
+  <data name="All collections are hidden by the category filter on the Collections page." xml:space="preserve">
+		<value>Sve kolekcije su sakrivene filterom kategorije na stranici Kolekcije.</value>
+	</data>
+  <data name="Status" xml:space="preserve">
+		<value>Status</value>
+	</data>
+  <data name="Analyzed: faces and content search computed on this PC. Recognized: title found by the AI and the web search." xml:space="preserve">
+		<value>Analizirano: lica i pretraga sadržaja izračunati na ovom PC-ju. Prepoznato: naslov pronađen od strane AI-ja i web pretrage.</value>
+	</data>
+  <data name="Analyzed: faces and content search are ready" xml:space="preserve">
+		<value>Analizirano: lica i pretraga sadržaja su spremni</value>
+	</data>
+  <data name="Not analyzed yet" xml:space="preserve">
+		<value>Još nije analizirano</value>
+	</data>
+  <data name="Recognized and confirmed" xml:space="preserve">
+		<value>Prepoznato i potvrđeno</value>
+	</data>
+  <data name="Recognized, not confirmed yet" xml:space="preserve">
+		<value>Prepoznato, još nije potvrđeno</value>
+	</data>
+  <data name="Not recognized yet" xml:space="preserve">
+		<value>Još nije prepoznato</value>
+	</data>
+  <data name="AI (frames)" xml:space="preserve">
+		<value>AI (kadrovi)</value>
+	</data>
+  <data name="Show frames of videos that are still open to the AI model" xml:space="preserve">
+		<value>Prikaži kadrove video zapisa koji su još otvoreni AI modelu</value>
+	</data>
+  <data name="Last step of 'Analyze frames': 4 frames per video, only with a model on this PC. The model then starts with image input and needs more graphics memory." xml:space="preserve">
+		<value>Posljednji korak 'Analiziraj kadrove': 4 kadra po videu, samo s modelom na ovom PC-ju. Model tada počinje s unosom slika i treba više grafičke memorije.</value>
+	</data>
+  <data name="The configured AI model cannot read images." xml:space="preserve">
+		<value>Konfigurisani AI model ne može čitati slike.</value>
+	</data>
+  <data name="Always" xml:space="preserve">
+		<value>Uvijek</value>
+	</data>
+  <data name="Auto" xml:space="preserve">
+		<value>Automatski</value>
+	</data>
+  <data name="Classify this video again in the background." xml:space="preserve">
+		<value>Ponovo klasificiraj ovaj video u pozadini.</value>
+	</data>
+  <data name="Auto: the app decides. Anything else is set by hand; the other values stay automatic." xml:space="preserve">
+		<value>Automatski: aplikacija odlučuje. Bilo šta drugo je ručno postavljeno; ostale vrijednosti ostaju automatske.</value>
+	</data>
+  <data name="Show the adult flag" xml:space="preserve">
+		<value>Prikaži oznaku za odrasle</value>
+	</data>
+  <data name="From 80 % likelihood" xml:space="preserve">
+		<value>Od 80 % vjerovatnoće</value>
+	</data>
+  <data name="Only affects the display in the video details and badges. With 'From 80 % likelihood', a value you set by hand is always shown." xml:space="preserve">
+		<value>Utiče samo na prikaz u detaljima videa i oznakama. S 'Od 80 % vjerovatnoće', vrijednost koju ste ručno postavili uvijek se prikazuje.</value>
+	</data>
+  <data name="Only with" xml:space="preserve">
+		<value>Samo s</value>
+	</data>
+  <data name="Show all" xml:space="preserve">
+		<value>Prikaži sve</value>
+	</data>
+  <data name="Only collections whose videos contain all chosen classifications" xml:space="preserve">
+		<value>Samo kolekcije čiji video zapisi sadrže sve odabrane klasifikacije</value>
+	</data>
+  <data name="No collection in the shown categories contains all chosen classifications." xml:space="preserve">
+		<value>Nijedna kolekcija u prikazanim kategorijama ne sadrži sve odabrane klasifikacije.</value>
+	</data>
+  <data name="Copy image" xml:space="preserve">
+		<value>Kopiraj sliku</value>
+	</data>
+  <data name="Copy image to clipboard" xml:space="preserve">
+		<value>Kopiraj sliku u međuspremnik</value>
+	</data>
+  <data name="Image copied to clipboard." xml:space="preserve">
+		<value>Slika kopirana u međuspremnik.</value>
+	</data>
+  <data name="The image could not be copied." xml:space="preserve">
+		<value>Slika nije mogla biti kopirana.</value>
+	</data>
+  <data name="An error occurred: {0}" xml:space="preserve">
+		<value>Došlo je do greške: {0}</value>
+	</data>
+  <data name="Details are in the error log:" xml:space="preserve">
+		<value>Detalji su u logu grešaka:</value>
+	</data>
+  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
+		<value>SmartMediaOrganizer se mora zatvoriti zbog greške: {0}</value>
+	</data>
+</root>
