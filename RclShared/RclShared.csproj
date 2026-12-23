@@ -41,4 +41,7 @@
 		</EmbeddedResource>
 	</ItemGroup>
 
+	<!-- Doppelte resx-Keys (auch free/Free) sind ein Build-Fehler: RESX001 -->
+	<Import Project="UniqueResxKeys.targets" />
+
 </Project>

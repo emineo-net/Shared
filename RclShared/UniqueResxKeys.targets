@@ -1,0 +1,54 @@
+<Project>
+	<!--
+		Resx keys must be unique, ignoring case: .NET treats "free" and "Free" as the same key and drops one of them.
+		The build only reports that as warning MSB3568, and only until the next build. This check is an error and
+		fails until the duplicate is gone. It runs only when a .resx file has changed.
+	-->
+	<UsingTask TaskName="CheckUniqueResxKeys" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+		<ParameterGroup>
+			<Files ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+		</ParameterGroup>
+		<Task>
+			<Using Namespace="System.Collections.Generic" />
+			<Using Namespace="System.Xml" />
+			<Using Namespace="System.Xml.Linq" />
+			<Code Type="Fragment" Language="cs"><![CDATA[
+				foreach (var file in Files)
+				{
+					var path = file.GetMetadata("FullPath");
+					var seen = new Dictionary<string, XElement>(StringComparer.OrdinalIgnoreCase);
+					foreach (var data in XDocument.Load(path, LoadOptions.SetLineInfo).Root.Elements("data"))
+					{
+						var key = (string)data.Attribute("name") ?? "";
+						XElement first;
+						if (seen.TryGetValue(key, out first))
+						{
+							Log.LogError(null, "RESX001", null, path, ((IXmlLineInfo)data).LineNumber, 0, 0, 0,
+								"Duplicate key '{0}': line {1} already has '{2}'. Keys must be unique, ignoring case.",
+								key, ((IXmlLineInfo)first).LineNumber, (string)first.Attribute("name"));
+						}
+						else
+						{
+							seen.Add(key, data);
+						}
+					}
+				}
+
+				// Without this the target would go on and write the stamp file.
+				Success = !Log.HasLoggedErrors;
+			]]></Code>
+		</Task>
+	</UsingTask>
+
+	<Target Name="CheckUniqueResxKeys"
+	        BeforeTargets="PrepareResources"
+	        Condition="'$(DesignTimeBuild)' != 'true'"
+	        Inputs="@(EmbeddedResource->WithMetadataValue('Extension', '.resx'));$(MSBuildThisFileFullPath)"
+	        Outputs="$(IntermediateOutputPath)UniqueResxKeys.stamp">
+		<CheckUniqueResxKeys Files="@(EmbeddedResource->WithMetadataValue('Extension', '.resx'))" />
+		<Touch Files="$(IntermediateOutputPath)UniqueResxKeys.stamp" AlwaysCreate="true" />
+		<ItemGroup>
+			<FileWrites Include="$(IntermediateOutputPath)UniqueResxKeys.stamp" />
+		</ItemGroup>
+	</Target>
+</Project>

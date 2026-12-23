@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>No Windows ZIP found in llama-server release.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Choose the language used for the app interface.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Restart the app to apply the language change.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Language</value>
   </data>
   <data name="LLM Engine">
     <value>LLM Engine</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Save failed: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Blocked by WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Captcha challenge</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Empty or short content</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Geo blocked</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>JavaScript required</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Network error</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Rate limited</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Unknown error</value>
   </data>
   <data name="Selected job">
     <value>Selected job</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Setup</value>
   </data>
-  <data name="SetupTitle">
-    <value>Setup</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Configure the language, models, and API usage.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Already in CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Download failed</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filter by category (you must have tagged your pages to do this)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>General model</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Configure the general-purpose model used for analysis and writing.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Coder model</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Configure the coding model.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Download and configure the local llama-server required for GGUF models.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Download llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Select existing file</value>
   </data>
-  <data name="StatusReady">
-    <value>Ready</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Setup incomplete</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Missing</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Restart now</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Local (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Download default model ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Select own GGUF model</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>API base URL</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API key (optional)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>API model name</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Privacy:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>the configured API provider</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Model storage location</value>
   </data>
   <data name="Change">
     <value>Change</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Custom model directory</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Reset to default</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Default:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>API usage</value>
   </data>
   <data name="Reset">
     <value>Reset</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Token usage recorded for API model requests.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Model</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Requests</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Prompt tokens</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Completion tokens</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Total tokens</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Total</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server installed.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>llama-server path saved.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>General model downloaded.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Coder model downloaded.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Model path saved.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Model directory changed to {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Model directory reset to default.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>API usage reset.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Restart failed: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Language changed. Restart the app to apply it.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,8 +1753,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Yes. Updates within the current major version (1.x) are</value>
   </data>
-  <data name="Free">
-    <value>Free</value>
+  <data name="free of charge">
+    <value>free of charge</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Should a new major version ever appear, we will inform you in advance by email.</value>
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Please choose a subject.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>The site is limiting requests (HTTP 429). Please wait a while and try again.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn blocks automated access. Please open the ad in your browser and paste its text.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>The site requires a captcha. Please open the ad in your browser and paste its text.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>The site denied access (HTTP 403). Please open the ad in your browser and paste its text.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>The page contains too little text. Please check the URL or paste the ad text manually.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>The site returned an error (HTTP {0}). Please check the URL or try again later.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>The page could not be loaded: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>The page content could not be read: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3518,13 +3497,13 @@
 		<value>Collection added. Its images and videos are being indexed.</value>
 	</data>
   <data name="Rescanning '{0}'..." xml:space="preserve">
-		<value>Rescanning "{0}"...</value>
+		<value>Rescanning '{0}'...</value>
 	</data>
   <data name="A category with this name already exists." xml:space="preserve">
 		<value>A category with this name already exists.</value>
 	</data>
   <data name="Delete the category '{0}'? Its collections stay and become uncategorized." xml:space="preserve">
-		<value>Delete the category "{0}"? Its collections stay and become uncategorized.</value>
+		<value>Delete the category '{0}'? Its collections stay and become uncategorized.</value>
 	</data>
   <data name="Last check: {0}" xml:space="preserve">
 		<value>Last check: {0}</value>
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>The full version removes these limits. Everything already in your library stays available either way.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>English, German, Russian, Arabic and Chinese (Traditional) UI</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Hide until the next start</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Optional</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Download the AI components</value>
@@ -3881,7 +3857,7 @@
 		<value>Classify the videos again</value>
 	</data>
   <data name="The videos of '{0}' are classified again in the background." xml:space="preserve">
-		<value>The videos of "{0}" are classified again in the background.</value>
+		<value>The videos of '{0}' are classified again in the background.</value>
 	</data>
   <data name="Video classification" xml:space="preserve">
 		<value>Video classification</value>
@@ -4517,7 +4493,7 @@
 		<value>Show more ({0} of {1})</value>
 	</data>
   <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces in these files are lost." xml:space="preserve">
-		<value>Remove "{0}" from the library? Files on disk are not touched; names given to faces in these files are lost.</value>
+		<value>Remove '{0}' from the library? Files on disk are not touched; names given to faces in these files are lost.</value>
 	</data>
   <data name="Images and videos" xml:space="preserve">
 		<value>Images and videos</value>
@@ -4597,8 +4573,8 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Face suggestions updated.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
-		<value>File name</value>
+  <data name="Filename" xml:space="preserve">
+		<value>Filename</value>
 	</data>
   <data name="Date created" xml:space="preserve">
 		<value>Date created</value>
@@ -4766,7 +4742,7 @@
 		<value>{0} photos assigned to {1}. Searching for more...</value>
 	</data>
   <data name="'{0}' exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. '{2}'." xml:space="preserve">
-		<value>"{0}" exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. "{2}".</value>
+		<value>'{0}' exists already. The same name means the same person - merge {1} into {0}? Otherwise choose another name, e.g. '{2}'.</value>
 	</data>
   <data name="Saved." xml:space="preserve">
 		<value>Saved.</value>
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} videos: {1} accepted, {2} unconfirmed, {3} failed.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>The API URL is missing.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} could not be loaded: no source delivered a file with the expected size and checksum.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>API endpoint not reachable or configuration invalid.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Baby (0-2)</value>

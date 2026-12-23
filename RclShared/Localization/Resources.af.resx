@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Geen Windows ZIP in llama-server-vrystelling gevind nie.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Kies die taal wat vir die programkoppelvlak gebruik word.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Herbegin die program om die taalverandering toe te pas.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Taal</value>
   </data>
   <data name="LLM Engine">
     <value>LLM-enjin</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Stoor het misluk: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Deur WAF geblokkeer</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Captcha-uitdaging</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Leë of kort inhoud</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Geografies geblokkeer</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>JavaScript vereis</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Netwerkfout</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Tempo beperk</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Onbekende fout</value>
   </data>
   <data name="Selected job">
     <value>Gekose werk</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Opstelling</value>
   </data>
-  <data name="SetupTitle">
-    <value>Opstelling</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Konfigureer die taal, modelle en API-gebruik.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Reeds in CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Aflaai het misluk</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtreer volgens kategorie (jy moet jou bladsye gemerk het om dit te doen)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Algemene model</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Konfigureer die algemene model wat vir analise en skryfwerk gebruik word.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Coder-model</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Konfigureer die koderingmodel.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Laai af en konfigureer die plaaslike llama-server wat vir GGUF-modelle vereis word.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Laai llama-server af</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Kies bestaande lêer</value>
   </data>
-  <data name="StatusReady">
-    <value>Gereed</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Opstelling onvoltooi</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Ontbreek</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Herbegin nou</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Plaaslik (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Laai verstekmodel af ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Kies eie GGUF-model</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>API-basis-URL</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API-sleutel (opsioneel)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>API-modelnaam</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Privaatheid:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Soekversoeke, lêername en metadata word na {0} gestuur. Hersien daardie verskaffer se privaatheidsbeleid.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>die gekonfigureerde API-verskaffer</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Modelbergingligging</value>
   </data>
   <data name="Change">
     <value>Verander</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Pasgemaakte modelgids</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Herstel na verstek</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Verstek:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>API-gebruik</value>
   </data>
   <data name="Reset">
     <value>Herstel</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Tokengebruik wat vir API-modelversoeke aangeteken is.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Model</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Versoeke</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Opdragtokens</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Voltooiingstokens</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Totale tokens</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Totaal</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server geïnstalleer.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>llama-server-pad gestoor.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Algemene model afgelaai.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Coder-model afgelaai.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Modelpad gestoor.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Modelgids verander na {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Modelgids herstel na verstek.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>API-gebruik herstel.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Herbegin het misluk: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Taal verander. Herbegin die program om dit toe te pas.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,8 +1753,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Ja. Opdaterings binne die huidige hoofweergawe (1.x) is</value>
   </data>
-  <data name="Free">
-    <value>Gratis</value>
+  <data name="free of charge">
+    <value>gratis</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Sou 'n nuwe hoofweergawe ooit verskyn, sal ons jou vooraf per e-pos inlig.</value>
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Kies asseblief 'n onderwerp.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Die webwerf beperk versoeke (HTTP 429). Wag asseblief 'n rukkie en probeer weer.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn blokkeer geoutomatiseerde toegang. Maak die advertensie asseblief in jou blaaier oop en plak sy teks.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Die webwerf vereis 'n captcha. Maak die advertensie asseblief in jou blaaier oop en plak sy teks.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Die webwerf word deur {0} beskerm en blokkeer geoutomatiseerde toegang. Maak die advertensie asseblief in jou blaaier oop en plak sy teks.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Die webwerf het toegang geweier (HTTP 403). Maak die advertensie asseblief in jou blaaier oop en plak sy teks.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Die bladsy werk net met JavaScript en kan nie outomaties gelees word nie. Maak die advertensie asseblief in jou blaaier oop en plak sy teks.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Die bladsy bevat te min teks. Kontroleer asseblief die URL of plak die advertensiete teks handmatig.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Die webwerf het 'n fout teruggegee (HTTP {0}). Kontroleer asseblief die URL of probeer later weer.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Die bladsy kon nie gelaai word nie: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Die bladsy-inhoud kon nie gelees word nie: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Die volle weergawe verwyder hierdie perke. Alles wat reeds in jou biblioteek is, bly in elk geval beskikbaar.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Engels, Duits, Russies, Arabies en Chinees (Tradisioneel) koppelvlak</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Verberg tot die volgende begin</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Opsioneel</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Laai die KI-komponente af</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
     <value>Gesigsvoorstelle opgedateer.</value>
   </data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
     <value>Lêernaam</value>
   </data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
     <value>{0} video's: {1} aanvaar, {2} onbevestig, {3} misluk.</value>
   </data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
     <value>Die API-URL ontbreek.</value>
   </data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
   </data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
     <value>{0} kon nie gelaai word nie: geen bron het 'n lêer met die verwagte grootte en kontrolesom gelewer nie.</value>
-  </data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-    <value>API-eindpunt nie bereikbaar nie of konfigurasie ongeldig.</value>
   </data>
   <data name="Baby (0-2)" xml:space="preserve">
     <value>Baba (0-2)</value>

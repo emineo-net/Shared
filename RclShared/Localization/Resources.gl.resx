@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Non se atopou ningún ZIP para Windows na versión publicada de llama-server.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Elixa a lingua da interface da aplicación.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Reinicie a aplicación para aplicar o cambio de lingua.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Lingua</value>
   </data>
   <data name="LLM Engine">
     <value>Motor LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Non se puido gardar: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Bloqueado por un WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Comprobación captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Contido baleiro ou curto</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Bloqueo xeográfico</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Precisa JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Erro de rede</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Límite de solicitudes</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Erro descoñecido</value>
   </data>
   <data name="Selected job">
     <value>Oferta seleccionada</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Configuración</value>
   </data>
-  <data name="SetupTitle">
-    <value>Configuración</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Configure a lingua, os modelos e o uso da API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Xa no CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Fallou a descarga</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtrar por categoría (para iso debe ter etiquetadas as súas páxinas)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Modelo xeral</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Configure o modelo de uso xeral para a análise e a redacción.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Modelo Coder</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Configure o modelo de programación.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Descargue e configure o llama-server local, necesario para os modelos GGUF.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Descargar llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Seleccionar ficheiro existente</value>
   </data>
-  <data name="StatusReady">
-    <value>Listo</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Configuración incompleta</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Falta</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Reiniciar agora</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Local (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Descargar modelo predeterminado ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Seleccionar modelo GGUF propio</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>URL base da API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>Clave de API (opcional)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Nome do modelo da API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Privacidade:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>As buscas, os nomes dos ficheiros e os metadatos envíanse a {0}. Revise a política de privacidade dese provedor.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>o provedor de API configurado</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Localización dos modelos</value>
   </data>
   <data name="Change">
     <value>Cambiar</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Cartafol de modelos personalizado</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Restablecer o predeterminado</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Predeterminado:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Uso da API</value>
   </data>
   <data name="Reset">
     <value>Restablecer</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Uso de tokens rexistrado nas solicitudes a modelos por API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Modelo</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Solicitudes</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Tokens de entrada</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Tokens de saída</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Tokens totais</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Total</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server instalado.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>Ruta de llama-server gardada.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Modelo xeral descargado.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Modelo Coder descargado.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Ruta do modelo gardada.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>O cartafol de modelos cambiouse a {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Restableceuse o cartafol de modelos predeterminado.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>Uso da API restablecido.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Fallou o reinicio: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Lingua cambiada. Reinicie a aplicación para aplicar o cambio.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,8 +1753,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Si. As actualizacións dentro da versión principal actual (1.x) son</value>
   </data>
-  <data name="Free">
-    <value>Gratis</value>
+  <data name="free of charge">
+    <value>gratis</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Se algún día aparece unha nova versión principal, informarémolo con antelación por correo electrónico.</value>
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Elixa un asunto.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>O sitio limita as solicitudes (HTTP 429). Agarde un tempo e ténteo de novo.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn bloquea o acceso automatizado. Abra a oferta no navegador e pegue o texto.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>O sitio pide un captcha. Abra a oferta no navegador e pegue o texto.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>O sitio está protexido por {0} e bloquea o acceso automatizado. Abra a oferta no navegador e pegue o texto.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>O sitio denegou o acceso (HTTP 403). Abra a oferta no navegador e pegue o texto.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>A páxina só funciona con JavaScript e non se pode ler automaticamente. Abra a oferta no navegador e pegue o texto.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>A páxina contén moi pouco texto. Comprobe o URL ou pegue manualmente o texto da oferta.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>O sitio devolveu un erro (HTTP {0}). Comprobe o URL ou ténteo de novo máis tarde.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Non se puido cargar a páxina: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Non se puido ler o contido da páxina: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>A versión completa elimina estes límites. En calquera caso, todo o que xa está na súa biblioteca segue dispoñible.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Interface en inglés, alemán, ruso, árabe e chinés (tradicional)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Ocultar ata o próximo inicio</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Opcional</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Descargue os compoñentes de IA</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Suxestións de caras actualizadas.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Nome do ficheiro</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} vídeos: {1} aceptados, {2} sen confirmar, {3} fallados.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>Falta o URL da API.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>Non se puido cargar {0}: ningunha fonte forneceu un ficheiro co tamaño e a suma de verificación esperados.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>Non se pode acceder ao endpoint da API ou a configuración non é válida.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Bebé (0-2)</value>

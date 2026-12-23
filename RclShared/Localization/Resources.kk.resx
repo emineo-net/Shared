@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>llama-server шығарылымында Windows ZIP архиві табылмады.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Қолданба интерфейсінің тілін таңдаңыз.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Тіл өзгерісін қолдану үшін қолданбаны қайта іске қосыңыз.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Тіл</value>
   </data>
   <data name="LLM Engine">
     <value>LLM қозғалтқышы</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Сақтау сәтсіз аяқталды: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>WAF бұғаттады</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Captcha тексерісі</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Бос немесе қысқа мазмұн</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Географиялық бұғаттау</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>JavaScript қажет</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Желі қатесі</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Сұраулар саны шектелді</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Белгісіз қате</value>
   </data>
   <data name="Selected job">
     <value>Таңдалған вакансия</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Баптау</value>
   </data>
-  <data name="SetupTitle">
-    <value>Баптау</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Тілді, модельдерді және API пайдалануды баптаңыз.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Түйіндемеде бар: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Жүктеп алу сәтсіз аяқталды</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>санат бойынша сүзу (ол үшін беттеріңізге тег қойылуы керек)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Жалпы модель</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Талдау мен мәтін жазуға қолданылатын жалпы мақсаттағы модельді баптаңыз.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Кодер моделі</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Код жазу моделін баптаңыз.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>GGUF модельдеріне қажет жергілікті llama-server жүктеп алып, баптаңыз.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>llama-server жүктеп алу</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Бар файлды таңдау</value>
   </data>
-  <data name="StatusReady">
-    <value>Дайын</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Баптау аяқталмаған</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Жоқ</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Қазір қайта іске қосу</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Жергілікті (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Әдепкі модельді жүктеп алу ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Өз GGUF моделін таңдау</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>API базалық URL мекенжайы</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API кілті (міндетті емес)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>API моделінің атауы</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Құпиялылық:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Іздеу сұраулары, файл атаулары мен метадеректер {0} қызметіне жіберіледі. Сол провайдердің құпиялылық саясатымен танысыңыз.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>бапталған API провайдері</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Модельдерді сақтау орны</value>
   </data>
   <data name="Change">
     <value>Өзгерту</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Модельдердің өз қалтасы</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Әдепкіге қайтару</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Әдепкі:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>API пайдалану</value>
   </data>
   <data name="Reset">
     <value>Нөлдеу</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>API моделіне жіберілген сұраулардың токен шығыны.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Модель</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Сұраулар</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Промпт токендері</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Жауап токендері</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Барлық токендер</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Барлығы</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server орнатылды.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>llama-server жолы сақталды.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Жалпы модель жүктеп алынды.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Кодер моделі жүктеп алынды.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Модель жолы сақталды.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Модельдер қалтасы {0} болып өзгертілді.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Модельдер қалтасы әдепкіге қайтарылды.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>API пайдалану есебі нөлденді.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Қайта іске қосу сәтсіз аяқталды: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Тіл өзгертілді. Қолдану үшін қолданбаны қайта іске қосыңыз.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Иә. Ағымдағы негізгі нұсқа (1.x) ішіндегі жаңартулар</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>тегін</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Тақырыпты таңдаңыз.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Сайт сұрауларды шектеп жатыр (HTTP 429). Біраз күтіп, қайталап көріңіз.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn автоматты қатынасты бұғаттайды. Хабарландыруды браузерде ашып, мәтінін қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайт captcha талап етеді. Хабарландыруды браузерде ашып, мәтінін қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайт {0} арқылы қорғалған және автоматты қатынасты бұғаттайды. Хабарландыруды браузерде ашып, мәтінін қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайт қатынасқа тыйым салды (HTTP 403). Хабарландыруды браузерде ашып, мәтінін қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Бет тек JavaScript көмегімен жұмыс істейді және оны автоматты оқу мүмкін емес. Хабарландыруды браузерде ашып, мәтінін қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Бетте мәтін тым аз. URL мекенжайын тексеріңіз немесе хабарландыру мәтінін қолмен қойыңыз.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Сайт қате қайтарды (HTTP {0}). URL мекенжайын тексеріңіз немесе кейінірек қайталаңыз.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Бетті жүктеу мүмкін болмады: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Бет мазмұнын оқу мүмкін болмады: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Толық нұсқа бұл шектеулерді алып тастайды. Кітапханаңыздағының бәрі екі жағдайда да қолжетімді.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Интерфейс ағылшын, неміс, орыс, араб және қытай (дәстүрлі) тілдерінде</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Келесі іске қосуға дейін жасыру</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Міндетті емес</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>ЖИ компоненттерін жүктеп алыңыз</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Бет ұсыныстары жаңартылды.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Файл атауы</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} бейне: {1} қабылданды, {2} расталмаған, {3} сәтсіз.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>API URL мекенжайы жоқ.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} жүктелмеді: бірде-бір дереккөз күтілетін өлшемі мен бақылау сомасы бар файлды бермеді.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>API эндпоинты қолжетімсіз немесе конфигурация жарамсыз.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Сәби (0-2)</value>

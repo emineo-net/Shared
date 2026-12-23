@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>No s'ha trobat cap ZIP per a Windows a la versió publicada de llama-server.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Trieu la llengua de la interfície de l'aplicació.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Reinicieu l'aplicació per aplicar el canvi de llengua.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Llengua</value>
   </data>
   <data name="LLM Engine">
     <value>Motor LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>No s'ha pogut desar: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Bloquejat per un WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Verificació captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Contingut buit o massa curt</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Bloqueig geogràfic</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Requereix JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Error de xarxa</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Límit de sol·licituds</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Error desconegut</value>
   </data>
   <data name="Selected job">
     <value>Oferta seleccionada</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Configuració</value>
   </data>
-  <data name="SetupTitle">
-    <value>Configuració</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Configureu la llengua, els models i l'ús de l'API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Ja és al CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>La baixada ha fallat</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtra per categoria (cal que hàgiu etiquetat les pàgines)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Model general</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Configureu el model d'ús general per a l'anàlisi i la redacció.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Model Coder</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Configureu el model de programació.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Baixeu i configureu el llama-server local necessari per als models GGUF.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Baixa llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Selecciona un fitxer existent</value>
   </data>
-  <data name="StatusReady">
-    <value>A punt</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Configuració incompleta</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Falta</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Reinicia ara</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Local (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Baixa el model predeterminat ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Selecciona un model GGUF propi</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>URL base de l'API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>Clau d'API (opcional)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Nom del model de l'API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Privadesa:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Les cerques, els noms de fitxer i les metadades s'envien a {0}. Consulteu la política de privadesa d'aquest proveïdor.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>el proveïdor d'API configurat</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Ubicació dels models</value>
   </data>
   <data name="Change">
     <value>Canvia</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Carpeta de models personalitzada</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Restableix el valor predeterminat</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Predeterminat:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Ús de l'API</value>
   </data>
   <data name="Reset">
     <value>Restableix</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Ús de tokens registrat per a les sol·licituds a models d'API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Model</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Sol·licituds</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Tokens d'entrada</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Tokens de sortida</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Tokens totals</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Total</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>S'ha instal·lat llama-server.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>S'ha desat el camí de llama-server.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>S'ha baixat el model general.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>S'ha baixat el model Coder.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>S'ha desat el camí del model.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>La carpeta de models ha canviat a {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>S'ha restablert la carpeta de models predeterminada.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>S'ha restablert l'ús de l'API.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>No s'ha pogut reiniciar: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>S'ha canviat la llengua. Reinicieu l'aplicació per aplicar el canvi.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Sí. Les actualitzacions dins de la versió principal actual (1.x) són</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>gratuïtes</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Trieu un assumpte.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>El lloc web limita les sol·licituds (HTTP 429). Espereu una estona i torneu-ho a provar.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn bloqueja l'accés automatitzat. Obriu l'oferta al navegador i enganxeu-ne el text.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>El lloc web demana un captcha. Obriu l'oferta al navegador i enganxeu-ne el text.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>El lloc web està protegit per {0} i bloqueja l'accés automatitzat. Obriu l'oferta al navegador i enganxeu-ne el text.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>El lloc web ha denegat l'accés (HTTP 403). Obriu l'oferta al navegador i enganxeu-ne el text.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>La pàgina només funciona amb JavaScript i no es pot llegir automàticament. Obriu l'oferta al navegador i enganxeu-ne el text.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>La pàgina conté massa poc text. Comproveu l'URL o enganxeu manualment el text de l'oferta.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>El lloc web ha retornat un error (HTTP {0}). Comproveu l'URL o torneu-ho a provar més tard.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>No s'ha pogut carregar la pàgina: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>No s'ha pogut llegir el contingut de la pàgina: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>La versió completa elimina aquests límits. En qualsevol cas, tot el que ja és a la vostra biblioteca continua disponible.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Interfície en anglès, alemany, rus, àrab i xinès (tradicional)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Amaga fins al pròxim inici</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Opcional</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Baixeu els components d'IA</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>S'han actualitzat els suggeriments de cares.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Nom del fitxer</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} vídeos: {1} acceptats, {2} sense confirmar, {3} fallits.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>Falta l'URL de l'API.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>No s'ha pogut carregar {0}: cap font no ha proporcionat un fitxer amb la mida i la suma de verificació esperades.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>No es pot accedir al punt final de l'API o la configuració no és vàlida.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Nadó (0-2)</value>

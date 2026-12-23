@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>llama-server রিলিজে কোনো Windows ZIP পাওয়া যায়নি।</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>অ্যাপ ইন্টারফেসের জন্য ব্যবহৃত ভাষা নির্বাচন করুন।</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>ভাষা পরিবর্তন প্রয়োগ করতে অ্যাপটি পুনরায় চালু করুন।</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>ভাষা</value>
   </data>
   <data name="LLM Engine">
     <value>LLM ইঞ্জিন</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>সংরক্ষণ ব্যর্থ হয়েছে: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>WAF দ্বারা অবরুদ্ধ</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>ক্যাপচা চ্যালেঞ্জ</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>খালি বা সংক্ষিপ্ত কনটেন্ট</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>ভৌগোলিকভাবে অবরুদ্ধ</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>JavaScript প্রয়োজন</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>নেটওয়ার্ক ত্রুটি</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>রেট সীমিত</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>অজানা ত্রুটি</value>
   </data>
   <data name="Selected job">
     <value>নির্বাচিত চাকরি</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>সেটআপ</value>
   </data>
-  <data name="SetupTitle">
-    <value>সেটআপ</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>ভাষা, মডেল এবং API ব্যবহার কনফিগার করুন।</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>ইতিমধ্যে CV-তে: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>ডাউনলোড ব্যর্থ হয়েছে</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>বিভাগ অনুযায়ী ফিল্টার করুন (এটি করতে আপনাকে আপনার পৃষ্ঠাগুলো ট্যাগ করতে হবে)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>সাধারণ মডেল</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>বিশ্লেষণ এবং লেখার জন্য ব্যবহৃত সাধারণ-উদ্দেশ্য মডেল কনফিগার করুন।</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>কোডার মডেল</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>কোডিং মডেল কনফিগার করুন।</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>GGUF মডেলের জন্য প্রয়োজনীয় স্থানীয় llama-server ডাউনলোড ও কনফিগার করুন।</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>llama-server ডাউনলোড করুন</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>বিদ্যমান ফাইল নির্বাচন করুন</value>
   </data>
-  <data name="StatusReady">
-    <value>প্রস্তুত</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>সেটআপ অসম্পূর্ণ</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>অনুপস্থিত</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>এখনই পুনরায় চালু করুন</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>স্থানীয় (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>ডিফল্ট মডেল ডাউনলোড করুন ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>নিজের GGUF মডেল নির্বাচন করুন</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>API বেস URL</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API কী (ঐচ্ছিক)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>API মডেলের নাম</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>গোপনীয়তা:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>অনুসন্ধান অনুরোধ, ফাইলের নাম এবং মেটাডেটা {0}-এ পাঠানো হয়। সেই প্রদানকারীর গোপনীয়তা নীতি পর্যালোচনা করুন।</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>কনফিগার করা API প্রদানকারী</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>মডেল সংরক্ষণের স্থান</value>
   </data>
   <data name="Change">
     <value>পরিবর্তন করুন</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>কাস্টম মডেল ডিরেক্টরি</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>ডিফল্টে রিসেট করুন</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>ডিফল্ট:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>API ব্যবহার</value>
   </data>
   <data name="Reset">
     <value>রিসেট করুন</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>API মডেল অনুরোধের জন্য রেকর্ড করা টোকেন ব্যবহার।</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>মডেল</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>অনুরোধ</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>প্রম্পট টোকেন</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>সম্পন্নকরণ টোকেন</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>মোট টোকেন</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>মোট</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server ইনস্টল হয়েছে।</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>llama-server পাথ সংরক্ষিত হয়েছে।</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>সাধারণ মডেল ডাউনলোড হয়েছে।</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>কোডার মডেল ডাউনলোড হয়েছে।</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>মডেল পাথ সংরক্ষিত হয়েছে।</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>মডেল ডিরেক্টরি {0}-এ পরিবর্তিত হয়েছে।</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>মডেল ডিরেক্টরি ডিফল্টে রিসেট হয়েছে।</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>API ব্যবহার রিসেট হয়েছে।</value>
   </data>
   <data name="Restart failed: {0}">
     <value>পুনরায় চালু করা ব্যর্থ হয়েছে: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>ভাষা পরিবর্তিত হয়েছে। এটি প্রয়োগ করতে অ্যাপটি পুনরায় চালু করুন।</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>হ্যাঁ। বর্তমান প্রধান সংস্করণের (1.x) মধ্যে আপডেটগুলো</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>বিনামূল্যে</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>অনুগ্রহ করে একটি বিষয় বেছে নিন।</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>সাইটটি অনুরোধ সীমিত করছে (HTTP 429)। অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করে আবার চেষ্টা করুন।</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn স্বয়ংক্রিয় অ্যাক্সেস অবরুদ্ধ করে। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>সাইটটির একটি ক্যাপচা প্রয়োজন। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>সাইটটি {0} দ্বারা সুরক্ষিত এবং স্বয়ংক্রিয় অ্যাক্সেস অবরুদ্ধ করে। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>সাইটটি অ্যাক্সেস অস্বীকার করেছে (HTTP 403)। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>পৃষ্ঠাটি শুধুমাত্র JavaScript দিয়ে কাজ করে এবং স্বয়ংক্রিয়ভাবে পড়া যায় না। অনুগ্রহ করে ব্রাউজারে বিজ্ঞাপনটি খুলে তার টেক্সট পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>পৃষ্ঠাটিতে খুব কম টেক্সট রয়েছে। অনুগ্রহ করে URL পরীক্ষা করুন বা বিজ্ঞাপনের টেক্সট ম্যানুয়ালি পেস্ট করুন।</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>সাইটটি একটি ত্রুটি ফেরত দিয়েছে (HTTP {0})। অনুগ্রহ করে URL পরীক্ষা করুন বা পরে আবার চেষ্টা করুন।</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>পৃষ্ঠাটি লোড করা যায়নি: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>পৃষ্ঠার কনটেন্ট পড়া যায়নি: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>পূর্ণ সংস্করণ এই সীমাগুলো সরিয়ে দেয়। যেভাবেই হোক আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>জার্মান, ইংরেজি, রুশ, আরবি এবং চীনা (ঐতিহ্যবাহী) UI</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>পরবর্তী শুরুর আগ পর্যন্ত লুকান</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>ঐচ্ছিক</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>AI উপাদানগুলো ডাউনলোড করুন</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>মুখের প্রস্তাব হালনাগাদ হয়েছে।</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>ফাইলের নাম</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0}টি ভিডিও: {1}টি গৃহীত, {2}টি অনিশ্চিত, {3}টি ব্যর্থ।</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>API URL নেই।</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} লোড করা যায়নি: কোনো উৎস প্রত্যাশিত আকার ও চেকসামসহ ফাইল সরবরাহ করেনি।</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>API এন্ডপয়েন্টে পৌঁছানো যাচ্ছে না বা কনফিগারেশন অবৈধ।</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>শিশু (0-2)</value>

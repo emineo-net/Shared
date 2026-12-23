@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Nuk u gjet ZIP për Windows në versionin e llama-server.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Zgjidhni gjuhën e përdorur për ndërfaqen e aplikacionit.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Rinisni aplikacionin për të aplikuar ndryshimin e gjuhës.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Gjuha</value>
   </data>
   <data name="LLM Engine">
     <value>Motori LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Ruajtja dështoi: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Bllokuar nga WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Sfidë Captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Përmbajtje bosh ose e shkurtër</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Bllokuar gjeografikisht</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Kërkohet JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Gabim rrjeti</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>I kufizuar nga norma</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Gabim i panjohur</value>
   </data>
   <data name="Selected job">
     <value>Puna e zgjedhur</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Konfigurimi</value>
   </data>
-  <data name="SetupTitle">
-    <value>Konfigurimi</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Konfiguro gjuhën, modelet dhe përdorimin e API-së.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Tashmë në CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Shkarkimi dështoi</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtro sipas kategorisë (duhet të keni etiketuar faqet tuaja për ta bërë këtë)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Modeli i përgjithshëm</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Konfiguro modelin e përgjithshëm të përdorur për analizë dhe shkrim.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Modeli Programues</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Konfiguro modelin e programimit.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Shkarko dhe konfiguro llama-server lokal të nevojshëm për modelet GGUF.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Shkarko llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Zgjidh skedar ekzistues</value>
   </data>
-  <data name="StatusReady">
-    <value>Gati</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Konfigurim i paplotë</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Mungon</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Rinisu tani</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Lokal (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Shkarko modelin e paracaktuar ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Zgjidh modelin tënd GGUF</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>URL bazë e API-së</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>Çelës API (opsional)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Emri i modelit API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Privatësia:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Kërkesat e kërkimit, emrat e skedarëve dhe meta-të dhënat dërgohen te {0}. Shqyrtoni politikën e privatësisë së atij ofruesi.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>ofruesit të konfiguruar të API-së</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Vendndodhja e ruajtjes së modeleve</value>
   </data>
   <data name="Change">
     <value>Ndrysho</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Direktori e personalizuar e modeleve</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Rivendos te parazgjedhja</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Parazgjedhja:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Përdorimi i API-së</value>
   </data>
   <data name="Reset">
     <value>Rivendos</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Përdorimi i tokenëve të regjistruar për kërkesat e modelit API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Modeli</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Kërkesat</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Tokene kërkesë</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Tokene përfundimi</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Gjithsej tokenet</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Gjithsej</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server është instaluar.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>Shtegu i llama-server u ruajt.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Modeli i përgjithshëm u shkarkua.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Modeli programues u shkarkua.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Shtegu i modelit u ruajt.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Direktoria e modeleve u ndryshua në {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Direktoria e modeleve u rivendos te parazgjedhja.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>Përdorimi i API-së u rivendos.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Rinisja dështoi: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Gjuha u ndryshua. Rinisni aplikacionin për ta aplikuar.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,8 +1753,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Po. Përditësimet brenda versionit kryesor aktual (1.x) janë</value>
   </data>
-  <data name="Free">
-    <value>Falas</value>
+  <data name="free of charge">
+    <value>falas</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Nëse shfaqet ndonjëherë një version kryesor i ri, do t'ju informojmë paraprakisht me email.</value>
@@ -3352,34 +3331,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Ju lutemi zgjidhni një subjekt.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Faqa po kufizon kërkesat (HTTP 429). Ju lutemi prisni pak dhe provoni përsëri.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn bllokon aksesin automatik. Ju lutemi hapni shpalljen në shfletuesin tuaj dhe ngjitni tekstin e saj.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Faqa kërkon captcha. Ju lutemi hapni shpalljen në shfletuesin tuaj dhe ngjitni tekstin e saj.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Faqa mbrohet nga {0} dhe bllokon aksesin automatik. Ju lutemi hapni shpalljen në shfletuesin tuaj dhe ngjitni tekstin e saj.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Faqa mohoi aksesin (HTTP 403). Ju lutemi hapni shpalljen në shfletuesin tuaj dhe ngjitni tekstin e saj.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Faqja funksionon vetëm me JavaScript dhe nuk mund të lexohet automatikisht. Ju lutemi hapni shpalljen në shfletuesin tuaj dhe ngjitni tekstin e saj.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Faqja përmban shumë pak tekst. Ju lutemi kontrolloni URL-në ose ngjitni tekstin e shpalljes manualisht.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Faqa ktheu një gabim (HTTP {0}). Ju lutemi kontrolloni URL-në ose provoni përsëri më vonë.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Faqja nuk mund të ngarkohej: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Përmbajtja e faqes nuk mund të lexohej: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3577,7 +3556,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Versioni i plotë heq këto limite. Çdo gjë që është tashmë në bibliotekën tuaj mbetet e disponueshme në çdo rast.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Ndërfaqe Anglisht, Gjermanisht, Rusisht, Arabisht dhe Kinezisht (Tradicionale)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3606,9 +3585,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Fshih deri në nisjen e ardhshme</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Opsionale (shenjë)</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Shkarko komponentët AI</value>
@@ -4594,7 +4570,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Sugjerimet e fytyrave u përditësuan.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Emri i skedarit</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5164,7 +5140,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} video: {1} të pranuar, {2} të pakonfirmuar, {3} të dështuara.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>Mungon URL-ja e API-së.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5172,9 +5148,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} nuk mund të ngarkohej: asnjë burim nuk dërgoi një skedar me madhësinë dhe kontrollshumën e pritura.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>Pika fundore e API-së e paarritshme ose konfigurim i pavlefshëm.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Foshnjë (0-2)</value>

@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Ve vydání llama-server nebyl nalezen soubor ZIP pro Windows.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Zvolte jazyk rozhraní aplikace.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Aby se změna jazyka projevila, restartujte aplikaci.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Jazyk</value>
   </data>
   <data name="LLM Engine">
     <value>Modul LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Uložení se nezdařilo: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Blokováno službou WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Ověření captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Prázdný nebo krátký obsah</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Blokováno podle země</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Vyžaduje JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Chyba sítě</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Omezený počet požadavků</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Neznámá chyba</value>
   </data>
   <data name="Selected job">
     <value>Vybraná pozice</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Nastavení</value>
   </data>
-  <data name="SetupTitle">
-    <value>Nastavení</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Nastavte jazyk, modely a využití API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Už v životopise: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Stahování se nezdařilo</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>filtrovat podle kategorie (stránky musí být předem označené štítky)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Obecný model</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Nakonfigurujte univerzální model používaný pro analýzu a psaní.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Model Coder</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Nakonfigurujte model pro programování.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Stáhněte a nakonfigurujte lokální llama-server potřebný pro modely GGUF.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Stáhnout llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Vybrat existující soubor</value>
   </data>
-  <data name="StatusReady">
-    <value>Připraveno</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Nastavení není dokončeno</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Chybí</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Restartovat nyní</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Lokálně (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Stáhnout výchozí model ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Vybrat vlastní model GGUF</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>Základní adresa URL API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>Klíč API (volitelný)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Název modelu API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Ochrana soukromí:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Vyhledávací dotazy, názvy souborů a metadata se odesílají na: {0}. Přečtěte si zásady ochrany osobních údajů tohoto poskytovatele.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>nakonfigurovaný poskytovatel API</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Umístění modelů</value>
   </data>
   <data name="Change">
     <value>Změnit</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Vlastní složka modelů</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Obnovit výchozí</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Výchozí:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Využití API</value>
   </data>
   <data name="Reset">
     <value>Vynulovat</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Spotřeba tokenů zaznamenaná u požadavků na modely API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Model</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Požadavky</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Tokeny promptu</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Tokeny odpovědi</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Tokeny celkem</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Celkem</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server je nainstalován.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>Cesta k llama-server byla uložena.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Obecný model byl stažen.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Model Coder byl stažen.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Cesta k modelu byla uložena.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Složka modelů byla změněna na {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Složka modelů byla vrácena na výchozí.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>Využití API bylo vynulováno.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Restart se nezdařil: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Jazyk byl změněn. Změna se projeví po restartu aplikace.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Ano. Aktualizace v rámci aktuální hlavní verze (1.x) jsou</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>zdarma</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Vyberte prosím předmět.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Web omezuje počet požadavků (HTTP 429). Chvíli prosím počkejte a zkuste to znovu.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn blokuje automatizovaný přístup. Otevřete prosím inzerát v prohlížeči a vložte jeho text.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Web vyžaduje captchu. Otevřete prosím inzerát v prohlížeči a vložte jeho text.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Web je chráněn službou {0} a blokuje automatizovaný přístup. Otevřete prosím inzerát v prohlížeči a vložte jeho text.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Web odepřel přístup (HTTP 403). Otevřete prosím inzerát v prohlížeči a vložte jeho text.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Stránka funguje jen s JavaScriptem a nelze ji načíst automaticky. Otevřete prosím inzerát v prohlížeči a vložte jeho text.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Stránka obsahuje příliš málo textu. Zkontrolujte prosím adresu URL nebo vložte text inzerátu ručně.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Web vrátil chybu (HTTP {0}). Zkontrolujte prosím adresu URL nebo to zkuste později.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Stránku se nepodařilo načíst: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Obsah stránky se nepodařilo přečíst: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Plná verze tato omezení odstraní. Vše, co už v knihovně je, zůstává k dispozici v každém případě.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Rozhraní v angličtině, němčině, ruštině, arabštině a čínštině (tradiční)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Skrýt do příštího spuštění</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Volitelné</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Stáhněte si komponenty AI</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Návrhy obličejů byly aktualizovány.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Název souboru</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>Videa: {0} - přijato: {1}, nepotvrzeno: {2}, nezdařilo se: {3}.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>Chybí adresa URL API.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0}: nepodařilo se načíst, žádný zdroj nedodal soubor s očekávanou velikostí a kontrolním součtem.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>Koncový bod API není dostupný nebo je konfigurace neplatná.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Miminko (0-2)</value>

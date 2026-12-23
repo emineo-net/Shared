@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>llama-server 릴리스에서 Windows ZIP을 찾을 수 없습니다.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>앱 인터페이스에 사용할 언어를 선택하세요.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>언어 변경 사항을 적용하려면 앱을 다시 시작하세요.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>언어</value>
   </data>
   <data name="LLM Engine">
     <value>LLM 엔진</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>저장 실패: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>WAF에 의해 차단됨</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Captcha 인증</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>내용이 없거나 짧음</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>지역 차단</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>JavaScript 필요</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>네트워크 오류</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>요청 제한</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>알 수 없는 오류</value>
   </data>
   <data name="Selected job">
     <value>선택한 공고</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>초기 설정</value>
   </data>
-  <data name="SetupTitle">
-    <value>초기 설정</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>언어, 모델, API 사용량을 구성합니다.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>이미 이력서에 있음: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>다운로드 실패</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>카테고리로 필터링 (페이지에 태그를 지정해 두어야 합니다)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>일반 모델</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>분석과 작문에 사용하는 범용 모델을 구성합니다.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>코더 모델</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>코딩 모델을 구성합니다.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>GGUF 모델에 필요한 로컬 llama-server를 다운로드하고 구성합니다.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>llama-server 다운로드</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>기존 파일 선택</value>
   </data>
-  <data name="StatusReady">
-    <value>준비됨</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>초기 설정 미완료</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>없음</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>지금 다시 시작</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>로컬 (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>기본 모델 다운로드 ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>내 GGUF 모델 선택</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>API 기본 URL</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API 키 (선택 사항)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>API 모델 이름</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>개인정보:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>검색 요청, 파일 이름, 메타데이터가 {0}(으)로 전송됩니다. 해당 제공업체의 개인정보 처리방침을 확인하세요.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>구성된 API 제공업체</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>모델 저장 위치</value>
   </data>
   <data name="Change">
     <value>변경</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>사용자 지정 모델 폴더</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>기본값으로 재설정</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>기본값:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>API 사용량</value>
   </data>
   <data name="Reset">
     <value>초기화</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>API 모델 요청에 대해 기록된 토큰 사용량입니다.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>모델</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>요청 수</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>프롬프트 토큰</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>완성 토큰</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>총 토큰</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>합계</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server를 설치했습니다.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>llama-server 경로를 저장했습니다.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>일반 모델을 다운로드했습니다.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>코더 모델을 다운로드했습니다.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>모델 경로를 저장했습니다.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>모델 폴더를 {0}(으)로 변경했습니다.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>모델 폴더를 기본값으로 재설정했습니다.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>API 사용량을 초기화했습니다.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>다시 시작 실패: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>언어가 변경되었습니다. 적용하려면 앱을 다시 시작하세요.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>예. 현재 메이저 버전(1.x) 내의 업데이트는</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>무료</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>제목을 선택하세요.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>사이트에서 요청을 제한하고 있습니다(HTTP 429). 잠시 후 다시 시도해 주세요.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn은 자동 접근을 차단합니다. 브라우저에서 공고를 열고 텍스트를 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>사이트에서 captcha를 요구합니다. 브라우저에서 공고를 열고 텍스트를 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>사이트가 {0}의 보호를 받아 자동 접근을 차단합니다. 브라우저에서 공고를 열고 텍스트를 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>사이트에서 접근을 거부했습니다(HTTP 403). 브라우저에서 공고를 열고 텍스트를 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>JavaScript가 있어야 작동하는 페이지여서 자동으로 읽을 수 없습니다. 브라우저에서 공고를 열고 텍스트를 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>페이지의 텍스트가 너무 적습니다. URL을 확인하거나 공고 텍스트를 직접 붙여넣으세요.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>사이트에서 오류를 반환했습니다(HTTP {0}). URL을 확인하거나 나중에 다시 시도해 주세요.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>페이지를 불러올 수 없습니다: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>페이지 내용을 읽을 수 없습니다: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>정식 버전은 이러한 제한이 없습니다. 어느 경우든 라이브러리에 이미 있는 항목은 계속 사용할 수 있습니다.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>영어, 독일어, 러시아어, 아랍어, 중국어(번체) UI</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>다음 시작까지 숨기기</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>선택 사항</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>AI 구성 요소 다운로드</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>얼굴 제안을 업데이트했습니다.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>파일 이름</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>동영상 {0}개: {1}개 수락, {2}개 미확인, {3}개 실패.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>API URL이 없습니다.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0}을(를) 불러올 수 없습니다. 예상 크기와 체크섬에 맞는 파일을 제공한 곳이 없습니다.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>API 엔드포인트에 연결할 수 없거나 구성이 잘못되었습니다.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>아기 (0~2세)</value>

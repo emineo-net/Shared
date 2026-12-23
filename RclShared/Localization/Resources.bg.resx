@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Не е намерен Windows ZIP архив в изданието на llama-server.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Изберете езика, използван за интерфейса на приложението.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Рестартирайте приложението, за да приложите промяната на езика.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Език</value>
   </data>
   <data name="LLM Engine">
     <value>LLM двигател</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Запазването неуспешно: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Блокирано от WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Предизвикателство Captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Празно или кратко съдържание</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Географско блокиране</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Изисква се JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Мрежова грешка</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Ограничение на скоростта</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Неизвестна грешка</value>
   </data>
   <data name="Selected job">
     <value>Избрана работа</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Настройки</value>
   </data>
-  <data name="SetupTitle">
-    <value>Настройки</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Конфигурирайте езика, моделите и използването на API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Вече в CV: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Изтеглянето неуспешно</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>филтрирай по категория (трябва да сте тагнали страниците си, за да направите това)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Общ модел</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Конфигурирайте модела с общо предназначение, използван за анализ и писане.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Модел за програмисти</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Конфигурирайте модела за кодиране.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Изтеглете и конфигурирайте локалния llama-server, необходим за GGUF модели.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Изтегли llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Избери съществуващ файл</value>
   </data>
-  <data name="StatusReady">
-    <value>Готово</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Настройките са непълни</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Липсва</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Рестартирай сега</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Локален (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Изтегли стандартния модел ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Избери собствен GGUF модел</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>Основният URL адрес на API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>API ключ (по желание)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Име на API модела</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Поверителност:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Заявките за търсене, имената на файловете и метаданните се изпращат до {0}. Прегледайте политиката за поверителност на този доставчик.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>конфигурираният API доставчик</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Местоположение за съхранение на модели</value>
   </data>
   <data name="Change">
     <value>Промени</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Персонализирана директория за модели</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Възстанови стандартните настройки</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Стандартно:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Използване на API</value>
   </data>
   <data name="Reset">
     <value>Нулирай</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Използване на токени, записано за заявки към API модел.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Модел</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Заявки</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Токени за подкана</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Токени за завършване</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Общо токени</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Общо</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server е инсталиран.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>Пътят до llama-server е запазен.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Общият модел е изтеглен.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Моделът за програмисти е изтеглен.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Пътят до модела е запазен.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Директорията за модели е променена на {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Директорията за модели е възстановена до стандартната.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>Използването на API е нулирано.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Рестартирането неуспешно: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Езикът е променен. Рестартирайте приложението, за да го приложите.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1768,8 +1747,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Да. Актуализациите в рамките на текущата основна версия (1.x) са</value>
   </data>
-  <data name="Free">
-    <value>Безплатни</value>
+  <data name="free of charge">
+    <value>безплатни</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Ако някога се появи нова основна версия, ще ви уведомим предварително по имейл.</value>
@@ -3346,34 +3325,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Моля, изберете тема.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Сайтът ограничава заявките (HTTP 429). Моля, изчакайте малко и опитайте отново.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn блокира автоматизиран достъп. Моля, отворете обявата в браузъра си и поставете нейния текст.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайтът изисква captcha. Моля, отворете обявата в браузъра си и поставете нейния текст.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайтът е защитен от {0} и блокира автоматизиран достъп. Моля, отворете обявата в браузъра си и поставете нейния текст.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Сайтът отказа достъп (HTTP 403). Моля, отворете обявата в браузъра си и поставете нейния текст.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Страницата работи само с JavaScript и не може да бъде прочетена автоматично. Моля, отворете обявата в браузъра си и поставете нейния текст.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Страницата съдържа твърде малко текст. Моля, проверете URL адреса или поставете текста на обявата ръчно.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Сайтът върна грешка (HTTP {0}). Моля, проверете URL адреса или опитайте отново по-късно.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Страницата не можа да бъде заредена: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Съдържанието на страницата не можа да бъде прочетено: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3571,7 +3550,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Пълната версия премахва тези лимити. Всичко, което вече е във вашата библиотека, остава налично във всеки случай.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Английски, немски, руски, арабски и китайски (традиционен) интерфейс</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3600,9 +3579,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Скрий до следващото стартиране</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>По желание (значка)</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Изтегли AI компонентите</value>
@@ -4588,7 +4564,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Предложенията за лица са актуализирани.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Име на файл</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5158,7 +5134,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} видеоклипове: {1} приети, {2} непотвърдени, {3} неуспешни.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>ApiUrl липсва.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5166,9 +5142,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} не можа да бъде зареден: нито един източник не достави файл с очаквания размер и контролна сума.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>API крайната точка не е достъпна или конфигурацията е невалидна.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Бебе (0-2)</value>

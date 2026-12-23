@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>Δεν βρέθηκε ZIP για Windows στην έκδοση του llama-server.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>Επιλέξτε τη γλώσσα του περιβάλλοντος της εφαρμογής.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>Επανεκκινήστε την εφαρμογή για να εφαρμοστεί η αλλαγή γλώσσας.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>Γλώσσα</value>
   </data>
   <data name="LLM Engine">
     <value>Μηχανή LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>Η αποθήκευση απέτυχε: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>Αποκλεισμός από WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>Έλεγχος captcha</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>Κενό ή σύντομο περιεχόμενο</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>Γεωγραφικός αποκλεισμός</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>Απαιτείται JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>Σφάλμα δικτύου</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>Όριο αιτημάτων</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>Άγνωστο σφάλμα</value>
   </data>
   <data name="Selected job">
     <value>Επιλεγμένη θέση</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>Διαμόρφωση</value>
   </data>
-  <data name="SetupTitle">
-    <value>Διαμόρφωση</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>Ρυθμίστε τη γλώσσα, τα μοντέλα και τη χρήση API.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>Υπάρχει ήδη στο βιογραφικό: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>Η λήψη απέτυχε</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>φιλτράρισμα κατά κατηγορία (πρέπει να έχετε προσθέσει ετικέτες στις σελίδες σας)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>Γενικό μοντέλο</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>Ρυθμίστε το μοντέλο γενικής χρήσης για ανάλυση και σύνταξη κειμένων.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>Μοντέλο Coder</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>Ρυθμίστε το μοντέλο προγραμματισμού.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>Κατεβάστε και ρυθμίστε τον τοπικό llama-server που απαιτείται για τα μοντέλα GGUF.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>Λήψη llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>Επιλογή υπάρχοντος αρχείου</value>
   </data>
-  <data name="StatusReady">
-    <value>Έτοιμο</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>Η διαμόρφωση δεν έχει ολοκληρωθεί</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>Λείπει</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>Επανεκκίνηση τώρα</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>Τοπικό (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>Λήψη προεπιλεγμένου μοντέλου ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>Επιλογή δικού μου μοντέλου GGUF</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>Βασικό URL API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>Κλειδί API (προαιρετικό)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>Όνομα μοντέλου API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>Απόρρητο:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>Τα αιτήματα αναζήτησης, τα ονόματα αρχείων και τα μεταδεδομένα αποστέλλονται στον πάροχο: {0}. Διαβάστε την πολιτική απορρήτου του.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>ο ρυθμισμένος πάροχος API</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>Θέση αποθήκευσης μοντέλων</value>
   </data>
   <data name="Change">
     <value>Αλλαγή</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>Προσαρμοσμένος φάκελος μοντέλων</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>Επαναφορά προεπιλογής</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>Προεπιλογή:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>Χρήση API</value>
   </data>
   <data name="Reset">
     <value>Επαναφορά</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>Κατανάλωση token που καταγράφηκε για αιτήματα σε μοντέλα API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>Μοντέλο</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>Αιτήματα</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>Token εισόδου</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>Token απάντησης</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>Σύνολο token</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>Σύνολο</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>Ο llama-server εγκαταστάθηκε.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>Η διαδρομή του llama-server αποθηκεύτηκε.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>Έγινε λήψη του γενικού μοντέλου.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>Έγινε λήψη του μοντέλου Coder.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>Η διαδρομή του μοντέλου αποθηκεύτηκε.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>Ο φάκελος μοντέλων άλλαξε σε {0}.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>Έγινε επαναφορά του προεπιλεγμένου φακέλου μοντέλων.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>Έγινε μηδενισμός της χρήσης API.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>Η επανεκκίνηση απέτυχε: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>Η γλώσσα άλλαξε. Επανεκκινήστε την εφαρμογή για να εφαρμοστεί.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,8 +1753,8 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>Ναι. Οι ενημερώσεις εντός της τρέχουσας κύριας έκδοσης (1.x) είναι</value>
   </data>
-  <data name="Free">
-    <value>Δωρεάν</value>
+  <data name="free of charge">
+    <value>δωρεάν</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
     <value>. Αν κυκλοφορήσει κάποτε νέα κύρια έκδοση, θα σας ενημερώσουμε εκ των προτέρων με email.</value>
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>Επιλέξτε ένα θέμα.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>Ο ιστότοπος περιορίζει τα αιτήματα (HTTP 429). Περιμένετε λίγο και δοκιμάστε ξανά.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Το LinkedIn αποκλείει την αυτόματη πρόσβαση. Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης και επικολλήστε το κείμενό της.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Ο ιστότοπος απαιτεί captcha. Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης και επικολλήστε το κείμενό της.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Ο ιστότοπος προστατεύεται από {0} και αποκλείει την αυτόματη πρόσβαση. Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης και επικολλήστε το κείμενό της.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Ο ιστότοπος αρνήθηκε την πρόσβαση (HTTP 403). Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης και επικολλήστε το κείμενό της.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>Η σελίδα λειτουργεί μόνο με JavaScript και δεν είναι δυνατή η αυτόματη ανάγνωσή της. Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης και επικολλήστε το κείμενό της.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>Η σελίδα περιέχει πολύ λίγο κείμενο. Ελέγξτε το URL ή επικολλήστε με το χέρι το κείμενο της αγγελίας.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>Ο ιστότοπος επέστρεψε σφάλμα (HTTP {0}). Ελέγξτε το URL ή δοκιμάστε ξανά αργότερα.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>Δεν ήταν δυνατή η φόρτωση της σελίδας: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>Δεν ήταν δυνατή η ανάγνωση του περιεχομένου της σελίδας: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>Η πλήρης έκδοση καταργεί αυτά τα όρια. Σε κάθε περίπτωση, όλα όσα υπάρχουν ήδη στη βιβλιοθήκη σας παραμένουν διαθέσιμα.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Περιβάλλον στα Αγγλικά, Γερμανικά, Ρωσικά, Αραβικά και Κινεζικά (Παραδοσιακά)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>Απόκρυψη έως την επόμενη εκκίνηση</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>Προαιρετικό</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>Κατεβάστε τα στοιχεία AI</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>Οι προτάσεις προσώπων ενημερώθηκαν.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>Όνομα αρχείου</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} βίντεο: {1} έγιναν αποδεκτά, {2} ανεπιβεβαίωτα, {3} απέτυχαν.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>Λείπει το URL του API.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>Δεν ήταν δυνατή η φόρτωση: {0}. Καμία πηγή δεν παρείχε αρχείο με το αναμενόμενο μέγεθος και άθροισμα ελέγχου.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>Το τελικό σημείο API δεν είναι προσβάσιμο ή η διαμόρφωση δεν είναι έγκυρη.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>Βρέφος (0-2)</value>

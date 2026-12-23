@@ -349,14 +349,11 @@
   <data name="No Windows ZIP found in llama-server release.">
     <value>در نسخهٔ منتشرشدهٔ llama-server هیچ فایل ZIP ویندوزی پیدا نشد.</value>
   </data>
-  <data name="LanguageDescription">
+  <data name="Choose the language used for the app interface.">
     <value>زبان رابط کاربری برنامه را انتخاب کنید.</value>
   </data>
-  <data name="LanguageRestartHint">
+  <data name="Restart the app to apply the language change.">
     <value>برای اعمال تغییر زبان، برنامه را دوباره راه‌اندازی کنید.</value>
-  </data>
-  <data name="LanguageTitle">
-    <value>زبان</value>
   </data>
   <data name="LLM Engine">
     <value>موتور LLM</value>
@@ -580,29 +577,26 @@
   <data name="Save failed: {0}">
     <value>ذخیره ناموفق بود: {0}</value>
   </data>
-  <data name="ScrapeLabelBlocked">
+  <data name="Blocked by WAF">
     <value>مسدودشده توسط WAF</value>
   </data>
-  <data name="ScrapeLabelCaptcha">
+  <data name="Captcha challenge">
     <value>چالش کپچا</value>
   </data>
-  <data name="ScrapeLabelEmpty">
+  <data name="Empty or short content">
     <value>محتوای خالی یا کوتاه</value>
   </data>
-  <data name="ScrapeLabelGeo">
+  <data name="Geo blocked">
     <value>مسدودیت جغرافیایی</value>
   </data>
-  <data name="ScrapeLabelJsRequired">
+  <data name="JavaScript required">
     <value>نیازمند JavaScript</value>
   </data>
-  <data name="ScrapeLabelNetwork">
+  <data name="Network error">
     <value>خطای شبکه</value>
   </data>
-  <data name="ScrapeLabelRateLimited">
+  <data name="Rate limited">
     <value>محدودیت تعداد درخواست</value>
-  </data>
-  <data name="ScrapeLabelUnknown">
-    <value>خطای ناشناخته</value>
   </data>
   <data name="Selected job">
     <value>شغل انتخاب‌شده</value>
@@ -613,10 +607,7 @@
   <data name="Setup">
     <value>راه‌اندازی</value>
   </data>
-  <data name="SetupTitle">
-    <value>راه‌اندازی</value>
-  </data>
-  <data name="SetupSubtitle">
+  <data name="Configure the language, models, and API usage.">
     <value>زبان، مدل‌ها و مصرف API را پیکربندی کنید.</value>
   </data>
   <data name="Setup incomplete. Please configure llama-server and models first.">
@@ -727,148 +718,136 @@
   <data name="Already in CV: {0}">
     <value>از قبل در رزومه: {0}</value>
   </data>
-  <data name="DownloadFailed">
+  <data name="Download failed">
     <value>دانلود ناموفق بود</value>
   </data>
   <data name="filter by category (you must have tagged your pages to do this)">
     <value>فیلتر بر اساس دسته (برای این کار باید صفحه‌هایتان را برچسب زده باشید)</value>
   </data>
-  <data name="GeneralModelTitle">
+  <data name="General model">
     <value>مدل عمومی</value>
   </data>
-  <data name="GeneralModelDescription">
+  <data name="Configure the general-purpose model used for analysis and writing.">
     <value>مدل همه‌منظوره‌ای را که برای تحلیل و نگارش استفاده می‌شود پیکربندی کنید.</value>
   </data>
-  <data name="CoderModelTitle">
+  <data name="Coder model">
     <value>مدل کدنویسی</value>
   </data>
-  <data name="CoderModelDescription">
+  <data name="Configure the coding model.">
     <value>مدل کدنویسی را پیکربندی کنید.</value>
   </data>
-  <data name="LlamaServerTitle">
-    <value>llama-server</value>
-  </data>
-  <data name="LlamaServerDescription">
+  <data name="Download and configure the local llama-server required for GGUF models.">
     <value>llama-server محلی را که برای مدل‌های GGUF لازم است دانلود و پیکربندی کنید.</value>
   </data>
-  <data name="LlamaServerDownload">
+  <data name="Download llama-server">
     <value>دانلود llama-server</value>
   </data>
-  <data name="PickExistingFile">
+  <data name="Select existing file">
     <value>انتخاب فایل موجود</value>
   </data>
-  <data name="StatusReady">
-    <value>آماده</value>
-  </data>
-  <data name="StatusIncomplete">
+  <data name="Setup incomplete">
     <value>راه‌اندازی ناقص</value>
   </data>
-  <data name="StatusMissing">
+  <data name="Missing">
     <value>ناموجود</value>
   </data>
-  <data name="RestartNow">
+  <data name="Restart now">
     <value>راه‌اندازی مجدد</value>
   </data>
-  <data name="ModeLocalGguf">
+  <data name="Local (GGUF)">
     <value>محلی (GGUF)</value>
   </data>
-  <data name="ModeApi">
+  <data name="API">
     <value>API</value>
   </data>
-  <data name="DownloadDefaultModel">
+  <data name="Download default model ({0})">
     <value>دانلود مدل پیش‌فرض ({0})</value>
   </data>
-  <data name="PickOwnGguf">
+  <data name="Select own GGUF model">
     <value>انتخاب مدل GGUF خودتان</value>
   </data>
-  <data name="ApiBaseUrl">
+  <data name="API base URL">
     <value>نشانی پایهٔ API</value>
   </data>
-  <data name="ApiKeyOptional">
+  <data name="API key (optional)">
     <value>کلید API (اختیاری)</value>
   </data>
-  <data name="ApiModelName">
+  <data name="API model name">
     <value>نام مدل API</value>
   </data>
-  <data name="PrivacyLabel">
-    <value>حریم خصوصی:</value>
-  </data>
-  <data name="PrivacyWarningApi">
+  <data name="Search requests, file names and metadata are sent to {0}. Review that provider's privacy policy.">
     <value>درخواست‌های جستجو، نام فایل‌ها و فراداده‌ها به {0} فرستاده می‌شوند. سیاست حریم خصوصی آن ارائه‌دهنده را بررسی کنید.</value>
   </data>
-  <data name="PrivacyProviderFallback">
+  <data name="the configured API provider">
     <value>ارائه‌دهندهٔ API پیکربندی‌شده</value>
   </data>
-  <data name="ModelsDirectoryTitle">
+  <data name="Model storage location">
     <value>محل ذخیرهٔ مدل‌ها</value>
   </data>
   <data name="Change">
     <value>تغییر</value>
   </data>
-  <data name="ModelsDirectoryCustom">
+  <data name="Custom model directory">
     <value>پوشهٔ سفارشی مدل‌ها</value>
   </data>
-  <data name="ResetToDefault">
+  <data name="Reset to default">
     <value>بازنشانی به پیش‌فرض</value>
   </data>
-  <data name="DefaultLabel">
+  <data name="Default:">
     <value>پیش‌فرض:</value>
   </data>
-  <data name="ApiUsageTitle">
+  <data name="API usage">
     <value>مصرف API</value>
   </data>
   <data name="Reset">
     <value>بازنشانی</value>
   </data>
-  <data name="ApiUsageDescription">
+  <data name="Token usage recorded for API model requests.">
     <value>مصرف توکن ثبت‌شده برای درخواست‌های مدل API.</value>
   </data>
-  <data name="ApiUsageModel">
-    <value>مدل</value>
-  </data>
-  <data name="ApiUsageRequests">
+  <data name="Requests">
     <value>درخواست‌ها</value>
   </data>
-  <data name="ApiUsagePrompt">
+  <data name="Prompt tokens">
     <value>توکن‌های پرامپت</value>
   </data>
-  <data name="ApiUsageCompletion">
+  <data name="Completion tokens">
     <value>توکن‌های پاسخ</value>
   </data>
-  <data name="ApiUsageTotal">
+  <data name="Total tokens">
     <value>کل توکن‌ها</value>
   </data>
-  <data name="ApiUsageSum">
+  <data name="Total">
     <value>جمع</value>
   </data>
-  <data name="LlamaServerInstalled">
+  <data name="llama-server installed.">
     <value>llama-server نصب شد.</value>
   </data>
-  <data name="LlamaServerPathSaved">
+  <data name="llama-server path saved.">
     <value>مسیر llama-server ذخیره شد.</value>
   </data>
-  <data name="GeneralModelDownloaded">
+  <data name="General model downloaded.">
     <value>مدل عمومی دانلود شد.</value>
   </data>
-  <data name="CoderModelDownloaded">
+  <data name="Coder model downloaded.">
     <value>مدل کدنویسی دانلود شد.</value>
   </data>
-  <data name="ModelPathSaved">
+  <data name="Model path saved.">
     <value>مسیر مدل ذخیره شد.</value>
   </data>
-  <data name="ModelsDirectoryChanged">
+  <data name="Model directory changed to {0}.">
     <value>پوشهٔ مدل‌ها به {0} تغییر کرد.</value>
   </data>
-  <data name="ModelsDirectoryReset">
+  <data name="Model directory reset to default.">
     <value>پوشهٔ مدل‌ها به پیش‌فرض بازنشانی شد.</value>
   </data>
-  <data name="ApiUsageReset">
+  <data name="API usage reset.">
     <value>مصرف API بازنشانی شد.</value>
   </data>
   <data name="Restart failed: {0}">
     <value>راه‌اندازی مجدد ناموفق بود: {0}</value>
   </data>
-  <data name="LanguageChanged">
+  <data name="Language changed. Restart the app to apply it.">
     <value>زبان تغییر کرد. برای اعمال آن برنامه را دوباره راه‌اندازی کنید.</value>
   </data>
   <data name="No relevant gaps - {0} redundant question(s) automatically filtered.">
@@ -1774,7 +1753,7 @@
   <data name="Yes. Updates within the current major version (1.x) are">
     <value>بله. هزینهٔ به‌روزرسانی‌های نسخهٔ اصلی فعلی (1.x):</value>
   </data>
-  <data name="Free">
+  <data name="free of charge">
     <value>رایگان</value>
   </data>
   <data name=". Should a new major version ever appear, we will inform you in advance by email.">
@@ -3355,34 +3334,34 @@
   <data name="Please choose a subject." xml:space="preserve">
 		<value>لطفاً موضوعی انتخاب کنید.</value>
 	</data>
-  <data name="ScrapeHintRateLimited" xml:space="preserve">
+  <data name="The site is limiting requests (HTTP 429). Please wait a while and try again." xml:space="preserve">
 		<value>سایت درخواست‌ها را محدود می‌کند (HTTP 429). لطفاً کمی صبر کنید و دوباره تلاش کنید.</value>
 	</data>
-  <data name="ScrapeHintLinkedIn" xml:space="preserve">
+  <data name="LinkedIn blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>LinkedIn دسترسی خودکار را مسدود می‌کند. لطفاً آگهی را در مرورگر باز کنید و متن آن را جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintCaptcha" xml:space="preserve">
+  <data name="The site requires a captcha. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>سایت کپچا می‌خواهد. لطفاً آگهی را در مرورگر باز کنید و متن آن را جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintBlockedByVendor" xml:space="preserve">
+  <data name="The site is protected by {0} and blocks automated access. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>سایت با {0} محافظت می‌شود و دسترسی خودکار را مسدود می‌کند. لطفاً آگهی را در مرورگر باز کنید و متن آن را جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintForbidden" xml:space="preserve">
+  <data name="The site denied access (HTTP 403). Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>سایت دسترسی را رد کرد (HTTP 403). لطفاً آگهی را در مرورگر باز کنید و متن آن را جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintJsRequired" xml:space="preserve">
+  <data name="The page only works with JavaScript and cannot be read automatically. Please open the ad in your browser and paste its text." xml:space="preserve">
 		<value>این صفحه فقط با JavaScript کار می‌کند و نمی‌توان آن را خودکار خواند. لطفاً آگهی را در مرورگر باز کنید و متن آن را جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintEmptyContent" xml:space="preserve">
+  <data name="The page contains too little text. Please check the URL or paste the ad text manually." xml:space="preserve">
 		<value>متن صفحه بسیار کم است. لطفاً URL را بررسی کنید یا متن آگهی را دستی جای‌گذاری کنید.</value>
 	</data>
-  <data name="ScrapeHintHttpError" xml:space="preserve">
+  <data name="The site returned an error (HTTP {0}). Please check the URL or try again later." xml:space="preserve">
 		<value>سایت خطا برگرداند (HTTP {0}). لطفاً URL را بررسی کنید یا بعداً دوباره تلاش کنید.</value>
 	</data>
-  <data name="ScrapeHintNetworkError" xml:space="preserve">
+  <data name="The page could not be loaded: {0}" xml:space="preserve">
 		<value>صفحه بارگذاری نشد: {0}</value>
 	</data>
-  <data name="ScrapeHintParseError" xml:space="preserve">
+  <data name="The page content could not be read: {0}" xml:space="preserve">
 		<value>محتوای صفحه خوانده نشد: {0}</value>
 	</data>
   <data name="Please enter your current password." xml:space="preserve">
@@ -3580,7 +3559,7 @@
   <data name="The full version removes these limits. Everything already in your library stays available either way." xml:space="preserve">
 		<value>نسخهٔ کامل این محدودیت‌ها را برمی‌دارد. در هر صورت همهٔ آنچه در کتابخانه‌تان است در دسترس می‌ماند.</value>
 	</data>
-  <data name="English, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
+  <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>رابط کاربری انگلیسی، آلمانی، روسی، عربی و چینی (سنتی)</value>
 	</data>
   <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
@@ -3609,9 +3588,6 @@
 	</data>
   <data name="Hide until the next start" xml:space="preserve">
 		<value>پنهان کردن تا اجرای بعدی</value>
-	</data>
-  <data name="Optional (badge)" xml:space="preserve">
-		<value>اختیاری</value>
 	</data>
   <data name="Download the AI components" xml:space="preserve">
 		<value>دانلود اجزای هوش مصنوعی</value>
@@ -4597,7 +4573,7 @@
   <data name="Face suggestions updated." xml:space="preserve">
 		<value>پیشنهادهای چهره به‌روز شد.</value>
 	</data>
-  <data name="FileNameColumn" xml:space="preserve">
+  <data name="Filename" xml:space="preserve">
 		<value>نام فایل</value>
 	</data>
   <data name="Date created" xml:space="preserve">
@@ -5167,7 +5143,7 @@
   <data name="{0} videos: {1} accepted, {2} unconfirmed, {3} failed." xml:space="preserve">
 		<value>{0} ویدیو: {1} پذیرفته، {2} تأییدنشده، {3} ناموفق.</value>
 	</data>
-  <data name="ApiUrl fehlt." xml:space="preserve">
+  <data name="The API URL is missing." xml:space="preserve">
 		<value>URL مربوط به API وجود ندارد.</value>
 	</data>
   <data name="The local model server could not be started." xml:space="preserve">
@@ -5175,9 +5151,6 @@
 	</data>
   <data name="{0} could not be loaded: no source delivered a file with the expected size and checksum." xml:space="preserve">
 		<value>{0} بارگذاری نشد: هیچ منبعی فایلی با اندازه و checksum مورد انتظار تحویل نداد.</value>
-	</data>
-  <data name="API-Endpoint nicht erreichbar oder Konfiguration ungültig." xml:space="preserve">
-		<value>نقطهٔ پایانی API در دسترس نیست یا پیکربندی نامعتبر است.</value>
 	</data>
   <data name="Baby (0-2)" xml:space="preserve">
 		<value>نوزاد (0-2)</value>

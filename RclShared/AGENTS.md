@@ -20,6 +20,11 @@ Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Webs
   `&` als "and"/"und", Menüpfade mit `→` ("Setup → Personal data"), `> 3 GB` als "over 3 GB", Platzhalter als
   `[YourProject]`. In Keys einfache statt doppelte Anführungszeichen (`'{0}'`); in Werten ist `"` erlaubt.
   Key und `Loc["..."]`-Aufruf müssen zeichengenau gleich sein.
+- **Key und englischer Wert sind identisch**, in `Resources.resx` und `Resources.en.resx`. Englische Keys werden niemals
+  übersetzt oder umformuliert, sondern 1:1 als Wert übernommen. Soll der englische Text anders lauten, wird der Key umbenannt.
+- **Niemals doppelte Keys**, auch nicht mit anderer Groß-/Kleinschreibung (`free`/`Free`): .NET behandelt sie als denselben
+  Key und ignoriert einen davon. `UniqueResxKeys.targets` prüft das bei jeder Änderung und bricht den Build mit `RESX001` ab.
+  Bei anderer Bedeutung den englischen Text eindeutig formulieren (`free` und `free of charge`).
 - **Fremde CSS-/JS-Bibliotheken liegen nur in `wwwroot/lib`** (Versionen und Lizenzen in `lib/LICENSES.md`), nicht im
   Host-Projekt und nicht per CDN. Die Hosts binden sie über `_content/RclShared/lib/...` ein. Ausnahme: `paddle.js` der
   Website, das Paddle nur vom eigenen Server erlaubt.
@@ -35,7 +40,6 @@ Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Webs
 
 ## Bekannte Ausnahmen
 
-- Der Key `Free` ist in allen `Resources*.resx` doppelt (MSB3568-Warnung).
 - `Resources.it.resx` fehlt hier, obwohl `WpfResources` it hat.
   `AppLocales.SupportedLanguagesXXXXXXXXXXXXX` ist eine geparkte Liste und nicht in Gebrauch.
 - Bei `Components/Auth/*` und `Components/User/*` ist der API-Aufruf nur simuliert (`Task.Delay`).
