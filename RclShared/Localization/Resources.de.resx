@@ -5467,4 +5467,214 @@
   <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
     <value>Noch unsicher? Testen Sie SmartMediaOrganizer kostenlos mit bis zu 2 Sammlungen und 500 Fotos und Videos. Ist die Grenze erreicht, bleibt alles, was schon in Ihrer Bibliothek ist, verfügbar.</value>
   </data>
+  <data name="To delete" xml:space="preserve">
+    <value>Zum Löschen</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>Zum Löschen vorgemerkt</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>Nach Favoriten, Sternen und Tags filtern</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>Filter ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0} von {1} Dateien</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favoriten</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Bewertung</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>Alle Bewertungen</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} und mehr</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>Aus dem Filter entfernen</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>Nur Dateien, die alle gewählten Tags haben</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>Tag...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>und Tag...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>Filter zurücksetzen</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>Zum Löschen vormerken</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>Tag '{0}' entfernen</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>Tag hinzufügen...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0} von 5 Sternen</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Auswahl</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} ausgewählt</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>Alle {0} auswählen</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>Favorit ein oder aus</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>Vormerkung zum Löschen ein oder aus</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>Auswahl aufheben</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>{0} Dateien zu den Favoriten hinzugefügt.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>{0} Dateien aus den Favoriten entfernt.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>{0} Dateien mit {1} von 5 Sternen bewertet.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>Sterne von {0} Dateien entfernt.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>{0} Dateien zum Löschen vorgemerkt. Gelöscht wird erst, wenn Sie es auf der Seite 'Zum Löschen vorgemerkt' bestätigen.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>{0} Dateien sind nicht mehr zum Löschen vorgemerkt.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>Sterne entfernen</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>Tags für {0} Dateien</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>Mehrere Tags mit Komma trennen. Tags stehen nur in der Bibliothek, Ihre Dateien werden nicht geändert.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>Auf {0} von {1} Dateien - klicken, um ihn allen zu geben</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>Die ausgewählten Dateien haben noch keine Tags.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>Tags umbenennen oder löschen ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>Tag '{0}' umbenennen</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>Tag '{0}' löschen</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>Den Tag '{0}' löschen? Er wird von {1} Dateien entfernt. Die Dateien selbst bleiben erhalten.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>Gelöscht wird erst, wenn Sie es hier bestätigen.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>Es sind keine Dateien zum Löschen vorgemerkt.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>Merken Sie Dateien in der Detailansicht vor, oder wählen Sie mehrere aus und klicken Sie auf 'Zum Löschen vormerken' (Entf).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} Dateien, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(Auswahl)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>Ausgewählte behalten</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>Alle behalten</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>In den Papierkorb verschieben</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>Dateien werden gelöscht...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>{0} Dateien wurden nicht gelöscht und bleiben vorgemerkt:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>und {0} weitere</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>{0} Dateien ({1}) in den Papierkorb verschieben?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars and tags: a restored file is added again as a new one." xml:space="preserve">
+    <value>Von dort können Sie sie wiederherstellen. Die Bibliothek vergisst aber ihre Namen, Sterne und Tags: Eine wiederhergestellte Datei wird als neue Datei aufgenommen.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>{0} Dateien gelöscht.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>Löschen fehlgeschlagen: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>{0} Dateien können nicht in den Papierkorb, zum Beispiel weil sie auf einem Netzlaufwerk liegen. Endgültig löschen? Das lässt sich nicht rückgängig machen.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>Endgültig löschen</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>Kein Papierkorb auf diesem Laufwerk</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>Laufwerk oder Ordner nicht erreichbar</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>Von einem anderen Programm benutzt, schreibgeschützt oder keine Berechtigung</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>Sterne vergeben (Detailansicht oder Auswahl), 0 entfernt sie</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>Favorit ein oder aus (Detailansicht oder Auswahl)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>Zum Löschen vormerken ein oder aus (Detailansicht oder Auswahl)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>Alles auswählen</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Klick</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>Alles ab der zuletzt gewählten Datei auswählen</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>Dialog schließen oder Auswahl aufheben</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars and tags of these files are lost." xml:space="preserve">
+    <value>'{0}' aus der Bibliothek entfernen? Die Dateien selbst bleiben erhalten; Namen von Gesichtern, Sterne und Tags dieser Dateien gehen verloren.</value>
+  </data>
 </root>
