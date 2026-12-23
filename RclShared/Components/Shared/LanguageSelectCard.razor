@@ -1,0 +1,116 @@
+@* Karte "Sprache" für die Desktop-Apps. Speichern und Neustart macht der Host über die Callbacks.
+   Natives <select>, weil es bei ~75 Sprachen die Tastatur-Suche (Anfangsbuchstaben tippen) mitbringt.
+   Oben stehen die Vorschläge, darunter alle übrigen Sprachen nach Eigenname. *@
+@using System.Globalization
+@using LocalizationCatalog
+
+<div class="app-card mb-3" id="settings-language">
+    <div class="app-card-title">
+        <i class="bi bi-translate"></i>
+        <span>@Loc["Language"]</span>
+    </div>
+
+    <p class="text-secondary small mb-3">@Loc["Choose the language used for the app interface."]</p>
+
+    <select class="form-select" style="max-width: 320px"
+            aria-label="@Loc["Language"]"
+            value="@_selected"
+            @onchange="OnChangedAsync">
+        <optgroup label="@Loc["Suggested"]">
+            @foreach (var locale in _suggested)
+            {
+                @RenderOption(locale)
+            }
+        </optgroup>
+        <optgroup label="@Loc["All languages"]">
+            @foreach (var locale in _others)
+            {
+                @RenderOption(locale)
+            }
+        </optgroup>
+    </select>
+
+    @* Bleibt bedienbar: Wer sich verklickt, wählt einfach neu. Zurück zur laufenden Sprache = kein Neustart nötig. *@
+    @if (_selected != _running)
+    {
+        <div class="alert alert-info py-2 small mt-3 mb-0 d-flex align-items-center gap-2" role="status">
+            <i class="bi bi-info-circle-fill"></i>
+            <span>@Loc["Restart the app to apply the language change."]</span>
+            <button type="button" class="btn btn-sm btn-primary ms-auto" @onclick="RestartRequested">
+                <i class="bi bi-arrow-clockwise"></i> @Loc["Restart now"]
+            </button>
+        </div>
+    }
+</div>
+
+@code {
+
+    // Höchstens so viele Vorschläge, damit die Gruppe kurz bleibt.
+    private const int MaxSuggestions = 5;
+
+    // Sortiert nach Eigenname - so findet jeder seine Sprache in seiner Schrift.
+    private static readonly LocaleDefinition[] AllLanguages = AppLocales.SupportedLanguages
+        .Select(LocaleCatalog.Get)
+        .OrderBy(l => l.NativeName, StringComparer.Create(CultureInfo.InvariantCulture, CompareOptions.IgnoreCase))
+        .ToArray();
+
+    /// <summary>Gespeicherter Sprachcode; leer = noch nie gewählt, dann gilt die laufende Sprache.</summary>
+    [Parameter]
+    public string? Culture { get; set; }
+
+    /// <summary>Neue Auswahl; der Host speichert sie.</summary>
+    [Parameter]
+    public EventCallback<string> CultureChanged { get; set; }
+
+    /// <summary>Klick auf "Restart now"; der Host startet die App neu.</summary>
+    [Parameter]
+    public EventCallback RestartRequested { get; set; }
+
+    /// <summary>Bevorzugte Sprachen des Betriebssystems (BCP-47), für die Vorschläge.</summary>
+    [Parameter]
+    public IReadOnlyList<string> SystemLanguages { get; set; } = [];
+
+    // Sprache, mit der die App gestartet wurde - ändert sich erst mit dem Neustart.
+    private readonly string _running = AppLocales.Match(CultureInfo.CurrentUICulture.Name) ?? "en";
+
+    private string _selected = "en";
+    private LocaleDefinition[] _suggested = [];
+    private LocaleDefinition[] _others = [];
+
+    // Nur einmal: Die Gruppen sollen beim Auswählen nicht umspringen.
+    protected override void OnInitialized()
+    {
+        _suggested = new[] { _running, AppLocales.Match(Culture) }
+            .Concat(SystemLanguages.Select(AppLocales.Match))
+            .Append("en")
+            .OfType<string>()
+            .Distinct()
+            .Take(MaxSuggestions)
+            .Select(LocaleCatalog.Get)
+            .ToArray();
+
+        _others = AllLanguages.Where(l => _suggested.All(s => s.Code != l.Code)).ToArray();
+    }
+
+    // Match statt Präfix-Vergleich: "pt-BR" ist nicht "pt" und "zh-Hant" nicht "zh".
+    protected override void OnParametersSet()
+    {
+        _selected = AppLocales.Match(Culture) ?? _running;
+    }
+
+    private RenderFragment RenderOption(LocaleDefinition locale) =>
+        @<option value="@locale.Code" lang="@locale.Code" title="@locale.EnglishName">@locale.NativeName</option>;
+
+    private async Task OnChangedAsync(ChangeEventArgs e)
+    {
+        var code = e.Value?.ToString();
+        if (string.IsNullOrEmpty(code) || code == _selected)
+        {
+            return;
+        }
+
+        _selected = code;
+        await CultureChanged.InvokeAsync(code);
+    }
+
+}
