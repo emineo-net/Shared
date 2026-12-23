@@ -6223,4 +6223,178 @@
   <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
     <value>Noch keine Datei hat einen Ort. Handys speichern ihn, wenn die Kamera den Standort verwenden darf. Sie können ihn auch von Hand setzen: Dateien auswählen und 'Ort' wählen.</value>
   </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>Text in Fotos wird gelesen (Klick öffnet die Einstellungen)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Art des Fotos</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>Alle Arten von Fotos</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Art</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Vorgeschlagene Alben</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} Fotos gefunden</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Zeigt, welche Ausweise und Bankkarten unter Ihren Fotos sind, zum Beispiel um sie zu löschen.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Album anlegen</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Nicht mehr vorschlagen</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Text in Fotos (optional)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Findet Fotos nach dem Text, der darauf steht, und erkennt Rabattkarten, Fahrscheine und Kassenbons.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Texterkennung: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Texterkennung installiert. Die Fotos werden im Hintergrund gelesen.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Text in Fotos</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>Die Texterkennung ist noch nicht installiert.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Seite „KI und Modelle“ öffnen</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Text in Fotos im Hintergrund lesen</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>Für die Suche und um Rabattkarten, Fahrscheine und Kassenbons zu erkennen. Alles bleibt auf diesem PC. Der Text von Ausweisen und Bankkarten wird nicht gespeichert, Konto- und Kartennummern werden geschwärzt.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{0} von {1} Fotos gelesen</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Anhalten</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Angehalten bis zum nächsten Start der App</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Fortsetzen</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Gelesenen Text löschen</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>Den gesamten in Fotos gelesenen Text und die erkannten Arten löschen? Von Hand gesetzte Arten bleiben. Das Lesen wird ausgeschaltet. Die Sicherungen der letzten Tage enthalten den Text noch, bis neuere sie ersetzen.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>Der in Fotos gelesene Text wurde gelöscht.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>Der Text von Ausweisen und Bankkarten wird nicht gespeichert.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Text im Foto</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>Kein Text gefunden.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>Der Text wird im Hintergrund gelesen.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Text kopieren</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Text kopiert.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>Der Text konnte nicht kopiert werden.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Alben mit Regeln können Fotos einer Art sammeln. Videos in der Auswahl bleiben, wie sie sind.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>entfernt auch den gespeicherten Text</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Die App neu entscheiden lassen</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>Art von {0} Fotos geändert.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Fotos nach dem Text finden, der darauf steht</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Erkennt auch Rabattkarten, Fahrscheine und Kassenbons und schlägt Alben dafür vor. Alles bleibt auf diesem PC.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Lässt sich später auf der Seite „KI und Modelle“ laden</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>Nein danke</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Strichcodes: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Rabatt- und Kundenkarten</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Fahrscheine und Tickets</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Kassenbons und Rechnungen</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Visitenkarten</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Dokumente</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Screenshots</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>Ausweise und Bankkarten</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>nichts davon</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Text finden (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Text lesen: Latein, Chinesisch, Japanisch (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Zeichen: Latein, Chinesisch, Japanisch</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Text lesen: Kyrillisch (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Zeichen: Kyrillisch</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Text lesen: Arabisch (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Zeichen: Arabisch</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Schreibrichtung (PP-LCNet)</value>
+  </data>
 </root>
