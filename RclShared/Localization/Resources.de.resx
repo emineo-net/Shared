@@ -5677,4 +5677,94 @@
   <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars and tags of these files are lost." xml:space="preserve">
     <value>'{0}' aus der Bibliothek entfernen? Die Dateien selbst bleiben erhalten; Namen von Gesichtern, Sterne und Tags dieser Dateien gehen verloren.</value>
   </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Duplikate</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Findet identische Dateien, Varianten desselben Bildes und Serien. Sie entscheiden, was bleibt.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Duplikate suchen</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Erneut suchen</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>Dateien gleicher Größe werden ganz gelesen. Auf Netzlaufwerken kann das dauern.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>Die Suche ist fehlgeschlagen: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>{0} Dateien wurden übersprungen: nicht erreichbar, nicht lesbar oder seit dem letzten Scan geändert.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>{0} Fotos sind von den KI-Komponenten noch nicht analysiert, unter ihnen werden keine Serien gefunden.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>Keine Duplikate gefunden.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Bis zu {0} können frei werden</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Alle Vorschläge vormerken</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Jede Datei steht nur in einer Gruppe: Suchen Sie nach dem Aufräumen noch einmal.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Windows kann nicht sagen, ob das getrennte Dateien sind oder eine Datei, die über zwei Wege erreichbar ist. Vergleichen Sie die Ordner: Wer eine löscht, löscht womöglich beide.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Behalten</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Kein Duplikat</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Übrige zum Löschen vormerken ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Dateien gleicher Größe werden gelesen...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Bilder werden verglichen...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Serien werden gesucht...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>{0} identische Dateien ({1}) zum Löschen vormerken? Aus jeder Gruppe bleibt eine Datei, oder alle, die Sie auf 'Behalten' gesetzt haben.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Gelöscht wird erst, wenn Sie es auf der Seite 'Zum Löschen vorgemerkt' bestätigen.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} Dateien zum Löschen vorgemerkt.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>{0} Gruppen blieben unverändert: Dateien wurden geändert oder sind nicht erreichbar. Suchen Sie erneut.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Identisch</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>Dasselbe Bild</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Serie</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>Der Inhalt dieser Dateien ist genau gleich.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>Dasselbe Bild in anderer Größe oder Qualität. Vergleichen Sie, bevor Sie etwas vormerken.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Ähnliche Bilder, innerhalb weniger Sekunden aufgenommen. Jedes ist eine eigene Aufnahme.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Achtung: Von {0} Dateien, die Duplikate hatten, bleibt keine Kopie übrig.</value>
+  </data>
 </root>

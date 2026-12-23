@@ -5677,4 +5677,94 @@
   <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars and tags of these files are lost." xml:space="preserve">
     <value>Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars and tags of these files are lost.</value>
   </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Duplicates</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Finds identical files, versions of the same picture and series. You decide what stays.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Find duplicates</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Search again</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>Files of the same size are read completely. This can take a while on network drives.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>The search failed: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>{0} files were skipped: not reachable, not readable or changed since the last scan.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>{0} photos have not been analyzed by the AI components yet, so no series are found among them.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>No duplicates found.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Up to {0} can be freed</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Mark all suggestions</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Each file appears in one group only: search again after clearing up.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Keep</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Not duplicates</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Mark the others for deletion ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Reading files of the same size...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Comparing pictures...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Looking for series...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Nothing is deleted before you confirm it on the page 'Marked for deletion'.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} files marked for deletion.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>{0} groups were left alone: files have changed or are not reachable. Search again.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Identical</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>Same picture</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Series</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>The content of these files is exactly the same.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>The same picture in another size or quality. Compare them before you mark any.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Similar pictures taken within seconds. Each one is a different shot.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Careful: no copy remains of {0} files that had duplicates.</value>
+  </data>
 </root>
