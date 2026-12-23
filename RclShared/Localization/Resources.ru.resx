@@ -5471,4 +5471,10 @@ value   : The object must be serialized into a byte array
   <data name="Confirmed as {0}: {1}" xml:space="preserve">
     <value>Подтверждено как {0}: {1}</value>
   </data>
+  <data name="Confirm sure ones ({0})" xml:space="preserve">
+    <value>Подтвердить уверенные ({0})</value>
+  </data>
+  <data name="Also confirm {0} suggestions that are not sure?" xml:space="preserve">
+    <value>Подтвердить также {0} неуверенных предложений?</value>
+  </data>
 </root>
