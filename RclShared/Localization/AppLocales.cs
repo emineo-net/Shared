@@ -10,7 +10,7 @@ namespace RclShared.Localization;
 public static class AppLocales
 {
     /// <summary>Sprachcodes (BCP-47), für die .resx-Dateien existieren.</summary>
-    public static IReadOnlyList<string> SupportedLanguages { get; } =
+    public static IReadOnlyList<string> SupportedLanguagesXXXXXXXXXXXXXXXXX { get; } =
     [
         "en", "de", "it", "ru", "ar", "zh-Hant"
     ];
@@ -19,7 +19,7 @@ public static class AppLocales
     ///     Alle im <see cref="LocaleCatalog" /> definierten Sprachcodes.
     ///     Reihenfolge: die zuvor explizit unterstützten Sprachen zuerst, danach alphabetisch.
     /// </summary>
-    public static IReadOnlyList<string> SupportedLanguagesXXXXXXXXXXXXX { get; } =
+    public static IReadOnlyList<string> SupportedLanguages { get; } =
     [
         // Zuvor explizit unterstützt (Reihenfolge unverändert)
         "de", "en", "it", "ru", "ar", "fr",
