@@ -6112,4 +6112,115 @@
   <data name="Sort by date" xml:space="preserve">
     <value>Nach Datum sortieren</value>
   </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>Weltkarte (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>Kartenausschnitt mit {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>Kartenausschnitt</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>Ort setzen</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>Ort von {0} Dateien setzen</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>Ort suchen, zum Beispiel Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>Kein Ort gefunden.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>Klicken Sie auf die Karte, um die Nadel zu setzen, oder ziehen Sie sie.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>Kein Ortsname in der Nähe</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>Auch den Ort der {0} Dateien ersetzen, die schon einen haben</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>Der Ort steht nur in der Bibliothek, die Dateien werden nicht geändert.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>Verwirft den von Hand gesetzten Ort und liest den aus der Datei neu ein</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>Zurück zum Ort aus der Datei</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>Ort für {0} Dateien gesetzt.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>Der Ort aus der Datei wird neu eingelesen.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>Die Weltkarte wird einmal geladen und funktioniert danach ohne Internet. Niemand erfährt, wo Ihre Fotos entstanden sind.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>Karte herunterladen ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>Die Karte kann nicht angezeigt werden: Diesem PC oder dieser Remotesitzung fehlt die nötige Grafikunterstützung (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>Vergrößern</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>Verkleinern</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>Die Karte kann nicht angezeigt werden.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>Weltkarte (optional)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>Zeigt auf der Seite 'Karte' ohne Internet, wo Ihre Fotos entstanden sind.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>Kartendaten:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>Die Weltkarte ist installiert.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>Zeigt die in der Nähe aufgenommenen Fotos und Videos auf der Karte</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>Öffnet die genaue Stelle im Browser; openstreetmap.org erfährt dabei diesen Ort</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>Wo Ihre Fotos und Videos entstanden sind. Die Karte funktioniert ohne Internet.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>Zeigt sie unten: Dateien auswählen und den Ort von Hand setzen</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>{0} Dateien ohne Ort</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>{0} Dateien an dieser Stelle</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{0} Dateien im Umkreis von {1} km</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0} von {1} Dateien in diesem Ausschnitt</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>Ganzen Ausschnitt zeigen</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>Ein Album, das immer die Dateien aus diesem Kartenausschnitt enthält</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>In diesem Ausschnitt ist keine Datei entstanden.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>Noch keine Datei hat einen Ort. Handys speichern ihn, wenn die Kamera den Standort verwenden darf. Sie können ihn auch von Hand setzen: Dateien auswählen und 'Ort' wählen.</value>
+  </data>
 </root>
