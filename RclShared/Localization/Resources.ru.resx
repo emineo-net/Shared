@@ -5483,4 +5483,13 @@ value   : The object must be serialized into a byte array
   <data name="Confirm the suggested names of the file and go to the next one (detail view)" xml:space="preserve">
     <value>Подтвердить предложенные имена в файле и перейти к следующему (подробный просмотр)</value>
   </data>
+  <data name="Maybe not {0} ({1})" xml:space="preserve">
+    <value>Возможно, не {0} ({1})</value>
+  </data>
+  <data name="These faces hardly resemble the other photos of {0}. A wrong one leads to wrong suggestions." xml:space="preserve">
+    <value>Эти лица почти не похожи на другие фото {0}. Ошибочное лицо приводит к ошибочным предложениям.</value>
+  </data>
+  <data name="It is {0}" xml:space="preserve">
+    <value>Это {0}</value>
+  </data>
 </root>
