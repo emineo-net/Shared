@@ -2663,19 +2663,19 @@
 		<value>線上 AI 模型，僅在您設定時：</value>
 	</data>
   <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
-		<value>供應商接收您的搜尋文字，以及為了識別檔案，諸如檔案和資料夾名稱、字幕和字幕開頭等詳細資訊。每次掃描後自動發送新影片；您可以在設定中關閉此功能。僅在您開啟時發送靜態幀。</value>
+		<value>供應商接收您的搜尋文字，以及為了識別檔案，諸如檔案和資料夾名稱、描述和字幕開頭等詳細資訊。每次掃描後自動發送新影片；您可以在設定中關閉此功能。僅在您開啟時發送靜態幀。</value>
 	</data>
   <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
 		<value>網路搜尋，僅使用您自己的 Brave Search 或 Tavily 金鑰：</value>
 	</data>
   <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
-		<value>服務接收由標題、演員姓名、字幕和關鍵字構建的搜尋詞。</value>
+		<value>服務接收由標題、演員姓名、描述和關鍵字構建的搜尋詞。</value>
 	</data>
   <data name="Names of people:" xml:space="preserve">
 		<value>人物姓名：</value>
 	</data>
   <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
-		<value>您的私人人物清單不會發送到線上服務。如果您在線上模型搜尋中輸入姓名，或者姓名出現在檔案名、資料夾名或字幕中，則仍可能發送。對於標記為公開的人物，應用程式可能會在 Wikidata 上查找出生日期。</value>
+		<value>您的私人人物清單不會發送到線上服務。如果您在線上模型搜尋中輸入姓名，或者姓名出現在檔案名、資料夾名或描述中，則仍可能發送。對於標記為公開的人物，應用程式可能會在 Wikidata 上查找出生日期。</value>
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>硬體：</value>
@@ -3404,7 +3404,7 @@
 		<value>使用網路搜尋中的演員進行人臉建議</value>
 	</data>
   <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
-		<value>演員姓名算作像字幕一樣的名字提示。如果影片恰好有一個未知人物，且恰好有一個演員尚未成為人物，則會建立並建議該人物。您刪除的人物不會再次建立。</value>
+		<value>演員姓名算作像描述一樣的名字提示。如果影片恰好有一個未知人物，且恰好有一個演員尚未成為人物，則會建立並建議該人物。您刪除的人物不會再次建立。</value>
 	</data>
   <data name="Recompute face suggestions after a web search" xml:space="preserve">
 		<value>在網路搜尋後重新計算人臉建議</value>
@@ -4166,7 +4166,7 @@
 		<value>關於此影片，搜尋可利用的信息一無所知。僅檔案名不被搜尋。</value>
 	</data>
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>檔案中無字幕或關鍵字。僅檔案名不被搜尋。</value>
+		<value>檔案中無描述或關鍵字。僅檔案名不被搜尋。</value>
 	</data>
   <data name="({0} characters)" xml:space="preserve">
 		<value>({0} 個字元)</value>
@@ -4241,7 +4241,7 @@
 		<value>{0} 中的演員</value>
 	</data>
   <data name="Caption: {0}" xml:space="preserve">
-		<value>字幕：{0}</value>
+		<value>描述：{0}</value>
 	</data>
   <data name="Back to sign-in" xml:space="preserve">
 		<value>返回登入</value>
@@ -4358,7 +4358,7 @@
 		<value>地點</value>
 	</data>
   <data name="Caption" xml:space="preserve">
-		<value>字幕</value>
+		<value>描述</value>
 	</data>
   <data name="Keywords" xml:space="preserve">
 		<value>關鍵字</value>
@@ -4397,7 +4397,7 @@
 		<value>交換</value>
 	</data>
   <data name="Suggestion from the caption" xml:space="preserve">
-		<value>來自字幕的建議</value>
+		<value>來自描述的建議</value>
 	</data>
   <data name="Suggestion ({0:P0})" xml:space="preserve">
 		<value>建議 ({0:P0})</value>
@@ -4412,7 +4412,7 @@
 		<value>名稱...</value>
 	</data>
   <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
-		<value>來自字幕和網路搜尋的名稱 - 點擊分配</value>
+		<value>來自描述和網路搜尋的名稱 - 點擊分配</value>
 	</data>
   <data name="Not a face / ignore" xml:space="preserve">
 		<value>不是人臉 / 忽略</value>
@@ -4544,7 +4544,7 @@
 		<value>嚴格</value>
 	</data>
   <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
-		<value>當開啟的項目尚無標題、字幕或識別時自動識別（包括網路搜尋）</value>
+		<value>當開啟的項目尚無標題、描述或識別時自動識別（包括網路搜尋）</value>
 	</data>
   <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
 		<value>從檔案名和元數據中網路搜尋標題、演員和發行商。使用您自己的 app.tavily.com 金鑰（有免費方案）。檔案名和元數據發送到 Tavily。</value>
@@ -4709,7 +4709,7 @@
 		<value>手動設定 - 自動檢查不會影響此人。</value>
 	</data>
   <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
-		<value>當人物是已識別影片中的演員或字幕以角色命名他們（例如「Jensen Huang – NVIDIA」）時，自動變為公開。私人人物的姓名從不發送到任何地方。</value>
+		<value>當人物是已識別影片中的演員或描述以角色命名他們（例如「Jensen Huang – NVIDIA」）時，自動變為公開。私人人物的姓名從不發送到任何地方。</value>
 	</data>
   <data name="Is this {0}? ({1})" xml:space="preserve">
 		<value>這是 {0} 嗎？({1})</value>

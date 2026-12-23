@@ -2660,19 +2660,19 @@
 		<value>Onlayn AI modeli, yalnız qursanız:</value>
 	</data>
   <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
-		<value>Provayder axtarış mətninizi və faylları tanımaq üçün fayl və qovluq adları, alt yazılar və subtitrlərin başlanğıcı kimi detalları alır. Hər skandan sonra yeni videolar avtomatik göndərilir; bunu Ayarlarda söndürə bilərsiniz. Statik kadrlar yalnız bunu açsanız göndərilir.</value>
+		<value>Provayder axtarış mətninizi və faylları tanımaq üçün fayl və qovluq adları, təsvirlər və subtitrlərin başlanğıcı kimi detalları alır. Hər skandan sonra yeni videolar avtomatik göndərilir; bunu Ayarlarda söndürə bilərsiniz. Statik kadrlar yalnız bunu açsanız göndərilir.</value>
 	</data>
   <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
 		<value>Veb axtarış, yalnız öz Brave Search və ya Tavily açarınız ilə:</value>
 	</data>
   <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
-		<value>Xidmət başlıqlar, ifaçı adları, alt yazılar və açar sözlərdən qurulmuş axtarış terminlərini alır.</value>
+		<value>Xidmət başlıqlar, ifaçı adları, təsvirlər və açar sözlərdən qurulmuş axtarış terminlərini alır.</value>
 	</data>
   <data name="Names of people:" xml:space="preserve">
 		<value>İnsan adları:</value>
 	</data>
   <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
-		<value>Şəxsi insanların siyahısı onlayn xidmətlərə göndərilmir. Ad onlayn model ilə axtarışda yazsanız və ya fayl adı, qovluq adı və ya alt yazıda görünərsə, hələ də göndərilə bilər. İctimai kimi işarələnmiş insanlar üçün proqram Wikidata-da doğum tarixini axtara bilər.</value>
+		<value>Şəxsi insanların siyahısı onlayn xidmətlərə göndərilmir. Ad onlayn model ilə axtarışda yazsanız və ya fayl adı, qovluq adı və ya təsvirdə görünərsə, hələ də göndərilə bilər. İctimai kimi işarələnmiş insanlar üçün proqram Wikidata-da doğum tarixini axtara bilər.</value>
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Avadanlıq:</value>
@@ -3398,7 +3398,7 @@
 		<value>Üz təklifləri üçün veb axtarışdan ifaçıları istifadə et</value>
 	</data>
   <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
-		<value>İfaçı adları alt yazılar kimi ad ipuçları sayılır. Əgər videoda tam olaraq bir naməlum şəxs varsa və tam olaraq bir ifaçı hələ şəxs deyilsə, həmin şəxs yaradılır və təklif edilir. Sildiyiniz şəxs yenidən yaradılmır.</value>
+		<value>İfaçı adları təsvirlər kimi ad ipuçları sayılır. Əgər videoda tam olaraq bir naməlum şəxs varsa və tam olaraq bir ifaçı hələ şəxs deyilsə, həmin şəxs yaradılır və təklif edilir. Sildiyiniz şəxs yenidən yaradılmır.</value>
 	</data>
   <data name="Recompute face suggestions after a web search" xml:space="preserve">
 		<value>Veb axtarışdan sonra üz təkliflərini yenidən hesabla</value>
@@ -4160,7 +4160,7 @@
 		<value>Bu video haqqında axtarışın istifadə edə biləcəyi heç nə bilinmir. Yalnız fayl adı axtarılmır.</value>
 	</data>
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Faylda alt yazı və ya açar söz yoxdur. Yalnız fayl adı axtarılmır.</value>
+		<value>Faylda təsvir və ya açar söz yoxdur. Yalnız fayl adı axtarılmır.</value>
 	</data>
   <data name="({0} characters)" xml:space="preserve">
 		<value>({0} simvol)</value>
@@ -4235,7 +4235,7 @@
 		<value>{0}-də ifaçı</value>
 	</data>
   <data name="Caption: {0}" xml:space="preserve">
-		<value>Alt yazı: {0}</value>
+		<value>Təsvir: {0}</value>
 	</data>
   <data name="Back to sign-in" xml:space="preserve">
 		<value>Girişə qayıt</value>
@@ -4352,7 +4352,7 @@
 		<value>Yer</value>
 	</data>
   <data name="Caption" xml:space="preserve">
-		<value>Alt yazı</value>
+		<value>Təsvir</value>
 	</data>
   <data name="Keywords" xml:space="preserve">
 		<value>Açar sözlər</value>
@@ -4391,7 +4391,7 @@
 		<value>Dəyiş</value>
 	</data>
   <data name="Suggestion from the caption" xml:space="preserve">
-		<value>Alt yazıdan təklif</value>
+		<value>Təsvirdən təklif</value>
 	</data>
   <data name="Suggestion ({0:P0})" xml:space="preserve">
 		<value>Təklif ({0:P0})</value>
@@ -4406,7 +4406,7 @@
 		<value>Ad...</value>
 	</data>
   <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
-		<value>Alt yazı və veb axtarışdan adlar - təyin etmək üçün klikləyin</value>
+		<value>Təsvir və veb axtarışdan adlar - təyin etmək üçün klikləyin</value>
 	</data>
   <data name="Not a face / ignore" xml:space="preserve">
 		<value>Üz deyil / ignor et</value>
@@ -4538,7 +4538,7 @@
 		<value>Sərt</value>
 	</data>
   <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
-		<value>Açılmış itemin hələ başlığı, alt yazısı və ya tanınması olmadıqda avtomatik tanı (veb axtarış daxil)</value>
+		<value>Açılmış itemin hələ başlığı, təsviri və ya tanınması olmadıqda avtomatik tanı (veb axtarış daxil)</value>
 	</data>
   <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
 		<value>Fayl adı və meta verilənlərdən başlıq, ifaçılar və distribyutor üçün veb axtarış. app.tavily.com-dan öz açarınızı istifadə edin (pulsuz plan mövcuddur). Fayl adları və meta verilənlər Tavily-ə göndərilir.</value>
@@ -4703,7 +4703,7 @@
 		<value>Əl ilə təyin et - avtomatik yoxlama bu şəxsi toxunulmaz buraxır.</value>
 	</data>
   <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
-		<value>Şəxs tanınmış videoda ifaçı olduqda və ya alt yazıda rol ilə adlandırıldıqda (məs., 'Jensen Huang – NVIDIA') avtomatik ictimai olur. Şəxsi şəxslərin adları heç yerə göndərilmir.</value>
+		<value>Şəxs tanınmış videoda ifaçı olduqda və ya təsvirdə rol ilə adlandırıldıqda (məs., 'Jensen Huang – NVIDIA') avtomatik ictimai olur. Şəxsi şəxslərin adları heç yerə göndərilmir.</value>
 	</data>
   <data name="Is this {0}? ({1})" xml:space="preserve">
 		<value>Bu {0}-dur? ({1})</value>

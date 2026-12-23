@@ -1802,7 +1802,7 @@
     <value>Letzte Nachrichten</value>
   </data>
   <data name="Clear">
-    <value>Löschen</value>
+    <value>Leeren</value>
   </data>
   <data name="Close">
     <value>Schließen</value>
@@ -2663,19 +2663,19 @@
 		<value>Online-KI-Modell, nur wenn Sie eines einrichten:</value>
 	</data>
   <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
-		<value>Der Anbieter erhält Ihren Suchtext und, zur Erkennung von Dateien, Details wie Datei- und Ordnernamen, Untertitel und den Anfang von Untertiteln. Neue Videos werden nach jedem Scan automatisch gesendet; Sie können dies in den Einstellungen ausschalten. Standbilder werden nur gesendet, wenn Sie das aktivieren.</value>
+		<value>Der Anbieter erhält Ihren Suchtext und, zur Erkennung von Dateien, Details wie Datei- und Ordnernamen, Beschreibungen und den Anfang von Untertiteln. Neue Videos werden nach jedem Scan automatisch gesendet; Sie können dies in den Einstellungen ausschalten. Standbilder werden nur gesendet, wenn Sie das aktivieren.</value>
 	</data>
   <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
 		<value>Websuche, nur mit Ihrem eigenen Brave Search- oder Tavily-Schlüssel:</value>
 	</data>
   <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
-		<value>Der Dienst erhält Suchbegriffe, die aus Titeln, Namen von Darstellern, Untertiteln und Stichworten erstellt wurden.</value>
+		<value>Der Dienst erhält Suchbegriffe, die aus Titeln, Namen von Darstellern, Beschreibungen und Stichworten erstellt wurden.</value>
 	</data>
   <data name="Names of people:" xml:space="preserve">
 		<value>Namen von Personen:</value>
 	</data>
   <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
-		<value>Ihre Liste privater Personen wird nicht an Onlinedienste gesendet. Ein Name kann dennoch gesendet werden, wenn Sie ihn in einer Suche mit einem Online-Modell eingeben oder wenn er in einem Datei-, Ordner- oder Untertitelnamen erscheint. Für als öffentlich markierte Personen kann die App das Geburtsdatum auf Wikidata nachschlagen.</value>
+		<value>Ihre Liste privater Personen wird nicht an Onlinedienste gesendet. Ein Name kann dennoch gesendet werden, wenn Sie ihn in einer Suche mit einem Online-Modell eingeben oder wenn er in einem Datei- oder Ordnernamen oder in einer Beschreibung erscheint. Für als öffentlich markierte Personen kann die App das Geburtsdatum auf Wikidata nachschlagen.</value>
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Hardware:</value>
@@ -3404,7 +3404,7 @@
 		<value>Darsteller aus der Websuche für Gesichtsvorschläge verwenden</value>
 	</data>
   <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
-		<value>Darstellernamen gelten als Namenshinweise wie Untertitel. Wenn ein Video genau eine unbekannte Person hat und genau ein Darsteller noch keine Person ist, wird diese Person erstellt und vorgeschlagen. Eine gelöschte Person wird nicht erneut erstellt.</value>
+		<value>Darstellernamen gelten als Namenshinweise wie Beschreibungen. Wenn ein Video genau eine unbekannte Person hat und genau ein Darsteller noch keine Person ist, wird diese Person erstellt und vorgeschlagen. Eine gelöschte Person wird nicht erneut erstellt.</value>
 	</data>
   <data name="Recompute face suggestions after a web search" xml:space="preserve">
 		<value>Gesichtsvorschläge nach einer Websuche neu berechnen</value>
@@ -4166,7 +4166,7 @@
 		<value>Über dieses Video ist nichts bekannt, das eine Suche nutzen könnte. Der Dateiname allein wird nicht durchsucht.</value>
 	</data>
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Kein Untertitel oder Stichworte in der Datei. Der Dateiname allein wird nicht durchsucht.</value>
+		<value>Keine Beschreibung oder Stichworte in der Datei. Der Dateiname allein wird nicht durchsucht.</value>
 	</data>
   <data name="({0} characters)" xml:space="preserve">
 		<value>({0} Zeichen)</value>
@@ -4241,7 +4241,7 @@
 		<value>Darsteller in {0}</value>
 	</data>
   <data name="Caption: {0}" xml:space="preserve">
-		<value>Untertitel: {0}</value>
+		<value>Beschreibung: {0}</value>
 	</data>
   <data name="Back to sign-in" xml:space="preserve">
 		<value>Zurück zur Anmeldung</value>
@@ -4358,7 +4358,7 @@
 		<value>Ort</value>
 	</data>
   <data name="Caption" xml:space="preserve">
-		<value>Untertitel</value>
+		<value>Beschreibung</value>
 	</data>
   <data name="Keywords" xml:space="preserve">
 		<value>Stichworte</value>
@@ -4397,7 +4397,7 @@
 		<value>Tauschen</value>
 	</data>
   <data name="Suggestion from the caption" xml:space="preserve">
-		<value>Vorschlag aus dem Untertitel</value>
+		<value>Vorschlag aus der Beschreibung</value>
 	</data>
   <data name="Suggestion ({0:P0})" xml:space="preserve">
 		<value>Vorschlag ({0:P0})</value>
@@ -4412,7 +4412,7 @@
 		<value>Name...</value>
 	</data>
   <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
-		<value>Namen aus dem Untertitel und der Websuche – klicken zum Zuweisen</value>
+		<value>Namen aus der Beschreibung und der Websuche – klicken zum Zuweisen</value>
 	</data>
   <data name="Not a face / ignore" xml:space="preserve">
 		<value>Kein Gesicht / ignorieren</value>
@@ -4544,7 +4544,7 @@
 		<value>Streng</value>
 	</data>
   <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
-		<value>Automatisch erkennen (inkl. Websuche), wenn ein geöffnetes Element noch keinen Titel, Untertitel oder Erkennung hat</value>
+		<value>Automatisch erkennen (inkl. Websuche), wenn ein geöffnetes Element noch keinen Titel, keine Beschreibung und keine Erkennung hat</value>
 	</data>
   <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
 		<value>Websuche nach Titel, Darstellern und Vertrieb aus Dateiname und Metadaten. Verwenden Sie Ihren eigenen Schlüssel von app.tavily.com (kostenloser Plan verfügbar). Dateinamen und Metadaten werden an Tavily gesendet.</value>
@@ -4709,7 +4709,7 @@
 		<value>Manuell festgelegt – die automatische Prüfung lässt diese Person in Ruhe.</value>
 	</data>
   <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
-		<value>Wird automatisch öffentlich, wenn die Person Darsteller in einem erkannten Video ist oder ein Untertitel sie mit einer Rolle nennt (z. B. „Jensen Huang – NVIDIA“). Namen privater Personen werden nirgendwohin gesendet.</value>
+		<value>Wird automatisch öffentlich, wenn die Person Darsteller in einem erkannten Video ist oder eine Beschreibung sie mit einer Rolle nennt (z. B. „Jensen Huang – NVIDIA“). Namen privater Personen werden nirgendwohin gesendet.</value>
 	</data>
   <data name="Is this {0}? ({1})" xml:space="preserve">
 		<value>Ist das {0}? ({1})</value>

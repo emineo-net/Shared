@@ -2660,19 +2660,19 @@
 		<value>Առցանց AI մոդել, միայն եթե դուք կարգավորեք այն.</value>
 	</data>
   <data name="The provider receives your search text and, to recognize files, details such as file and folder names, captions and the beginning of subtitles. New videos are sent automatically after each scan; you can turn this off in Settings. Still frames are sent only if you turn that on." xml:space="preserve">
-		<value>Մատակարարը ստանում է ձեր որոնման տեքստը և, ֆայլերը ճանաչելու համար, մանրամասներ, ինչպիսիք են ֆայլի և թղթապանակի անունները, ենթագրերը և ենթագրերի սկիզբը: Նոր տեսանյութերը ուղարկվում են ավտոմատ յուրաքանչյուր սկանավորումից հետո. դուք կարող եք անջատել դա Կարգավորումներում: Ստատիկ կադրերը ուղարկվում են միայն եթե դուք միացնեք դա:</value>
+		<value>Մատակարարը ստանում է ձեր որոնման տեքստը և, ֆայլերը ճանաչելու համար, մանրամասներ, ինչպիսիք են ֆայլի և թղթապանակի անունները, նկարագրությունները և ենթագրերի սկիզբը: Նոր տեսանյութերը ուղարկվում են ավտոմատ յուրաքանչյուր սկանավորումից հետո. դուք կարող եք անջատել դա Կարգավորումներում: Ստատիկ կադրերը ուղարկվում են միայն եթե դուք միացնեք դա:</value>
 	</data>
   <data name="Web search, only with your own Brave Search or Tavily key:" xml:space="preserve">
 		<value>Վեբ որոնում, միայն ձեր սեփական Brave Search կամ Tavily բանալիով.</value>
 	</data>
   <data name="The service receives search terms built from titles, names of performers, captions and keywords." xml:space="preserve">
-		<value>Ծառայությունը ստանում է որոնման տերմիններ, որոնք կառուցված են վերնագրերից, կատարողների անուններից, ենթագրերից և բանալի բառերից:</value>
+		<value>Ծառայությունը ստանում է որոնման տերմիններ, որոնք կառուցված են վերնագրերից, կատարողների անուններից, նկարագրություններից և բանալի բառերից:</value>
 	</data>
   <data name="Names of people:" xml:space="preserve">
 		<value>Մարդկանց անուններ.</value>
 	</data>
   <data name="Your list of private people is not sent to online services. A name can still be sent if you type it in a search with an online model, or if it appears in a file name, folder name or caption. For people marked as public, the app may look up the birth date on Wikidata." xml:space="preserve">
-		<value>Ձեր մասնավոր մարդկանց ցուցակը չի ուղարկվում առցանց ծառայություններին: Անունը կարող է դեռևս ուղարկվել, եթե դուք տպեք այն առցանց մոդելով որոնման ժամանակ, կամ եթե այն հայտնվի ֆայլի անվան, թղթապանակի անվան կամ ենթագրի մեջ: Հանրային նշված մարդկանց համար հավելվածը կարող է փնտրել ծննդյան ամսաթիվը Wikidata-ում:</value>
+		<value>Ձեր մասնավոր մարդկանց ցուցակը չի ուղարկվում առցանց ծառայություններին: Անունը կարող է դեռևս ուղարկվել, եթե դուք տպեք այն առցանց մոդելով որոնման ժամանակ, կամ եթե այն հայտնվի ֆայլի անվան, թղթապանակի անվան կամ նկարագրության մեջ: Հանրային նշված մարդկանց համար հավելվածը կարող է փնտրել ծննդյան ամսաթիվը Wikidata-ում:</value>
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Սարքավորում.</value>
@@ -3401,7 +3401,7 @@
 		<value>Օգտագործել կատարողներին վեբ որոնումից դեմքի առաջարկների համար</value>
 	</data>
   <data name="Performer names count as name hints like captions. If a video has exactly one unknown person and exactly one performer is not a person yet, that person is created and suggested. A person you delete is not created again." xml:space="preserve">
-		<value>Կատարողների անունները հաշվարկվում են որպես անվան հուշումներ, ինչպես ենթագրերը: Եթե տեսանյութն ունի ճիշտ մեկ անհայտ անձ և ճիշտ մեկ կատարող դեռևս անձ չէ, ապա այդ անձը ստեղծվում է և առաջարկվում: Ձեր կողմից ջնջված անձը կրկին չի ստեղծվում:</value>
+		<value>Կատարողների անունները հաշվարկվում են որպես անվան հուշումներ, ինչպես նկարագրությունները: Եթե տեսանյութն ունի ճիշտ մեկ անհայտ անձ և ճիշտ մեկ կատարող դեռևս անձ չէ, ապա այդ անձը ստեղծվում է և առաջարկվում: Ձեր կողմից ջնջված անձը կրկին չի ստեղծվում:</value>
 	</data>
   <data name="Recompute face suggestions after a web search" xml:space="preserve">
 		<value>Վերահաշվարկել դեմքի առաջարկները վեբ որոնումից հետո</value>
@@ -4163,7 +4163,7 @@
 		<value>Այս տեսանյութի մասին ոչինչ հայտնի չէ, որ որոնումը կարող է օգտագործել: Միայն ֆայլի անունը չի որոնվում:</value>
 	</data>
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Ֆայլում ենթագիր կամ բանալի բառեր չկան: Միայն ֆայլի անունը չի որոնվում:</value>
+		<value>Ֆայլում նկարագրություն կամ բանալի բառեր չկան: Միայն ֆայլի անունը չի որոնվում:</value>
 	</data>
   <data name="({0} characters)" xml:space="preserve">
 		<value>({0} նիշ)</value>
@@ -4238,7 +4238,7 @@
 		<value>Կատարող {0}-ում</value>
 	</data>
   <data name="Caption: {0}" xml:space="preserve">
-		<value>Ենթագիր. {0}</value>
+		<value>Նկարագրություն. {0}</value>
 	</data>
   <data name="Back to sign-in" xml:space="preserve">
 		<value>Հետ դեպի մուտք</value>
@@ -4355,7 +4355,7 @@
 		<value>Վայր</value>
 	</data>
   <data name="Caption" xml:space="preserve">
-		<value>Ենթագիր</value>
+		<value>Նկարագրություն</value>
 	</data>
   <data name="Keywords" xml:space="preserve">
 		<value>Բանալի բառեր</value>
@@ -4394,7 +4394,7 @@
 		<value>Փոխարկել</value>
 	</data>
   <data name="Suggestion from the caption" xml:space="preserve">
-		<value>Առաջարկ ենթագրից</value>
+		<value>Առաջարկ նկարագրությունից</value>
 	</data>
   <data name="Suggestion ({0:P0})" xml:space="preserve">
 		<value>Առաջարկ ({0:P0})</value>
@@ -4409,7 +4409,7 @@
 		<value>Անուն...</value>
 	</data>
   <data name="Names from the caption and the web search - click to assign" xml:space="preserve">
-		<value>Անուններ ենթագրից և վեբ որոնումից - սեղմեք նշանակելու համար</value>
+		<value>Անուններ նկարագրությունից և վեբ որոնումից - սեղմեք նշանակելու համար</value>
 	</data>
   <data name="Not a face / ignore" xml:space="preserve">
 		<value>Ոչ դեմք / անտեսել</value>
@@ -4541,7 +4541,7 @@
 		<value>Խիստ</value>
 	</data>
   <data name="Recognize automatically (incl. web search) when an opened item has no title, caption or recognition yet" xml:space="preserve">
-		<value>Ավտոմատ ճանաչել (ներառյալ վեբ որոնում), երբ բացված տարրը դեռևս չունի վերնագիր, ենթագիր կամ ճանաչում</value>
+		<value>Ավտոմատ ճանաչել (ներառյալ վեբ որոնում), երբ բացված տարրը դեռևս չունի վերնագիր, նկարագրություն կամ ճանաչում</value>
 	</data>
   <data name="Web search for title, performers and distributor from the file name and metadata. Use your own key from app.tavily.com (free plan available). File names and metadata are sent to Tavily." xml:space="preserve">
 		<value>Վեբ որոնում վերնագրի, կատարողների և տարածողի համար ֆայլի անունից և մետատվյալներից: Օգտագործեք ձեր սեփական բանալին app.tavily.com-ից (անվճար պլան հասանելի է): Ֆայլի անունները և մետատվյալները ուղարկվում են Tavily:</value>
@@ -4706,7 +4706,7 @@
 		<value>Սահմանված ձեռքով - ավտոմատ ստուգումը թողնում է այս անձին անձեռնմխելի:</value>
 	</data>
   <data name="Becomes public automatically when the person is a performer in a recognized video or a caption names them with a role (e.g. 'Jensen Huang – NVIDIA'). Names of private persons are never sent anywhere." xml:space="preserve">
-		<value>Դառնում է հանրային ավտոմատ, երբ անձը կատարող է ճանաչված տեսանյութում, կամ ենթագիրը նշում է նրան դերով (օր. 'Ջենսեն Հուանգ – NVIDIA'): Մասնավոր անձանց անունները երբեք ոչ մի տեղ չեն ուղարկվում:</value>
+		<value>Դառնում է հանրային ավտոմատ, երբ անձը կատարող է ճանաչված տեսանյութում, կամ նկարագրությունը նշում է նրան դերով (օր. 'Ջենսեն Հուանգ – NVIDIA'): Մասնավոր անձանց անունները երբեք ոչ մի տեղ չեն ուղարկվում:</value>
 	</data>
   <data name="Is this {0}? ({1})" xml:space="preserve">
 		<value>Արդյո՞ք սա {0} է: ({1})</value>

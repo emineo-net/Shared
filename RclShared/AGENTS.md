@@ -25,6 +25,9 @@ Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Webs
 - **Niemals doppelte Keys**, auch nicht mit anderer Groß-/Kleinschreibung (`free`/`Free`): .NET behandelt sie als denselben
   Key und ignoriert einen davon. `UniqueResxKeys.targets` prüft das bei jeder Änderung und bricht den Build mit `RESX001` ab.
   Bei anderer Bedeutung den englischen Text eindeutig formulieren (`free` und `free of charge`).
+- **Ein Key hat genau eine Bedeutung.** Vor dem Wiederverwenden eines kurzen Keys prüfen, wofür er schon steht: `Open` ist der
+  Button, der Status heißt `Not classified`. Kurze oder mehrdeutige neue Texte bekommen in `Resources.resx` einen `<comment>`
+  mit der Bedeutung. Typische Fallen stehen in `ambiguous.txt` des Skills `translate-resx`.
 - **Fremde CSS-/JS-Bibliotheken liegen nur in `wwwroot/lib`** (Versionen und Lizenzen in `lib/LICENSES.md`), nicht im
   Host-Projekt und nicht per CDN. Die Hosts binden sie über `_content/RclShared/lib/...` ein. Ausnahme: `paddle.js` der
   Website, das Paddle nur vom eigenen Server erlaubt.
