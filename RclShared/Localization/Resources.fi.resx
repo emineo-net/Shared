@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>Lataus tulee pian saataville tähän.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (versio 1809) tai uudempi - tiedostoihisi ei kosketa</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Paina Ctrl+K ja kirjoita:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>Kaikki saman pääversion päivitykset</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>Tiedostoihisi ei kosketa.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>Sovellus ei siirrä, nimeä uudelleen eikä muuta niitä, vaan ylläpitää omaa kirjastoaan.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>Oletuksena paikallinen.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>Nimeä nekin: {0}</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>Poistettavat</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>Merkitty poistettavaksi</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>Suodata suosikkien, tähtien ja tunnisteiden mukaan</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>Suodatin ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Suodatin</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0}/{1} tiedostoa</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Suosikit</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Luokitus</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>Kaikki luokitukset</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} tai enemmän</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>Poista suodattimesta</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>Vain tiedostot, joilla on kaikki valitut tunnisteet</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>Tunniste...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>ja tunniste...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>Nollaa suodatin</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Suosikki</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>Merkitse poistettavaksi</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Tunnisteet</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>Poista tunniste '{0}'</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>Lisää tunniste...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0}/5 tähteä</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Valinta</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} valittu</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>Valitse kaikki {0}</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>Suosikki päälle tai pois</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>Poistomerkintä päälle tai pois</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>Tyhjennä valinta</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>{0} tiedostoa lisättiin suosikkeihin.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>{0} tiedostoa poistettiin suosikeista.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>{0} tiedostolle annettiin {1}/5 tähteä.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>Tähdet poistettiin {0} tiedostosta.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>{0} tiedostoa merkittiin poistettavaksi. Mitään ei poisteta ennen kuin vahvistat sen sivulla 'Merkitty poistettavaksi'.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>{0} tiedostoa ei ole enää merkitty poistettavaksi.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>Poista tähdet</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>{0} tiedoston tunnisteet</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>Erota useat tunnisteet pilkuilla. Tunnisteet säilytetään vain kirjastossa, tiedostojasi ei muuteta.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>{0}/{1} tiedostossa - lisää kaikkiin napsauttamalla</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>Valituilla tiedostoilla ei ole vielä tunnisteita.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>Nimeä uudelleen tai poista tunnisteita ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>Nimeä tunniste '{0}' uudelleen</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>Poista tunniste '{0}'</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>Poistetaanko tunniste '{0}'? Se poistetaan {1} tiedostosta. Itse tiedostot säilyvät.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>Mitään ei poisteta ennen kuin vahvistat sen täällä.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>Yhtään tiedostoa ei ole merkitty poistettavaksi.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>Merkitse tiedostoja tietonäkymässä tai valitse useita ja valitse 'Merkitse poistettavaksi' (Del).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} tiedostoa, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(valinta)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>Säilytä valitut tiedostot</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>Säilytä kaikki tiedostot</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>Siirrä roskakoriin</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>Poistetaan tiedostoja...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>{0} tiedostoa ei poistettu, ja ne ovat yhä merkittyinä:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>ja {0} muuta</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>Siirretäänkö {0} tiedostoa ({1}) roskakoriin?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>Voit palauttaa ne sieltä. Kirjasto unohtaa niiden nimet, tähdet, tunnisteet ja albumit: palautettu tiedosto lisätään uudelleen uutena.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>{0} tiedostoa poistettiin.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>Poistaminen epäonnistui: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>{0} tiedostoa ei voi siirtää roskakoriin, esimerkiksi koska ne ovat verkkoasemalla. Poistetaanko ne pysyvästi? Tätä ei voi kumota.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>Poista pysyvästi</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>Tällä asemalla ei ole roskakoria</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>Asema tai kansio ei ole käytettävissä</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>Toisen ohjelman käytössä, kirjoitussuojattu tai ei käyttöoikeutta</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>Anna tähtiä (tietonäkymä tai valinta), 0 poistaa ne</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>Suosikki päälle tai pois (tietonäkymä tai valinta)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>Poistomerkintä päälle tai pois (tietonäkymä tai valinta)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>Valitse kaikki</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Napsautus</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>Valitse kaikki viimeksi valitusta tiedostosta lähtien</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>Sulje valintaikkuna tai tyhjennä valinta</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Poistetaanko '{0}' kirjastosta? Levyllä oleviin tiedostoihin ei kosketa; näiden tiedostojen kasvoille annetut nimet, tähdet, tunnisteet ja albumimerkinnät menetetään.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Kaksoiskappaleet</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Löytää identtiset tiedostot, saman kuvan versiot ja sarjat. Sinä päätät, mikä jää.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Etsi kaksoiskappaleet</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Hae uudelleen</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>Samankokoiset tiedostot luetaan kokonaan. Verkkoasemilla tämä voi kestää hetken.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>Haku epäonnistui: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>{0} tiedostoa ohitettiin: ei käytettävissä, ei luettavissa tai muuttunut edellisen skannauksen jälkeen.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>Tekoälykomponentit eivät ole vielä analysoineet {0} valokuvaa, joten niiden joukosta ei löydy sarjoja.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>Kaksoiskappaleita ei löytynyt.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Vapautettavissa enintään {0}</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Merkitse kaikki ehdotukset</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Kukin tiedosto näkyy vain yhdessä ryhmässä: hae uudelleen siivoamisen jälkeen.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Windows ei pysty kertomaan, ovatko nämä erillisiä tiedostoja vai yksi tiedosto, johon päästään kahta reittiä. Vertaa kansioita: yhden poistaminen voi poistaa molemmat.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Säilytä</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Eivät kaksoiskappaleita</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Merkitse muut poistettavaksi ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Luetaan samankokoisia tiedostoja...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Verrataan kuvia...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Etsitään sarjoja...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>Merkitäänkö {0} identtistä tiedostoa ({1}) poistettavaksi? Kustakin ryhmästä jää yksi tiedosto tai kaikki, jotka asetit tilaan 'Säilytä'.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Mitään ei poisteta ennen kuin vahvistat sen sivulla 'Merkitty poistettavaksi'.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} tiedostoa merkittiin poistettavaksi.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>{0} ryhmää jätettiin ennalleen: tiedostot ovat muuttuneet tai eivät ole käytettävissä. Hae uudelleen.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Identtiset</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>Sama kuva</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Sarja</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>Näiden tiedostojen sisältö on täsmälleen sama.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>Sama kuva eri koossa tai laadussa. Vertaa niitä ennen kuin merkitset yhtäkään.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Samankaltaisia kuvia, jotka on otettu sekuntien sisällä. Jokainen on eri otos.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Varoitus: {0} tiedostosta, joilla oli kaksoiskappaleita, ei jää yhtään kopiota.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albumit</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albumi</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>Lisää {0} tiedostoa albumiin</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>Uusi albumi...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>Luo ja lisää</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>Tämänniminen albumi on jo olemassa.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>Tiedostot pysyvät paikoillaan; albumi vain viittaa niihin.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>{0} tiedostoa lisättiin albumiin '{1}', {2} oli siinä jo.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>{0} tiedostoa lisättiin albumiin '{1}'.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>Uusi albumi</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>Muokkaa albumia</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>Valitsen tiedostot itse</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>Albumi täyttyy itsestään sääntöjen mukaan</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>Tiedoston on täytettävä kaikki säännöt. Uudet sopivat tiedostot ilmestyvät itsestään, poistettavaksi merkityt tiedostot jätetään pois.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>Kuvat tai videot</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>Kokoelma</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>Kaikki kokoelmat</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(poistettu) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(poistettu tunniste)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(poistettu henkilö)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>Henkilö...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Aikaväli</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>alkaen</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>asti</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>Aseta vähintään yksi sääntö.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>Vastaa tällä hetkellä {0} tiedostoa</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>Kopioidaan tiedostoja...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>Kopioi kansioon</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>Voit sulkea tämän ikkunan, kopiointi jatkuu.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>Kopiointi pysäytettiin.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>Kopiointi pysäytettiin: kohdeasema on täynnä tai ei ole enää käytettävissä.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>{0} tiedostoa kopioitiin.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>{0} oli siellä jo.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>{0} tiedostoa ei voitu kopioida:</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>Kopioitavia tiedostoja ei ole.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>{0} poistettavaksi merkittyä tiedostoa jätetään pois.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>Kohdekansio</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>Kansiota ei ole valittu</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>Valitse...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>Vain {0} vapaana: tila ei ehkä riitä.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>{0} vapaana</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>Tämä kansio kuuluu kokoelmaan '{0}': kopiot näkyvät kirjastossa lisätiedostoina.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>Alkuperäiset pysyvät muuttumattomina, eikä kohdekansiossa korvata mitään: samanniminen tiedosto saa numeron.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>Avaa kansio</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Kopioi</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>Kaikki yhteen kansioon</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>Lajiteltu vuoden ja kuukauden mukaan</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>Numeroitu, säilyttää tämän järjestyksen (digikehys, TV)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>Ilman päivämäärää</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>Liian suuri kohdeasemalle (FAT32 sallii 4 GB tiedostoa kohden)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>Kopiointi valmis</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>Kopiointi jatkuu taustalla. Avaa ikkuna kaksoisnapsauttamalla kuvaketta.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>Käytä näitä tiedostoja</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>Diaesitys</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>Soittolista</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>Albumi, jossa ovat aina tätä suodatinta vastaavat tiedostot</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>Tallenna albumina</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>Toistettavia videoita ei ole. Poistettavaksi merkityt tiedostot jätetään pois.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>{0} videota</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>Toista nyt</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>Tallenna nimellä...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>Soittolista avautuu sovelluksessa, jota Windows käyttää .m3u8-tiedostoille, esimerkiksi VLC:ssä. Se viittaa videoihin niiden nykyisessä sijainnissa.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>Windowsissa ei ole sovellusta soittolistoille (.m3u8). Asenna soitin, kuten VLC, ja yritä uudelleen.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>Soittolista, jossa on {0} videota, tallennettiin.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>Yksikään video ei ole käytettävissä. Onko asema kytketty?</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>{0} videota ei ole käytettävissä, ja ne jätettiin pois.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>Soittolistaa ei voitu tallentaa: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>Lisää albumiin</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Järjestys</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>Alkuun</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>Siirrä eteenpäin</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>Siirrä taaksepäin</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>Loppuun</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>Poista albumista</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>{0} tiedostoa poistettiin albumista. Ne pysyvät kirjastossa.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>Tauko tai jatka</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>Välilyönti</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>Lopeta diaesitys</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>Yhtään valokuvaa ei voitu näyttää. Onko asema kytketty?</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>Musiikkia ei voi toistaa. Diaesitys jatkuu ilman sitä.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>Näytettäviä valokuvia ei ole. Poistettavaksi merkityt tiedostot jätetään pois.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>{0} sekuntia kuvaa kohden</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>Hidas zoomaus</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>Satunnainen järjestys</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>Aloita lopussa alusta</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>Näytä päivämäärä ja paikka</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Musiikki</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>Musiikkitiedosto...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>Musiikkikansio...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>Ei musiikkia</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>Äänenvoimakkuus {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>Välilyönti keskeyttää, nuolinäppäimet vaihtavat kuvaa, Esc lopettaa diaesityksen.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>Valokuvat ja videot koottuina yhteen siirtämättä yhtään tiedostoa.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>Albumeita ei ole vielä.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>Valitse tiedostoja kirjastossa ja valitse 'Albumi', tai luo itsestään täyttyvä albumi, esimerkiksi kaikilla suosikeilla.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>Tätä albumia ei ole enää olemassa.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>Kaikki albumit</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>Vanhimmat ensin</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>Uusimmat ensin</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>Oma järjestys</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>Muuta järjestystä vetämällä tiedostoja.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>Muokkaa sääntöjä</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>Poista albumi</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>Luokkasuodattimen piilottamat kokoelmat jätetään pois.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>Albumi on tyhjä. Valitse tiedostoja kirjastossa tai haussa ja valitse 'Albumi'.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>Yksikään tiedosto ei tällä hetkellä vastaa sääntöjä.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>Poistetaanko albumi '{0}'? Tiedostot pysyvät kirjastossa ja levyllä.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>Tämän albumin sääntöjä ei voi lukea. Aseta ne uudelleen.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>Säännöissä käytetty tunniste poistettiin.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>Säännöissä käytetty henkilö poistettiin.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>Säännöissä käytetty kokoelma poistettiin.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>Albumi pysyy tyhjänä, kunnes muutat sääntöjä.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>Lajitellaanko päivämäärän mukaan? Tämän albumin oma järjestys menetetään.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>Lajittele päivämäärän mukaan</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>Maailmankartta (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>Kartan alue: {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>Kartan alue</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>Aseta paikka</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>Aseta {0} tiedoston paikka</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>Hae paikkaa, esimerkiksi Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>Paikkaa ei löytynyt.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>Aseta nasta napsauttamalla karttaa tai vedä sitä.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>Lähellä ei ole paikannimeä</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>Korvaa myös niiden {0} tiedoston paikka, joilla se on jo</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>Paikka säilytetään vain kirjastossa, tiedostoja ei muuteta.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>Unohtaa käsin asetetun paikan ja lukee tiedostossa olevan uudelleen</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>Takaisin tiedoston paikkaan</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>Paikka asetettiin {0} tiedostolle.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>Tiedostossa oleva paikka luetaan uudelleen.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>Maailmankartta ladataan kerran, minkä jälkeen se toimii ilman internetiä. Kukaan ei saa tietää, missä valokuvasi on otettu.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>Lataa kartta ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>Karttaa ei voi näyttää: tällä tietokoneella tai tällä etäistunnolla ei ole sille grafiikkatukea (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>Lähennä</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>Loitonna</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>Karttaa ei voi näyttää.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>Maailmankartta (valinnainen)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>Näyttää sivulla 'Kartta', missä valokuvasi on otettu, ilman internetiä.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>Karttatiedot:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>Maailmankartta on asennettu.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>Näyttää kartalla lähellä otetut valokuvat ja videot</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>Avaa tarkan kohdan selaimessa; openstreetmap.org saa silloin tietää tämän paikan</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>Missä valokuvasi ja videosi on otettu. Kartta toimii ilman internetiä.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>Näyttää ne alla: valitse tiedostoja ja aseta niiden paikka käsin</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>{0} tiedostoa ilman paikkaa</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>{0} tiedostoa tässä kohdassa</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{0} tiedostoa {1} km:n säteellä</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0}/{1} tiedostoa tällä alueella</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>Näytä koko alue</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>Albumi, jossa ovat aina tämän kartta-alueen tiedostot</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>Tällä alueella ei ole otettu yhtään tiedostoa.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>Yhdelläkään tiedostolla ei ole vielä paikkaa. Puhelimet tallentavat sen, kun kameralle on sallittu sijainti; voit myös asettaa sen käsin: valitse tiedostoja ja valitse 'Paikka'.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>Valokuvien tekstin lukeminen (asetukset napsauttamalla)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Kuvan laji</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>Kaikki kuvalajit</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Laji</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Ehdotetut albumit</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} valokuvaa löytyi</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Näyttää, mitä henkilöllisyystodistuksia ja pankkikortteja valokuviesi joukossa on, esimerkiksi niiden poistamista varten.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Luo albumi</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Älä ehdota uudelleen</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Teksti valokuvissa (valinnainen)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Löytää valokuvia niissä olevan tekstin perusteella ja tunnistaa kanta-asiakaskortit, liput ja kuitit.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Tekstintunnistus: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Tekstintunnistus on asennettu. Valokuvat luetaan taustalla.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Teksti valokuvissa</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>Tekstintunnistusta ei ole vielä asennettu.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Avaa sivu 'Tekoäly ja mallit'</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Lue valokuvien teksti taustalla</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>Hakua sekä kanta-asiakaskorttien, lippujen ja kuittien tunnistamista varten. Kaikki pysyy tällä tietokoneella. Henkilöllisyystodistusten ja pankkikorttien tekstiä ei tallenneta, tili- ja korttinumerot peitetään.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{0}/{1} valokuvaa luettu</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Keskeytä</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Keskeytetty sovelluksen seuraavaan käynnistykseen asti</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Poista tähän mennessä luettu teksti</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>Poistetaanko kaikki valokuvista luettu teksti ja tunnistetut lajit? Käsin asetetut lajit säilyvät. Lukeminen kytketään pois. Viime päivien varmuuskopiot sisältävät tekstin, kunnes uudemmat korvaavat ne.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>Valokuvista luettu teksti poistettiin.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>Henkilöllisyystodistusten ja pankkikorttien tekstiä ei tallenneta.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Teksti kuvassa</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>Tekstiä ei löytynyt.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>Teksti luetaan taustalla.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Kopioi teksti</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Automaattinen</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Teksti kopioitiin.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>Tekstiä ei voitu kopioida.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Sääntöjä käyttävät albumit voivat koota yhden lajin valokuvia. Valinnan videot pysyvät ennallaan.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>poistaa myös tallennetun tekstin</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Anna sovelluksen päättää uudelleen</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>{0} valokuvan laji muutettiin.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Etsi valokuvia niissä olevan tekstin perusteella</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Tunnistaa myös kanta-asiakaskortit, liput ja kuitit ja ehdottaa niille albumeita. Kaikki pysyy tällä tietokoneella.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Voidaan ladata myöhemmin sivulla 'Tekoäly ja mallit'</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>Ei kiitos</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Viivakoodit: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Kanta-asiakas- ja alennuskortit</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Liput</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Kuitit ja laskut</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Käyntikortit</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Asiakirjat</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Kuvakaappaukset</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>Henkilöllisyystodistukset ja pankkikortit</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>ei mikään näistä</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Tekstin paikantaminen (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Tekstin lukeminen: latinalainen, kiinalainen, japanilainen (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Merkit: latinalaiset, kiinalaiset, japanilaiset</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Tekstin lukeminen: kyrillinen (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Merkit: kyrilliset</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Tekstin lukeminen: arabialainen (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Merkit: arabialaiset</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Tekstin suunta (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>Maailmankartta sivulle 'Kartta'. Toimii ilman internetiä, kukaan ei saa tietää paikkojasi. Kertaluonteinen lataus {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>Tekoälymalli ja verkkohaku</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>Toiminnot tiedostolle tai valinnalle</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>Kaikki kokoelmat skannataan uudelleen taustalla.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>Kaikki nimetty</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>Analysoi kasvot uudelleen</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>Luokitellaanko kaikki videot uudelleen? Tämä toimii taustalla ja voi kestää kauan. Käsin asettamasi arvot säilyvät.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>Siivous</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Komennot</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>Vertaa tuntemattomia kasvoja uudelleen nimeämiisi henkilöihin.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>Luo albumi</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>Tutustu</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>Lataa aikuissisällön tunnistus ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>Lataa tekstintunnistus ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>Etsi valokuvia niissä olevan tekstin perusteella, esimerkiksi kuitteja, lippuja ja kanta-asiakaskortteja.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>Löytää identtiset tiedostot, saman kuvan versiot ja sarjat. Mitään ei poisteta ilman vahvistustasi.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>Kiinteitä tai sääntöjen mukaan itsestään täyttyviä, esimerkiksi kaikki vuoden suosikit.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>Mediasoittimelle</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>Koko näyttö musiikin kanssa, kirjastosta, hausta tai albumista. Valitse ensin valokuvat, jos haluat näyttää vain ne.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>Koko näyttö, musiikin kanssa</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>Piilota tämä vihje, kunnes on jotain uutta</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>Piilota tämä luettelo. Työkalut-sivu tuo sen takaisin.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>Identtiset tiedostot, sama kuva useana versiona ja sarjat. Tiedostot vain merkitään, niitä ei koskaan poisteta.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>Etsii uusia, muuttuneita ja poistettuja tiedostoja kaikista kokoelmista.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>Ylläpito ja lisät</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>Ylläpito, korjaukset ja lisät</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>Ylläpito, korjaukset ja lisät yhdessä paikassa. Kaikki toimii taustalla.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>Nimeä kasvot kerran, niin sovellus löytää tämän henkilön muista valokuvistasi ja videoistasi.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>Nimeä henkilö</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>Nimeä henkilöitä</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>Ei koskaan haettu</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>Mitään ei poisteta ennen kuin vahvistat sen tällä sivulla.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>Avaa Albumit</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>Avaa Kaksoiskappaleet</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>Avaa Henkilöt</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>Avaa Työkalut</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>Muuten käytetään parasta yksittäistä ruutua. Koskee tästä lähtien analysoitavia videoita; käytä aiemmille videoille sivun 'Työkalut' toimintoa 'Analysoi kaikkien videoiden kasvot uudelleen'.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>Pikatoiminnot</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>Kuitit, liput, kanta-asiakaskortit ja kyltit: hae sanoja valokuvistasi. Kertaluonteinen lataus {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>Tunnista aikuissisältö luotettavammin</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>Laske kasvoehdotukset uudelleen, analysoi uudelleen, yritä epäonnistuneita tiedostoja uudelleen: sivulla 'Työkalut'.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>Hiiren kakkospainike</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>Etsi kaksoiskappaleita</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>Hae valokuvia ja videoita tai kirjoita komento</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>Haetaan...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>Katso, missä valokuvasi on otettu</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>Näytä vain kuvakkeet</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>Näytä kartalla</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>Näytä Tutustu-luettelo uudelleen</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>Näytä pikatoiminnot tekstin kanssa</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>Diaesitys tästä</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>Kaikkien valokuvien diaesitys</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>Aloita diaesitys</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>Tekoälymalli tunnistaa ja luokittelee vielä käsittelemättömät videot, verkkohaun kanssa, jos avain on asetettu.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>Tutustu-luettelo on taas sivuilla Kuvat ja Videot.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>Syväanalyysi toimii taustalla.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Työkalut</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>Ajan tasalla</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>Katso diaesitys</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>Määrittää jokaisen videon tyypin uudelleen. Käsin asettamasi arvot säilyvät.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>{0} tiedostoa on uusia edellisen kaksoiskappalehaun jälkeen.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>{0} tiedostoa tietää, missä ne on otettu. Maailmankartta näyttää ne ilman internetiä.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>{0} tiedostosta ei ole koskaan haettu kaksoiskappaleita.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>{0} tuntemattomien kasvojen ryhmää odottaa nimeä.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>{0} uutta edellisen haun jälkeen</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} nimettävää</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} paikallista</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>Kirjastoa (media.db) ei voitu avata: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>Kirjasto (media.db) on vioittunut, eikä sitä voi avata.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>Vioittunut tiedosto säilytetään varmuuskopiokansiossa.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>Varmuuskopiota ei ole. Aloitetaanko tyhjällä kirjastolla?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>Kyllä: palauta varmuuskopio ajalta {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>Ei: aloita tyhjällä kirjastolla.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>Peruuta: sulje sovellus.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (versio 1809) tai uudempi - mitään ei poisteta ilman vahvistustasi</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>Tiedostosi pysyvät hallinnassasi.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>Sovellus ei koskaan siirrä, nimeä uudelleen tai muokkaa niitä. Se poistaa vain tiedostot, jotka merkitset ja vahvistat, ja siirtää ne ensin roskakoriin.</value>
   </data>
 </root>

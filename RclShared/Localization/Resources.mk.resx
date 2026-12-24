@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>Преземањето наскоро ќе биде достапно тука.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (верзија 1809) или понов - вашите датотеки остануваат недопрени</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Притиснете Ctrl+K и напишете:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>Сите ажурирања во рамките на истата главна верзија</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>Вашите датотеки остануваат недопрени.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>Апликацијата не ги преместува, преименува или менува; води своја библиотека.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>Стандардно локално.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>Именувај ги и нив {0}</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>За бришење</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>Означени за бришење</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>Филтрирај по омилени, ѕвезди и ознаки</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>Филтер ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Филтер</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0} од {1} датотеки</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Омилени</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Оцена</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>Сите оцени</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} и повеќе</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>Отстрани од филтерот</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>Само датотеки што ги имаат сите избрани ознаки</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>Ознака...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>и ознака...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>Ресетирај го филтерот</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Омилено</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>Означи за бришење</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Ознаки</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>Отстрани ја ознаката „{0}“</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>Додај ознака...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0} од 5 ѕвезди</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Избрани датотеки</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>Избрани: {0}</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>Избери ги сите ({0})</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>Омилено: вклучи или исклучи</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>Ознака за бришење: вклучи или исклучи</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>Исчисти го изборот</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>Додадени во омилени датотеки: {0}.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>Отстранети од омилени датотеки: {0}.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>Датотеки оценети со {1} од 5 ѕвезди: {0}.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>Ѕвездите се отстранети од датотеки: {0}.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Означени за бришење датотеки: {0}. Ништо не се брише пред да го потврдите на страницата „Означени за бришење“.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>Датотеки што повеќе не се означени за бришење: {0}.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>Отстрани ги ѕвездите</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>Ознаки за датотеки: {0}</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>Одделете повеќе ознаки со запирки. Ознаките се чуваат само во библиотеката, вашите датотеки не се менуваат.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>На {0} од {1} датотеки – кликнете за да ја додадете на сите</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>Избраните датотеки сè уште немаат ознаки.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>Преименувај или избриши ознаки ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>Преименувај ја ознаката „{0}“</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>Избриши ја ознаката „{0}“</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>Да се избрише ознаката „{0}“? Таа се отстранува од датотеки ({1}). Самите датотеки остануваат.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>Ништо не се брише пред да го потврдите тука.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>Нема датотеки означени за бришење.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>Означувајте датотеки во деталниот приказ или изберете повеќе и изберете „Означи за бришење“ (Del).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>Датотеки: {0}, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(избор)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>Задржи ги избраните датотеки</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>Задржи ги сите датотеки</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>Премести во корпата за отпадоци</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>Се бришат датотеки...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>Неизбришани датотеки што се сè уште означени ({0}):</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>и уште {0}</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>Да се преместат датотеките ({0}, {1}) во корпата за отпадоци?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>Од таму можете да ги вратите. Библиотеката ги заборава нивните имиња, ѕвезди, ознаки и албуми: вратената датотека се додава повторно како нова.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>Избришани датотеки: {0}.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>Бришењето не успеа: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>Датотеките ({0}) не можат да одат во корпата за отпадоци, на пример затоа што се на мрежен диск. Да се избришат трајно? Ова не може да се врати.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>Избриши трајно</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>На овој диск нема корпа за отпадоци</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>Дискот или папката не се достапни</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>Се користи од друга програма, заштитено од запишување или нема дозвола</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>Дај ѕвезди (детален приказ или избор), 0 ги отстранува</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>Омилено вклучи или исклучи (детален приказ или избор)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>Ознака за бришење вклучи или исклучи (детален приказ или избор)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>Избери ги сите</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Клик</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>Избери сè од последната избрана датотека</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>Затвори го дијалогот или исчисти го изборот</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Да се отстрани „{0}“ од библиотеката? Датотеките на дискот не се допираат; имињата дадени на лицата, ѕвездите, ознаките и записите во албуми на овие датотеки се губат.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Дупликати</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Пронаоѓа идентични датотеки, верзии на истата слика и серии. Вие одлучувате што останува.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Најди дупликати</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Барај повторно</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>Датотеките со иста големина се читаат целосно. На мрежни дискови ова може да потрае.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>Пребарувањето не успеа: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>Прескокнати датотеки: {0} – недостапни, нечитливи или променети од последното скенирање.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>Фотографии што сè уште не се анализирани од AI компонентите: {0}. Меѓу нив не се бараат серии.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>Не се пронајдени дупликати.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Може да се ослободат до {0}</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Означи ги сите предлози</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Секоја датотека се појавува само во една група: барајте повторно по средувањето.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Windows не може да утврди дали ова се посебни датотеки или една датотека достапна на два начина. Споредете ги папките: бришењето на едната може да ги избрише двете.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Задржи</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Не се дупликати</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Означи ги другите за бришење ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Се читаат датотеки со иста големина...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Се споредуваат сликите...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Се бараат серии...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>Да се означат идентичните датотеки ({0}, {1}) за бришење? Од секоја група останува една датотека или сите што сте ги поставиле на „Задржи“.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Ништо не се брише пред да го потврдите на страницата „Означени за бришење“.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>Означени за бришење датотеки: {0}.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>Прескокнати групи: {0} – датотеките се променети или не се достапни. Барајте повторно.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Идентични</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>Иста слика</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Серија</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>Содржината на овие датотеки е потполно иста.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>Истата слика во друга големина или квалитет. Споредете ги пред да означите која било.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Слични слики направени во рок од неколку секунди. Секоја е различна снимка.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Внимание: од датотеки што имале дупликати ({0}) не останува ниедна копија.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Албуми</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Албум</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>Додај датотеки ({0}) во албум</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>Нов албум...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>Создај и додај</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>Веќе постои албум со ова име.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>Датотеките остануваат каде што се; албумот само упатува на нив.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>Додадени датотеки во „{1}“: {0}, веќе беа во него: {2}.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>Додадени датотеки во „{1}“: {0}.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>Нов албум</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>Уреди албум</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>Јас сам ги избирам датотеките</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>Албумот се полни сам според правила</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>Датотеката мора да ги исполнува сите правила. Новите датотеки што одговараат се појавуваат сами, а датотеките означени за бришење се изоставуваат.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>Слики или видеа</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>Колекција</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>Сите колекции</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(отстранета) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(избришана ознака)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(избришана особа)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>Особа...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>од</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>до</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>Поставете барем едно правило.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>Моментално одговараат датотеки: {0}</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>Се копираат датотеки...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>Копирај во папка</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>Можете да го затворите овој прозорец, копирањето продолжува.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>Копирањето е запрено.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>Копирањето е запрено: целниот диск е полн или повеќе не е достапен.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>Копирани датотеки: {0}.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>Веќе беа таму: {0}.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>Датотеки што не можеа да се копираат ({0}):</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>Нема датотеки за копирање.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>Изоставени датотеки означени за бришење: {0}.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>Целна папка</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>Не е избрана папка</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>Избери...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>Слободни се само {0}: просторот можеби нема да биде доволен.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>Слободно: {0}</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>Оваа папка припаѓа на колекцијата „{0}“: копиите се појавуваат во библиотеката како дополнителни датотеки.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>Оригиналите остануваат непроменети и ништо во целната папка не се заменува: датотека со исто име добива број.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>Отвори ја папката</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Копирај</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>Сите во една папка</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>Подредени по година и месец</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>Нумерирани, го чуваат овој редослед (рамка за слики, ТВ)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>Без датум</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>Преголема за целниот диск (FAT32 дозволува 4 GB по датотека)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>Копирањето заврши</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>Копирањето продолжува во позадина. Кликнете двапати на иконата за да го отворите прозорецот.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>Користи ги овие датотеки</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>Слајдшоу</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>Плејлиста</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>Албум што секогаш ги содржи датотеките што одговараат на овој филтер</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>Зачувај како албум</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>Нема видеа за пуштање. Датотеките означени за бришење се изоставуваат.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>Видеа: {0}</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>Пушти сега</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>Зачувај како...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>Плејлистата се отвора во апликацијата што Windows ја користи за датотеки .m3u8, на пример VLC. Таа упатува на видеата таму каде што се сега.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>Windows нема апликација за плејлисти (.m3u8). Инсталирајте плеер како VLC и обидете се повторно.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>Плејлистата е зачувана, видеа: {0}.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>Ниедно видео не е достапно. Дали дискот е поврзан?</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>Недостапни видеа што беа изоставени: {0}.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>Плејлистата не можеше да се зачува: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>Додај во албум</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Редослед</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>На почеток</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>Премести напред</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>Премести назад</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>На крај</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>Отстрани од албумот</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>Отстранети датотеки од албумот: {0}. Тие остануваат во библиотеката.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>Пауза или продолжи</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>Празно место</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>Заврши го слајдшоуто</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>Ниедна фотографија не можеше да се прикаже. Дали дискот е поврзан?</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>Музиката не може да се пушти. Слајдшоуто продолжува без неа.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>Нема фотографии за прикажување. Датотеките означени за бришење се изоставуваат.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>{0} секунди по фотографија</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>Бавно зумирање</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>Случаен редослед</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>На крајот почни одново</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>Прикажи датум и место</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Музика</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>Музичка датотека...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>Папка со музика...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>Без музика</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>Јачина на звук {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>Празното место паузира, стрелките ја менуваат фотографијата, Esc го завршува слајдшоуто.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>Фотографии и видеа собрани заедно, без преместување датотеки.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>Сè уште нема албуми.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>Изберете датотеки во библиотеката и изберете „Албум“ или создадете албум што се полни сам, на пример со сите омилени.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>Овој албум повеќе не постои.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>Сите албуми</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>Најстарите прво</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>Најновите прво</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>Сопствен редослед</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>Влечете ги датотеките за да го промените редоследот.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>Уреди ги правилата</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>Избриши го албумот</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>Колекциите скриени со филтерот по категорија се изоставуваат.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>Албумот е празен. Изберете датотеки во библиотеката или во пребарувањето и изберете „Албум“.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>Моментално ниедна датотека не одговара на правилата.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>Да се избрише албумот „{0}“? Датотеките остануваат во библиотеката и на дискот.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>Правилата на овој албум не можат да се прочитаат. Поставете ги повторно.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>Ознака што се користи во правилата е избришана.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>Особа што се користи во правилата е избришана.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>Колекцијата што се користи во правилата е отстранета.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>Албумот останува празен додека не ги промените правилата.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>Да се подреди по датум? Вашиот сопствен редослед во овој албум ќе се изгуби.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>Подреди по датум</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>Карта на светот (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>Дел од картата со {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>Дел од картата</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>Постави место</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>Постави место на датотеки ({0})</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>Барајте место, на пример Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>Не е пронајдено место.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>Кликнете на картата за да ја поставите иглата или повлечете ја.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>Нема име на место во близина</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>Замени го и местото на датотеките ({0}) што веќе имаат место</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>Местото се чува само во библиотеката, датотеките не се менуваат.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>Го заборава рачно поставеното место и повторно го чита она во датотеката</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>Назад на местото од датотеката</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>Местото е поставено за датотеки: {0}.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>Местото од датотеката повторно се чита.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>Картата на светот се презема еднаш и потоа работи без интернет. Никој не дознава каде се направени вашите фотографии.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>Преземи ја картата ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>Картата не може да се прикаже: овој компјутер или оваа далечинска сесија нема графичка поддршка за неа (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>Зумирај</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>Одзумирај</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>Картата не може да се прикаже.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>Карта на светот (по избор)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>На страницата „Карта“ покажува каде се направени вашите фотографии, без интернет.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>Податоци за картата:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>Картата на светот е инсталирана.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>Ги прикажува на картата фотографиите и видеата снимени во близина</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>Го отвора точното место во прелистувачот; тогаш openstreetmap.org го дознава ова место</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>Каде се снимени вашите фотографии и видеа. Картата работи без интернет.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>Ги прикажува подолу: изберете датотеки и рачно поставете им место</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>Датотеки без место: {0}</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>Датотеки на ова место: {0}</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>Датотеки во радиус од {1} km: {0}</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0} од {1} датотеки во овој дел</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>Прикажи го целиот дел</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>Албум што секогаш ги содржи датотеките од овој дел на картата</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>Во овој дел не е снимена ниедна датотека.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>Ниедна датотека сè уште нема место. Телефоните го зачувуваат кога локацијата е дозволена за камерата; можете и рачно да го поставите: изберете датотеки и изберете „Место“.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>Читање на текстот во фотографиите (кликнете за поставките)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Вид фотографија</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>Сите видови фотографии</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Предложени албуми</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>Пронајдени фотографии: {0}</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Покажува кои лични документи и банкарски картички се меѓу вашите фотографии, на пример за да ги избришете.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Создај албум</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Не предлагај повторно</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Текст во фотографии (по избор)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Пронаоѓа фотографии според текстот во нив и препознава картички за лојалност, билети и сметки.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Препознавање текст: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Препознавањето текст е инсталирано. Фотографиите се читаат во позадина.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Текст во фотографии</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>Препознавањето текст сè уште не е инсталирано.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Отвори ја страницата „AI и модели“</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Читај го текстот во фотографиите во позадина</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>За пребарувањето и за препознавање картички за лојалност, билети и сметки. Сè останува на овој компјутер. Текстот на личните документи и банкарските картички не се зачувува, броевите на сметки и картички се затемнуваат.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>Прочитани {0} од {1} фотографии</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Паузирај</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Паузирано до следното стартување на апликацијата</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Продолжи</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Избриши го досега прочитаниот текст</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>Да се избрише целиот текст прочитан во фотографиите и препознаените видови? Рачно поставените видови остануваат. Читањето се исклучува. Резервните копии од последните денови сè уште го содржат текстот додека не ги заменат понови.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>Текстот прочитан во фотографиите е избришан.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>Текстот на личните документи и банкарските картички не се зачувува.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Текст во фотографијата</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>Не е пронајден текст.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>Текстот се чита во позадина.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Копирај го текстот</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Автоматски</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Текстот е копиран.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>Текстот не можеше да се копира.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Албумите со правила можат да собираат фотографии од еден вид. Видеата во изборот остануваат какви што се.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>го отстранува и зачуваниот текст</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Нека апликацијата одлучи повторно</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>Видот е променет за фотографии: {0}.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Пронаоѓај фотографии според текстот во нив</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Препознава и картички за лојалност, билети и сметки и предлага албуми за нив. Сè останува на овој компјутер.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Може да се преземе подоцна на страницата „AI и модели“</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>Не, благодарам</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Бар-кодови: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Картички за лојалност и попуст</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Билети</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Сметки и фактури</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Визит-картички</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Документи</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Слики од екранот</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>Лични документи и банкарски картички</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>ништо од овие</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Пронаоѓање текст (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Читање текст: латиница, кинески, јапонски (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Знаци: латиница, кинески, јапонски</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Читање текст: кирилица (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Знаци: кирилица</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Читање текст: арапско писмо (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Знаци: арапско писмо</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Насока на текстот (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>Карта на светот за страницата „Карта“. Работи без интернет, никој не ги дознава вашите места. Еднократно преземање од {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>AI модел и веб пребарување</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>Дејства за датотека или изборот</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>Сите колекции повторно се скенираат во позадина.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>Сите се именувани</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>Анализирај ги лицата повторно</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>Да се класифицираат повторно сите видеа? Ова се извршува во позадина и може да трае долго. Рачно поставените вредности остануваат.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>Средување</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Команди</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>Повторно ги споредува непознатите лица со луѓето што сте ги именувале.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>Создај албум</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>Откријте</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>Преземи откривање содржина за возрасни ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>Преземи препознавање текст ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>Пронаоѓајте фотографии според текстот во нив, на пример сметки, билети и картички за лојалност.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>Пронаоѓа идентични датотеки, верзии на истата слика и серии. Ништо не се брише без ваша потврда.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>Фиксни или сами пополнети според правила, на пример сите омилени од една година.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>За медиа плеер</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>На цел екран со музика, од библиотеката, пребарување или албум. Прво изберете фотографии за да се прикажат само тие.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>На цел екран, со музика</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>Сокриј го овој совет додека нема нешто ново</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>Сокриј ја оваа листа. Страницата „Алатки“ ја враќа.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>Идентични датотеки, истата слика во повеќе верзии и серии. Датотеките само се означуваат, никогаш не се бришат.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>Бара нови, променети и отстранети датотеки во сите колекции.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>Одржување и дополнително</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>Одржување, поправки и дополнително</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>Одржување, поправки и дополнителни функции на едно место. Сè се извршува во позадина.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>Именувајте лице еднаш и апликацијата ја пронаоѓа оваа особа во другите ваши фотографии и видеа.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>Именувај особа</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>Именувај луѓе</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>Никогаш не е барано</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>Ништо не се брише пред да го потврдите на оваа страница.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>Отвори „Албуми“</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>Отвори „Дупликати“</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>Отвори „Луѓе“</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>Отвори „Алатки“</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>Инаку се користи најдобриот единечен кадар. Важи за видеата анализирани отсега; за постоечките видеа користете „Анализирај ги повторно лицата во сите видеа“ на страницата „Алатки“.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>Брзи дејства</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>Сметки, билети, картички за лојалност и табли: барајте ги зборовите во вашите фотографии. Еднократно преземање од {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>Посигурно препознавај содржина за возрасни</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>Пресметај ги одново предлозите за лица, анализирај повторно, обиди се повторно со неуспешните датотеки: на страницата „Алатки“.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>Десен клик</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>Барај дупликати</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>Барајте фотографии и видеа или внесете команда</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>Се бара...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>Видете каде се направени вашите фотографии</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>Прикажи само икони</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>Прикажи на картата</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>Прикажи ја повторно листата „Откријте“</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>Прикажи ги брзите дејства со текст</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>Слајдшоу од тука</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>Слајдшоу од сите фотографии</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>Започни слајдшоу</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>AI моделот ги препознава и класифицира видеата што сè уште се отворени, со веб пребарување ако е поставен клуч.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>Листата „Откријте“ повторно е на страниците „Слики“ и „Видеа“.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>Длабинската анализа се извршува во позадина.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Алатки</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>Ажурно</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>Гледајте слајдшоу</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>Повторно го утврдува типот на секое видео. Рачно поставените вредности остануваат.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>Нови датотеки од последното барање дупликати: {0}.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>Датотеки за кои се знае каде се направени: {0}. Картата на светот ги прикажува без интернет.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>Датотеки што никогаш не се проверени за дупликати: {0}.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>Групи непознати лица што чекаат име: {0}.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>Нови од последното барање: {0}</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>За именување: {0}</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>Со место: {0}</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>Библиотеката (media.db) не можеше да се отвори: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>Библиотеката (media.db) е оштетена и не може да се отвори.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>Оштетената датотека се чува во папката за резервни копии.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>Нема резервна копија. Да се започне со празна библиотека?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>Да: врати ја резервната копија од {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>Не: започни со празна библиотека.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>Откажи: затвори ја апликацијата.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (верзија 1809) или понов - ништо не се брише без ваша потврда</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>Вие ја задржувате контролата врз вашите датотеки.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>Апликацијата никогаш не ги преместува, преименува или уредува. Брише само датотеки што ги означувате и потврдувате, и прво ги преместува во корпата за отпадоци.</value>
   </data>
 </root>

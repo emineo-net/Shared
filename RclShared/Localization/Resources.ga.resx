@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>Beidh an íoslódáil ar fáil anseo go luath.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (leagan 1809) nó níos nuaí - fanann do chomhaid gan bhaint leo</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Brúigh Ctrl+K agus clóscríobh:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>Gach nuashonrú laistigh den mhórleagan céanna</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>Fanann do chomhaid gan bhaint leo.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>Ní bhogann, ní athainmníonn ná ní athraíonn an aip iad; coinníonn sí a leabharlann féin.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>Áitiúil de réir réamhshocraithe.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>Tabhair {0} orthu freisin</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>Le scriosadh</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>Marcáilte le scriosadh</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>Scag de réir ceanán, réaltaí agus clibeanna</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>Scagaire ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Scagaire</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0} as {1} comhad</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Ceanáin</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Rátáil</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>Gach rátáil</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} agus níos mó</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>Bain den scagaire</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>Comhaid a bhfuil na clibeanna roghnaithe go léir orthu amháin</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>Clib...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>agus clib...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>Athshocraigh an scagaire</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Ceanán</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>Marcáil le scriosadh</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Clibeanna</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>Bain an chlib '{0}'</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>Cuir clib leis...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0} as 5 réalta</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Roghnúchán</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} roghnaithe</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>Roghnaigh na {0} go léir</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>Ceanán ar siúl nó as</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>Marcáil le scriosadh ar siúl nó as</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>Glan an roghnúchán</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>{0} comhad curtha leis na ceanáin.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>{0} comhad bainte de na ceanáin.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>{0} comhad rátáilte le {1} as 5 réalta.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>Réaltaí bainte de {0} comhad.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>{0} comhad marcáilte le scriosadh. Ní scriostar aon rud go dtí go ndeimhníonn tú é ar an leathanach 'Marcáilte le scriosadh'.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>Níl {0} comhad marcáilte le scriosadh a thuilleadh.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>Bain na réaltaí</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>Clibeanna do {0} comhad</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>Scar clibeanna éagsúla le camóga. Ní choinnítear clibeanna ach sa leabharlann; ní athraítear do chomhaid.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>Ar {0} as {1} comhad - cliceáil chun é a chur le gach ceann</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>Níl clibeanna ar na comhaid roghnaithe fós.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>Athainmnigh nó scrios clibeanna ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>Athainmnigh an chlib '{0}'</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>Scrios an chlib '{0}'</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh an chlib '{0}' a scriosadh? Bainfear de {1} comhad í. Fanann na comhaid féin.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>Ní scriostar aon rud go dtí go ndeimhníonn tú é anseo.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>Níl aon chomhad marcáilte le scriosadh.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>Marcáil comhaid san amharc mionsonraithe nó roghnaigh roinnt acu agus roghnaigh 'Marcáil le scriosadh' (Del).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} comhad, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(roghnúchán)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>Coinnigh na comhaid roghnaithe</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>Coinnigh na comhaid go léir</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>Bog go dtí an Bosca Athchúrsála</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>Comhaid á scriosadh...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>Níor scriosadh {0} comhad agus tá siad marcáilte fós:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>agus {0} eile</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh {0} comhad ({1}) a bhogadh go dtí an Bosca Athchúrsála?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>Is féidir leat iad a athchóiriú as sin. Déanann an leabharlann dearmad ar a n-ainmneacha, a réaltaí, a gclibeanna agus a n-albaim: cuirtear comhad athchóirithe leis arís mar chomhad nua.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>{0} comhad scriosta.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>Theip ar an scriosadh: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>Ní féidir {0} comhad a chur sa Bhosca Athchúrsála, mar shampla toisc go bhfuil siad ar thiomántán líonra. An bhfuil tú ag iarraidh iad a scriosadh go buan? Ní féidir é seo a chealú.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>Scrios go buan</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>Níl Bosca Athchúrsála ar an tiomántán seo</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>Ní féidir an tiomántán ná an fillteán a bhaint amach</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>In úsáid ag clár eile, cosanta ar scríobh nó gan cead</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>Tabhair réaltaí (amharc mionsonraithe nó roghnúchán), baineann 0 iad</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>Ceanán ar siúl nó as (amharc mionsonraithe nó roghnúchán)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>Marcáil le scriosadh ar siúl nó as (amharc mionsonraithe nó roghnúchán)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>Roghnaigh gach rud</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Cliceáil</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>Roghnaigh gach rud ón gcomhad roghnaithe deireanach</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>Dún an dialóg nó glan an roghnúchán</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh '{0}' a bhaint den leabharlann? Ní dhéantar teagmháil le comhaid ar an diosca; caillfear ainmneacha a tugadh d'aghaidheanna, réaltaí, clibeanna agus iontrálacha albaim na gcomhad seo.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Dúblaigh</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Aimsíonn sé comhaid chomhionanna, leaganacha den phictiúr céanna agus sraitheanna. Is tusa a chinneann cad a fhanann.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Aimsigh dúblaigh</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Cuardaigh arís</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>Léitear comhaid den mhéid chéanna go hiomlán. D'fhéadfadh sé seo tamall a thógáil ar thiomántáin líonra.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>Theip ar an gcuardach: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>Scipeáladh {0} comhad: ní féidir iad a bhaint amach, ní féidir iad a léamh nó athraíodh iad ón scanadh deireanach.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>Ní dhearna na comhpháirteanna AI anailís ar {0} grianghraf fós, mar sin ní aimsítear sraitheanna ina measc.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>Níor aimsíodh aon dúblach.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Is féidir suas le {0} a shaoradh</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Marcáil na moltaí go léir</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Níl gach comhad ach in aon ghrúpa amháin: cuardaigh arís tar éis duit slacht a chur orthu.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Ní féidir le Windows a rá an comhaid ar leith iad seo nó comhad amháin a shroichtear ar dhá bhealach. Cuir na fillteáin i gcomparáid: d'fhéadfadh scriosadh ceann amháin an dá cheann a scriosadh.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Coinnigh</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Ní dúblaigh iad</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Marcáil na cinn eile le scriosadh ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Comhaid den mhéid chéanna á léamh...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Pictiúir á gcur i gcomparáid...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Sraitheanna á lorg...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh {0} comhad comhionann ({1}) a mharcáil le scriosadh? Fanann comhad amháin de gach grúpa, nó gach ceann a shocraigh tú ar 'Coinnigh'.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Ní scriostar aon rud go dtí go ndeimhníonn tú é ar an leathanach 'Marcáilte le scriosadh'.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} comhad marcáilte le scriosadh.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>Fágadh {0} grúpa mar a bhí: athraíodh comhaid nó ní féidir iad a bhaint amach. Cuardaigh arís.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Comhionann</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>An pictiúr céanna</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Sraith</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>Tá ábhar na gcomhad seo díreach mar an gcéanna.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>An pictiúr céanna i méid nó i gcáilíocht eile. Cuir i gcomparáid iad sula marcálann tú aon cheann.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Pictiúir chosúla a tógadh laistigh de shoicindí. Is grianghraf difriúil gach ceann acu.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Aire: ní fhanann aon chóip de {0} comhad a raibh dúblaigh acu.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Albaim</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Albam</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>Cuir {0} comhad le halbam</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>Albam nua...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>Cruthaigh agus cuir leis</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>Tá albam leis an ainm seo ann cheana.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>Fanann na comhaid san áit a bhfuil siad; ní dhéanann an t-albam ach tagairt dóibh.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>{0} comhad curtha le '{1}', bhí {2} ann cheana.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>{0} comhad curtha le '{1}'.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>Albam nua</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>Cuir an t-albam in eagar</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>Roghnaím féin na comhaid</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>Líonann an t-albam é féin de réir rialacha</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>Ní mór do chomhad gach riail a chomhlíonadh. Feictear comhaid nua a mheaitseálann leo féin; fágtar comhaid atá marcáilte le scriosadh ar lár.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>Íomhánna nó físeáin</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>Bailiúchán</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>Gach bailiúchán</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(bainte) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(clib scriosta)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(duine scriosta)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>Duine...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Tréimhse</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>ó</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>go</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>Socraigh riail amháin ar a laghad.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>Meaitseálann {0} comhad faoi láthair</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>Comhaid á gcóipeáil...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>Cóipeáil chuig fillteán</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>Is féidir leat an fhuinneog seo a dhúnadh, leanann an chóipeáil ar aghaidh.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>Stopadh an chóipeáil.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>Stopadh an chóipeáil: tá an sprioc-thiomántán lán nó ní féidir é a bhaint amach a thuilleadh.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>{0} comhad cóipeáilte.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>Bhí {0} ann cheana.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>Níorbh fhéidir {0} comhad a chóipeáil:</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>Níl aon chomhaid le cóipeáil.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>Fágtar {0} comhad atá marcáilte le scriosadh ar lár.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>Sprioc-fhillteán</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>Níor roghnaíodh fillteán</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>Roghnaigh...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>Níl ach {0} saor: b'fhéidir nach leor an spás.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>{0} saor</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>Baineann an fillteán seo leis an mbailiúchán '{0}': feictear na cóipeanna sa leabharlann mar chomhaid bhreise.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>Fanann na bunchomhaid gan athrú agus ní fhorscríobhtar aon rud san sprioc-fhillteán: faigheann comhad leis an ainm céanna uimhir.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>Oscail an fillteán</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Cóipeáil</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>Gach rud in aon fhillteán amháin</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>Sórtáilte de réir bliana agus míosa</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>Uimhrithe, coinníonn sé an t-ord seo (fráma pictiúr, teilifís)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>Gan dáta</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>Rómhór don sprioc-thiomántán (ceadaíonn FAT32 4 GB in aghaidh an chomhaid)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>Cóipeáil críochnaithe</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>Leanann an chóipeáil ar aghaidh sa chúlra. Cliceáil faoi dhó ar an deilbhín chun an fhuinneog a oscailt.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>Úsáid na comhaid seo</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>Taispeántas sleamhnán</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>Seinnliosta</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Físeán</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>Albam ina mbíonn na comhaid a mheaitseálann an scagaire seo i gcónaí</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>Sábháil mar albam</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>Níl aon fhíseáin le seinm. Fágtar comhaid atá marcáilte le scriosadh ar lár.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>{0} físeán</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>Seinn anois</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>Sábháil mar...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>Osclaítear an seinnliosta san aip a úsáideann Windows do chomhaid .m3u8, mar shampla VLC. Déanann sé tagairt do na físeáin san áit a bhfuil siad anois.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>Níl aip ag Windows do sheinnliostaí (.m3u8). Suiteáil seinnteoir ar nós VLC agus bain triail eile as.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>Seinnliosta le {0} físeán sábháilte.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>Ní féidir aon cheann de na físeáin a bhaint amach. An bhfuil an tiomántán ceangailte?</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>Ní féidir {0} físeán a bhaint amach agus fágadh ar lár iad.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>Níorbh fhéidir an seinnliosta a shábháil: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>Cuir le halbam</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Ord</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>Go dtí an tús</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>Bog ar aghaidh</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>Bog siar</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>Go dtí an deireadh</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>Bain den albam</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>{0} comhad bainte den albam. Fanann siad sa leabharlann.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>Cuir ar sos nó lean ar aghaidh</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>Spás</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>Críochnaigh an taispeántas sleamhnán</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>Níorbh fhéidir aon cheann de na grianghraif a thaispeáint. An bhfuil an tiomántán ceangailte?</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>Ní féidir an ceol a sheinm. Leanann an taispeántas sleamhnán ar aghaidh gan é.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>Níl aon ghrianghraif le taispeáint. Fágtar comhaid atá marcáilte le scriosadh ar lár.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>{0} soicind in aghaidh an ghrianghraif</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>Zúmáil mhall</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>Ord randamach</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>Tosaigh arís ag an deireadh</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>Taispeáin an dáta agus an áit</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Ceol</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>Comhad ceoil...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>Fillteán ceoil...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>Gan cheol</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>Airde {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>Cuireann Spás ar sos, athraíonn na saigheadeochracha an grianghraf, críochnaíonn Esc an taispeántas sleamhnán.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>Grianghraif agus físeáin curtha le chéile, gan aon chomhad a bhogadh.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>Níl aon albaim ann fós.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>Roghnaigh comhaid sa leabharlann agus roghnaigh 'Albam', nó cruthaigh albam a líonann é féin, mar shampla le gach ceanán.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>Níl an t-albam seo ann a thuilleadh.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>Gach albam</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>Is sine ar dtús</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>Is nuaí ar dtús</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>Ord féin</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>Tarraing comhaid chun an t-ord a athrú.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>Cuir na rialacha in eagar</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>Scrios an t-albam</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>Fágtar ar lár bailiúcháin atá i bhfolach ag an scagaire catagóire.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>Tá an t-albam folamh. Roghnaigh comhaid sa leabharlann nó sa chuardach agus roghnaigh 'Albam'.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>Ní mheaitseálann aon chomhad na rialacha faoi láthair.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh an t-albam '{0}' a scriosadh? Fanann na comhaid sa leabharlann agus ar an diosca.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>Ní féidir rialacha an albaim seo a léamh. Socraigh arís iad, le do thoil.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>Scriosadh clib a úsáidtear sna rialacha.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>Scriosadh duine a úsáidtear sna rialacha.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>Baineadh an bailiúchán a úsáidtear sna rialacha.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>Fanann an t-albam folamh go dtí go n-athraíonn tú na rialacha.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>Sórtáil de réir dáta? Cailltear d'ord féin don albam seo.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>Sórtáil de réir dáta</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>Léarscáil an domhain (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>Cuid den léarscáil le {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>Cuid den léarscáil</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>Socraigh an áit</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>Socraigh áit {0} comhad</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>Cuardaigh áit, mar shampla Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>Níor aimsíodh aon áit.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>Cliceáil ar an léarscáil chun an biorán a shocrú, nó tarraing é.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>Níl ainm áite in aice láimhe</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>Athraigh freisin áit na {0} comhad a bhfuil áit acu cheana</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>Ní choinnítear an áit ach sa leabharlann; ní athraítear na comhaid.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>Déanann sé dearmad ar an áit a socraíodh de láimh agus léann sé an áit sa chomhad arís</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>Ar ais chuig an áit sa chomhad</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>Áit socraithe do {0} comhad.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>Léitear an áit sa chomhad arís.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>Lódáiltear léarscáil an domhain uair amháin agus oibríonn sí ansin gan idirlíon. Ní fhaigheann aon duine amach cár tógadh do ghrianghraif.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>Íoslódáil an léarscáil ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>Ní féidir an léarscáil a thaispeáint: níl tacaíocht ghrafaicí (WebGL) di ag an ríomhaire seo ná ag an seisiún cianda seo.</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>Zúmáil isteach</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>Zúmáil amach</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>Ní féidir an léarscáil a thaispeáint.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>Léarscáil an domhain (roghnach)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>Taispeánann sé ar an leathanach 'Léarscáil' cár tógadh do ghrianghraif, gan idirlíon.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>Sonraí léarscáile:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>Tá léarscáil an domhain suiteáilte.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>Taispeánann sé ar an léarscáil na grianghraif agus na físeáin a tógadh in aice láimhe</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>Osclaíonn sé an spota beacht sa bhrabhsálaí; faigheann openstreetmap.org eolas ar an áit seo ansin</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>Cár tógadh do ghrianghraif agus d'fhíseáin. Oibríonn an léarscáil gan idirlíon.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>Taispeánann sé thíos iad: roghnaigh comhaid agus socraigh a n-áit de láimh</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>{0} comhad gan áit</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>{0} comhad ag an spota seo</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{0} comhad laistigh de {1} km</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0} as {1} comhad sa chuid seo</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>Taispeáin an chuid iomlán</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>Albam ina mbíonn na comhaid ón gcuid seo den léarscáil i gcónaí</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>Níor tógadh aon chomhad sa chuid seo.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>Níl áit ag aon chomhad fós. Stórálann fóin í nuair a cheadaítear suíomh don cheamara; is féidir leat í a shocrú de láimh freisin: roghnaigh comhaid agus roghnaigh 'Áit'.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>An téacs i ngrianghraif á léamh (cliceáil le haghaidh na socruithe)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Cineál grianghraif</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>Gach cineál grianghraif</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Cineál</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Albaim mholta</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} grianghraf aimsithe</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Taispeánann sé cé na cártaí aitheantais agus cártaí bainc atá i measc do ghrianghraf, mar shampla chun iad a scriosadh.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Cruthaigh albam</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Ná mol arís</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Téacs i ngrianghraif (roghnach)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Aimsíonn sé grianghraif de réir an téacs atá iontu agus aithníonn sé cártaí dílseachta, ticéid agus admhálacha.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Aithint téacs: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Aithint téacs suiteáilte. Léitear na grianghraif sa chúlra.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Téacs i ngrianghraif</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>Níl an aithint téacs suiteáilte fós.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Oscail an leathanach 'AI agus samhlacha'</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Léigh an téacs i ngrianghraif sa chúlra</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>Don chuardach agus chun cártaí dílseachta, ticéid agus admhálacha a aithint. Fanann gach rud ar an ríomhaire seo. Ní stóráiltear téacs cártaí aitheantais agus cártaí bainc, agus dubhtar uimhreacha cuntas agus cártaí.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{0} as {1} grianghraf léite</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Cuir ar sos</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Ar sos go dtí an chéad tosú eile den aip</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Lean ar aghaidh</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Scrios an téacs a léadh go dtí seo</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh an téacs go léir a léadh i ngrianghraif agus na cineálacha aitheanta a scriosadh? Fanann cineálacha a socraíodh de láimh. Casfar an léamh as. Beidh an téacs fós sna cúltacaí ó na laethanta deireanacha go dtí go gcuirfidh cinn níos nuaí ina n-ionad.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>Scriosadh an téacs a léadh i ngrianghraif.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>Ní stóráiltear téacs cártaí aitheantais agus cártaí bainc.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Téacs sa ghrianghraf</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>Níor aimsíodh aon téacs.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>Léitear an téacs sa chúlra.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Cóipeáil an téacs</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Uathoibríoch</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Téacs cóipeáilte.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>Níorbh fhéidir an téacs a chóipeáil.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Is féidir le halbaim le rialacha grianghraif d'aon chineál amháin a bhailiú. Fanann físeáin sa roghnúchán mar atá siad.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>baineann sé an téacs stóráilte freisin</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Lig don aip cinneadh a dhéanamh arís</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>Athraíodh cineál {0} grianghraf.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Aimsigh grianghraif de réir an téacs atá iontu</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Aithníonn sé cártaí dílseachta, ticéid agus admhálacha freisin agus molann sé albaim dóibh. Fanann gach rud ar an ríomhaire seo.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Is féidir é a íoslódáil níos déanaí ar an leathanach 'AI agus samhlacha'</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>Níl, go raibh maith agat</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Barrachóid: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Cártaí dílseachta agus lascaine</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Ticéid</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Admhálacha agus sonraisc</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Cártaí gnó</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Doiciméid</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Gabhálacha scáileáin</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>Cártaí aitheantais agus cártaí bainc</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>ceann ar bith díobh seo</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Téacs a aimsiú (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Téacs a léamh: Laidineach, Síneach, Seapánach (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Carachtair: Laidineach, Síneach, Seapánach</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Téacs a léamh: Coireallach (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Carachtair: Coireallach</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Téacs a léamh: Araibis (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Carachtair: Araibis</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Treo an téacs (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>Léarscáil an domhain don leathanach 'Léarscáil'. Oibríonn sí gan idirlíon, ní fhaigheann aon duine amach d'áiteanna. Íoslódáil aonuaire de {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>Samhail AI agus cuardach gréasáin</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>Gníomhartha do chomhad nó don roghnúchán</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>Déantar gach bailiúchán a athscanadh sa chúlra.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>Gach ceann ainmnithe</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>Déan anailís arís ar aghaidheanna</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh gach físeán a aicmiú arís? Ritheann sé seo sa chúlra agus d'fhéadfadh sé tamall fada a thógáil. Fanann luachanna a shocraigh tú de láimh.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>Slachtú</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Orduithe</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>Cuireann sé na haghaidheanna anaithnide i gcomparáid arís leis na daoine a d'ainmnigh tú.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>Cruthaigh albam</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>Faigh amach</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>Íoslódáil brath ábhair do dhaoine fásta ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>Íoslódáil aithint téacs ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>Aimsigh grianghraif de réir an téacs atá iontu, mar shampla admhálacha, ticéid agus cártaí dílseachta.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>Aimsíonn sé comhaid chomhionanna, leaganacha den phictiúr céanna agus sraitheanna. Ní scriostar aon rud gan do dheimhniú.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>Seasta, nó líonta leis féin de réir rialacha, mar shampla gach ceanán ó bhliain amháin.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>Do sheinnteoir meán</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>Lánscáileán le ceol, ón leabharlann, ó chuardach nó ó albam. Roghnaigh grianghraif ar dtús chun iad sin amháin a thaispeáint.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>Lánscáileán, le ceol</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>Folaigh an leid seo go dtí go mbeidh níos mó ann</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>Folaigh an liosta seo. Tugann an leathanach Uirlisí ar ais é.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>Comhaid chomhionanna, an pictiúr céanna i roinnt leaganacha agus sraitheanna. Ní dhéantar ach comhaid a mharcáil, ní scriostar riamh iad.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>Lorgaíonn sé comhaid nua, athraithe agus bainte i ngach bailiúchán.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>Cothabháil agus breiseáin</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>Cothabháil, deisiúcháin agus breiseáin</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>Cothabháil, deisiúcháin agus breiseáin in aon áit amháin. Ritheann gach rud sa chúlra.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>Ainmnigh aghaidh uair amháin, agus aimsíonn an aip an duine seo i do ghrianghraif agus d'fhíseáin eile.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>Ainmnigh duine</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>Ainmnigh daoine</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>Níor cuardaíodh riamh</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>Ní scriostar aon rud go dtí go ndeimhníonn tú é ar an leathanach seo.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>Oscail Albaim</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>Oscail Dúblaigh</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>Oscail Daoine</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>Oscail Uirlisí</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>Murach sin úsáidtear an fráma aonair is fearr. Baineann sé le físeáin a ndéantar anailís orthu as seo amach; úsáid 'Déan anailís arís ar aghaidheanna i ngach físeán' ar an leathanach 'Uirlisí' d'fhíseáin atá ann cheana.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>Gníomhartha tapa</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>Admhálacha, ticéid, cártaí dílseachta agus comharthaí: cuardaigh na focail i do ghrianghraif. Íoslódáil aonuaire de {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>Aithin ábhar do dhaoine fásta níos iontaofa</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>Athríomh na moltaí aghaidheanna, déan anailís arís, bain triail eile as comhaid a theip: ar an leathanach 'Uirlisí'.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>Deaschliceáil</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>Cuardaigh dúblaigh</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>Cuardaigh grianghraif agus físeáin, nó clóscríobh ordú</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>Á chuardach...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>Féach cár tógadh do ghrianghraif</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>Taispeáin deilbhíní amháin</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>Taispeáin ar an léarscáil</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>Taispeáin an liosta 'Faigh amach' arís</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>Taispeáin na gníomhartha tapa le téacs</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>Taispeántas sleamhnán as seo</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>Taispeántas sleamhnán de gach grianghraf</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>Tosaigh an taispeántas sleamhnán</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>Aithníonn agus aicmíonn an tsamhail AI na físeáin nach bhfuil próiseáilte fós, le cuardach gréasáin má tá eochair socraithe.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>Tá an liosta 'Faigh amach' ar ais ar na leathanaigh Íomhánna agus Físeáin.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>Ritheann an anailís dhomhain sa chúlra.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Uirlisí</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>Cothrom le dáta</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>Féach ar thaispeántas sleamhnán</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>Oibríonn sé amach cineál gach físeáin arís. Fanann luachanna a shocraigh tú de láimh.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>Tá {0} comhad nua ón gcuardach deireanach ar dhúblaigh.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>Tá a fhios ag {0} comhad cár tógadh iad. Taispeánann léarscáil an domhain iad, gan idirlíon.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>Níor cuardaíodh dúblaigh riamh do {0} comhad.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>Tá {0} grúpa aghaidheanna anaithnide ag fanacht le hainm.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>{0} nua ón gcuardach deireanach</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} le hainmniú</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} le háit</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>Níorbh fhéidir an leabharlann (media.db) a oscailt: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>Tá an leabharlann (media.db) damáistithe agus ní féidir í a oscailt.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>Coinnítear an comhad damáistithe san fhillteán cúltaca.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>Níl aon chúltaca ann. Tosú le leabharlann fholamh?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>Tá: athchóirigh an cúltaca ó {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>Níl: tosaigh le leabharlann fholamh.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>Cealaigh: dún an aip.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (leagan 1809) nó níos nuaí - ní scriostar aon rud gan do dhearbhú</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>Tá smacht agat ar do chomhaid.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>Ní bhogann, ní athainmníonn ná ní chuireann an aip in eagar iad riamh. Ní scriosann sí ach comhaid a mharcálann tú agus a dhearbhaíonn tú, agus cuireann sí sa Bhosca Athchúrsála iad ar dtús.</value>
   </data>
 </root>

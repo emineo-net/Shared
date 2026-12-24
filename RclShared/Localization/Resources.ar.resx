@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>سيكون التنزيل متاحاً هنا قريباً.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>ويندوز 10 (الإصدار 1809) أو أحدث - تبقى ملفاتك دون مساس</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>اضغط Ctrl+K واكتب:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>جميع التحديثات ضمن نفس الإصدار الرئيسي</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>تبقى ملفاتك دون مساس.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>لا ينقل التطبيق أو يعيد تسمية أو يغيرها؛ يحتفظ بمكتبة خاصة به.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>محلي افتراضياً.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>تسميتها {0} أيضًا</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>للحذف</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>محدد للحذف</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>التصفية حسب المفضلة والنجوم والوسوم</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>تصفية ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>تصفية</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0} من {1} ملف</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>المفضلة</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>التقييم</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>كل التقييمات</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} فأكثر</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>إزالة من التصفية</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>الملفات التي تحمل كل الوسوم المختارة فقط</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>وسم...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>ووسم...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>إعادة تعيين التصفية</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>مفضل</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>تحديد للحذف</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>الوسوم</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>إزالة الوسم '{0}'</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>إضافة وسم...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0} من 5 نجوم</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>التحديد</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} محدد</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>تحديد الكل ({0})</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>تشغيل المفضلة أو إيقافها</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>تشغيل التحديد للحذف أو إيقافه</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>إلغاء التحديد</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>تمت إضافة {0} ملف إلى المفضلة.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>تمت إزالة {0} ملف من المفضلة.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>تم تقييم {0} ملف بـ {1} من 5 نجوم.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>تمت إزالة النجوم من {0} ملف.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>تم تحديد {0} ملف للحذف. لا يُحذف شيء قبل أن تؤكد ذلك في صفحة 'محدد للحذف'.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>لم يعد {0} ملف محدداً للحذف.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>إزالة النجوم</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>وسوم {0} ملف</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>افصل بين عدة وسوم بفواصل. تُحفظ الوسوم في المكتبة فقط ولا تتغير ملفاتك.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>على {0} من {1} ملف - انقر لإضافته إلى الكل</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>لا تحمل الملفات المحددة أي وسوم بعد.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>إعادة تسمية الوسوم أو حذفها ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>إعادة تسمية الوسم '{0}'</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>حذف الوسم '{0}'</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>هل تريد حذف الوسم '{0}'؟ ستتم إزالته من {1} ملف. تبقى الملفات نفسها.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>لا يُحذف شيء قبل أن تؤكد ذلك هنا.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>لا توجد ملفات محددة للحذف.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>حدد الملفات في العرض التفصيلي أو اختر عدة ملفات ثم اختر 'تحديد للحذف' (Del).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} ملف، {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(التحديد)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>الاحتفاظ بالملفات المحددة</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>الاحتفاظ بكل الملفات</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>نقل إلى سلة المحذوفات</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>جارٍ حذف الملفات...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>لم يُحذف {0} ملف ولا يزال محدداً:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>و{0} أخرى</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>هل تريد نقل {0} ملف ({1}) إلى سلة المحذوفات؟</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>يمكنك استعادتها من هناك. تنسى المكتبة أسماءها ونجومها ووسومها وألبوماتها: يُضاف الملف المستعاد من جديد كملف جديد.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>تم حذف {0} ملف.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>فشل الحذف: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>لا يمكن نقل {0} ملف إلى سلة المحذوفات، مثلاً لأنها على محرك أقراص شبكي. هل تريد حذفها نهائياً؟ لا يمكن التراجع عن ذلك.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>حذف نهائي</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>لا توجد سلة محذوفات على محرك الأقراص هذا</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>تعذر الوصول إلى محرك الأقراص أو المجلد</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>مستخدم من برنامج آخر أو محمي من الكتابة أو لا توجد صلاحية</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>منح النجوم (العرض التفصيلي أو التحديد)، 0 يزيلها</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>تشغيل المفضلة أو إيقافها (العرض التفصيلي أو التحديد)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>تشغيل التحديد للحذف أو إيقافه (العرض التفصيلي أو التحديد)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>تحديد الكل</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>نقرة</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>تحديد كل شيء بدءاً من آخر ملف محدد</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>إغلاق مربع الحوار أو إلغاء التحديد</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>هل تريد إزالة '{0}' من المكتبة؟ لن تُمس الملفات على القرص؛ ستضيع الأسماء المعطاة للوجوه والنجوم والوسوم وإدخالات الألبومات لهذه الملفات.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>التكرارات</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>يعثر على الملفات المتطابقة ونسخ الصورة نفسها والسلاسل. أنت تقرر ما يبقى.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>البحث عن التكرارات</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>البحث مرة أخرى</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>تُقرأ الملفات ذات الحجم نفسه بالكامل. قد يستغرق ذلك بعض الوقت على محركات الأقراص الشبكية.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>فشل البحث: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>تم تخطي {0} ملف: يتعذر الوصول إليها أو قراءتها أو تغيرت منذ آخر فحص.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>لم تحلل مكونات الذكاء الاصطناعي {0} صورة بعد، لذلك لا يُعثر على سلاسل بينها.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>لم يتم العثور على تكرارات.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>يمكن تحرير ما يصل إلى {0}</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>تحديد كل الاقتراحات</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>يظهر كل ملف في مجموعة واحدة فقط: ابحث مرة أخرى بعد التنظيف.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>لا يستطيع Windows معرفة ما إذا كانت هذه ملفات منفصلة أم ملفاً واحداً يُوصل إليه بطريقتين. قارن المجلدات: قد يؤدي حذف أحدها إلى حذف الاثنين.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>الاحتفاظ</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>ليست تكرارات</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>تحديد الباقي للحذف ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>جارٍ قراءة الملفات ذات الحجم نفسه...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>جارٍ مقارنة الصور...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>جارٍ البحث عن السلاسل...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>هل تريد تحديد {0} ملف متطابق ({1}) للحذف؟ يبقى ملف واحد من كل مجموعة، أو كل الملفات التي ضبطتها على 'الاحتفاظ'.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>لا يُحذف شيء قبل أن تؤكد ذلك في صفحة 'محدد للحذف'.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>تم تحديد {0} ملف للحذف.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>تُركت {0} مجموعة دون تغيير: تغيرت الملفات أو يتعذر الوصول إليها. ابحث مرة أخرى.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>متطابق</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>الصورة نفسها</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>سلسلة</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>محتوى هذه الملفات متطابق تماماً.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>الصورة نفسها بحجم أو جودة مختلفة. قارن بينها قبل أن تحدد أياً منها.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>صور متشابهة التُقطت خلال ثوانٍ. كل واحدة لقطة مختلفة.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>انتبه: لن تبقى أي نسخة من {0} ملف كانت لها تكرارات.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>الألبومات</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>ألبوم</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>إضافة {0} ملف إلى ألبوم</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>ألبوم جديد...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>إنشاء وإضافة</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>يوجد ألبوم بهذا الاسم بالفعل.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>تبقى الملفات في مكانها؛ الألبوم يشير إليها فقط.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>تمت إضافة {0} ملف إلى '{1}'، وكان {2} فيه بالفعل.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>تمت إضافة {0} ملف إلى '{1}'.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>ألبوم جديد</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>تعديل الألبوم</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>أختار الملفات بنفسي</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>يمتلئ الألبوم تلقائياً وفق قواعد</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>يجب أن يستوفي الملف كل القواعد. تظهر الملفات الجديدة المطابقة تلقائياً، وتُستبعد الملفات المحددة للحذف.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>صور أو مقاطع فيديو</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>المجموعة</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>كل المجموعات</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(تمت إزالتها) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(وسم محذوف)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(شخص محذوف)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>شخص...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>الفترة</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>من</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>إلى</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>اضبط قاعدة واحدة على الأقل.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>يطابق {0} ملف حالياً</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>جارٍ نسخ الملفات...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>نسخ إلى مجلد</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>يمكنك إغلاق هذه النافذة، يستمر النسخ.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>تم إيقاف النسخ.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>تم إيقاف النسخ: محرك الأقراص الهدف ممتلئ أو لم يعد من الممكن الوصول إليه.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>تم نسخ {0} ملف.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>كان {0} موجوداً بالفعل.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>تعذر نسخ {0} ملف:</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>لا توجد ملفات للنسخ.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>تم استبعاد {0} ملف محدد للحذف.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>المجلد الهدف</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>لم يتم اختيار مجلد</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>اختيار...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>{0} فقط متاحة: قد لا تكفي المساحة.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>{0} متاحة</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>ينتمي هذا المجلد إلى المجموعة '{0}': تظهر النسخ في المكتبة كملفات إضافية.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>تبقى الملفات الأصلية دون تغيير ولا يُستبدل شيء في المجلد الهدف: يحصل الملف الذي يحمل الاسم نفسه على رقم.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>فتح المجلد</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>نسخ</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>الكل في مجلد واحد</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>مرتبة حسب السنة والشهر</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>مرقمة، بهذا الترتيب (إطار صور، تلفزيون)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>بدون تاريخ</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>كبير جداً بالنسبة لمحرك الأقراص الهدف (يسمح FAT32 بـ 4 GB لكل ملف)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>اكتمل النسخ</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>يستمر النسخ في الخلفية. انقر نقراً مزدوجاً على الأيقونة لفتح النافذة.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>استخدام هذه الملفات</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>عرض الشرائح</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>قائمة التشغيل</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>فيديو</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>ألبوم يضم دائماً الملفات المطابقة لهذه التصفية</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>حفظ كألبوم</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>لا توجد مقاطع فيديو للتشغيل. تُستبعد الملفات المحددة للحذف.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>{0} مقطع فيديو</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>تشغيل الآن</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>حفظ باسم...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>تُفتح قائمة التشغيل في التطبيق الذي يستخدمه Windows لملفات .m3u8، مثل VLC. وهي تشير إلى مقاطع الفيديو في أماكنها الحالية.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>لا يوجد في Windows تطبيق لقوائم التشغيل (.m3u8). ثبّت مشغلاً مثل VLC وحاول مرة أخرى.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>تم حفظ قائمة تشغيل تضم {0} مقطع فيديو.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>لا يمكن الوصول إلى أي من مقاطع الفيديو. هل محرك الأقراص متصل؟</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>يتعذر الوصول إلى {0} مقطع فيديو وتم استبعادها.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>تعذر حفظ قائمة التشغيل: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>إضافة إلى ألبوم</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>الترتيب</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>إلى البداية</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>نقل للأمام</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>نقل للخلف</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>إلى النهاية</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>إزالة من الألبوم</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>تمت إزالة {0} ملف من الألبوم. تبقى في المكتبة.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>إيقاف مؤقت أو متابعة</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>مسافة</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>إنهاء عرض الشرائح</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>تعذر عرض أي من الصور. هل محرك الأقراص متصل؟</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>لا يمكن تشغيل الموسيقى. يستمر عرض الشرائح بدونها.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>لا توجد صور للعرض. تُستبعد الملفات المحددة للحذف.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>{0} ثانية لكل صورة</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>تكبير بطيء</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>ترتيب عشوائي</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>البدء من جديد عند النهاية</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>إظهار التاريخ والمكان</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>الموسيقى</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>ملف موسيقى...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>مجلد موسيقى...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>بدون موسيقى</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>مستوى الصوت {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>المسافة توقف مؤقتاً، ومفاتيح الأسهم تغير الصورة، وEsc ينهي عرض الشرائح.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>صور ومقاطع فيديو مجمعة دون نقل أي ملف.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>لا توجد ألبومات بعد.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>حدد ملفات في المكتبة واختر 'ألبوم'، أو أنشئ ألبوماً يمتلئ تلقائياً، مثلاً بكل المفضلة.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>لم يعد هذا الألبوم موجوداً.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>كل الألبومات</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>الأقدم أولاً</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>الأحدث أولاً</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>ترتيب مخصص</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>اسحب الملفات لتغيير الترتيب.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>تعديل القواعد</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>حذف الألبوم</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>تُستبعد المجموعات المخفية بتصفية الفئات.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>الألبوم فارغ. حدد ملفات في المكتبة أو في البحث واختر 'ألبوم'.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>لا يوجد ملف يطابق القواعد حالياً.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>هل تريد حذف الألبوم '{0}'؟ تبقى الملفات في المكتبة وعلى القرص.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>تتعذر قراءة قواعد هذا الألبوم. يرجى ضبطها مرة أخرى.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>تم حذف وسم مستخدم في القواعد.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>تم حذف شخص مستخدم في القواعد.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>تمت إزالة المجموعة المستخدمة في القواعد.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>يبقى الألبوم فارغاً حتى تغير القواعد.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>هل تريد الترتيب حسب التاريخ؟ سيضيع ترتيبك المخصص لهذا الألبوم.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>ترتيب حسب التاريخ</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>خريطة العالم (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>جزء الخريطة مع {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>جزء الخريطة</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>تعيين المكان</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>تعيين مكان {0} ملف</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>ابحث عن مكان، مثل Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>لم يتم العثور على مكان.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>انقر على الخريطة لوضع الدبوس، أو اسحبه.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>لا يوجد اسم مكان قريب</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>استبدال مكان الملفات الـ {0} التي لها مكان بالفعل أيضاً</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>يُحفظ المكان في المكتبة فقط، ولا تتغير الملفات.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>ينسى المكان المضبوط يدوياً ويقرأ المكان الموجود في الملف مرة أخرى</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>العودة إلى المكان الموجود في الملف</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>تم تعيين المكان لـ {0} ملف.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>تتم قراءة المكان الموجود في الملف مرة أخرى.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>تُنزَّل خريطة العالم مرة واحدة ثم تعمل دون إنترنت. لا أحد يعرف أين التُقطت صورك.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>تنزيل الخريطة ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>لا يمكن عرض الخريطة: هذا الكمبيوتر أو جلسة الاتصال عن بُعد هذه لا تدعم الرسومات المطلوبة (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>تكبير</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>تصغير</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>لا يمكن عرض الخريطة.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>خريطة العالم (اختياري)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>تعرض في صفحة 'الخريطة' أين التُقطت صورك، دون إنترنت.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>بيانات الخريطة:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>خريطة العالم مثبتة.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>يعرض على الخريطة الصور ومقاطع الفيديو الملتقطة بالقرب</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>يفتح الموقع الدقيق في المتصفح؛ وعندها يعرف openstreetmap.org هذا المكان</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>أين التُقطت صورك ومقاطع الفيديو. تعمل الخريطة دون إنترنت.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>يعرضها في الأسفل: حدد الملفات وعيّن مكانها يدوياً</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>{0} ملف بلا مكان</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>{0} ملف في هذه النقطة</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{0} ملف ضمن {1} كم</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0} من {1} ملف في هذا الجزء</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>إظهار الجزء بالكامل</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>ألبوم يضم دائماً الملفات من هذا الجزء من الخريطة</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>لم يُلتقط أي ملف في هذا الجزء.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>لا يوجد ملف له مكان بعد. تحفظ الهواتف المكان عند السماح بالموقع للكاميرا؛ ويمكنك أيضاً تعيينه يدوياً: حدد الملفات واختر 'المكان'.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>قراءة النص في الصور (انقر لفتح الإعدادات)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>نوع الصورة</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>كل أنواع الصور</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>النوع</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>ألبومات مقترحة</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>تم العثور على {0} صورة</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>يعرض بطاقات الهوية والبطاقات المصرفية الموجودة بين صورك، مثلاً لحذفها.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>إنشاء ألبوم</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>عدم الاقتراح مرة أخرى</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>النص في الصور (اختياري)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>يعثر على الصور من خلال النص الموجود فيها ويتعرف على بطاقات الولاء والتذاكر والإيصالات.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>التعرف على النص: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>تم تثبيت التعرف على النص. تُقرأ الصور في الخلفية.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>النص في الصور</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>التعرف على النص غير مثبت بعد.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>فتح صفحة 'الذكاء الاصطناعي والنماذج'</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>قراءة النص في الصور في الخلفية</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>للبحث وللتعرف على بطاقات الولاء والتذاكر والإيصالات. يبقى كل شيء على هذا الكمبيوتر. لا يُحفظ نص بطاقات الهوية والبطاقات المصرفية، وتُحجب أرقام الحسابات والبطاقات.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>تمت قراءة {0} من {1} صورة</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>إيقاف مؤقت</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>متوقف مؤقتاً حتى التشغيل التالي للتطبيق</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>متابعة</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>حذف النص المقروء حتى الآن</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>هل تريد حذف كل النص المقروء في الصور والأنواع المتعرف عليها؟ تبقى الأنواع المضبوطة يدوياً. يتم إيقاف القراءة. تظل النسخ الاحتياطية للأيام الأخيرة تحتوي على النص حتى تحل محلها نسخ أحدث.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>تم حذف النص المقروء في الصور.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>لا يُحفظ نص بطاقات الهوية والبطاقات المصرفية.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>النص في الصورة</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>لم يتم العثور على نص.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>تتم قراءة النص في الخلفية.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>نسخ النص</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>تلقائي</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>تم نسخ النص.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>تعذر نسخ النص.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>يمكن للألبومات ذات القواعد جمع الصور من نوع واحد. تبقى مقاطع الفيديو في التحديد كما هي.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>يزيل النص المحفوظ أيضاً</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>ترك القرار للتطبيق مرة أخرى</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>تم تغيير نوع {0} صورة.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>العثور على الصور من خلال النص الموجود فيها</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>يتعرف أيضاً على بطاقات الولاء والتذاكر والإيصالات ويقترح ألبومات لها. يبقى كل شيء على هذا الكمبيوتر.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>يمكن تنزيله لاحقاً في صفحة 'الذكاء الاصطناعي والنماذج'</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>لا، شكراً</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>الرموز الشريطية: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>بطاقات الولاء والخصم</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>التذاكر</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>الإيصالات والفواتير</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>بطاقات العمل</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>المستندات</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>لقطات الشاشة</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>بطاقات الهوية والبطاقات المصرفية</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>ولا واحد من هذه</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>اكتشاف النص (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>قراءة النص: لاتيني، صيني، ياباني (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>الحروف: لاتينية، صينية، يابانية</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>قراءة النص: سيريلي (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>الحروف: سيريلية</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>قراءة النص: عربي (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>الحروف: عربية</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>اتجاه النص (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>خريطة عالم لصفحة 'الخريطة'. تعمل دون إنترنت، ولا أحد يعرف أماكنك. تنزيل لمرة واحدة بحجم {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>نموذج الذكاء الاصطناعي والبحث على الويب</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>إجراءات لملف أو للتحديد</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>يتم فحص كل المجموعات مرة أخرى في الخلفية.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>الكل مسمّى</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>تحليل الوجوه مرة أخرى</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>هل تريد تصنيف كل مقاطع الفيديو مرة أخرى؟ يعمل ذلك في الخلفية وقد يستغرق وقتاً طويلاً. تبقى القيم التي ضبطتها يدوياً.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>تنظيف</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>الأوامر</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>يقارن الوجوه المجهولة مرة أخرى بالأشخاص الذين سميتهم.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>إنشاء ألبوم</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>استكشاف</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>تنزيل كشف محتوى البالغين ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>تنزيل التعرف على النص ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>العثور على الصور من خلال النص الموجود فيها، مثل الإيصالات والتذاكر وبطاقات الولاء.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>يعثر على الملفات المتطابقة ونسخ الصورة نفسها والسلاسل. لا يُحذف شيء دون تأكيدك.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>ثابت، أو يمتلئ تلقائياً وفق قواعد، مثلاً كل مفضلة سنة ما.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>لمشغل وسائط</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>ملء الشاشة مع موسيقى، من المكتبة أو من بحث أو من ألبوم. حدد صوراً أولاً لعرضها فقط.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>ملء الشاشة، مع موسيقى</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>إخفاء هذا التلميح حتى يوجد المزيد</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>إخفاء هذه القائمة. تعيدها صفحة 'الأدوات'.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>ملفات متطابقة، والصورة نفسها بعدة نسخ، والسلاسل. تُحدَّد الملفات فقط ولا تُحذف أبداً.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>يبحث عن الملفات الجديدة والمتغيرة والمزالة في كل المجموعات.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>الصيانة والإضافات</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>الصيانة والإصلاحات والإضافات</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>الصيانة والإصلاحات والإضافات في مكان واحد. يعمل كل شيء في الخلفية.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>سمِّ وجهاً مرة واحدة، وسيعثر التطبيق على هذا الشخص في صورك ومقاطع الفيديو الأخرى.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>تسمية شخص</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>تسمية الأشخاص</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>لم يتم البحث مطلقاً</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>لا يُحذف شيء قبل أن تؤكد ذلك في هذه الصفحة.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>فتح الألبومات</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>فتح التكرارات</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>فتح الأشخاص</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>فتح الأدوات</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>وإلا تُستخدم أفضل لقطة منفردة. ينطبق ذلك على مقاطع الفيديو التي تُحلل من الآن فصاعداً؛ استخدم 'تحليل الوجوه في جميع مقاطع الفيديو مرة أخرى' في صفحة 'الأدوات' لمقاطع الفيديو الموجودة.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>إجراءات سريعة</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>الإيصالات والتذاكر وبطاقات الولاء واللافتات: ابحث عن الكلمات في صورك. تنزيل لمرة واحدة بحجم {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>التعرف على محتوى البالغين بموثوقية أكبر</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>إعادة حساب اقتراحات الوجوه، التحليل مرة أخرى، إعادة محاولة الملفات الفاشلة: في صفحة 'الأدوات'.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>نقرة يمنى</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>البحث عن التكرارات</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>ابحث في الصور ومقاطع الفيديو، أو اكتب أمراً</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>جارٍ البحث...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>اعرف أين التُقطت صورك</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>إظهار الأيقونات فقط</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>إظهار على الخريطة</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>إظهار قائمة 'استكشاف' مرة أخرى</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>إظهار الإجراءات السريعة مع النص</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>عرض الشرائح من هنا</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>عرض شرائح لكل الصور</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>بدء عرض الشرائح</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>يتعرف نموذج الذكاء الاصطناعي على مقاطع الفيديو التي لا تزال مفتوحة ويصنفها، مع بحث على الويب إذا تم تعيين مفتاح.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>عادت قائمة 'استكشاف' إلى صفحتي الصور ومقاطع الفيديو.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>يعمل التحليل العميق في الخلفية.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>الأدوات</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>محدّث</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>مشاهدة عرض شرائح</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>يحدد نوع كل مقطع فيديو من جديد. تبقى القيم التي ضبطتها يدوياً.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>{0} ملف جديد منذ آخر بحث عن التكرارات.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>يعرف {0} ملف أين التُقط. تعرضها خريطة العالم دون إنترنت.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>لم يتم البحث مطلقاً عن تكرارات لـ {0} ملف.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>{0} مجموعة من الوجوه المجهولة تنتظر اسماً.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>{0} جديد منذ آخر بحث</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} للتسمية</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} لها مكان</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>تعذر فتح المكتبة (media.db): {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>المكتبة (media.db) تالفة ولا يمكن فتحها.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>يُحتفظ بالملف التالف في مجلد النسخ الاحتياطية.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>لا توجد نسخة احتياطية. هل تريد البدء بمكتبة فارغة؟</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>نعم: استعادة النسخة الاحتياطية من {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>لا: البدء بمكتبة فارغة.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>إلغاء: إغلاق التطبيق.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>ويندوز 10 (الإصدار 1809) أو أحدث - لا يُحذف شيء دون تأكيدك</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>تبقى ملفاتك تحت سيطرتك.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>لا ينقل التطبيق ملفاتك أبدًا ولا يعيد تسميتها ولا يعدّلها. يحذف فقط الملفات التي تحددها وتؤكدها، وينقلها أولًا إلى سلة المحذوفات.</value>
   </data>
 </root>

@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>The download will be available here shortly.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (version 1809) or later - your files stay untouched</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Press Ctrl+K and type:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>All updates within the same major version</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>Your files stay untouched.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>The app does not move, rename or change them; it keeps its own library.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>Local by default.</value>
@@ -6264,5 +6255,410 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>Name them {0} too</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>AI model and web search</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>Actions for a file or the selection</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>All collections are scanned again in the background.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>All named</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>Analyze faces again</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>Clean up</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Commands</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>Compares the unknown faces again with the people you named.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>Create an album</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>Discover</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>Download adult content detection ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>Download text recognition ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>Find photos by the text in them, for example receipts, tickets and loyalty cards.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>Fixed, or filled by itself by rules, for example all favorites of a year.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>For a media player</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>Full screen with music, from the library, a search or an album. Select photos first to show only those.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>Full screen, with music</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>Hide this hint until there is more to it</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>Hide this list. The page Tools brings it back.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>Identical files, the same picture in several versions and series. Files are only marked, never deleted.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>Looks for new, changed and removed files in all collections.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>Maintenance and extras</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>Maintenance, repairs and extras</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>Maintenance, repairs and extras in one place. Everything runs in the background.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>Name a face once, and the app finds this person in your other photos and videos.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>Name a person</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>Name people</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>Never searched</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>Nothing is deleted before you confirm it on this page.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>Open Albums</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>Open Duplicates</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>Open People</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>Open Tools</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>Quick actions</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>Recognize adult content more reliably</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>Right-click</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>Search for duplicates</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>Search photos and videos, or type a command</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>Searching...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>See where your photos were taken</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>Show icons only</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>Show on the map</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>Show the Discover list again</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>Show the quick actions with text</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>Slideshow from here</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>Slideshow of all photos</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>Start slideshow</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>The AI model recognizes and classifies the videos that are still open, with a web search if a key is set.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>The Discover list is back on the pages Images and Videos.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>The deep analysis runs in the background.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>Up to date</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>Watch a slideshow</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>Works out the type of every video again. Values you set by hand stay.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>{0} files are new since the last search for duplicates.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>{0} files know where they were taken. The world map shows them, without internet.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>{0} files were never searched for duplicates.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>{0} groups of unknown faces are waiting for a name.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>{0} new since the last search</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} to name</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} with a place</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>The library (media.db) could not be opened: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>The library (media.db) is damaged and cannot be opened.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>The damaged file is kept in the backup folder.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>There is no backup. Start with an empty library?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>Yes: restore the backup from {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>No: start with an empty library.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>Cancel: close the app.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>Reading the text in photos (click for the settings)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Kind of photo</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>All kinds of photos</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Kind</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Suggested albums</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} photos found</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Shows which IDs and bank cards are among your photos, for example to delete them.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Create album</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Do not suggest again</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Text in photos (optional)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Finds photos by the text in them and recognizes loyalty cards, tickets and receipts.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Text recognition: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Text recognition installed. The photos are read in the background.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Text in photos</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>The text recognition is not installed yet.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Open the page 'AI and models'</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Read the text in photos in the background</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{0} of {1} photos read</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Pause</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Paused until the next start of the app</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Delete the text read so far</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>The text read in photos was deleted.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>The text of IDs and bank cards is not stored.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Text in the photo</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>No text found.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>The text is read in the background.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Copy text</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Automatic</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Text copied.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>The text could not be copied.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Albums with rules can collect photos of one kind. Videos in the selection stay as they are.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>also removes the stored text</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Let the app decide again</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>Kind of {0} photos changed.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Find photos by the text in them</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Can be downloaded later on the page 'AI and models'</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>No thanks</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Bar codes: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Loyalty and discount cards</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Tickets</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Receipts and invoices</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Business cards</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Screenshots</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>IDs and bank cards</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>none of these</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Finding text (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Reading text: Latin, Chinese, Japanese (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Characters: Latin, Chinese, Japanese</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Reading text: Cyrillic (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Characters: Cyrillic</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Reading text: Arabic (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Characters: Arabic</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Direction of text (PP-LCNet)</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (version 1809) or later - nothing is deleted without your confirmation</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>You stay in control of your files.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first.</value>
   </data>
 </root>

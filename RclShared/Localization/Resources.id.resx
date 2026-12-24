@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>Unduhan akan segera tersedia di sini.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (versi 1809) atau lebih baru - file Anda tidak diubah</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Tekan Ctrl+K lalu ketik:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>Semua pembaruan dalam versi utama yang sama</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>File Anda tidak diubah.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>Aplikasi tidak memindahkan, mengganti nama, atau mengubahnya; aplikasi menyimpan pustakanya sendiri.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>Lokal secara bawaan.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>Beri nama {0} juga</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>Akan dihapus</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>Ditandai untuk dihapus</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>Filter menurut favorit, bintang, dan tag</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>Filter ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{0} dari {1} file</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Peringkat</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>Semua peringkat</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} ke atas</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>Hapus dari filter</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>Hanya file yang memiliki semua tag yang dipilih</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>Tag...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>dan tag...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>Reset filter</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>Tandai untuk dihapus</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>Hapus tag '{0}'</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>Tambah tag...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>{0} dari 5 bintang</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>Pilihan</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} dipilih</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>Pilih semua {0}</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>Favorit aktif atau nonaktif</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>Tanda hapus aktif atau nonaktif</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>Kosongkan pilihan</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>{0} file ditambahkan ke favorit.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>{0} file dihapus dari favorit.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>{0} file diberi {1} dari 5 bintang.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>Bintang dihapus dari {0} file.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>{0} file ditandai untuk dihapus. Tidak ada yang dihapus sebelum Anda mengonfirmasinya di halaman 'Ditandai untuk dihapus'.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>{0} file tidak lagi ditandai untuk dihapus.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>Hapus bintang</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>Tag untuk {0} file</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>Pisahkan beberapa tag dengan koma. Tag hanya disimpan di pustaka, file Anda tidak diubah.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>Ada di {0} dari {1} file - klik untuk menambahkannya ke semua</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>File yang dipilih belum memiliki tag.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>Ganti nama atau hapus tag ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>Ganti nama tag '{0}'</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>Hapus tag '{0}'</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>Hapus tag '{0}'? Tag ini dilepas dari {1} file. File-nya sendiri tetap ada.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>Tidak ada yang dihapus sebelum Anda mengonfirmasinya di sini.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>Tidak ada file yang ditandai untuk dihapus.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>Tandai file di tampilan detail atau pilih beberapa file lalu pilih 'Tandai untuk dihapus' (Del).</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} file, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(pilihan)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>Simpan file yang dipilih</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>Simpan semua file</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>Pindahkan ke Recycle Bin</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>Menghapus file...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>{0} file tidak dihapus dan masih ditandai:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>dan {0} lainnya</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>Pindahkan {0} file ({1}) ke Recycle Bin?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>Anda dapat memulihkannya dari sana. Pustaka akan melupakan nama, bintang, tag, dan album file tersebut: file yang dipulihkan ditambahkan lagi sebagai file baru.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>{0} file dihapus.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>Gagal menghapus: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>{0} file tidak dapat dipindahkan ke Recycle Bin, misalnya karena berada di drive jaringan. Hapus secara permanen? Tindakan ini tidak dapat dibatalkan.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>Hapus permanen</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>Tidak ada Recycle Bin di drive ini</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>Drive atau folder tidak dapat dijangkau</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>Sedang dipakai program lain, dilindungi dari penulisan, atau tidak ada izin</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>Beri bintang (tampilan detail atau pilihan), 0 menghapusnya</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>Favorit aktif atau nonaktif (tampilan detail atau pilihan)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>Tanda hapus aktif atau nonaktif (tampilan detail atau pilihan)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>Klik</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>Pilih semuanya dari file yang terakhir dipilih</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>Tutup dialog atau kosongkan pilihan</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Hapus '{0}' dari pustaka? File di disk tidak disentuh; nama yang diberikan pada wajah, bintang, tag, dan entri album dari file ini akan hilang.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>Duplikat</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>Menemukan file identik, versi dari gambar yang sama, dan rangkaian foto. Anda yang memutuskan mana yang disimpan.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>Cari duplikat</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>Cari lagi</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>File dengan ukuran yang sama dibaca seluruhnya. Ini bisa memakan waktu di drive jaringan.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>Pencarian gagal: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>{0} file dilewati: tidak dapat dijangkau, tidak dapat dibaca, atau berubah sejak pemindaian terakhir.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>{0} foto belum dianalisis oleh komponen AI, sehingga tidak ada rangkaian foto yang ditemukan di antaranya.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>Tidak ditemukan duplikat.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>Hingga {0} dapat dikosongkan</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>Tandai semua saran</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>Setiap file hanya muncul di satu grup: cari lagi setelah merapikan.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>Windows tidak dapat mengetahui apakah ini file terpisah atau satu file yang dijangkau melalui dua jalur. Bandingkan foldernya: menghapus satu bisa menghapus keduanya.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>Simpan</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>Bukan duplikat</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>Tandai yang lain untuk dihapus ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>Membaca file dengan ukuran yang sama...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>Membandingkan gambar...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>Mencari rangkaian foto...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>Tandai {0} file identik ({1}) untuk dihapus? Satu file dari setiap grup tetap disimpan, atau semua yang Anda atur ke 'Simpan'.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>Tidak ada yang dihapus sebelum Anda mengonfirmasinya di halaman 'Ditandai untuk dihapus'.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} file ditandai untuk dihapus.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>{0} grup dibiarkan: file telah berubah atau tidak dapat dijangkau. Cari lagi.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>Identik</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>Gambar yang sama</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>Rangkaian foto</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>Isi file-file ini persis sama.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>Gambar yang sama dalam ukuran atau kualitas lain. Bandingkan sebelum Anda menandai salah satunya.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>Gambar serupa yang diambil dalam hitungan detik. Masing-masing adalah jepretan yang berbeda.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>Hati-hati: tidak ada salinan tersisa dari {0} file yang memiliki duplikat.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>Album</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>Tambahkan {0} file ke album</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>Album baru...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>Buat dan tambahkan</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>Album dengan nama ini sudah ada.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>File tetap berada di tempatnya; album hanya merujuk ke file tersebut.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>{0} file ditambahkan ke '{1}', {2} sudah ada di dalamnya.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>{0} file ditambahkan ke '{1}'.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>Album baru</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>Edit album</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>Saya memilih file sendiri</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>Album terisi sendiri berdasarkan aturan</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>File harus memenuhi semua aturan. File baru yang cocok muncul dengan sendirinya, file yang ditandai untuk dihapus tidak disertakan.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>Gambar atau video</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>Koleksi</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>Semua koleksi</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(dihapus) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(tag dihapus)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(orang dihapus)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>Orang...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>Periode</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>dari</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>sampai</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>Tetapkan setidaknya satu aturan.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>Saat ini cocok dengan {0} file</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>Menyalin file...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>Salin ke folder</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>Anda dapat menutup jendela ini, penyalinan tetap berjalan.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>Penyalinan dihentikan.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>Penyalinan dihentikan: drive tujuan penuh atau tidak dapat dijangkau lagi.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>{0} file disalin.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>{0} sudah ada.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>{0} file tidak dapat disalin:</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>Tidak ada file untuk disalin.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>{0} file yang ditandai untuk dihapus tidak disertakan.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>Folder tujuan</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>Belum ada folder yang dipilih</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>Pilih...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>Hanya {0} kosong: ruang mungkin tidak cukup.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>{0} kosong</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>Folder ini termasuk dalam koleksi '{0}': salinannya muncul di pustaka sebagai file tambahan.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>File asli tetap tidak berubah dan tidak ada yang ditimpa di folder tujuan: file dengan nama yang sama diberi nomor.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>Buka folder</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>Semua dalam satu folder</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>Diurutkan menurut tahun dan bulan</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>Bernomor, mempertahankan urutan ini (bingkai foto, TV)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>Tanpa tanggal</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>Terlalu besar untuk drive tujuan (FAT32 mengizinkan 4 GB per file)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>Penyalinan selesai</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>Penyalinan tetap berjalan di latar belakang. Klik ganda ikon untuk membuka jendela.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>Gunakan file ini</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>Tayangan slide</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>Daftar putar</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>Album yang selalu berisi file yang cocok dengan filter ini</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>Simpan sebagai album</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>Tidak ada video untuk diputar. File yang ditandai untuk dihapus tidak disertakan.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>{0} video</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>Putar sekarang</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>Simpan sebagai...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>Daftar putar dibuka di aplikasi yang digunakan Windows untuk file .m3u8, misalnya VLC. Daftar ini merujuk ke video di lokasinya saat ini.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>Windows tidak memiliki aplikasi untuk daftar putar (.m3u8). Pasang pemutar seperti VLC lalu coba lagi.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>Daftar putar dengan {0} video disimpan.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>Tidak ada video yang dapat dijangkau. Apakah drive-nya terhubung?</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>{0} video tidak dapat dijangkau dan tidak disertakan.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>Daftar putar tidak dapat disimpan: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>Tambahkan ke album</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Urutan</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>Ke awal</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>Maju</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>Mundur</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>Ke akhir</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>Hapus dari album</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>{0} file dihapus dari album. File tersebut tetap ada di pustaka.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>Jeda atau lanjutkan</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>Spasi</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>Akhiri tayangan slide</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>Tidak ada foto yang dapat ditampilkan. Apakah drive-nya terhubung?</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>Musik tidak dapat diputar. Tayangan slide berlanjut tanpa musik.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>Tidak ada foto untuk ditampilkan. File yang ditandai untuk dihapus tidak disertakan.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>{0} detik per foto</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>Zoom perlahan</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>Urutan acak</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>Mulai lagi di akhir</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>Tampilkan tanggal dan tempat</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>Musik</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>File musik...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>Folder musik...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>Tanpa musik</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>Volume {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>Spasi menjeda, tombol panah mengganti foto, Esc mengakhiri tayangan slide.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>Foto dan video dikumpulkan tanpa memindahkan file apa pun.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>Belum ada album.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>Pilih file di pustaka lalu pilih 'Album', atau buat album yang terisi sendiri, misalnya dengan semua favorit.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>Album ini sudah tidak ada.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>Semua album</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>Terlama dulu</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>Terbaru dulu</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>Urutan sendiri</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>Seret file untuk mengubah urutan.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>Edit aturan</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>Hapus album</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>Koleksi yang disembunyikan oleh filter kategori tidak disertakan.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>Album ini kosong. Pilih file di pustaka atau di pencarian lalu pilih 'Album'.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>Saat ini tidak ada file yang cocok dengan aturan.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>Hapus album '{0}'? File tetap ada di pustaka dan di disk.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>Aturan album ini tidak dapat dibaca. Silakan tetapkan lagi.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>Tag yang digunakan dalam aturan telah dihapus.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>Orang yang digunakan dalam aturan telah dihapus.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>Koleksi yang digunakan dalam aturan telah dihapus.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>Album tetap kosong sampai Anda mengubah aturannya.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>Urutkan menurut tanggal? Urutan sendiri album ini akan hilang.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>Urutkan menurut tanggal</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>Peta dunia (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>Bagian peta dengan {0}</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>Bagian peta</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>Tetapkan tempat</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>Tetapkan tempat untuk {0} file</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>Cari tempat, misalnya Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>Tempat tidak ditemukan.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>Klik peta untuk memasang pin, atau seret pin-nya.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>Tidak ada nama tempat di sekitar</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>Ganti juga tempat dari {0} file yang sudah memilikinya</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>Tempat hanya disimpan di pustaka, file tidak diubah.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>Melupakan tempat yang ditetapkan secara manual dan membaca lagi tempat di file</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>Kembali ke tempat di file</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>Tempat ditetapkan untuk {0} file.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>Tempat di file dibaca lagi.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>Peta dunia diunduh sekali lalu berfungsi tanpa internet. Tidak ada yang tahu di mana foto Anda diambil.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>Unduh peta ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>Peta tidak dapat ditampilkan: PC ini atau sesi jarak jauh ini tidak memiliki dukungan grafis untuknya (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>Perbesar</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>Perkecil</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>Peta tidak dapat ditampilkan.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>Peta dunia (opsional)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>Menampilkan di halaman 'Peta' tempat foto Anda diambil, tanpa internet.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>Data peta:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>Peta dunia sudah terpasang.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>Menampilkan foto dan video yang diambil di sekitar lokasi ini di peta</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>Membuka lokasi persisnya di browser; openstreetmap.org lalu mengetahui tempat ini</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>Tempat foto dan video Anda diambil. Peta berfungsi tanpa internet.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>Menampilkannya di bawah: pilih file dan tetapkan tempatnya secara manual</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>{0} file tanpa tempat</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>{0} file di lokasi ini</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{0} file dalam radius {1} km</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>{0} dari {1} file di bagian ini</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>Tampilkan seluruh bagian</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>Album yang selalu berisi file dari bagian peta ini</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>Tidak ada file yang diambil di bagian ini.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>Belum ada file yang memiliki tempat. Ponsel menyimpannya jika lokasi diizinkan untuk kamera; Anda juga dapat menetapkannya secara manual: pilih file lalu pilih 'Tempat'.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>Membaca teks di foto (klik untuk pengaturan)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>Jenis foto</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>Semua jenis foto</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Jenis</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>Saran album</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} foto ditemukan</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>Menunjukkan kartu identitas dan kartu bank yang ada di antara foto Anda, misalnya untuk menghapusnya.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>Buat album</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>Jangan sarankan lagi</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>Teks di foto (opsional)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>Menemukan foto berdasarkan teks di dalamnya dan mengenali kartu member, tiket, dan struk.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>Pengenalan teks: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>Pengenalan teks sudah terpasang. Foto dibaca di latar belakang.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>Teks di foto</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>Pengenalan teks belum terpasang.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>Buka halaman 'AI dan model'</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>Baca teks di foto di latar belakang</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>Untuk pencarian dan untuk mengenali kartu member, tiket, dan struk. Semuanya tetap di PC ini. Teks kartu identitas dan kartu bank tidak disimpan, nomor rekening dan nomor kartu disamarkan.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{0} dari {1} foto dibaca</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>Jeda</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>Dijeda sampai aplikasi dijalankan lagi</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>Lanjutkan</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>Hapus teks yang sudah dibaca</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>Hapus semua teks yang dibaca di foto dan jenis yang dikenali? Jenis yang ditetapkan secara manual tetap ada. Pembacaan dinonaktifkan. Cadangan beberapa hari terakhir masih berisi teks tersebut sampai diganti oleh cadangan yang lebih baru.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>Teks yang dibaca di foto telah dihapus.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>Teks kartu identitas dan kartu bank tidak disimpan.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>Teks di foto</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>Tidak ada teks yang ditemukan.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>Teks dibaca di latar belakang.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>Salin teks</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>Otomatis</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>Teks disalin.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>Teks tidak dapat disalin.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>Album dengan aturan dapat mengumpulkan foto dari satu jenis. Video dalam pilihan tetap seperti semula.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>juga menghapus teks yang tersimpan</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>Biarkan aplikasi menentukan lagi</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>Jenis {0} foto diubah.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>Temukan foto berdasarkan teks di dalamnya</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>Juga mengenali kartu member, tiket, dan struk serta menyarankan album untuknya. Semuanya tetap di PC ini.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>Dapat diunduh nanti di halaman 'AI dan model'</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>Tidak, terima kasih</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>Kode batang: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>Kartu member dan kartu diskon</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>Tiket</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>Struk dan faktur</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>Kartu nama</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>Dokumen</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>Tangkapan layar</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>Kartu identitas dan kartu bank</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>bukan salah satunya</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>Menemukan teks (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>Membaca teks: Latin, Tionghoa, Jepang (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>Aksara: Latin, Tionghoa, Jepang</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>Membaca teks: Sirilik (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>Aksara: Sirilik</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>Membaca teks: Arab (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>Aksara: Arab</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>Arah teks (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>Peta dunia untuk halaman 'Peta'. Berfungsi tanpa internet, tidak ada yang tahu tempat-tempat Anda. Unduhan satu kali sebesar {0} MB.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>Model AI dan pencarian web</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>Tindakan untuk file atau pilihan</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>Semua koleksi dipindai ulang di latar belakang.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>Semua sudah diberi nama</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>Analisis ulang wajah</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>Klasifikasikan ulang semua video? Proses ini berjalan di latar belakang dan bisa memakan waktu lama. Nilai yang Anda tetapkan secara manual tetap ada.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>Merapikan</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Perintah</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>Membandingkan lagi wajah tak dikenal dengan orang yang sudah Anda beri nama.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>Buat album</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>Jelajahi</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>Unduh deteksi konten dewasa ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>Unduh pengenalan teks ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>Temukan foto berdasarkan teks di dalamnya, misalnya struk, tiket, dan kartu member.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>Menemukan file identik, versi dari gambar yang sama, dan rangkaian foto. Tidak ada yang dihapus tanpa konfirmasi Anda.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>Tetap, atau terisi sendiri berdasarkan aturan, misalnya semua favorit dalam satu tahun.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>Untuk pemutar media</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>Layar penuh dengan musik, dari pustaka, pencarian, atau album. Pilih foto terlebih dahulu untuk menampilkan foto tersebut saja.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>Layar penuh, dengan musik</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>Sembunyikan petunjuk ini sampai ada hal baru</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>Sembunyikan daftar ini. Halaman Alat menampilkannya kembali.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>File identik, gambar yang sama dalam beberapa versi, dan rangkaian foto. File hanya ditandai, tidak pernah dihapus.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>Mencari file baru, yang berubah, dan yang dihapus di semua koleksi.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>Pemeliharaan dan tambahan</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>Pemeliharaan, perbaikan, dan tambahan</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>Pemeliharaan, perbaikan, dan tambahan di satu tempat. Semuanya berjalan di latar belakang.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>Beri nama wajah sekali, dan aplikasi akan menemukan orang ini di foto dan video Anda yang lain.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>Beri nama orang</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>Beri nama orang</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>Belum pernah dicari</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>Tidak ada yang dihapus sebelum Anda mengonfirmasinya di halaman ini.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>Buka Album</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>Buka Duplikat</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>Buka Orang</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>Buka Alat</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>Jika tidak, satu bingkai terbaik yang digunakan. Berlaku untuk video yang dianalisis mulai sekarang; gunakan 'Analisis ulang wajah di semua video' di halaman 'Alat' untuk video yang sudah ada.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>Tindakan cepat</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>Struk, tiket, kartu member, dan papan tanda: cari kata-kata di foto Anda. Unduhan satu kali sebesar {0} MB.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>Kenali konten dewasa dengan lebih andal</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>Hitung ulang saran wajah, analisis ulang, coba lagi file yang gagal: di halaman 'Alat'.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>Klik kanan</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>Cari duplikat</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>Cari foto dan video, atau ketik perintah</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>Mencari...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>Lihat di mana foto Anda diambil</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>Tampilkan ikon saja</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>Tampilkan di peta</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>Tampilkan lagi daftar Jelajahi</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>Tampilkan tindakan cepat dengan teks</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>Tayangan slide dari sini</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>Tayangan slide semua foto</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>Mulai tayangan slide</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>Model AI mengenali dan mengklasifikasikan video yang masih tertunda, dengan pencarian web jika kunci sudah diatur.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>Daftar Jelajahi kembali ada di halaman Gambar dan Video.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>Analisis mendalam berjalan di latar belakang.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>Alat</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>Terbaru</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>Tonton tayangan slide</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>Menentukan ulang jenis setiap video. Nilai yang Anda tetapkan secara manual tetap ada.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>{0} file baru sejak pencarian duplikat terakhir.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>{0} file diketahui tempat pengambilannya. Peta dunia menampilkannya, tanpa internet.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>{0} file belum pernah dicari duplikatnya.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>{0} grup wajah tak dikenal menunggu diberi nama.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>{0} baru sejak pencarian terakhir</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} perlu diberi nama</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} dengan tempat</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>Pustaka (media.db) tidak dapat dibuka: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>Pustaka (media.db) rusak dan tidak dapat dibuka.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>File yang rusak disimpan di folder cadangan.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>Tidak ada cadangan. Mulai dengan pustaka kosong?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>Ya: pulihkan cadangan dari {0}.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>Tidak: mulai dengan pustaka kosong.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>Batal: tutup aplikasi.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (versi 1809) atau lebih baru - tidak ada yang dihapus tanpa konfirmasi Anda</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>Anda tetap memegang kendali atas file Anda.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>Aplikasi tidak pernah memindahkan, mengganti nama, atau mengedit file. Aplikasi hanya menghapus file yang Anda tandai dan konfirmasi, dan memindahkannya ke Recycle Bin terlebih dahulu.</value>
   </data>
 </root>

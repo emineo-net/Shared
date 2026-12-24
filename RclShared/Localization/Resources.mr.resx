@@ -2560,9 +2560,6 @@
   <data name="The download will be available here shortly." xml:space="preserve">
 		<value>डाउनलोड लवकरच येथे उपलब्ध होईल.</value>
 	</data>
-  <data name="Windows 10 (version 1809) or later - your files stay untouched" xml:space="preserve">
-		<value>Windows 10 (आवृत्ती 1809) किंवा नवीन - तुमच्या फाइल जशाच्या तशा राहतात</value>
-	</data>
   <data name="Press Ctrl+K and type:" xml:space="preserve">
 		<value>Ctrl+K दाबा आणि टाइप करा:</value>
 	</data>
@@ -2646,12 +2643,6 @@
 	</data>
   <data name="All updates within the same major version" xml:space="preserve">
 		<value>त्याच मुख्य आवृत्तीतील सर्व अद्यतने</value>
-	</data>
-  <data name="Your files stay untouched." xml:space="preserve">
-		<value>तुमच्या फाइल जशाच्या तशा राहतात.</value>
-	</data>
-  <data name="The app does not move, rename or change them; it keeps its own library." xml:space="preserve">
-		<value>अॅप त्या हलवत नाही, त्यांची नावे बदलत नाही किंवा त्यात बदल करत नाही; ते स्वतःची लायब्ररी ठेवते.</value>
 	</data>
   <data name="Local by default." xml:space="preserve">
 		<value>डीफॉल्टनुसार स्थानिक.</value>
@@ -5508,5 +5499,1166 @@
   </data>
   <data name="Name them {0} too" xml:space="preserve">
     <value>त्यांनाही {0} नाव द्या</value>
+  </data>
+  <data name="To delete" xml:space="preserve">
+    <value>हटवण्यासाठी</value>
+  </data>
+  <data name="Marked for deletion" xml:space="preserve">
+    <value>हटवण्यासाठी चिन्हांकित</value>
+  </data>
+  <data name="Filter by favorites, stars and tags" xml:space="preserve">
+    <value>आवडते, स्टार आणि टॅगनुसार फिल्टर करा</value>
+  </data>
+  <data name="Filter ({0})" xml:space="preserve">
+    <value>फिल्टर ({0})</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>फिल्टर</value>
+  </data>
+  <data name="{0} of {1} files" xml:space="preserve">
+    <value>{1} पैकी {0} फाइल</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>आवडते</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>रेटिंग</value>
+  </data>
+  <data name="All ratings" xml:space="preserve">
+    <value>सर्व रेटिंग</value>
+  </data>
+  <data name="{0} and more" xml:space="preserve">
+    <value>{0} आणि अधिक</value>
+  </data>
+  <data name="Remove from the filter" xml:space="preserve">
+    <value>फिल्टरमधून काढून टाका</value>
+  </data>
+  <data name="Only files that have all picked tags" xml:space="preserve">
+    <value>फक्त सर्व निवडलेले टॅग असलेल्या फाइल</value>
+  </data>
+  <data name="Tag..." xml:space="preserve">
+    <value>टॅग...</value>
+  </data>
+  <data name="and tag..." xml:space="preserve">
+    <value>आणि टॅग...</value>
+  </data>
+  <data name="Reset filter" xml:space="preserve">
+    <value>फिल्टर रीसेट करा</value>
+  </data>
+  <data name="Favorite" xml:space="preserve">
+    <value>आवडते</value>
+  </data>
+  <data name="Mark for deletion" xml:space="preserve">
+    <value>हटवण्यासाठी चिन्हांकित करा</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>टॅग</value>
+  </data>
+  <data name="Remove tag '{0}'" xml:space="preserve">
+    <value>टॅग '{0}' काढून टाका</value>
+  </data>
+  <data name="Add tag..." xml:space="preserve">
+    <value>टॅग जोडा...</value>
+  </data>
+  <data name="{0} of 5 stars" xml:space="preserve">
+    <value>5 पैकी {0} स्टार</value>
+  </data>
+  <data name="Selection" xml:space="preserve">
+    <value>निवड</value>
+  </data>
+  <data name="{0} selected" xml:space="preserve">
+    <value>{0} निवडले</value>
+  </data>
+  <data name="Select all {0}" xml:space="preserve">
+    <value>सर्व {0} निवडा</value>
+  </data>
+  <data name="Favorite on or off" xml:space="preserve">
+    <value>आवडते चालू किंवा बंद</value>
+  </data>
+  <data name="Mark for deletion on or off" xml:space="preserve">
+    <value>हटवण्याची खूण चालू किंवा बंद</value>
+  </data>
+  <data name="Clear selection" xml:space="preserve">
+    <value>निवड साफ करा</value>
+  </data>
+  <data name="{0} files added to the favorites." xml:space="preserve">
+    <value>{0} फाइल आवडत्यांमध्ये जोडल्या.</value>
+  </data>
+  <data name="{0} files removed from the favorites." xml:space="preserve">
+    <value>{0} फाइल आवडत्यांमधून काढल्या.</value>
+  </data>
+  <data name="{0} files rated with {1} of 5 stars." xml:space="preserve">
+    <value>{0} फाइलना 5 पैकी {1} स्टार दिले.</value>
+  </data>
+  <data name="Stars removed from {0} files." xml:space="preserve">
+    <value>{0} फाइलवरून स्टार काढले.</value>
+  </data>
+  <data name="{0} files marked for deletion. Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>{0} फाइल हटवण्यासाठी चिन्हांकित केल्या. 'हटवण्यासाठी चिन्हांकित' पेजवर तुम्ही पुष्टी करेपर्यंत काहीही हटवले जात नाही.</value>
+  </data>
+  <data name="{0} files are no longer marked for deletion." xml:space="preserve">
+    <value>{0} फाइल आता हटवण्यासाठी चिन्हांकित नाहीत.</value>
+  </data>
+  <data name="Remove stars" xml:space="preserve">
+    <value>स्टार काढा</value>
+  </data>
+  <data name="Tags for {0} files" xml:space="preserve">
+    <value>{0} फाइलचे टॅग</value>
+  </data>
+  <data name="Separate several tags with commas. Tags are kept in the library only, your files are not changed." xml:space="preserve">
+    <value>अनेक टॅग स्वल्पविरामाने वेगळे करा. टॅग फक्त लायब्ररीत ठेवले जातात, तुमच्या फाइल बदलत नाहीत.</value>
+  </data>
+  <data name="On {0} of {1} files - click to add it to all" xml:space="preserve">
+    <value>{1} पैकी {0} फाइलवर - सर्वांना जोडण्यासाठी क्लिक करा</value>
+  </data>
+  <data name="The selected files have no tags yet." xml:space="preserve">
+    <value>निवडलेल्या फाइलवर अजून कोणतेही टॅग नाहीत.</value>
+  </data>
+  <data name="Rename or delete tags ({0})" xml:space="preserve">
+    <value>टॅगचे नाव बदला किंवा हटवा ({0})</value>
+  </data>
+  <data name="Rename tag '{0}'" xml:space="preserve">
+    <value>टॅग '{0}' चे नाव बदला</value>
+  </data>
+  <data name="Delete tag '{0}'" xml:space="preserve">
+    <value>टॅग '{0}' हटवा</value>
+  </data>
+  <data name="Delete the tag '{0}'? It is taken off {1} files. The files themselves stay." xml:space="preserve">
+    <value>टॅग '{0}' हटवायचा? तो {1} फाइलवरून काढला जाईल. फाइल स्वतः राहतात.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it here." xml:space="preserve">
+    <value>तुम्ही इथे पुष्टी करेपर्यंत काहीही हटवले जात नाही.</value>
+  </data>
+  <data name="No files are marked for deletion." xml:space="preserve">
+    <value>कोणतीही फाइल हटवण्यासाठी चिन्हांकित नाही.</value>
+  </data>
+  <data name="Mark files in the detail view or select several and choose 'Mark for deletion' (Del)." xml:space="preserve">
+    <value>तपशील दृश्यात फाइल चिन्हांकित करा किंवा अनेक निवडून 'हटवण्यासाठी चिन्हांकित करा' (Del) निवडा.</value>
+  </data>
+  <data name="{0} files, {1}" xml:space="preserve">
+    <value>{0} फाइल, {1}</value>
+  </data>
+  <data name="(selection)" xml:space="preserve">
+    <value>(निवड)</value>
+  </data>
+  <data name="Keep selected files" xml:space="preserve">
+    <value>निवडलेल्या फाइल ठेवा</value>
+  </data>
+  <data name="Keep all files" xml:space="preserve">
+    <value>सर्व फाइल ठेवा</value>
+  </data>
+  <data name="Move to the recycle bin" xml:space="preserve">
+    <value>रीसायकल बिनमध्ये हलवा</value>
+  </data>
+  <data name="Deleting files..." xml:space="preserve">
+    <value>फाइल हटवल्या जात आहेत...</value>
+  </data>
+  <data name="{0} files were not deleted and are still marked:" xml:space="preserve">
+    <value>{0} फाइल हटवल्या गेल्या नाहीत आणि अजूनही चिन्हांकित आहेत:</value>
+  </data>
+  <data name="and {0} more" xml:space="preserve">
+    <value>आणि आणखी {0}</value>
+  </data>
+  <data name="Move {0} files ({1}) to the recycle bin?" xml:space="preserve">
+    <value>{0} फाइल ({1}) रीसायकल बिनमध्ये हलवायच्या?</value>
+  </data>
+  <data name="You can restore them from there. The library forgets their names, stars, tags and albums: a restored file is added again as a new one." xml:space="preserve">
+    <value>तुम्ही त्या तिथून पुनर्संचयित करू शकता. लायब्ररी त्यांची नावे, स्टार, टॅग आणि अल्बम विसरते: पुनर्संचयित फाइल पुन्हा नवीन फाइल म्हणून जोडली जाते.</value>
+  </data>
+  <data name="{0} files deleted." xml:space="preserve">
+    <value>{0} फाइल हटवल्या.</value>
+  </data>
+  <data name="Deleting failed: {0}" xml:space="preserve">
+    <value>हटवणे अयशस्वी: {0}</value>
+  </data>
+  <data name="{0} files cannot go to the recycle bin, for example because they are on a network drive. Delete them permanently? This cannot be undone." xml:space="preserve">
+    <value>{0} फाइल रीसायकल बिनमध्ये जाऊ शकत नाहीत, उदाहरणार्थ त्या नेटवर्क ड्राइव्हवर असल्यामुळे. त्या कायमच्या हटवायच्या? हे पूर्ववत करता येणार नाही.</value>
+  </data>
+  <data name="Delete permanently" xml:space="preserve">
+    <value>कायमचे हटवा</value>
+  </data>
+  <data name="No recycle bin on this drive" xml:space="preserve">
+    <value>या ड्राइव्हवर रीसायकल बिन नाही</value>
+  </data>
+  <data name="Drive or folder not reachable" xml:space="preserve">
+    <value>ड्राइव्ह किंवा फोल्डर उपलब्ध नाही</value>
+  </data>
+  <data name="In use by another program, write-protected or no permission" xml:space="preserve">
+    <value>दुसऱ्या प्रोग्रामकडून वापरात, लेखन-संरक्षित किंवा परवानगी नाही</value>
+  </data>
+  <data name="Give stars (detail view or selection), 0 removes them" xml:space="preserve">
+    <value>स्टार द्या (तपशील दृश्य किंवा निवड), 0 ते काढते</value>
+  </data>
+  <data name="Favorite on or off (detail view or selection)" xml:space="preserve">
+    <value>आवडते चालू किंवा बंद (तपशील दृश्य किंवा निवड)</value>
+  </data>
+  <data name="Mark for deletion on or off (detail view or selection)" xml:space="preserve">
+    <value>हटवण्याची खूण चालू किंवा बंद (तपशील दृश्य किंवा निवड)</value>
+  </data>
+  <data name="Select all" xml:space="preserve">
+    <value>सर्व निवडा</value>
+  </data>
+  <data name="Click" xml:space="preserve">
+    <value>क्लिक</value>
+  </data>
+  <data name="Select everything from the last selected file" xml:space="preserve">
+    <value>शेवटच्या निवडलेल्या फाइलपासून सर्व निवडा</value>
+  </data>
+  <data name="Close dialog or clear the selection" xml:space="preserve">
+    <value>संवाद बंद करा किंवा निवड साफ करा</value>
+  </data>
+  <data name="Remove '{0}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{0}' लायब्ररीमधून काढायचे? डिस्कवरील फाइलना हात लावला जात नाही; या फाइलमधील चेहऱ्यांना दिलेली नावे, स्टार, टॅग आणि अल्बममधील नोंदी नष्ट होतील.</value>
+  </data>
+  <data name="Duplicates" xml:space="preserve">
+    <value>डुप्लिकेट</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. You decide what stays." xml:space="preserve">
+    <value>एकसारख्या फाइल, एकाच चित्राच्या आवृत्त्या आणि मालिका शोधते. काय ठेवायचे ते तुम्ही ठरवता.</value>
+  </data>
+  <data name="Find duplicates" xml:space="preserve">
+    <value>डुप्लिकेट शोधा</value>
+  </data>
+  <data name="Search again" xml:space="preserve">
+    <value>पुन्हा शोधा</value>
+  </data>
+  <data name="Files of the same size are read completely. This can take a while on network drives." xml:space="preserve">
+    <value>समान आकाराच्या फाइल पूर्ण वाचल्या जातात. नेटवर्क ड्राइव्हवर याला थोडा वेळ लागू शकतो.</value>
+  </data>
+  <data name="The search failed: {0}" xml:space="preserve">
+    <value>शोध अयशस्वी: {0}</value>
+  </data>
+  <data name="{0} files were skipped: not reachable, not readable or changed since the last scan." xml:space="preserve">
+    <value>{0} फाइल वगळल्या: उपलब्ध नाहीत, वाचता येत नाहीत किंवा शेवटच्या स्कॅननंतर बदलल्या.</value>
+  </data>
+  <data name="{0} photos have not been analyzed by the AI components yet, so no series are found among them." xml:space="preserve">
+    <value>{0} फोटोंचे AI घटकांनी अजून विश्लेषण केलेले नाही, त्यामुळे त्यांच्यात मालिका सापडत नाहीत.</value>
+  </data>
+  <data name="No duplicates found." xml:space="preserve">
+    <value>कोणतेही डुप्लिकेट सापडले नाहीत.</value>
+  </data>
+  <data name="Up to {0} can be freed" xml:space="preserve">
+    <value>{0} पर्यंत मोकळे करता येईल</value>
+  </data>
+  <data name="Mark all suggestions" xml:space="preserve">
+    <value>सर्व सूचना चिन्हांकित करा</value>
+  </data>
+  <data name="Each file appears in one group only: search again after clearing up." xml:space="preserve">
+    <value>प्रत्येक फाइल फक्त एका गटात दिसते: साफसफाईनंतर पुन्हा शोधा.</value>
+  </data>
+  <data name="Windows cannot tell whether these are separate files or one file reached in two ways. Compare the folders: deleting one could delete both." xml:space="preserve">
+    <value>या वेगवेगळ्या फाइल आहेत की दोन मार्गांनी पोहोचलेली एकच फाइल आहे हे Windows सांगू शकत नाही. फोल्डरची तुलना करा: एक हटवल्यास दोन्ही हटू शकतात.</value>
+  </data>
+  <data name="Keep" xml:space="preserve">
+    <value>ठेवा</value>
+  </data>
+  <data name="Not duplicates" xml:space="preserve">
+    <value>डुप्लिकेट नाहीत</value>
+  </data>
+  <data name="Mark the others for deletion ({0})" xml:space="preserve">
+    <value>बाकीच्या हटवण्यासाठी चिन्हांकित करा ({0})</value>
+  </data>
+  <data name="Reading files of the same size..." xml:space="preserve">
+    <value>समान आकाराच्या फाइल वाचल्या जात आहेत...</value>
+  </data>
+  <data name="Comparing pictures..." xml:space="preserve">
+    <value>चित्रांची तुलना होत आहे...</value>
+  </data>
+  <data name="Looking for series..." xml:space="preserve">
+    <value>मालिका शोधल्या जात आहेत...</value>
+  </data>
+  <data name="Mark {0} identical files ({1}) for deletion? One file of each group stays, or all that you set to 'Keep'." xml:space="preserve">
+    <value>{0} एकसारख्या फाइल ({1}) हटवण्यासाठी चिन्हांकित करायच्या? प्रत्येक गटातून एक फाइल राहते, किंवा तुम्ही 'ठेवा' वर सेट केलेल्या सर्व.</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on the page 'Marked for deletion'." xml:space="preserve">
+    <value>'हटवण्यासाठी चिन्हांकित' पेजवर तुम्ही पुष्टी करेपर्यंत काहीही हटवले जात नाही.</value>
+  </data>
+  <data name="{0} files marked for deletion." xml:space="preserve">
+    <value>{0} फाइल हटवण्यासाठी चिन्हांकित केल्या.</value>
+  </data>
+  <data name="{0} groups were left alone: files have changed or are not reachable. Search again." xml:space="preserve">
+    <value>{0} गट तसेच सोडले: फाइल बदलल्या आहेत किंवा उपलब्ध नाहीत. पुन्हा शोधा.</value>
+  </data>
+  <data name="Identical" xml:space="preserve">
+    <value>एकसारखे</value>
+  </data>
+  <data name="Same picture" xml:space="preserve">
+    <value>तेच चित्र</value>
+  </data>
+  <data name="Series" xml:space="preserve">
+    <value>मालिका</value>
+  </data>
+  <data name="The content of these files is exactly the same." xml:space="preserve">
+    <value>या फाइलची सामग्री अगदी एकसारखी आहे.</value>
+  </data>
+  <data name="The same picture in another size or quality. Compare them before you mark any." xml:space="preserve">
+    <value>तेच चित्र दुसऱ्या आकारात किंवा गुणवत्तेत. चिन्हांकित करण्यापूर्वी त्यांची तुलना करा.</value>
+  </data>
+  <data name="Similar pictures taken within seconds. Each one is a different shot." xml:space="preserve">
+    <value>काही सेकंदांत घेतलेली सारखी चित्रे. प्रत्येक वेगळा शॉट आहे.</value>
+  </data>
+  <data name="Careful: no copy remains of {0} files that had duplicates." xml:space="preserve">
+    <value>सावधान: डुप्लिकेट असलेल्या {0} फाइलची कोणतीही प्रत शिल्लक राहणार नाही.</value>
+  </data>
+  <data name="Albums" xml:space="preserve">
+    <value>अल्बम</value>
+  </data>
+  <data name="Album" xml:space="preserve">
+    <value>अल्बम</value>
+  </data>
+  <data name="Add {0} files to an album" xml:space="preserve">
+    <value>{0} फाइल अल्बममध्ये जोडा</value>
+  </data>
+  <data name="New album..." xml:space="preserve">
+    <value>नवीन अल्बम...</value>
+  </data>
+  <data name="Create and add" xml:space="preserve">
+    <value>तयार करा आणि जोडा</value>
+  </data>
+  <data name="An album with this name exists already." xml:space="preserve">
+    <value>या नावाचा अल्बम आधीच आहे.</value>
+  </data>
+  <data name="The files stay where they are; the album only refers to them." xml:space="preserve">
+    <value>फाइल त्यांच्या जागीच राहतात; अल्बम फक्त त्यांचा संदर्भ देतो.</value>
+  </data>
+  <data name="{0} files added to '{1}', {2} were already in it." xml:space="preserve">
+    <value>{0} फाइल '{1}' मध्ये जोडल्या, {2} आधीपासून त्यात होत्या.</value>
+  </data>
+  <data name="{0} files added to '{1}'." xml:space="preserve">
+    <value>{0} फाइल '{1}' मध्ये जोडल्या.</value>
+  </data>
+  <data name="New album" xml:space="preserve">
+    <value>नवीन अल्बम</value>
+  </data>
+  <data name="Edit album" xml:space="preserve">
+    <value>अल्बम संपादित करा</value>
+  </data>
+  <data name="I choose the files myself" xml:space="preserve">
+    <value>मी फाइल स्वतः निवडतो</value>
+  </data>
+  <data name="The album fills itself by rules" xml:space="preserve">
+    <value>अल्बम नियमांनुसार आपोआप भरतो</value>
+  </data>
+  <data name="A file must meet all rules. New files that match appear by themselves, files marked for deletion are left out." xml:space="preserve">
+    <value>फाइलने सर्व नियम पूर्ण केले पाहिजेत. जुळणाऱ्या नवीन फाइल आपोआप दिसतात, हटवण्यासाठी चिन्हांकित फाइल वगळल्या जातात.</value>
+  </data>
+  <data name="Images or videos" xml:space="preserve">
+    <value>प्रतिमा किंवा व्हिडिओ</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>संग्रह</value>
+  </data>
+  <data name="All collections" xml:space="preserve">
+    <value>सर्व संग्रह</value>
+  </data>
+  <data name="(removed) {0}" xml:space="preserve">
+    <value>(काढलेला) {0}</value>
+  </data>
+  <data name="(deleted tag)" xml:space="preserve">
+    <value>(हटवलेला टॅग)</value>
+  </data>
+  <data name="(deleted person)" xml:space="preserve">
+    <value>(हटवलेली व्यक्ती)</value>
+  </data>
+  <data name="Person..." xml:space="preserve">
+    <value>व्यक्ती...</value>
+  </data>
+  <data name="Period" xml:space="preserve">
+    <value>कालावधी</value>
+  </data>
+  <data name="from" xml:space="preserve">
+    <value>पासून</value>
+  </data>
+  <data name="to" xml:space="preserve">
+    <value>पर्यंत</value>
+  </data>
+  <data name="Set at least one rule." xml:space="preserve">
+    <value>किमान एक नियम सेट करा.</value>
+  </data>
+  <data name="Matches {0} files right now" xml:space="preserve">
+    <value>सध्या {0} फाइलशी जुळते</value>
+  </data>
+  <data name="Copying files..." xml:space="preserve">
+    <value>फाइल कॉपी होत आहेत...</value>
+  </data>
+  <data name="Copy to a folder" xml:space="preserve">
+    <value>फोल्डरमध्ये कॉपी करा</value>
+  </data>
+  <data name="You can close this window, copying goes on." xml:space="preserve">
+    <value>तुम्ही ही विंडो बंद करू शकता, कॉपी चालू राहील.</value>
+  </data>
+  <data name="Copying was stopped." xml:space="preserve">
+    <value>कॉपी थांबवली.</value>
+  </data>
+  <data name="Copying was stopped: the target drive is full or no longer reachable." xml:space="preserve">
+    <value>कॉपी थांबवली: लक्ष्य ड्राइव्ह भरली आहे किंवा आता उपलब्ध नाही.</value>
+  </data>
+  <data name="{0} files copied." xml:space="preserve">
+    <value>{0} फाइल कॉपी केल्या.</value>
+  </data>
+  <data name="{0} were there already." xml:space="preserve">
+    <value>{0} आधीपासून होत्या.</value>
+  </data>
+  <data name="{0} files could not be copied:" xml:space="preserve">
+    <value>{0} फाइल कॉपी करता आल्या नाहीत:</value>
+  </data>
+  <data name="There are no files to copy." xml:space="preserve">
+    <value>कॉपी करण्यासाठी कोणतीही फाइल नाही.</value>
+  </data>
+  <data name="{0} files marked for deletion are left out." xml:space="preserve">
+    <value>हटवण्यासाठी चिन्हांकित {0} फाइल वगळल्या.</value>
+  </data>
+  <data name="Target folder" xml:space="preserve">
+    <value>लक्ष्य फोल्डर</value>
+  </data>
+  <data name="No folder chosen" xml:space="preserve">
+    <value>कोणतेही फोल्डर निवडलेले नाही</value>
+  </data>
+  <data name="Choose..." xml:space="preserve">
+    <value>निवडा...</value>
+  </data>
+  <data name="Only {0} free: the space may not be enough." xml:space="preserve">
+    <value>फक्त {0} मोकळी: जागा पुरेशी नसू शकते.</value>
+  </data>
+  <data name="{0} free" xml:space="preserve">
+    <value>{0} मोकळी</value>
+  </data>
+  <data name="This folder belongs to the collection '{0}': the copies appear in the library as additional files." xml:space="preserve">
+    <value>हे फोल्डर '{0}' संग्रहाचा भाग आहे: प्रती लायब्ररीत अतिरिक्त फाइल म्हणून दिसतील.</value>
+  </data>
+  <data name="The originals stay unchanged and nothing in the target folder is replaced: a file with the same name gets a number." xml:space="preserve">
+    <value>मूळ फाइल बदलत नाहीत आणि लक्ष्य फोल्डरमध्ये काहीही बदलले जात नाही: समान नावाच्या फाइलला एक क्रमांक मिळतो.</value>
+  </data>
+  <data name="Open folder" xml:space="preserve">
+    <value>फोल्डर उघडा</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>कॉपी करा</value>
+  </data>
+  <data name="All in one folder" xml:space="preserve">
+    <value>सर्व एका फोल्डरमध्ये</value>
+  </data>
+  <data name="Sorted by year and month" xml:space="preserve">
+    <value>वर्ष आणि महिन्यानुसार</value>
+  </data>
+  <data name="Numbered, keeps this order (picture frame, TV)" xml:space="preserve">
+    <value>क्रमांकित, हाच क्रम ठेवते (फोटो फ्रेम, TV)</value>
+  </data>
+  <data name="Without date" xml:space="preserve">
+    <value>तारखेशिवाय</value>
+  </data>
+  <data name="Too large for the target drive (FAT32 allows 4 GB per file)" xml:space="preserve">
+    <value>लक्ष्य ड्राइव्हसाठी खूप मोठी (FAT32 प्रत्येक फाइलसाठी 4 GB परवानगी देते)</value>
+  </data>
+  <data name="Copying finished" xml:space="preserve">
+    <value>कॉपी पूर्ण झाली</value>
+  </data>
+  <data name="Copying keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
+    <value>कॉपी पार्श्वभूमीत चालू आहे. विंडो उघडण्यासाठी आयकॉनवर डबल-क्लिक करा.</value>
+  </data>
+  <data name="Use these files" xml:space="preserve">
+    <value>या फाइल वापरा</value>
+  </data>
+  <data name="Slideshow" xml:space="preserve">
+    <value>स्लाइडशो</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>व्हिडिओ</value>
+  </data>
+  <data name="An album that always holds the files matching this filter" xml:space="preserve">
+    <value>या फिल्टरशी जुळणाऱ्या फाइल नेहमी असलेला अल्बम</value>
+  </data>
+  <data name="Save as album" xml:space="preserve">
+    <value>अल्बम म्हणून जतन करा</value>
+  </data>
+  <data name="There are no videos to play. Files marked for deletion are left out." xml:space="preserve">
+    <value>प्ले करण्यासाठी कोणतेही व्हिडिओ नाहीत. हटवण्यासाठी चिन्हांकित फाइल वगळल्या जातात.</value>
+  </data>
+  <data name="{0} videos" xml:space="preserve">
+    <value>{0} व्हिडिओ</value>
+  </data>
+  <data name="Play now" xml:space="preserve">
+    <value>आता प्ले करा</value>
+  </data>
+  <data name="Save as..." xml:space="preserve">
+    <value>म्हणून जतन करा...</value>
+  </data>
+  <data name="The playlist opens in the app Windows uses for .m3u8 files, for example VLC. It refers to the videos where they are now." xml:space="preserve">
+    <value>प्लेलिस्ट Windows .m3u8 फाइलसाठी वापरत असलेल्या ॲपमध्ये उघडते, उदाहरणार्थ VLC. ती व्हिडिओ सध्या जिथे आहेत तिथला संदर्भ देते.</value>
+  </data>
+  <data name="Windows has no app for playlists (.m3u8). Install a player such as VLC and try again." xml:space="preserve">
+    <value>Windows मध्ये प्लेलिस्टसाठी (.m3u8) कोणतेही ॲप नाही. VLC सारखा प्लेयर इंस्टॉल करा आणि पुन्हा प्रयत्न करा.</value>
+  </data>
+  <data name="Playlist with {0} videos saved." xml:space="preserve">
+    <value>{0} व्हिडिओ असलेली प्लेलिस्ट जतन केली.</value>
+  </data>
+  <data name="None of the videos is reachable. Is the drive connected?" xml:space="preserve">
+    <value>कोणताही व्हिडिओ उपलब्ध नाही. ड्राइव्ह जोडलेली आहे का?</value>
+  </data>
+  <data name="{0} videos are not reachable and were left out." xml:space="preserve">
+    <value>{0} व्हिडिओ उपलब्ध नाहीत आणि वगळले.</value>
+  </data>
+  <data name="The playlist could not be saved: {0}" xml:space="preserve">
+    <value>प्लेलिस्ट जतन करता आली नाही: {0}</value>
+  </data>
+  <data name="Add to an album" xml:space="preserve">
+    <value>अल्बममध्ये जोडा</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>क्रम</value>
+  </data>
+  <data name="To the beginning" xml:space="preserve">
+    <value>सुरुवातीला</value>
+  </data>
+  <data name="Move forward" xml:space="preserve">
+    <value>पुढे हलवा</value>
+  </data>
+  <data name="Move back" xml:space="preserve">
+    <value>मागे हलवा</value>
+  </data>
+  <data name="To the end" xml:space="preserve">
+    <value>शेवटी</value>
+  </data>
+  <data name="Remove from the album" xml:space="preserve">
+    <value>अल्बममधून काढून टाका</value>
+  </data>
+  <data name="{0} files removed from the album. They stay in the library." xml:space="preserve">
+    <value>{0} फाइल अल्बममधून काढल्या. त्या लायब्ररीत राहतात.</value>
+  </data>
+  <data name="Pause or continue" xml:space="preserve">
+    <value>थांबवा किंवा सुरू ठेवा</value>
+  </data>
+  <data name="Space" xml:space="preserve">
+    <value>Space</value>
+  </data>
+  <data name="End slideshow" xml:space="preserve">
+    <value>स्लाइडशो संपवा</value>
+  </data>
+  <data name="None of the photos could be shown. Is the drive connected?" xml:space="preserve">
+    <value>कोणताही फोटो दाखवता आला नाही. ड्राइव्ह जोडलेली आहे का?</value>
+  </data>
+  <data name="The music cannot be played. The slideshow goes on without it." xml:space="preserve">
+    <value>संगीत प्ले करता येत नाही. स्लाइडशो त्याशिवाय सुरू राहतो.</value>
+  </data>
+  <data name="There are no photos to show. Files marked for deletion are left out." xml:space="preserve">
+    <value>दाखवण्यासाठी कोणतेही फोटो नाहीत. हटवण्यासाठी चिन्हांकित फाइल वगळल्या जातात.</value>
+  </data>
+  <data name="{0} seconds per photo" xml:space="preserve">
+    <value>प्रत्येक फोटोसाठी {0} सेकंद</value>
+  </data>
+  <data name="Slow zoom" xml:space="preserve">
+    <value>हळू झूम</value>
+  </data>
+  <data name="Random order" xml:space="preserve">
+    <value>यादृच्छिक क्रम</value>
+  </data>
+  <data name="Start again at the end" xml:space="preserve">
+    <value>शेवटी पुन्हा सुरू करा</value>
+  </data>
+  <data name="Show date and place" xml:space="preserve">
+    <value>तारीख आणि ठिकाण दाखवा</value>
+  </data>
+  <data name="Music" xml:space="preserve">
+    <value>संगीत</value>
+  </data>
+  <data name="Music file..." xml:space="preserve">
+    <value>संगीत फाइल...</value>
+  </data>
+  <data name="Music folder..." xml:space="preserve">
+    <value>संगीत फोल्डर...</value>
+  </data>
+  <data name="No music" xml:space="preserve">
+    <value>संगीत नाही</value>
+  </data>
+  <data name="Volume {0} %" xml:space="preserve">
+    <value>आवाज {0} %</value>
+  </data>
+  <data name="Space pauses, the arrow keys change the photo, Esc ends the slideshow." xml:space="preserve">
+    <value>Space थांबवते, बाण की फोटो बदलतात, Esc स्लाइडशो संपवते.</value>
+  </data>
+  <data name="Photos and videos put together, without moving any file." xml:space="preserve">
+    <value>कोणतीही फाइल न हलवता एकत्र केलेले फोटो आणि व्हिडिओ.</value>
+  </data>
+  <data name="There are no albums yet." xml:space="preserve">
+    <value>अजून कोणतेही अल्बम नाहीत.</value>
+  </data>
+  <data name="Select files in the library and choose 'Album', or create an album that fills itself, for example with all favorites." xml:space="preserve">
+    <value>लायब्ररीत फाइल निवडा आणि 'अल्बम' निवडा, किंवा आपोआप भरणारा अल्बम तयार करा, उदाहरणार्थ सर्व आवडत्यांसह.</value>
+  </data>
+  <data name="This album no longer exists." xml:space="preserve">
+    <value>हा अल्बम आता अस्तित्वात नाही.</value>
+  </data>
+  <data name="All albums" xml:space="preserve">
+    <value>सर्व अल्बम</value>
+  </data>
+  <data name="Oldest first" xml:space="preserve">
+    <value>सर्वात जुने आधी</value>
+  </data>
+  <data name="Newest first" xml:space="preserve">
+    <value>सर्वात नवीन आधी</value>
+  </data>
+  <data name="Own order" xml:space="preserve">
+    <value>स्वतःचा क्रम</value>
+  </data>
+  <data name="Drag files to change the order." xml:space="preserve">
+    <value>क्रम बदलण्यासाठी फाइल ड्रॅग करा.</value>
+  </data>
+  <data name="Edit rules" xml:space="preserve">
+    <value>नियम संपादित करा</value>
+  </data>
+  <data name="Delete album" xml:space="preserve">
+    <value>अल्बम हटवा</value>
+  </data>
+  <data name="Collections hidden by the category filter are left out." xml:space="preserve">
+    <value>श्रेणी फिल्टरने लपवलेले संग्रह वगळले जातात.</value>
+  </data>
+  <data name="The album is empty. Select files in the library or in the search and choose 'Album'." xml:space="preserve">
+    <value>अल्बम रिकामा आहे. लायब्ररीत किंवा शोधात फाइल निवडा आणि 'अल्बम' निवडा.</value>
+  </data>
+  <data name="No file matches the rules at the moment." xml:space="preserve">
+    <value>सध्या कोणतीही फाइल नियमांशी जुळत नाही.</value>
+  </data>
+  <data name="Delete the album '{0}'? The files stay in the library and on the disk." xml:space="preserve">
+    <value>अल्बम '{0}' हटवायचा? फाइल लायब्ररीत आणि डिस्कवर राहतात.</value>
+  </data>
+  <data name="The rules of this album cannot be read. Please set them again." xml:space="preserve">
+    <value>या अल्बमचे नियम वाचता येत नाहीत. कृपया ते पुन्हा सेट करा.</value>
+  </data>
+  <data name="A tag used in the rules was deleted." xml:space="preserve">
+    <value>नियमांमध्ये वापरलेला एक टॅग हटवला गेला.</value>
+  </data>
+  <data name="A person used in the rules was deleted." xml:space="preserve">
+    <value>नियमांमध्ये वापरलेली एक व्यक्ती हटवली गेली.</value>
+  </data>
+  <data name="The collection used in the rules was removed." xml:space="preserve">
+    <value>नियमांमध्ये वापरलेला संग्रह काढला गेला.</value>
+  </data>
+  <data name="The album stays empty until you change the rules." xml:space="preserve">
+    <value>तुम्ही नियम बदलेपर्यंत अल्बम रिकामा राहील.</value>
+  </data>
+  <data name="Sort by date? Your own order of this album is lost." xml:space="preserve">
+    <value>तारखेनुसार क्रमवारी लावायची? या अल्बमचा तुमचा स्वतःचा क्रम नष्ट होईल.</value>
+  </data>
+  <data name="Sort by date" xml:space="preserve">
+    <value>तारखेनुसार क्रमवारी लावा</value>
+  </data>
+  <data name="World map (OpenStreetMap)" xml:space="preserve">
+    <value>जगाचा नकाशा (OpenStreetMap)</value>
+  </data>
+  <data name="Map section with {0}" xml:space="preserve">
+    <value>{0} सह नकाशाचा भाग</value>
+  </data>
+  <data name="Map section" xml:space="preserve">
+    <value>नकाशाचा भाग</value>
+  </data>
+  <data name="Set the place" xml:space="preserve">
+    <value>ठिकाण सेट करा</value>
+  </data>
+  <data name="Set the place of {0} files" xml:space="preserve">
+    <value>{0} फाइलचे ठिकाण सेट करा</value>
+  </data>
+  <data name="Search for a place, for example Paris, Texas" xml:space="preserve">
+    <value>ठिकाण शोधा, उदाहरणार्थ Paris, Texas</value>
+  </data>
+  <data name="No place found." xml:space="preserve">
+    <value>कोणतेही ठिकाण सापडले नाही.</value>
+  </data>
+  <data name="Click on the map to set the pin, or drag it." xml:space="preserve">
+    <value>पिन लावण्यासाठी नकाशावर क्लिक करा, किंवा तो ड्रॅग करा.</value>
+  </data>
+  <data name="No place name nearby" xml:space="preserve">
+    <value>जवळपास ठिकाणाचे नाव नाही</value>
+  </data>
+  <data name="Also replace the place of the {0} files that have one already" xml:space="preserve">
+    <value>आधीच ठिकाण असलेल्या {0} फाइलचे ठिकाणही बदला</value>
+  </data>
+  <data name="The place is only kept in the library, the files are not changed." xml:space="preserve">
+    <value>ठिकाण फक्त लायब्ररीत ठेवले जाते, फाइल बदलत नाहीत.</value>
+  </data>
+  <data name="Forgets the place set by hand and reads the one in the file again" xml:space="preserve">
+    <value>हाताने सेट केलेले ठिकाण विसरते आणि फाइलमधील ठिकाण पुन्हा वाचते</value>
+  </data>
+  <data name="Back to the place in the file" xml:space="preserve">
+    <value>फाइलमधील ठिकाणावर परत</value>
+  </data>
+  <data name="Place set for {0} files." xml:space="preserve">
+    <value>{0} फाइलचे ठिकाण सेट केले.</value>
+  </data>
+  <data name="The place in the file is read again." xml:space="preserve">
+    <value>फाइलमधील ठिकाण पुन्हा वाचले जात आहे.</value>
+  </data>
+  <data name="The world map is loaded once and then works without internet. Nobody learns where your photos were taken." xml:space="preserve">
+    <value>जगाचा नकाशा एकदा लोड होतो आणि नंतर इंटरनेटशिवाय काम करतो. तुमचे फोटो कुठे घेतले हे कोणालाही कळत नाही.</value>
+  </data>
+  <data name="Download the map ({0} MB)" xml:space="preserve">
+    <value>नकाशा डाउनलोड करा ({0} MB)</value>
+  </data>
+  <data name="The map cannot be shown: this PC or this remote session has no graphics support for it (WebGL)." xml:space="preserve">
+    <value>नकाशा दाखवता येत नाही: या PC ला किंवा या रिमोट सत्राला त्यासाठी ग्राफिक्स समर्थन नाही (WebGL).</value>
+  </data>
+  <data name="Zoom in" xml:space="preserve">
+    <value>झूम इन</value>
+  </data>
+  <data name="Zoom out" xml:space="preserve">
+    <value>झूम आउट</value>
+  </data>
+  <data name="The map cannot be shown." xml:space="preserve">
+    <value>नकाशा दाखवता येत नाही.</value>
+  </data>
+  <data name="World map (optional)" xml:space="preserve">
+    <value>जगाचा नकाशा (ऐच्छिक)</value>
+  </data>
+  <data name="Shows on the page 'Map' where your photos were taken, without internet." xml:space="preserve">
+    <value>'नकाशा' पेजवर तुमचे फोटो कुठे घेतले ते इंटरनेटशिवाय दाखवते.</value>
+  </data>
+  <data name="Map data:" xml:space="preserve">
+    <value>नकाशा डेटा:</value>
+  </data>
+  <data name="The world map is installed." xml:space="preserve">
+    <value>जगाचा नकाशा इंस्टॉल आहे.</value>
+  </data>
+  <data name="Shows the photos and videos taken nearby on the map" xml:space="preserve">
+    <value>जवळपास घेतलेले फोटो आणि व्हिडिओ नकाशावर दाखवते</value>
+  </data>
+  <data name="Opens the exact spot in the browser; openstreetmap.org then learns this place" xml:space="preserve">
+    <value>नेमकी जागा ब्राउझरमध्ये उघडते; मग openstreetmap.org ला हे ठिकाण कळते</value>
+  </data>
+  <data name="Where your photos and videos were taken. The map works without internet." xml:space="preserve">
+    <value>तुमचे फोटो आणि व्हिडिओ कुठे घेतले. नकाशा इंटरनेटशिवाय काम करतो.</value>
+  </data>
+  <data name="Shows them below: select files and set their place by hand" xml:space="preserve">
+    <value>त्यांना खाली दाखवते: फाइल निवडा आणि त्यांचे ठिकाण हाताने सेट करा</value>
+  </data>
+  <data name="{0} files without a place" xml:space="preserve">
+    <value>ठिकाण नसलेल्या {0} फाइल</value>
+  </data>
+  <data name="{0} files at this spot" xml:space="preserve">
+    <value>या जागी {0} फाइल</value>
+  </data>
+  <data name="{0} files within {1} km" xml:space="preserve">
+    <value>{1} km च्या आत {0} फाइल</value>
+  </data>
+  <data name="{0} of {1} files in this section" xml:space="preserve">
+    <value>या भागात {1} पैकी {0} फाइल</value>
+  </data>
+  <data name="Show the whole section" xml:space="preserve">
+    <value>संपूर्ण भाग दाखवा</value>
+  </data>
+  <data name="An album that always holds the files from this section of the map" xml:space="preserve">
+    <value>नकाशाच्या या भागातील फाइल नेहमी असलेला अल्बम</value>
+  </data>
+  <data name="No file was taken in this section." xml:space="preserve">
+    <value>या भागात कोणतीही फाइल घेतलेली नाही.</value>
+  </data>
+  <data name="No file has a place yet. Phones store it when location is allowed for the camera; you can also set it by hand: select files and choose 'Place'." xml:space="preserve">
+    <value>अजून कोणत्याही फाइलला ठिकाण नाही. कॅमेऱ्याला लोकेशनची परवानगी असताना फोन ते जतन करतात; तुम्ही ते हाताने देखील सेट करू शकता: फाइल निवडा आणि 'ठिकाण' निवडा.</value>
+  </data>
+  <data name="Reading the text in photos (click for the settings)" xml:space="preserve">
+    <value>फोटोंमधील मजकूर वाचला जात आहे (सेटिंग्जसाठी क्लिक करा)</value>
+  </data>
+  <data name="Kind of photo" xml:space="preserve">
+    <value>फोटोचा प्रकार</value>
+  </data>
+  <data name="All kinds of photos" xml:space="preserve">
+    <value>सर्व प्रकारचे फोटो</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>प्रकार</value>
+  </data>
+  <data name="Suggested albums" xml:space="preserve">
+    <value>सुचवलेले अल्बम</value>
+  </data>
+  <data name="{0} photos found" xml:space="preserve">
+    <value>{0} फोटो सापडले</value>
+  </data>
+  <data name="Shows which IDs and bank cards are among your photos, for example to delete them." xml:space="preserve">
+    <value>तुमच्या फोटोंमध्ये कोणती ओळखपत्रे आणि बँक कार्ड आहेत ते दाखवते, उदाहरणार्थ ती हटवण्यासाठी.</value>
+  </data>
+  <data name="Create album" xml:space="preserve">
+    <value>अल्बम तयार करा</value>
+  </data>
+  <data name="Do not suggest again" xml:space="preserve">
+    <value>पुन्हा सुचवू नका</value>
+  </data>
+  <data name="Text in photos (optional)" xml:space="preserve">
+    <value>फोटोंमधील मजकूर (ऐच्छिक)</value>
+  </data>
+  <data name="Finds photos by the text in them and recognizes loyalty cards, tickets and receipts." xml:space="preserve">
+    <value>फोटो त्यातील मजकुरावरून शोधते आणि लॉयल्टी कार्ड, तिकिटे आणि पावत्या ओळखते.</value>
+  </data>
+  <data name="Text recognition: PaddleOCR (Apache-2.0)." xml:space="preserve">
+    <value>मजकूर ओळख: PaddleOCR (Apache-2.0).</value>
+  </data>
+  <data name="Text recognition installed. The photos are read in the background." xml:space="preserve">
+    <value>मजकूर ओळख इंस्टॉल झाली. फोटो पार्श्वभूमीत वाचले जातात.</value>
+  </data>
+  <data name="Text in photos" xml:space="preserve">
+    <value>फोटोंमधील मजकूर</value>
+  </data>
+  <data name="The text recognition is not installed yet." xml:space="preserve">
+    <value>मजकूर ओळख अजून इंस्टॉल केलेली नाही.</value>
+  </data>
+  <data name="Open the page 'AI and models'" xml:space="preserve">
+    <value>'AI आणि मॉडेल' पेज उघडा</value>
+  </data>
+  <data name="Read the text in photos in the background" xml:space="preserve">
+    <value>फोटोंमधील मजकूर पार्श्वभूमीत वाचा</value>
+  </data>
+  <data name="For the search and for recognizing loyalty cards, tickets and receipts. Everything stays on this PC. The text of IDs and bank cards is not stored, account and card numbers are blacked out." xml:space="preserve">
+    <value>शोधासाठी आणि लॉयल्टी कार्ड, तिकिटे आणि पावत्या ओळखण्यासाठी. सर्व काही याच PC वर राहते. ओळखपत्रे आणि बँक कार्डांचा मजकूर जतन केला जात नाही, खाते आणि कार्ड क्रमांक लपवले जातात.</value>
+  </data>
+  <data name="{0} of {1} photos read" xml:space="preserve">
+    <value>{1} पैकी {0} फोटो वाचले</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>थांबवा</value>
+  </data>
+  <data name="Paused until the next start of the app" xml:space="preserve">
+    <value>ॲपच्या पुढच्या सुरुवातीपर्यंत थांबवले</value>
+  </data>
+  <data name="Continue" xml:space="preserve">
+    <value>सुरू ठेवा</value>
+  </data>
+  <data name="Delete the text read so far" xml:space="preserve">
+    <value>आतापर्यंत वाचलेला मजकूर हटवा</value>
+  </data>
+  <data name="Delete all text read in photos and the recognized kinds? Kinds set by hand stay. Reading is switched off. The backups of the last days still contain the text until newer ones replace them." xml:space="preserve">
+    <value>फोटोंमधील वाचलेला सर्व मजकूर आणि ओळखलेले प्रकार हटवायचे? हाताने सेट केलेले प्रकार राहतात. वाचन बंद केले जाते. नवीन बॅकअप त्यांची जागा घेईपर्यंत मागील दिवसांच्या बॅकअपमध्ये मजकूर राहतो.</value>
+  </data>
+  <data name="The text read in photos was deleted." xml:space="preserve">
+    <value>फोटोंमधील वाचलेला मजकूर हटवला.</value>
+  </data>
+  <data name="The text of IDs and bank cards is not stored." xml:space="preserve">
+    <value>ओळखपत्रे आणि बँक कार्डांचा मजकूर जतन केला जात नाही.</value>
+  </data>
+  <data name="Text in the photo" xml:space="preserve">
+    <value>फोटोतील मजकूर</value>
+  </data>
+  <data name="No text found." xml:space="preserve">
+    <value>कोणताही मजकूर सापडला नाही.</value>
+  </data>
+  <data name="The text is read in the background." xml:space="preserve">
+    <value>मजकूर पार्श्वभूमीत वाचला जात आहे.</value>
+  </data>
+  <data name="Copy text" xml:space="preserve">
+    <value>मजकूर कॉपी करा</value>
+  </data>
+  <data name="Automatic" xml:space="preserve">
+    <value>स्वयंचलित</value>
+  </data>
+  <data name="Text copied." xml:space="preserve">
+    <value>मजकूर कॉपी केला.</value>
+  </data>
+  <data name="The text could not be copied." xml:space="preserve">
+    <value>मजकूर कॉपी करता आला नाही.</value>
+  </data>
+  <data name="Albums with rules can collect photos of one kind. Videos in the selection stay as they are." xml:space="preserve">
+    <value>नियम असलेले अल्बम एका प्रकारचे फोटो गोळा करू शकतात. निवडीतील व्हिडिओ आहेत तसेच राहतात.</value>
+  </data>
+  <data name="also removes the stored text" xml:space="preserve">
+    <value>जतन केलेला मजकूरही काढून टाकते</value>
+  </data>
+  <data name="Let the app decide again" xml:space="preserve">
+    <value>ॲपला पुन्हा ठरवू द्या</value>
+  </data>
+  <data name="Kind of {0} photos changed." xml:space="preserve">
+    <value>{0} फोटोंचा प्रकार बदलला.</value>
+  </data>
+  <data name="Find photos by the text in them" xml:space="preserve">
+    <value>फोटो त्यातील मजकुरावरून शोधा</value>
+  </data>
+  <data name="Also recognizes loyalty cards, tickets and receipts and suggests albums for them. Everything stays on this PC." xml:space="preserve">
+    <value>लॉयल्टी कार्ड, तिकिटे आणि पावत्याही ओळखते आणि त्यांच्यासाठी अल्बम सुचवते. सर्व काही याच PC वर राहते.</value>
+  </data>
+  <data name="Can be downloaded later on the page 'AI and models'" xml:space="preserve">
+    <value>नंतर 'AI आणि मॉडेल' पेजवर डाउनलोड करता येईल</value>
+  </data>
+  <data name="No thanks" xml:space="preserve">
+    <value>नको, धन्यवाद</value>
+  </data>
+  <data name="Bar codes: ZXing.Net (Apache-2.0)." xml:space="preserve">
+    <value>बारकोड: ZXing.Net (Apache-2.0).</value>
+  </data>
+  <data name="Loyalty and discount cards" xml:space="preserve">
+    <value>लॉयल्टी आणि सवलत कार्ड</value>
+  </data>
+  <data name="Tickets" xml:space="preserve">
+    <value>तिकिटे</value>
+  </data>
+  <data name="Receipts and invoices" xml:space="preserve">
+    <value>पावत्या आणि बिले</value>
+  </data>
+  <data name="Business cards" xml:space="preserve">
+    <value>व्हिजिटिंग कार्ड</value>
+  </data>
+  <data name="Documents" xml:space="preserve">
+    <value>दस्तऐवज</value>
+  </data>
+  <data name="Screenshots" xml:space="preserve">
+    <value>स्क्रीनशॉट</value>
+  </data>
+  <data name="IDs and bank cards" xml:space="preserve">
+    <value>ओळखपत्रे आणि बँक कार्ड</value>
+  </data>
+  <data name="none of these" xml:space="preserve">
+    <value>यापैकी काहीही नाही</value>
+  </data>
+  <data name="Finding text (PP-OCRv6)" xml:space="preserve">
+    <value>मजकूर शोधणे (PP-OCRv6)</value>
+  </data>
+  <data name="Reading text: Latin, Chinese, Japanese (PP-OCRv6)" xml:space="preserve">
+    <value>मजकूर वाचणे: लॅटिन, चिनी, जपानी (PP-OCRv6)</value>
+  </data>
+  <data name="Characters: Latin, Chinese, Japanese" xml:space="preserve">
+    <value>अक्षरे: लॅटिन, चिनी, जपानी</value>
+  </data>
+  <data name="Reading text: Cyrillic (PP-OCRv5)" xml:space="preserve">
+    <value>मजकूर वाचणे: सिरिलिक (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Cyrillic" xml:space="preserve">
+    <value>अक्षरे: सिरिलिक</value>
+  </data>
+  <data name="Reading text: Arabic (PP-OCRv5)" xml:space="preserve">
+    <value>मजकूर वाचणे: अरबी (PP-OCRv5)</value>
+  </data>
+  <data name="Characters: Arabic" xml:space="preserve">
+    <value>अक्षरे: अरबी</value>
+  </data>
+  <data name="Direction of text (PP-LCNet)" xml:space="preserve">
+    <value>मजकुराची दिशा (PP-LCNet)</value>
+  </data>
+  <data name="A world map for the page 'Map'. Works without internet, nobody learns your places. One-time download of {0} MB." xml:space="preserve">
+    <value>'नकाशा' पेजसाठी जगाचा नकाशा. इंटरनेटशिवाय काम करतो, तुमची ठिकाणे कोणालाही कळत नाहीत. {0} MB चे एकदाच डाउनलोड.</value>
+  </data>
+  <data name="AI model and web search" xml:space="preserve">
+    <value>AI मॉडेल आणि वेब शोध</value>
+  </data>
+  <data name="Actions for a file or the selection" xml:space="preserve">
+    <value>फाइल किंवा निवडीसाठी क्रिया</value>
+  </data>
+  <data name="All collections are scanned again in the background." xml:space="preserve">
+    <value>सर्व संग्रह पार्श्वभूमीत पुन्हा स्कॅन केले जातात.</value>
+  </data>
+  <data name="All named" xml:space="preserve">
+    <value>सर्वांना नावे आहेत</value>
+  </data>
+  <data name="Analyze faces again" xml:space="preserve">
+    <value>चेहऱ्यांचे पुन्हा विश्लेषण करा</value>
+  </data>
+  <data name="Classify all videos again? This runs in the background and can take a long time. Values you set by hand stay." xml:space="preserve">
+    <value>सर्व व्हिडिओंचे पुन्हा वर्गीकरण करायचे? हे पार्श्वभूमीत चालते आणि बराच वेळ लागू शकतो. तुम्ही हाताने सेट केलेली मूल्ये राहतात.</value>
+  </data>
+  <data name="Clean up" xml:space="preserve">
+    <value>साफसफाई</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>आदेश</value>
+  </data>
+  <data name="Compares the unknown faces again with the people you named." xml:space="preserve">
+    <value>अनोळखी चेहऱ्यांची तुम्ही नाव दिलेल्या लोकांशी पुन्हा तुलना करते.</value>
+  </data>
+  <data name="Create an album" xml:space="preserve">
+    <value>अल्बम तयार करा</value>
+  </data>
+  <data name="Discover" xml:space="preserve">
+    <value>शोधा आणि जाणा</value>
+  </data>
+  <data name="Download adult content detection ({0} MB)" xml:space="preserve">
+    <value>प्रौढ आशय ओळख डाउनलोड करा ({0} MB)</value>
+  </data>
+  <data name="Download text recognition ({0} MB)" xml:space="preserve">
+    <value>मजकूर ओळख डाउनलोड करा ({0} MB)</value>
+  </data>
+  <data name="Find photos by the text in them, for example receipts, tickets and loyalty cards." xml:space="preserve">
+    <value>फोटो त्यातील मजकुरावरून शोधा, उदाहरणार्थ पावत्या, तिकिटे आणि लॉयल्टी कार्ड.</value>
+  </data>
+  <data name="Finds identical files, versions of the same picture and series. Nothing is deleted without your confirmation." xml:space="preserve">
+    <value>एकसारख्या फाइल, एकाच चित्राच्या आवृत्त्या आणि मालिका शोधते. तुमच्या पुष्टीशिवाय काहीही हटवले जात नाही.</value>
+  </data>
+  <data name="Fixed, or filled by itself by rules, for example all favorites of a year." xml:space="preserve">
+    <value>निश्चित, किंवा नियमांनुसार आपोआप भरणारा, उदाहरणार्थ एका वर्षातील सर्व आवडते.</value>
+  </data>
+  <data name="For a media player" xml:space="preserve">
+    <value>मीडिया प्लेयरसाठी</value>
+  </data>
+  <data name="Full screen with music, from the library, a search or an album. Select photos first to show only those." xml:space="preserve">
+    <value>संगीतासह पूर्ण स्क्रीन, लायब्ररी, शोध किंवा अल्बममधून. फक्त काही फोटो दाखवण्यासाठी आधी ते निवडा.</value>
+  </data>
+  <data name="Full screen, with music" xml:space="preserve">
+    <value>पूर्ण स्क्रीन, संगीतासह</value>
+  </data>
+  <data name="Hide this hint until there is more to it" xml:space="preserve">
+    <value>यात काही नवीन येईपर्यंत ही सूचना लपवा</value>
+  </data>
+  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
+    <value>ही यादी लपवा. 'साधने' पेज ती परत आणते.</value>
+  </data>
+  <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
+    <value>एकसारख्या फाइल, एकाच चित्राच्या अनेक आवृत्त्या आणि मालिका. फाइल फक्त चिन्हांकित केल्या जातात, कधीही हटवल्या जात नाहीत.</value>
+  </data>
+  <data name="Looks for new, changed and removed files in all collections." xml:space="preserve">
+    <value>सर्व संग्रहांमध्ये नवीन, बदललेल्या आणि काढलेल्या फाइल शोधते.</value>
+  </data>
+  <data name="Maintenance and extras" xml:space="preserve">
+    <value>देखभाल आणि अतिरिक्त सुविधा</value>
+  </data>
+  <data name="Maintenance, repairs and extras" xml:space="preserve">
+    <value>देखभाल, दुरुस्ती आणि अतिरिक्त सुविधा</value>
+  </data>
+  <data name="Maintenance, repairs and extras in one place. Everything runs in the background." xml:space="preserve">
+    <value>देखभाल, दुरुस्ती आणि अतिरिक्त सुविधा एकाच ठिकाणी. सर्व काही पार्श्वभूमीत चालते.</value>
+  </data>
+  <data name="Name a face once, and the app finds this person in your other photos and videos." xml:space="preserve">
+    <value>चेहऱ्याला एकदाच नाव द्या, आणि ॲप ही व्यक्ती तुमच्या इतर फोटो आणि व्हिडिओंमध्ये शोधते.</value>
+  </data>
+  <data name="Name a person" xml:space="preserve">
+    <value>व्यक्तीला नाव द्या</value>
+  </data>
+  <data name="Name people" xml:space="preserve">
+    <value>लोकांना नावे द्या</value>
+  </data>
+  <data name="Never searched" xml:space="preserve">
+    <value>कधीही शोधले नाही</value>
+  </data>
+  <data name="Nothing is deleted before you confirm it on this page." xml:space="preserve">
+    <value>या पेजवर तुम्ही पुष्टी करेपर्यंत काहीही हटवले जात नाही.</value>
+  </data>
+  <data name="Open Albums" xml:space="preserve">
+    <value>अल्बम उघडा</value>
+  </data>
+  <data name="Open Duplicates" xml:space="preserve">
+    <value>डुप्लिकेट उघडा</value>
+  </data>
+  <data name="Open People" xml:space="preserve">
+    <value>लोक उघडा</value>
+  </data>
+  <data name="Open Tools" xml:space="preserve">
+    <value>साधने उघडा</value>
+  </data>
+  <data name="Otherwise the best single frame is used. Applies to videos analyzed from now on; use 'Analyze faces in all videos again' on the page 'Tools' for existing videos." xml:space="preserve">
+    <value>अन्यथा सर्वोत्तम एकच फ्रेम वापरली जाते. आतापासून विश्लेषण होणाऱ्या व्हिडिओंना लागू; विद्यमान व्हिडिओंसाठी 'साधने' पेजवरील 'सर्व व्हिडिओंमधील चेहऱ्यांचे पुन्हा विश्लेषण करा' वापरा.</value>
+  </data>
+  <data name="Quick actions" xml:space="preserve">
+    <value>झटपट क्रिया</value>
+  </data>
+  <data name="Receipts, tickets, loyalty cards and signs: search for the words in your photos. One-time download of {0} MB." xml:space="preserve">
+    <value>पावत्या, तिकिटे, लॉयल्टी कार्ड आणि फलक: तुमच्या फोटोंमधील शब्द शोधा. {0} MB चे एकदाच डाउनलोड.</value>
+  </data>
+  <data name="Recognize adult content more reliably" xml:space="preserve">
+    <value>प्रौढ आशय अधिक विश्वासार्हपणे ओळखा</value>
+  </data>
+  <data name="Recompute face suggestions, analyze again, try failed files again: on the page 'Tools'." xml:space="preserve">
+    <value>चेहऱ्यांच्या सूचना पुन्हा मोजा, पुन्हा विश्लेषण करा, अयशस्वी फाइलसाठी पुन्हा प्रयत्न करा: 'साधने' पेजवर.</value>
+  </data>
+  <data name="Right-click" xml:space="preserve">
+    <value>उजवे क्लिक</value>
+  </data>
+  <data name="Search for duplicates" xml:space="preserve">
+    <value>डुप्लिकेट शोधा</value>
+  </data>
+  <data name="Search photos and videos, or type a command" xml:space="preserve">
+    <value>फोटो आणि व्हिडिओ शोधा, किंवा आदेश टाइप करा</value>
+  </data>
+  <data name="Searching..." xml:space="preserve">
+    <value>शोधत आहे...</value>
+  </data>
+  <data name="See where your photos were taken" xml:space="preserve">
+    <value>तुमचे फोटो कुठे घेतले ते पाहा</value>
+  </data>
+  <data name="Show icons only" xml:space="preserve">
+    <value>फक्त आयकॉन दाखवा</value>
+  </data>
+  <data name="Show on the map" xml:space="preserve">
+    <value>नकाशावर दाखवा</value>
+  </data>
+  <data name="Show the Discover list again" xml:space="preserve">
+    <value>'शोधा आणि जाणा' यादी पुन्हा दाखवा</value>
+  </data>
+  <data name="Show the quick actions with text" xml:space="preserve">
+    <value>झटपट क्रिया मजकुरासह दाखवा</value>
+  </data>
+  <data name="Slideshow from here" xml:space="preserve">
+    <value>इथून स्लाइडशो</value>
+  </data>
+  <data name="Slideshow of all photos" xml:space="preserve">
+    <value>सर्व फोटोंचा स्लाइडशो</value>
+  </data>
+  <data name="Start slideshow" xml:space="preserve">
+    <value>स्लाइडशो सुरू करा</value>
+  </data>
+  <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
+    <value>AI मॉडेल अजून बाकी असलेले व्हिडिओ ओळखते आणि वर्गीकृत करते, की सेट असल्यास वेब शोधासह.</value>
+  </data>
+  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
+    <value>'शोधा आणि जाणा' यादी प्रतिमा आणि व्हिडिओ पेजवर परत आली आहे.</value>
+  </data>
+  <data name="The deep analysis runs in the background." xml:space="preserve">
+    <value>सखोल विश्लेषण पार्श्वभूमीत चालू आहे.</value>
+  </data>
+  <data name="Tools" xml:space="preserve">
+    <value>साधने</value>
+  </data>
+  <data name="Up to date" xml:space="preserve">
+    <value>अद्ययावत</value>
+  </data>
+  <data name="Watch a slideshow" xml:space="preserve">
+    <value>स्लाइडशो पाहा</value>
+  </data>
+  <data name="Works out the type of every video again. Values you set by hand stay." xml:space="preserve">
+    <value>प्रत्येक व्हिडिओचा प्रकार पुन्हा ठरवते. तुम्ही हाताने सेट केलेली मूल्ये राहतात.</value>
+  </data>
+  <data name="{0} files are new since the last search for duplicates." xml:space="preserve">
+    <value>डुप्लिकेटच्या शेवटच्या शोधानंतर {0} फाइल नवीन आहेत.</value>
+  </data>
+  <data name="{0} files know where they were taken. The world map shows them, without internet." xml:space="preserve">
+    <value>{0} फाइल कुठे घेतल्या ते माहीत आहे. जगाचा नकाशा त्या इंटरनेटशिवाय दाखवतो.</value>
+  </data>
+  <data name="{0} files were never searched for duplicates." xml:space="preserve">
+    <value>{0} फाइलमध्ये कधीही डुप्लिकेट शोधले गेले नाहीत.</value>
+  </data>
+  <data name="{0} groups of unknown faces are waiting for a name." xml:space="preserve">
+    <value>अनोळखी चेहऱ्यांचे {0} गट नावाची वाट पाहत आहेत.</value>
+  </data>
+  <data name="{0} new since the last search" xml:space="preserve">
+    <value>शेवटच्या शोधानंतर {0} नवीन</value>
+  </data>
+  <data name="{0} to name" xml:space="preserve">
+    <value>{0} ना नाव द्यायचे</value>
+  </data>
+  <data name="{0} with a place" xml:space="preserve">
+    <value>{0} ठिकाणासह</value>
+  </data>
+  <data name="The library (media.db) could not be opened: {0}" xml:space="preserve">
+    <value>लायब्ररी (media.db) उघडता आली नाही: {0}</value>
+  </data>
+  <data name="The library (media.db) is damaged and cannot be opened." xml:space="preserve">
+    <value>लायब्ररी (media.db) खराब झाली आहे आणि उघडता येत नाही.</value>
+  </data>
+  <data name="The damaged file is kept in the backup folder." xml:space="preserve">
+    <value>खराब फाइल बॅकअप फोल्डरमध्ये ठेवली आहे.</value>
+  </data>
+  <data name="There is no backup. Start with an empty library?" xml:space="preserve">
+    <value>कोणताही बॅकअप नाही. रिकाम्या लायब्ररीने सुरू करायचे?</value>
+  </data>
+  <data name="Yes: restore the backup from {0}." xml:space="preserve">
+    <value>होय: {0} चा बॅकअप पुनर्संचयित करा.</value>
+  </data>
+  <data name="No: start with an empty library." xml:space="preserve">
+    <value>नाही: रिकाम्या लायब्ररीने सुरू करा.</value>
+  </data>
+  <data name="Cancel: close the app." xml:space="preserve">
+    <value>रद्द करा: ॲप बंद करा.</value>
+  </data>
+  <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
+    <value>Windows 10 (आवृत्ती 1809) किंवा नवीन - तुमच्या पुष्टीशिवाय काहीही हटवले जात नाही</value>
+  </data>
+  <data name="You stay in control of your files." xml:space="preserve">
+    <value>तुमच्या फाइलवरील नियंत्रण तुमच्याकडेच राहते.</value>
+  </data>
+  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
+    <value>अॅप त्या कधीही हलवत नाही, त्यांची नावे बदलत नाही किंवा त्या संपादित करत नाही. ते फक्त तुम्ही चिन्हांकित करून पुष्टी केलेल्या फाइल हटवते आणि आधी त्या रीसायकल बिनमध्ये हलवते.</value>
   </data>
 </root>
