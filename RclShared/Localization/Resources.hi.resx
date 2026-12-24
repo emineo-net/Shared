@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>पिछले स्कैन के बाद बदला गया</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom शुरू नहीं हो सकता क्योंकि उसका डेटा फ़ोल्डर बनाया नहीं जा सकता या उसमें लिखा नहीं जा सकता।</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom शुरू नहीं हो सका: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom को Microsoft Edge WebView2 Runtime की आवश्यकता है। कृपया इसे इंस्टॉल करें और LetterLoom फिर से शुरू करें।</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>एक अप्रत्याशित त्रुटि हुई: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>विवरण लॉग फ़ोल्डर में हैं: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>आपकी सेटिंग्स फ़ाइल खराब थी और उसे रीसेट कर दिया गया है। बैकअप यहाँ है: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>कवर लेटर फिर से बनाएँ? मौजूदा लेटर बदल दिया जाएगा।</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>मॉडल का आउटपुट बीच में कट गया (टोकन सीमा)। संरचित CV संभवतः अधूरा है - कृपया इसे मूल से मिलाएँ।</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>आपके CV में बिना सहेजे बदलाव हैं। पेज छोड़कर उन्हें हटा दें?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>लिंक किसी वेब पेज पर नहीं, बल्कि एक फ़ाइल ({0}) पर ले जाता है। कृपया उसे खोलें और जॉब विज्ञापन का टेक्स्ट पेस्ट करें।</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>मॉडल सेवा ने अप्रत्याशित उत्तर भेजा: {0}</value>
+  </data>
 </root>

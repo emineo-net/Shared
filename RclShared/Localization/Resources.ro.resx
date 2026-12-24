@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Modificat de la ultima scanare</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom nu poate porni deoarece folderul de date nu poate fi creat sau nu permite scrierea.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom nu a putut porni: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom necesită Microsoft Edge WebView2 Runtime. Instalați-l și porniți din nou LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>A apărut o eroare neașteptată: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Detaliile se află în folderul de jurnale: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Fișierul de setări era deteriorat și a fost resetat. O copie de rezervă se află aici: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Creați din nou scrisoarea de intenție? Scrisoarea actuală va fi înlocuită.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Rezultatul modelului a fost trunchiat (limita de tokeni). CV-ul structurat este probabil incomplet - comparați-l cu originalul.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV-ul are modificări nesalvate. Părăsiți pagina și renunțați la ele?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Linkul duce la un fișier ({0}), nu la o pagină web. Deschideți-l și lipiți textul anunțului.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Serviciul modelului a trimis un răspuns neașteptat: {0}</value>
+  </data>
 </root>

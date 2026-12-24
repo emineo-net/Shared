@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Зменены пасля апошняга сканавання</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom не можа запусціцца: не ўдаецца стварыць папку даных або ў яе нельга запісваць.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Не ўдалося запусціць LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>Для працы LetterLoom патрэбны Microsoft Edge WebView2 Runtime. Усталюйце яго і зноў запусціце LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Узнікла нечаканая памылка: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Падрабязнасці - у папцы журналаў: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Файл налад быў пашкоджаны і скінуты. Рэзервовая копія знаходзіцца тут: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Стварыць суправаджальны ліст нанова? Бягучы ліст будзе заменены.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Вывад мадэлі быў абрэзаны (ліміт токенаў). Структураванае рэзюмэ, верагодна, няпоўнае - параўнайце яго з арыгіналам.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>У рэзюмэ ёсць нязахаваныя змены. Пакінуць старонку і адхіліць іх?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Спасылка вядзе на файл ({0}), а не на вэб-старонку. Адкрыйце яго і ўстаўце тэкст вакансіі.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Сэрвіс мадэлі даслаў нечаканы адказ: {0}</value>
+  </data>
 </root>

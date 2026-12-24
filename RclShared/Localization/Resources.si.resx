@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>අවසන් ස්කෑන් කිරීමෙන් පසු වෙනස් වී ඇත</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ආරම්භ කළ නොහැක, මන්ද එහි දත්ත ෆෝල්ඩරය සෑදීමට හෝ එයට ලිවීමට නොහැකි බැවිනි.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom ආරම්භ කළ නොහැකි විය: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom සඳහා Microsoft Edge WebView2 Runtime අවශ්‍යයි. කරුණාකර එය ස්ථාපනය කර LetterLoom නැවත ආරම්භ කරන්න.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>අනපේක්ෂිත දෝෂයක් සිදු විය: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>විස්තර ලොග් ෆෝල්ඩරයේ ඇත: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>ඔබගේ සැකසීම් ගොනුව හානි වී තිබූ අතර එය යළි සකසා ඇත. උපස්ථයක් මෙහි ඇත: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>ආවරණ ලිපිය නැවත සාදන්නද? වත්මන් ලිපිය ප්‍රතිස්ථාපනය වේ.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>ආකෘති ප්‍රතිදානය කැපී ගියේය (ටෝකන සීමාව). ව්‍යුහගත CV එක බොහෝ විට අසම්පූර්ණයි - කරුණාකර එය මුල් පිටපත සමඟ සසඳන්න.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>ඔබගේ CV එකේ නොසුරැකි වෙනස්කම් ඇත. පිටුවෙන් ඉවත් වී ඒවා ඉවත දමන්නද?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>සබැඳිය වෙබ් පිටුවකට නොව ගොනුවකට ({0}) යොමු කරයි. කරුණාකර එය විවෘත කර රැකියා දැන්වීමේ පෙළ අලවන්න.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>ආකෘති සේවාව අනපේක්ෂිත ප්‍රතිචාරයක් එවීය: {0}</value>
+  </data>
 </root>

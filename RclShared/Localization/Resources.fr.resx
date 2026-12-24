@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Modifié depuis la dernière analyse</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ne peut pas démarrer, car son dossier de données ne peut pas être créé ou n'est pas accessible en écriture.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom n'a pas pu démarrer : {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom nécessite Microsoft Edge WebView2 Runtime. Veuillez l'installer, puis redémarrer LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Une erreur inattendue s'est produite : {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Les détails se trouvent dans le dossier des journaux : {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Votre fichier de paramètres était endommagé et a été réinitialisé. Une sauvegarde se trouve ici : {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Créer à nouveau la lettre de motivation ? La lettre actuelle sera remplacée.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>La sortie du modèle a été coupée (limite de jetons). Le CV structuré est probablement incomplet - comparez-le avec votre original.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Votre CV contient des modifications non enregistrées. Quitter la page et les abandonner ?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Le lien pointe vers un fichier ({0}), pas vers une page web. Veuillez l'ouvrir et coller le texte de l'offre d'emploi.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Le service du modèle a envoyé une réponse inattendue : {0}</value>
+  </data>
 </root>

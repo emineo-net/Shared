@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Imebadilika tangu uchanganuzi wa mwisho</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom haiwezi kuanza kwa sababu folda yake ya data haiwezi kuundwa au haiwezi kuandikwa.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom haikuweza kuanza: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom inahitaji Microsoft Edge WebView2 Runtime. Tafadhali isakinishe kisha uanzishe LetterLoom tena.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Hitilafu isiyotarajiwa imetokea: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Maelezo yako kwenye folda ya kumbukumbu: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Faili lako la mipangilio lilikuwa limeharibika na limewekwa upya. Nakala rudufu iko hapa: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Unda barua ya maombi tena? Barua ya sasa itabadilishwa.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Matokeo ya modeli yalikatwa (kikomo cha tokeni). CV iliyopangwa huenda haijakamilika - tafadhali ilinganishe na ya asili.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV yako ina mabadiliko ambayo hayajahifadhiwa. Ondoka kwenye ukurasa na uyatupe?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Kiungo kinaelekeza kwenye faili ({0}), si ukurasa wa wavuti. Tafadhali lifungue na ubandike maandishi ya tangazo la kazi.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Huduma ya modeli ilituma jibu lisilotarajiwa: {0}</value>
+  </data>
 </root>

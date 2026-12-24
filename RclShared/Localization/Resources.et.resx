@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Muudetud pärast viimast skannimist</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoomi ei saa käivitada, sest andmekausta ei saa luua või sinna ei saa kirjutada.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoomi käivitamine ebaõnnestus: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom vajab Microsoft Edge WebView2 Runtime'i. Installige see ja käivitage LetterLoom uuesti.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Ilmnes ootamatu viga: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Üksikasjad on logide kaustas: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Teie sätete fail oli rikutud ja lähtestati. Varukoopia asub siin: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Kas luua kaaskiri uuesti? Praegune kiri asendatakse.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Mudeli väljund katkes (tokenite piirang). Struktureeritud CV on tõenäoliselt poolik - võrrelge seda originaaliga.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Teie CV-s on salvestamata muudatusi. Kas lahkuda lehelt ja muudatused hüljata?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Link viib failini ({0}), mitte veebilehele. Avage see ja kleepige töökuulutuse tekst.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Mudeli teenus saatis ootamatu vastuse: {0}</value>
+  </data>
 </root>

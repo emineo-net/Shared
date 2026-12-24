@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Berubah sejak imbasan terakhir</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom tidak dapat dimulakan kerana folder datanya tidak dapat dicipta atau tidak boleh ditulis.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom tidak dapat dimulakan: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom memerlukan Microsoft Edge WebView2 Runtime. Sila pasangnya dan mulakan LetterLoom semula.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Ralat yang tidak dijangka telah berlaku: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Butiran terdapat dalam folder log: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Fail tetapan anda rosak dan telah ditetapkan semula. Salinan sandaran ada di sini: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Cipta semula surat iringan? Surat semasa akan diganti.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Output model telah terpotong (had token). CV berstruktur mungkin tidak lengkap - sila bandingkan dengan yang asal.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV anda mempunyai perubahan yang belum disimpan. Tinggalkan halaman dan buang perubahan?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Pautan menghala ke fail ({0}), bukan halaman web. Sila bukanya dan tampal teks iklan jawatan.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Perkhidmatan model menghantar respons yang tidak dijangka: {0}</value>
+  </data>
 </root>

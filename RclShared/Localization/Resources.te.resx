@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>చివరి స్కాన్ తర్వాత మార్చబడింది</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ప్రారంభం కాదు, ఎందుకంటే దాని డేటా ఫోల్డర్‌ను సృష్టించడం లేదా అందులో రాయడం సాధ్యం కాదు.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom ను ప్రారంభించడం సాధ్యం కాలేదు: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom కు Microsoft Edge WebView2 Runtime అవసరం. దయచేసి దాన్ని ఇన్‌స్టాల్ చేసి, LetterLoom ను మళ్లీ ప్రారంభించండి.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>ఊహించని లోపం సంభవించింది: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>వివరాలు లాగ్ ఫోల్డర్‌లో ఉన్నాయి: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>మీ సెట్టింగ్‌ల ఫైల్ పాడైంది, దాన్ని రీసెట్ చేశాము. బ్యాకప్ ఇక్కడ ఉంది: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>కవర్ లెటర్‌ను మళ్లీ సృష్టించాలా? ప్రస్తుత లెటర్ భర్తీ చేయబడుతుంది.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>మోడల్ అవుట్‌పుట్ మధ్యలో ఆగిపోయింది (టోకెన్ పరిమితి). నిర్మాణాత్మక CV బహుశా అసంపూర్ణంగా ఉంది - దయచేసి దాన్ని అసలుతో పోల్చి చూడండి.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>మీ CV లో సేవ్ చేయని మార్పులు ఉన్నాయి. పేజీని వదిలి వాటిని విస్మరించాలా?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>లింక్ వెబ్ పేజీకి కాకుండా ఒక ఫైల్‌కు ({0}) వెళ్తుంది. దయచేసి దాన్ని తెరిచి ఉద్యోగ ప్రకటన వచనాన్ని అతికించండి.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>మోడల్ సేవ ఊహించని ప్రతిస్పందనను పంపింది: {0}</value>
+  </data>
 </root>

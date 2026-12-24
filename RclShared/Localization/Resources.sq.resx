@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Ndryshuar që nga skanimi i fundit</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom nuk mund të niset sepse dosja e të dhënave nuk mund të krijohet ose nuk lejon shkrimin.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom nuk mund të nisej: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom ka nevojë për Microsoft Edge WebView2 Runtime. Instalojeni dhe nisni përsëri LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Ndodhi një gabim i papritur: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Detajet gjenden në dosjen e regjistrave: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Skedari juaj i cilësimeve ishte i dëmtuar dhe u rivendos. Një kopje rezervë gjendet këtu: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Të krijohet sërish letra e motivimit? Letra aktuale do të zëvendësohet.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Dalja e modelit u ndërpre (limit tokenesh). CV-ja e strukturuar është ndoshta e paplotë - krahasojeni me origjinalin.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV-ja juaj ka ndryshime të paruajtura. Të largoheni nga faqja dhe t'i hidhni poshtë?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Lidhja të çon te një skedar ({0}), jo te një faqe interneti. Hapeni dhe ngjitni tekstin e shpalljes së punës.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Shërbimi i modelit dërgoi një përgjigje të papritur: {0}</value>
+  </data>
 </root>

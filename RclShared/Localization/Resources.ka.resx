@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>შეიცვალა ბოლო სკანირების შემდეგ</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ვერ ეშვება, რადგან მონაცემთა საქაღალდის შექმნა ან მასში ჩაწერა შეუძლებელია.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom-ის გაშვება ვერ მოხერხდა: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom-ს სჭირდება Microsoft Edge WebView2 Runtime. დააინსტალირეთ ის და ხელახლა გაუშვით LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>მოხდა მოულოდნელი შეცდომა: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>დეტალები ჟურნალების საქაღალდეშია: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>პარამეტრების ფაილი დაზიანებული იყო და ჩამოიყარა. სარეზერვო ასლი აქ არის: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>ხელახლა შევქმნათ სამოტივაციო წერილი? მიმდინარე წერილი ჩანაცვლდება.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>მოდელის პასუხი შეწყდა (ტოკენების ლიმიტი). სტრუქტურირებული CV სავარაუდოდ არასრულია - შეადარეთ ორიგინალს.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>თქვენს CV-ში შეუნახავი ცვლილებებია. დავტოვოთ გვერდი და გავაუქმოთ ისინი?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>ბმული ფაილზე მიუთითებს ({0}) და არა ვებგვერდზე. გახსენით ის და ჩასვით ვაკანსიის განცხადების ტექსტი.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>მოდელის სერვისმა მოულოდნელი პასუხი გამოგზავნა: {0}</value>
+  </data>
 </root>

@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>শেষ স্ক্যানের পর পরিবর্তিত হয়েছে</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom চালু করা যাচ্ছে না, কারণ এর ডেটা ফোল্ডার তৈরি করা যাচ্ছে না বা তাতে লেখা যাচ্ছে না।</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom চালু করা যায়নি: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom-এর জন্য Microsoft Edge WebView2 Runtime প্রয়োজন। অনুগ্রহ করে এটি ইনস্টল করুন এবং LetterLoom আবার চালু করুন।</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>একটি অপ্রত্যাশিত ত্রুটি ঘটেছে: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>বিস্তারিত লগ ফোল্ডারে আছে: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>আপনার সেটিংস ফাইল ক্ষতিগ্রস্ত ছিল এবং রিসেট করা হয়েছে। একটি ব্যাকআপ এখানে আছে: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>কভার লেটার আবার তৈরি করবেন? বর্তমান লেটারটি প্রতিস্থাপিত হবে।</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>মডেলের আউটপুট কাটা গেছে (টোকেন সীমা)। কাঠামোবদ্ধ CV সম্ভবত অসম্পূর্ণ - অনুগ্রহ করে মূলটির সাথে মিলিয়ে দেখুন।</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>আপনার CV-তে অসংরক্ষিত পরিবর্তন আছে। পৃষ্ঠা ছেড়ে সেগুলো বাতিল করবেন?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>লিংকটি কোনো ওয়েব পৃষ্ঠায় নয়, একটি ফাইলে ({0}) নিয়ে যায়। অনুগ্রহ করে এটি খুলে চাকরির বিজ্ঞাপনের লেখা পেস্ট করুন।</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>মডেল পরিষেবা একটি অপ্রত্যাশিত প্রতিক্রিয়া পাঠিয়েছে: {0}</value>
+  </data>
 </root>

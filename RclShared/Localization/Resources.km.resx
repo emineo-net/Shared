@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>បានផ្លាស់ប្តូរតាំងពីការស្កេនចុងក្រោយ</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom មិនអាចចាប់ផ្ដើមបានទេ ព្រោះមិនអាចបង្កើតថតទិន្នន័យ ឬសរសេរចូលក្នុងថតនោះបាន។</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>មិនអាចចាប់ផ្ដើម LetterLoom បានទេ៖ {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom ត្រូវការ Microsoft Edge WebView2 Runtime។ សូមដំឡើងវា ហើយចាប់ផ្ដើម LetterLoom ម្ដងទៀត។</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>មានកំហុសដែលមិនបានរំពឹងទុកបានកើតឡើង៖ {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>ព័ត៌មានលម្អិតមាននៅក្នុងថតកំណត់ហេតុ៖ {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>ឯកសារការកំណត់របស់អ្នកខូច ហើយត្រូវបានកំណត់ឡើងវិញ។ ច្បាប់បម្រុងទុកនៅទីនេះ៖ {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>បង្កើតលិខិតដាក់ពាក្យឡើងវិញឬ? លិខិតបច្ចុប្បន្ននឹងត្រូវជំនួស។</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>លទ្ធផលរបស់ម៉ូដែលត្រូវបានកាត់ (ដែនកំណត់ថូខឹន)។ CV ដែលបានរៀបចំរចនាសម្ព័ន្ធប្រហែលជាមិនពេញលេញ - សូមប្រៀបធៀបវាជាមួយច្បាប់ដើម។</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV របស់អ្នកមានការផ្លាស់ប្ដូរដែលមិនទាន់រក្សាទុក។ ចាកចេញពីទំព័រ ហើយបោះបង់ការផ្លាស់ប្ដូរឬ?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>តំណនេះចង្អុលទៅឯកសារ ({0}) មិនមែនទំព័របណ្ដាញទេ។ សូមបើកវា ហើយបិទភ្ជាប់អត្ថបទនៃសេចក្ដីប្រកាសការងារ។</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>សេវាម៉ូដែលបានផ្ញើចម្លើយដែលមិនបានរំពឹងទុក៖ {0}</value>
+  </data>
 </root>

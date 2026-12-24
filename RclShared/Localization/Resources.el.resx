@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Άλλαξε από την τελευταία σάρωση</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>Το LetterLoom δεν μπορεί να ξεκινήσει, επειδή ο φάκελος δεδομένων του δεν μπορεί να δημιουργηθεί ή δεν επιτρέπει εγγραφή.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>Το LetterLoom απαιτεί το Microsoft Edge WebView2 Runtime. Εγκαταστήστε το και ξεκινήστε ξανά το LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Παρουσιάστηκε απρόσμενο σφάλμα: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Λεπτομέρειες υπάρχουν στον φάκελο αρχείων καταγραφής: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Το αρχείο ρυθμίσεών σας ήταν κατεστραμμένο και επαναφέρθηκε. Ένα αντίγραφο ασφαλείας βρίσκεται εδώ: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Να δημιουργηθεί ξανά η συνοδευτική επιστολή; Η τρέχουσα επιστολή θα αντικατασταθεί.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Η έξοδος του μοντέλου διακόπηκε (όριο token). Το δομημένο βιογραφικό πιθανότατα δεν είναι πλήρες - συγκρίνετέ το με το πρωτότυπο.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Το βιογραφικό σας έχει μη αποθηκευμένες αλλαγές. Να φύγετε από τη σελίδα και να απορριφθούν;</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Ο σύνδεσμος οδηγεί σε αρχείο ({0}) και όχι σε ιστοσελίδα. Ανοίξτε το και επικολλήστε το κείμενο της αγγελίας.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Η υπηρεσία του μοντέλου έστειλε μια απρόσμενη απάντηση: {0}</value>
+  </data>
 </root>

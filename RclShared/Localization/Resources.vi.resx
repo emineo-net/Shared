@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Đã thay đổi từ lần quét gần nhất</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom không thể khởi động vì không thể tạo thư mục dữ liệu hoặc không ghi được vào đó.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Không thể khởi động LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom cần Microsoft Edge WebView2 Runtime. Vui lòng cài đặt rồi khởi động lại LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Đã xảy ra lỗi không mong muốn: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Chi tiết nằm trong thư mục nhật ký: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Tệp cài đặt của bạn bị hỏng và đã được đặt lại. Bản sao lưu nằm ở đây: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Tạo lại thư xin việc? Thư hiện tại sẽ bị thay thế.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Đầu ra của mô hình đã bị cắt (giới hạn token). CV đã cấu trúc có thể không đầy đủ - vui lòng so sánh với bản gốc.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV của bạn có thay đổi chưa lưu. Rời trang và bỏ các thay đổi?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Liên kết trỏ đến một tệp ({0}), không phải trang web. Vui lòng mở tệp và dán nội dung tin tuyển dụng.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Dịch vụ mô hình đã gửi phản hồi không mong muốn: {0}</value>
+  </data>
 </root>

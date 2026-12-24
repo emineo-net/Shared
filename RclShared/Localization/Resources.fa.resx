@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>از آخرین اسکن تغییر کرده است</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom نمی‌تواند اجرا شود، زیرا پوشهٔ داده‌های آن ساخته نمی‌شود یا قابل نوشتن نیست.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>اجرای LetterLoom ممکن نشد: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom به Microsoft Edge WebView2 Runtime نیاز دارد. لطفاً آن را نصب کنید و LetterLoom را دوباره اجرا کنید.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>خطای غیرمنتظره‌ای رخ داد: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>جزئیات در پوشهٔ گزارش‌ها است: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>فایل تنظیمات شما خراب بود و بازنشانی شد. یک نسخهٔ پشتیبان اینجاست: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>نامهٔ پوششی دوباره ساخته شود؟ نامهٔ فعلی جایگزین می‌شود.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>خروجی مدل قطع شد (سقف توکن). رزومهٔ ساختاریافته احتمالاً ناقص است - لطفاً آن را با نسخهٔ اصلی مقایسه کنید.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>رزومهٔ شما تغییرات ذخیره‌نشده دارد. صفحه را ترک می‌کنید و آن‌ها را کنار می‌گذارید؟</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>پیوند به یک فایل ({0}) اشاره می‌کند، نه یک صفحهٔ وب. لطفاً آن را باز کنید و متن آگهی شغلی را جای‌گذاری کنید.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>سرویس مدل پاسخ غیرمنتظره‌ای فرستاد: {0}</value>
+  </data>
 </root>

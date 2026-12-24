@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Athraithe ón scanadh deireanach</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>Ní féidir LetterLoom a thosú mar nach féidir a fhillteán sonraí a chruthú nó nach féidir scríobh ann.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Níorbh fhéidir LetterLoom a thosú: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>Tá Microsoft Edge WebView2 Runtime ag teastáil ó LetterLoom. Suiteáil é agus tosaigh LetterLoom arís.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Tharla earráid gan choinne: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Tá na sonraí san fhillteán logaí: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Bhí do chomhad socruithe truaillithe agus athshocraíodh é. Tá cúltaca anseo: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>An litir chumhdaigh a chruthú arís? Cuirfear litir nua in áit na litreach reatha.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Gearradh aschur na samhla (teorainn ceadchomharthaí). Is dócha go bhfuil an CV struchtúrtha neamhiomlán - cuir i gcomparáid leis an mbunleagan é.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Tá athruithe gan sábháil i do CV. An bhfágfaidh tú an leathanach agus na hathruithe a chaitheamh i leataobh?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Pointeálann an nasc chuig comhad ({0}), ní chuig leathanach gréasáin. Oscail é agus greamaigh téacs an fhógra poist.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Sheol seirbhís na samhla freagra gan choinne: {0}</value>
+  </data>
 </root>

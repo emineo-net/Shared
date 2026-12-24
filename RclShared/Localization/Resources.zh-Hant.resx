@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>自上次掃描後已變更</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom 無法啟動，因為無法建立其資料資料夾或該資料夾無法寫入。</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom 無法啟動：{0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom 需要 Microsoft Edge WebView2 Runtime。請安裝後重新啟動 LetterLoom。</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>發生未預期的錯誤：{0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>詳細資訊位於記錄資料夾：{0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>您的設定檔已損毀，已重設。備份位於：{0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>重新產生求職信？目前的求職信將被取代。</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>模型輸出被截斷（權杖上限）。結構化履歷可能不完整，請與原始版本比對。</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>您的履歷有未儲存的變更。要離開此頁面並捨棄變更嗎？</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>此連結指向一個檔案（{0}），而不是網頁。請開啟該檔案並貼上職缺廣告的文字。</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>模型服務傳回了未預期的回應：{0}</value>
+  </data>
 </root>

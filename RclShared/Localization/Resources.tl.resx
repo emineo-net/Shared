@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Nabago mula noong huling pag-scan</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>Hindi makapagsimula ang LetterLoom dahil hindi magawa ang folder ng data nito o hindi ito masusulatan.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Hindi masimulan ang LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>Kailangan ng LetterLoom ang Microsoft Edge WebView2 Runtime. Pakiinstall ito at simulan muli ang LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Nagkaroon ng hindi inaasahang error: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Nasa log folder ang mga detalye: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Sira ang iyong settings file at na-reset ito. May backup dito: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Gawin muli ang cover letter? Papalitan ang kasalukuyang sulat.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Naputol ang output ng model (limitasyon ng token). Malamang hindi kumpleto ang naka-istrukturang CV - pakihambing ito sa orihinal mo.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>May mga hindi na-save na pagbabago ang iyong CV. Umalis sa pahina at itapon ang mga ito?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Tumuturo ang link sa isang file ({0}), hindi sa web page. Pakibuksan ito at i-paste ang teksto ng job ad.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Nagpadala ang serbisyo ng model ng hindi inaasahang tugon: {0}</value>
+  </data>
 </root>

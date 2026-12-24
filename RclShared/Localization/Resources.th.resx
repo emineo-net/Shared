@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>เปลี่ยนแปลงตั้งแต่การสแกนครั้งล่าสุด</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom เริ่มทำงานไม่ได้ เนื่องจากไม่สามารถสร้างโฟลเดอร์ข้อมูลหรือเขียนลงในโฟลเดอร์ได้</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>ไม่สามารถเริ่ม LetterLoom ได้: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom ต้องใช้ Microsoft Edge WebView2 Runtime โปรดติดตั้งแล้วเริ่ม LetterLoom อีกครั้ง</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>เกิดข้อผิดพลาดที่ไม่คาดคิด: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>ดูรายละเอียดได้ในโฟลเดอร์บันทึก: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>ไฟล์การตั้งค่าของคุณเสียหายและถูกรีเซ็ตแล้ว มีไฟล์สำรองอยู่ที่: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>สร้างจดหมายสมัครงานใหม่หรือไม่ จดหมายปัจจุบันจะถูกแทนที่</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>ผลลัพธ์ของโมเดลถูกตัด (ขีดจำกัดโทเค็น) CV ที่จัดโครงสร้างแล้วอาจไม่ครบถ้วน โปรดเปรียบเทียบกับต้นฉบับ</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV ของคุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก ออกจากหน้านี้และละทิ้งการเปลี่ยนแปลงหรือไม่</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>ลิงก์นี้ชี้ไปยังไฟล์ ({0}) ไม่ใช่หน้าเว็บ โปรดเปิดไฟล์แล้ววางข้อความของประกาศรับสมัครงาน</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>บริการโมเดลส่งการตอบกลับที่ไม่คาดคิด: {0}</value>
+  </data>
 </root>

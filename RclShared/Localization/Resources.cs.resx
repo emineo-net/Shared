@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Změněno od posledního prohledání</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom nelze spustit, protože jeho složku s daty nelze vytvořit nebo do ní nelze zapisovat.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom se nepodařilo spustit: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom vyžaduje Microsoft Edge WebView2 Runtime. Nainstalujte jej a spusťte LetterLoom znovu.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Došlo k neočekávané chybě: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Podrobnosti najdete ve složce protokolů: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Soubor s nastavením byl poškozen a byl obnoven na výchozí hodnoty. Záloha je zde: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Vytvořit motivační dopis znovu? Současný dopis bude nahrazen.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Výstup modelu byl useknut (limit tokenů). Strukturovaný životopis je pravděpodobně neúplný - porovnejte jej s originálem.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Váš životopis obsahuje neuložené změny. Opustit stránku a zahodit je?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Odkaz vede na soubor ({0}), ne na webovou stránku. Otevřete jej a vložte text inzerátu.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Služba modelu poslala neočekávanou odpověď: {0}</value>
+  </data>
 </root>

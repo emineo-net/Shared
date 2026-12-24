@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Promijenjeno od posljednjeg skeniranja</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom se ne može pokrenuti jer se mapa s podacima ne može stvoriti ili se u nju ne može pisati.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom se nije mogao pokrenuti: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom treba Microsoft Edge WebView2 Runtime. Instalirajte ga i ponovno pokrenite LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Došlo je do neočekivane pogreške: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Pojedinosti se nalaze u mapi zapisnika: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Datoteka postavki bila je oštećena i vraćena je na zadane vrijednosti. Sigurnosna kopija nalazi se ovdje: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Ponovno izraditi motivacijsko pismo? Trenutačno pismo bit će zamijenjeno.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Izlaz modela je odrezan (ograničenje tokena). Strukturirani životopis vjerojatno nije potpun - usporedite ga s izvornikom.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Vaš životopis ima nespremljene promjene. Napustiti stranicu i odbaciti ih?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Poveznica vodi na datoteku ({0}), a ne na web-stranicu. Otvorite je i zalijepite tekst oglasa za posao.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Usluga modela poslala je neočekivan odgovor: {0}</value>
+  </data>
 </root>

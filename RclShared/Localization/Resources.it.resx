@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Modificato dall'ultima scansione</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom non può avviarsi perché non è possibile creare la cartella dei dati o non è scrivibile.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Impossibile avviare LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom richiede Microsoft Edge WebView2 Runtime. Installalo e riavvia LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Si è verificato un errore imprevisto: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>I dettagli si trovano nella cartella dei log: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Il file delle impostazioni era danneggiato ed è stato ripristinato. Una copia di backup si trova qui: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Creare di nuovo la lettera di presentazione? La lettera attuale verrà sostituita.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>L'output del modello è stato troncato (limite di token). Il CV strutturato è probabilmente incompleto: confrontalo con l'originale.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Il tuo CV ha modifiche non salvate. Lasciare la pagina e scartarle?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Il link rimanda a un file ({0}), non a una pagina web. Aprilo e incolla il testo dell'annuncio di lavoro.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Il servizio del modello ha inviato una risposta imprevista: {0}</value>
+  </data>
 </root>

@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Son taramadan bu yana değişti</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom başlatılamıyor çünkü veri klasörü oluşturulamıyor veya klasöre yazılamıyor.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom başlatılamadı: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom için Microsoft Edge WebView2 Runtime gereklidir. Lütfen yükleyin ve LetterLoom'u yeniden başlatın.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Ayrıntılar günlük klasöründe: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Ayarlar dosyanız bozuktu ve sıfırlandı. Yedek kopya burada: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Ön yazı yeniden oluşturulsun mu? Mevcut yazı değiştirilecek.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Model çıktısı kesildi (token sınırı). Yapılandırılmış CV büyük olasılıkla eksik - lütfen orijinaliyle karşılaştırın.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV'nizde kaydedilmemiş değişiklikler var. Sayfadan çıkılıp bunlar atılsın mı?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Bağlantı bir web sayfasına değil, bir dosyaya ({0}) yönlendiriyor. Lütfen dosyayı açın ve iş ilanının metnini yapıştırın.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Model hizmeti beklenmeyen bir yanıt gönderdi: {0}</value>
+  </data>
 </root>

@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Сүүлийн сканнаас хойш өөрчлөгдсөн</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>Өгөгдлийн хавтсыг үүсгэх эсвэл түүнд бичих боломжгүй тул LetterLoom эхлэх боломжгүй байна.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom-ийг эхлүүлж чадсангүй: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom-д Microsoft Edge WebView2 Runtime шаардлагатай. Үүнийг суулгаад LetterLoom-ийг дахин эхлүүлнэ үү.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Гэнэтийн алдаа гарлаа: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Дэлгэрэнгүйг логийн хавтаснаас харна уу: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Таны тохиргооны файл гэмтсэн байсан тул анхны төлөвт нь буцаалаа. Нөөц хуулбар энд байна: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Өргөдлийн захидлыг дахин үүсгэх үү? Одоогийн захидлыг солино.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Загварын гаралт тасарсан (токены хязгаар). Бүтэцжүүлсэн CV бүрэн бус байх магадлалтай - эх хувьтай нь харьцуулна уу.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Таны CV-д хадгалаагүй өөрчлөлт байна. Хуудаснаас гарч, тэдгээрийг цуцлах уу?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Холбоос нь вэб хуудас биш, файл ({0}) руу заасан байна. Үүнийг нээгээд ажлын зарын текстийг буулгана уу.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Загварын үйлчилгээ гэнэтийн хариу илгээлээ: {0}</value>
+  </data>
 </root>

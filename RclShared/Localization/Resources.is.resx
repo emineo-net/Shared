@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Breytt frá síðustu skönnun</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom getur ekki ræst því ekki er hægt að búa til gagnamöppuna eða skrifa í hana.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Ekki tókst að ræsa LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom þarf Microsoft Edge WebView2 Runtime. Settu það upp og ræstu LetterLoom aftur.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Óvænt villa kom upp: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Nánari upplýsingar eru í annálamöppunni: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Stillingaskráin þín var skemmd og hefur verið endurstillt. Afrit er hér: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Búa kynningarbréfið til aftur? Núverandi bréfi verður skipt út.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Úttak líkansins var klippt (tókamörk). Skipulagða ferilskráin er líklega ófullgerð - berðu hana saman við upprunalegu útgáfuna.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Ferilskráin þín er með óvistaðar breytingar. Fara af síðunni og henda þeim?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Tengillinn vísar á skrá ({0}), ekki vefsíðu. Opnaðu hana og límdu inn texta starfsauglýsingarinnar.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Líkanaþjónustan sendi óvænt svar: {0}</value>
+  </data>
 </root>

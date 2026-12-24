@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Oxirgi skanerlashdan keyin oʻzgargan</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ishga tushmaydi, chunki maʼlumotlar jildini yaratib boʻlmaydi yoki unga yozib boʻlmaydi.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom ishga tushmadi: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom uchun Microsoft Edge WebView2 Runtime kerak. Uni oʻrnating va LetterLoom dasturini qayta ishga tushiring.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Kutilmagan xatolik yuz berdi: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Tafsilotlar jurnallar jildida: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Sozlamalar faylingiz buzilgan edi va asl holatiga qaytarildi. Zaxira nusxasi shu yerda: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Motivatsion xat qayta yaratilsinmi? Joriy xat almashtiriladi.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Model javobi uzilib qoldi (token chegarasi). Tuzilgan rezyume toʻliq boʻlmasligi mumkin - uni asl nusxa bilan solishtiring.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Rezyumeda saqlanmagan oʻzgarishlar bor. Sahifadan chiqib, ularni bekor qilasizmi?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Havola veb-sahifaga emas, faylga ({0}) olib boradi. Uni oching va ish eʼlonining matnini qoʻying.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Model xizmati kutilmagan javob yubordi: {0}</value>
+  </data>
 </root>

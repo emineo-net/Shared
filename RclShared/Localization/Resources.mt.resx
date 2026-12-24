@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Inbidel mill-aħħar skennjar</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ma jistax jibda għax il-folder tad-data ma jistax jinħoloq jew ma jistax jinkiteb fih.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom ma setax jibda: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom jeħtieġ il-Microsoft Edge WebView2 Runtime. Jekk jogħġbok installah u erġa' ibda LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Seħħ żball mhux mistenni: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Id-dettalji jinsabu fil-folder tal-logs: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Il-fajl tal-issettjar tiegħek kien bil-ħsara u ġie rrisettjat. Hemm kopja ta' riżerva hawn: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Toħloq l-ittra ta' akkumpanjament mill-ġdid? L-ittra attwali se tiġi sostitwita.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>L-output tal-mudell inqata' (limitu tat-tokens). Is-CV strutturat probabbilment mhux komplut - qabblu mal-oriġinal.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Is-CV tiegħek għandu bidliet mhux issejvjati. Titlaq mill-paġna u tarmihom?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Il-link iwassal għal fajl ({0}), mhux għal paġna web. Jekk jogħġbok iftħu u waħħal it-test tar-reklam tax-xogħol.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Is-servizz tal-mudell bagħat tweġiba mhux mistennija: {0}</value>
+  </data>
 </root>

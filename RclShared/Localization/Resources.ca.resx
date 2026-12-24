@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Ha canviat des de l'última exploració</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom no es pot iniciar perquè no es pot crear la carpeta de dades o no s'hi pot escriure.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>No s'ha pogut iniciar LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom necessita Microsoft Edge WebView2 Runtime. Instal·leu-lo i torneu a iniciar LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>S'ha produït un error inesperat: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Trobareu els detalls a la carpeta de registres: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>El fitxer de preferències estava malmès i s'ha restablert. Hi ha una còpia de seguretat aquí: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Voleu tornar a crear la carta de presentació? La carta actual se substituirà.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>La sortida del model s'ha tallat (límit de tokens). El CV estructurat probablement és incomplet; compareu-lo amb l'original.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>El vostre CV té canvis sense desar. Voleu sortir de la pàgina i descartar-los?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>L'enllaç apunta a un fitxer ({0}), no a una pàgina web. Obriu-lo i enganxeu el text de l'oferta de feina.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>El servei del model ha enviat una resposta inesperada: {0}</value>
+  </data>
 </root>

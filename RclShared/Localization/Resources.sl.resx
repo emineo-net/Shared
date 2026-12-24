@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Spremenjeno od zadnjega pregleda</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom se ne more zagnati, ker mape s podatki ni mogoče ustvariti ali vanjo ni mogoče pisati.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Zagon programa LetterLoom ni uspel: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom potrebuje Microsoft Edge WebView2 Runtime. Namestite ga in znova zaženite LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Prišlo je do nepričakovane napake: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Podrobnosti so v mapi z dnevniki: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Datoteka z nastavitvami je bila poškodovana in je bila ponastavljena. Varnostna kopija je tukaj: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Želite znova ustvariti spremno pismo? Trenutno pismo bo zamenjano.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Izhod modela je bil odrezan (omejitev žetonov). Strukturiran življenjepis verjetno ni popoln - primerjajte ga z izvirnikom.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Vaš življenjepis ima neshranjene spremembe. Želite zapustiti stran in jih zavreči?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Povezava vodi do datoteke ({0}), ne do spletne strani. Odprite jo in prilepite besedilo oglasa za delo.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Storitev modela je poslala nepričakovan odgovor: {0}</value>
+  </data>
 </root>

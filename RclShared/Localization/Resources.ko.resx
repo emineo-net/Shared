@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>마지막 스캔 이후 변경됨</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>데이터 폴더를 만들 수 없거나 쓸 수 없어 LetterLoom을 시작할 수 없습니다.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom을 시작할 수 없습니다: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom을 사용하려면 Microsoft Edge WebView2 Runtime이 필요합니다. 설치한 후 LetterLoom을 다시 시작하세요.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>예기치 않은 오류가 발생했습니다: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>자세한 내용은 로그 폴더에 있습니다: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>설정 파일이 손상되어 초기화했습니다. 백업 위치: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>자기소개서를 다시 만드시겠습니까? 현재 자기소개서는 대체됩니다.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>모델 출력이 잘렸습니다(토큰 한도). 구조화된 이력서가 불완전할 수 있으니 원본과 비교해 주세요.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>이력서에 저장하지 않은 변경 사항이 있습니다. 페이지를 나가고 변경 사항을 버리시겠습니까?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>이 링크는 웹 페이지가 아니라 파일({0})을 가리킵니다. 파일을 열고 채용 공고 텍스트를 붙여 넣으세요.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>모델 서비스가 예기치 않은 응답을 보냈습니다: {0}</value>
+  </data>
 </root>

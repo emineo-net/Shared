@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>နောက်ဆုံးစကင်ဖတ်ပြီးနောက် ပြောင်းလဲထားသည်</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>ဒေတာဖိုင်တွဲကို ဖန်တီး၍မရ သို့မဟုတ် ရေးသား၍မရသောကြောင့် LetterLoom ကို စတင်၍မရပါ။</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom ကို စတင်၍မရပါ- {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom အတွက် Microsoft Edge WebView2 Runtime လိုအပ်ပါသည်။ ၎င်းကို ထည့်သွင်းပြီး LetterLoom ကို ပြန်စတင်ပါ။</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>မမျှော်လင့်ထားသော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်- {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>အသေးစိတ်ကို မှတ်တမ်းဖိုင်တွဲတွင် ကြည့်ပါ- {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>သင်၏ ဆက်တင်ဖိုင် ပျက်စီးနေသဖြင့် ပြန်လည်သတ်မှတ်ပြီးပါပြီ။ အရန်ကူးယူထားသောဖိုင် ဤနေရာတွင်ရှိသည်- {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>အလုပ်လျှောက်လွှာစာကို ပြန်ဖန်တီးမလား။ လက်ရှိစာကို အစားထိုးပါမည်။</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>မော်ဒယ်၏ ထွက်ရှိမှု ဖြတ်တောက်ခံရသည် (တိုကင်ကန့်သတ်ချက်)။ ဖွဲ့စည်းထားသော CV သည် မပြည့်စုံနိုင်ပါ - မူရင်းနှင့် နှိုင်းယှဉ်ကြည့်ပါ။</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>သင်၏ CV တွင် မသိမ်းဆည်းရသေးသော ပြောင်းလဲမှုများ ရှိသည်။ စာမျက်နှာမှ ထွက်ပြီး ၎င်းတို့ကို ပယ်ဖျက်မလား။</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>လင့်ခ်သည် ဝဘ်စာမျက်နှာ မဟုတ်ဘဲ ဖိုင် ({0}) ကို ညွှန်ပြနေသည်။ ၎င်းကိုဖွင့်ပြီး အလုပ်ခေါ်ကြော်ငြာ၏ စာသားကို ကူးထည့်ပါ။</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>မော်ဒယ်ဝန်ဆောင်မှုက မမျှော်လင့်ထားသော တုံ့ပြန်မှု ပေးပို့ခဲ့သည်- {0}</value>
+  </data>
 </root>

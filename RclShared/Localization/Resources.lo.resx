@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>ປ່ຽນແປງຕັ້ງແຕ່ການສະແກນຄັ້ງສຸດທ້າຍ</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom ບໍ່ສາມາດເລີ່ມໄດ້ ເພາະບໍ່ສາມາດສ້າງໂຟນເດີຂໍ້ມູນ ຫຼື ຂຽນລົງໃນໂຟນເດີໄດ້.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>ບໍ່ສາມາດເລີ່ມ LetterLoom ໄດ້: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom ຕ້ອງການ Microsoft Edge WebView2 Runtime. ກະລຸນາຕິດຕັ້ງ ແລ້ວເລີ່ມ LetterLoom ໃໝ່.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຄາດຄິດ: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>ລາຍລະອຽດຢູ່ໃນໂຟນເດີບັນທຶກ: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>ໄຟລ໌ການຕັ້ງຄ່າຂອງທ່ານເສຍຫາຍ ແລະ ຖືກຣີເຊັດແລ້ວ. ມີສຳເນົາສຳຮອງຢູ່ທີ່: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>ສ້າງຈົດໝາຍສະໝັກວຽກໃໝ່ບໍ? ຈົດໝາຍປັດຈຸບັນຈະຖືກແທນທີ່.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>ຜົນລັບຂອງໂມເດວຖືກຕັດ (ຂີດຈຳກັດໂທເຄັນ). CV ທີ່ຈັດໂຄງສ້າງແລ້ວອາດບໍ່ຄົບຖ້ວນ - ກະລຸນາປຽບທຽບກັບຕົ້ນສະບັບ.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV ຂອງທ່ານມີການປ່ຽນແປງທີ່ຍັງບໍ່ໄດ້ບັນທຶກ. ອອກຈາກໜ້ານີ້ ແລະ ຍົກເລີກການປ່ຽນແປງບໍ?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>ລິ້ງນີ້ຊີ້ໄປຫາໄຟລ໌ ({0}) ບໍ່ແມ່ນໜ້າເວັບ. ກະລຸນາເປີດໄຟລ໌ ແລ້ວວາງຂໍ້ຄວາມຂອງປະກາດຮັບສະໝັກວຽກ.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>ບໍລິການໂມເດວສົ່ງຄຳຕອບທີ່ບໍ່ຄາດຄິດ: {0}</value>
+  </data>
 </root>

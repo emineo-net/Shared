@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Ændret siden sidste scanning</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom kan ikke starte, fordi datamappen ikke kan oprettes eller ikke er skrivbar.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom kunne ikke starte: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom kræver Microsoft Edge WebView2 Runtime. Installér den, og start LetterLoom igen.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Der opstod en uventet fejl: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Detaljer findes i logmappen: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Din indstillingsfil var beskadiget og er blevet nulstillet. Der ligger en sikkerhedskopi her: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Opret ansøgningen igen? Den nuværende ansøgning bliver erstattet.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Modellens output blev afkortet (tokengrænse). Det strukturerede CV er sandsynligvis ufuldstændigt - sammenlign det med din original.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Dit CV har ændringer, der ikke er gemt. Vil du forlade siden og kassere dem?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Linket peger på en fil ({0}), ikke på en webside. Åbn den, og indsæt jobopslagets tekst.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Modeltjenesten sendte et uventet svar: {0}</value>
+  </data>
 </root>

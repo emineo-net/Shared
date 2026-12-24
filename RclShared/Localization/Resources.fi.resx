@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Muuttunut viimeisen skannauksen jälkeen</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoomia ei voi käynnistää, koska sen tietokansiota ei voi luoda tai siihen ei voi kirjoittaa.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoomin käynnistys epäonnistui: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom tarvitsee Microsoft Edge WebView2 Runtimen. Asenna se ja käynnistä LetterLoom uudelleen.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Lisätiedot ovat lokikansiossa: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Asetustiedostosi oli vioittunut, ja se palautettiin oletuksiin. Varmuuskopio on täällä: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Luodaanko hakemuskirje uudelleen? Nykyinen kirje korvataan.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Mallin tuloste katkesi (tokenraja). Jäsennelty CV on todennäköisesti epätäydellinen - vertaa sitä alkuperäiseen.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV:ssäsi on tallentamattomia muutoksia. Poistutaanko sivulta ja hylätäänkö muutokset?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Linkki osoittaa tiedostoon ({0}), ei verkkosivulle. Avaa se ja liitä työpaikkailmoituksen teksti.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Mallipalvelu lähetti odottamattoman vastauksen: {0}</value>
+  </data>
 </root>

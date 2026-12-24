@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Verander sedert die laaste skandering</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom kan nie begin nie omdat sy datagids nie geskep kan word nie of nie skryfbaar is nie.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom kon nie begin nie: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom benodig die Microsoft Edge WebView2 Runtime. Installeer dit asseblief en begin LetterLoom weer.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>'n Onverwagte fout het voorgekom: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Besonderhede is in die loggids: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Jou instellingslêer was beskadig en is teruggestel. 'n Rugsteun is hier: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Skep die dekbrief weer? Die huidige brief sal vervang word.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Die modeluitset is afgesny (tokenlimiet). Die gestruktureerde CV is waarskynlik onvolledig - vergelyk dit asseblief met jou oorspronklike.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Jou CV het ongestoorde veranderinge. Verlaat die bladsy en gooi dit weg?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Die skakel wys na 'n lêer ({0}), nie na 'n webblad nie. Maak dit asseblief oop en plak die teks van die werkadvertensie.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Die modeldiens het 'n onverwagte antwoord gestuur: {0}</value>
+  </data>
 </root>

@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Змінено після останнього сканування</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom не може запуститися: не вдається створити папку даних або до неї не можна записувати.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Не вдалося запустити LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>Для роботи LetterLoom потрібен Microsoft Edge WebView2 Runtime. Установіть його й знову запустіть LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Сталася неочікувана помилка: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Подробиці - у папці журналів: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Файл параметрів був пошкоджений, тому його скинуто. Резервна копія знаходиться тут: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Створити супровідний лист заново? Поточний лист буде замінено.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Відповідь моделі обрізано (ліміт токенів). Структуроване резюме, імовірно, неповне - порівняйте його з оригіналом.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>У резюме є незбережені зміни. Покинути сторінку й скасувати їх?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Посилання веде на файл ({0}), а не на вебсторінку. Відкрийте його та вставте текст вакансії.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Сервіс моделі надіслав неочікувану відповідь: {0}</value>
+  </data>
 </root>

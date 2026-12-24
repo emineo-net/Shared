@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Zënter dem leschte Scan geännert</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom kann net starten, well säin Dateordner net ugeluecht ka ginn oder schreifgeschützt ass.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom konnt net gestart ginn: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom brauch d'Microsoft Edge WebView2 Runtime. Installéiert se w.e.g. a start LetterLoom nach eng Kéier.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Et ass en onerwaarte Feeler opgetrueden: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Detailer fannt Dir am Log-Dossier: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Är Astellungsdatei war beschiedegt a gouf zréckgesat. Eng Sécherung läit hei: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Motivatiounsbréif nei erstellen? Den aktuelle Bréif gëtt ersat.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>D'Ausgab vum Modell gouf ofgeschnidden (Token-Limit). De strukturéierte CV ass wahrscheinlech net komplett - vergläicht en w.e.g. mam Original.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Äre CV huet net gespäichert Ännerungen. Säit verloossen an d'Ännerunge verwerfen?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>De Link weist op eng Datei ({0}), net op eng Websäit. Maacht se w.e.g. op a setzt den Text vun der Stellenannonce an.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>De Modellservice huet eng onerwaart Äntwert geschéckt: {0}</value>
+  </data>
 </root>

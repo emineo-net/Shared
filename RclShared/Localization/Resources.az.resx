@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Son taramadan sonra dəyişib</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom başlaya bilmir, çünki məlumat qovluğu yaradıla bilmir və ya ona yazmaq mümkün deyil.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom başladıla bilmədi: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom üçün Microsoft Edge WebView2 Runtime lazımdır. Onu quraşdırın və LetterLoom-u yenidən başladın.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Gözlənilməz xəta baş verdi: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Ətraflı məlumat jurnal qovluğundadır: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Ayarlar faylınız zədələnmişdi və sıfırlandı. Ehtiyat nüsxə buradadır: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Motivasiya məktubu yenidən yaradılsın? Cari məktub əvəz olunacaq.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Model çıxışı kəsildi (token limiti). Strukturlaşdırılmış CV ehtimal ki, natamamdır - onu orijinalla müqayisə edin.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>CV-nizdə saxlanmamış dəyişikliklər var. Səhifədən çıxıb onlar ləğv edilsin?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Keçid veb səhifəyə deyil, fayla ({0}) aparır. Onu açın və iş elanının mətnini yapışdırın.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Model xidməti gözlənilməz cavab göndərdi: {0}</value>
+  </data>
 </root>

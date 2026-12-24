@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>השתנה מאז הסריקה האחרונה</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>לא ניתן להפעיל את LetterLoom כי לא ניתן ליצור את תיקיית הנתונים שלו או לכתוב אליה.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>לא ניתן היה להפעיל את LetterLoom: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom זקוק ל-Microsoft Edge WebView2 Runtime. יש להתקין אותו ולהפעיל את LetterLoom מחדש.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>אירעה שגיאה בלתי צפויה: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>הפרטים נמצאים בתיקיית היומנים: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>קובץ ההגדרות היה פגום ואופס. גיבוי נמצא כאן: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>ליצור את המכתב המקדים מחדש? המכתב הנוכחי יוחלף.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>הפלט של המודל נקטע (מגבלת טוקנים). קורות החיים המובנים כנראה אינם שלמים - יש להשוות אותם למקור.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>בקורות החיים יש שינויים שלא נשמרו. לעזוב את הדף ולבטל אותם?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>הקישור מוביל לקובץ ({0}) ולא לדף אינטרנט. יש לפתוח אותו ולהדביק את טקסט מודעת המשרה.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>שירות המודל שלח תגובה בלתי צפויה: {0}</value>
+  </data>
 </root>

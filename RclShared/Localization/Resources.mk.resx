@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Променето од последното скенирање</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom не може да се стартува бидејќи папката за податоци не може да се создаде или во неа не може да се запишува.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom не можеше да се стартува: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>На LetterLoom му е потребен Microsoft Edge WebView2 Runtime. Инсталирајте го и повторно стартувајте го LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Настана неочекувана грешка: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Деталите се наоѓаат во папката со дневници: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Датотеката со поставки беше оштетена и е ресетирана. Резервна копија има тука: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Да се создаде ли мотивациското писмо повторно? Тековното писмо ќе биде заменето.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Излезот на моделот е прекинат (ограничување на токени). Структурираното CV веројатно е нецелосно - споредете го со оригиналот.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Вашето CV има незачувани промени. Да ја напуштите страницата и да ги отфрлите?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Врската води до датотека ({0}), а не до веб-страница. Отворете ја и залепете го текстот на огласот за работа.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Услугата на моделот испрати неочекуван одговор: {0}</value>
+  </data>
 </root>

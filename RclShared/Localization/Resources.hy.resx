@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Փոխվել է վերջին սկանավորումից հետո</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom-ը չի կարող գործարկվել, քանի որ տվյալների թղթապանակը հնարավոր չէ ստեղծել կամ դրանում գրել:</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>Չհաջողվեց գործարկել LetterLoom-ը: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom-ին անհրաժեշտ է Microsoft Edge WebView2 Runtime: Տեղադրեք այն և կրկին գործարկեք LetterLoom-ը:</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Տեղի ունեցավ անսպասելի սխալ: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Մանրամասները գրանցամատյանների թղթապանակում են: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Ձեր կարգավորումների ֆայլը վնասված էր և վերակայվել է: Պահուստային պատճենն այստեղ է: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Կրկին ստեղծե՞լ ուղեկցող նամակը: Ընթացիկ նամակը կփոխարինվի:</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Մոդելի ելքը կտրվեց (թոքենների սահման): Կառուցվածքավորված ինքնակենսագրությունը հավանաբար թերի է. համեմատեք այն բնօրինակի հետ:</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Ձեր ինքնակենսագրությունում կան չպահպանված փոփոխություններ: Լքե՞լ էջը և չեղարկել դրանք:</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Հղումը տանում է ֆայլի ({0}), ոչ թե վեբ էջի: Բացեք այն և տեղադրեք աշխատանքի հայտարարության տեքստը:</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Մոդելի ծառայությունն ուղարկեց անսպասելի պատասխան: {0}</value>
+  </data>
 </root>

@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>கடைசி ஸ்கேனுக்குப் பிறகு மாற்றப்பட்டது</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom-ஐத் தொடங்க முடியாது, ஏனெனில் அதன் தரவுக் கோப்புறையை உருவாக்கவோ அதில் எழுதவோ முடியவில்லை.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom-ஐத் தொடங்க முடியவில்லை: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom-க்கு Microsoft Edge WebView2 Runtime தேவை. அதை நிறுவி, LetterLoom-ஐ மீண்டும் தொடங்கவும்.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>எதிர்பாராத பிழை ஏற்பட்டது: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>விவரங்கள் பதிவுக் கோப்புறையில் உள்ளன: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>உங்கள் அமைப்புகள் கோப்பு சேதமடைந்திருந்தது, அது மீட்டமைக்கப்பட்டது. காப்புப் பிரதி இங்கே உள்ளது: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>முகப்புக் கடிதத்தை மீண்டும் உருவாக்கவா? தற்போதைய கடிதம் மாற்றப்படும்.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>மாதிரியின் வெளியீடு பாதியில் நின்றுவிட்டது (டோக்கன் வரம்பு). கட்டமைக்கப்பட்ட CV முழுமையற்றதாக இருக்கக்கூடும் - அதை அசலுடன் ஒப்பிட்டுப் பார்க்கவும்.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>உங்கள் CV-யில் சேமிக்கப்படாத மாற்றங்கள் உள்ளன. பக்கத்தை விட்டு வெளியேறி அவற்றை நிராகரிக்கவா?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>இணைப்பு ஒரு வலைப்பக்கத்திற்கு அல்ல, ஒரு கோப்புக்கு ({0}) செல்கிறது. அதைத் திறந்து வேலை விளம்பரத்தின் உரையை ஒட்டவும்.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>மாதிரிச் சேவை எதிர்பாராத பதிலை அனுப்பியது: {0}</value>
+  </data>
 </root>

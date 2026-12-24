@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Соңғы сканерлеуден кейін өзгерген</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom іске қосылмайды, себебі деректер қалтасын жасау немесе оған жазу мүмкін емес.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom іске қосылмады: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom үшін Microsoft Edge WebView2 Runtime қажет. Оны орнатып, LetterLoom бағдарламасын қайта іске қосыңыз.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Күтпеген қате орын алды: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Толық ақпарат журналдар қалтасында: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Параметрлер файлы зақымдалған еді және бастапқы күйге қайтарылды. Сақтық көшірме осында: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Ілеспе хатты қайта жасау керек пе? Ағымдағы хат ауыстырылады.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Модель жауабы үзіліп қалды (токен лимиті). Құрылымдалған түйіндеме толық емес болуы мүмкін - оны түпнұсқамен салыстырыңыз.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Түйіндемеде сақталмаған өзгерістер бар. Беттен шығып, оларды болдырмау керек пе?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Сілтеме веб-бетке емес, файлға ({0}) апарады. Оны ашып, вакансия хабарландыруының мәтінін қойыңыз.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Модель қызметі күтпеген жауап жіберді: {0}</value>
+  </data>
 </root>

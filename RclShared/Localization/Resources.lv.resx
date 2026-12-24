@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>Mainīts kopš pēdējās skenēšanas</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>LetterLoom nevar startēt, jo datu mapi nevar izveidot vai tajā nevar rakstīt.</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom neizdevās startēt: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom nepieciešams Microsoft Edge WebView2 Runtime. Instalējiet to un vēlreiz startējiet LetterLoom.</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>Radās neparedzēta kļūda: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>Sīkāka informācija ir žurnālu mapē: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>Jūsu iestatījumu fails bija bojāts un tika atiestatīts. Rezerves kopija atrodas šeit: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>Izveidot motivācijas vēstuli no jauna? Pašreizējā vēstule tiks aizstāta.</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>Modeļa izvade tika aprauta (tokenu limits). Strukturētais CV, visticamāk, ir nepilnīgs - salīdziniet to ar oriģinālu.</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>Jūsu CV ir nesaglabātas izmaiņas. Pamest lapu un atmest tās?</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>Saite ved uz failu ({0}), nevis uz tīmekļa lapu. Atveriet to un ielīmējiet darba sludinājuma tekstu.</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>Modeļa pakalpojums nosūtīja negaidītu atbildi: {0}</value>
+  </data>
 </root>

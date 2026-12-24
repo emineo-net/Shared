@@ -6664,4 +6664,37 @@
   <data name="Changed since the last scan" xml:space="preserve">
     <value>前回のスキャン以降に変更されました</value>
   </data>
+  <data name="LetterLoom cannot start because its data folder cannot be created or is not writable." xml:space="preserve">
+    <value>データフォルダーを作成できないか書き込みできないため、LetterLoom を起動できません。</value>
+  </data>
+  <data name="LetterLoom could not start: {0}" xml:space="preserve">
+    <value>LetterLoom を起動できませんでした: {0}</value>
+  </data>
+  <data name="LetterLoom needs the Microsoft Edge WebView2 Runtime. Please install it and start LetterLoom again." xml:space="preserve">
+    <value>LetterLoom には Microsoft Edge WebView2 Runtime が必要です。インストールしてから LetterLoom をもう一度起動してください。</value>
+  </data>
+  <data name="An unexpected error occurred: {0}" xml:space="preserve">
+    <value>予期しないエラーが発生しました: {0}</value>
+  </data>
+  <data name="Details are in the log folder: {0}" xml:space="preserve">
+    <value>詳細はログフォルダーにあります: {0}</value>
+  </data>
+  <data name="Your settings file was damaged and has been reset. A backup is here: {0}" xml:space="preserve">
+    <value>設定ファイルが破損していたため、リセットしました。バックアップはこちらにあります: {0}</value>
+  </data>
+  <data name="Create the cover letter again? The current letter will be replaced." xml:space="preserve">
+    <value>カバーレターを作り直しますか？現在のレターは置き換えられます。</value>
+  </data>
+  <data name="The model output was cut off (token limit). The structured CV is probably incomplete - please compare it with your original." xml:space="preserve">
+    <value>モデルの出力が途中で切れました（トークン上限）。構造化された履歴書は不完全な可能性があります。元の履歴書と比較してください。</value>
+  </data>
+  <data name="Your CV has unsaved changes. Leave the page and discard them?" xml:space="preserve">
+    <value>履歴書に未保存の変更があります。ページを離れて変更を破棄しますか？</value>
+  </data>
+  <data name="The link points to a file ({0}), not a web page. Please open it and paste the ad text." xml:space="preserve">
+    <value>このリンクは Web ページではなくファイル（{0}）を指しています。ファイルを開き、求人広告の本文を貼り付けてください。</value>
+  </data>
+  <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
+    <value>モデルサービスから予期しない応答が返されました: {0}</value>
+  </data>
 </root>
