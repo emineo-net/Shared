@@ -6493,9 +6493,6 @@
   <data name="Hide this hint until there is more to it" xml:space="preserve">
     <value>Diesen Hinweis ausblenden, bis es mehr dazu gibt</value>
   </data>
-  <data name="Hide this list. The page Tools brings it back." xml:space="preserve">
-    <value>Diese Liste ausblenden. Die Seite Werkzeuge holt sie zurück.</value>
-  </data>
   <data name="Identical files, the same picture in several versions and series. Files are only marked, never deleted." xml:space="preserve">
     <value>Gleiche Dateien, dasselbe Bild in mehreren Versionen und Serien. Dateien werden nur vorgemerkt, nie gelöscht.</value>
   </data>
@@ -6574,9 +6571,6 @@
   <data name="Show on the map" xml:space="preserve">
     <value>Auf der Karte zeigen</value>
   </data>
-  <data name="Show the Discover list again" xml:space="preserve">
-    <value>Die Entdecken-Liste wieder zeigen</value>
-  </data>
   <data name="Show the quick actions with text" xml:space="preserve">
     <value>Schnellaktionen mit Text zeigen</value>
   </data>
@@ -6591,9 +6585,6 @@
   </data>
   <data name="The AI model recognizes and classifies the videos that are still open, with a web search if a key is set." xml:space="preserve">
     <value>Das KI-Modell erkennt und klassifiziert die noch offenen Videos, mit Websuche, wenn ein Schlüssel gesetzt ist.</value>
-  </data>
-  <data name="The Discover list is back on the pages Images and Videos." xml:space="preserve">
-    <value>Die Entdecken-Liste ist wieder auf den Seiten Bilder und Videos.</value>
   </data>
   <data name="The deep analysis runs in the background." xml:space="preserve">
     <value>Die tiefe Analyse läuft im Hintergrund.</value>
@@ -6660,5 +6651,11 @@
   </data>
   <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
     <value>Die App verschiebt, benennt oder bearbeitet sie nie. Sie löscht nur Dateien, die Sie vormerken und bestätigen, und legt sie zuerst in den Papierkorb.</value>
+  </data>
+  <data name="Show the list" xml:space="preserve">
+    <value>Liste zeigen</value>
+  </data>
+  <data name="Collapse this list" xml:space="preserve">
+    <value>Liste zuklappen</value>
   </data>
 </root>
