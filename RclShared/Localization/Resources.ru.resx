@@ -6641,4 +6641,13 @@ value   : The object must be serialized into a byte array
   <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
     <value>Приложение никогда не перемещает, не переименовывает и не редактирует их. Оно удаляет только файлы, которые вы отметили и подтвердили, и сначала перемещает их в корзину.</value>
   </data>
+  <data name="Show person" xml:space="preserve">
+		<value>Показать персону</value>
+	</data>
+  <data name="Show the list" xml:space="preserve">
+    <value>Показать список</value>
+  </data>
+  <data name="Collapse this list" xml:space="preserve">
+    <value>Свернуть этот список</value>
+  </data>
 </root>
