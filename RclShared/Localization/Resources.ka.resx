@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>მოდელის სერვისმა მოულოდნელი პასუხი გამოგზავნა: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>ჩამოტვირთვა გაუქმდა. შემდეგ ჯერზე ის იქიდან გაგრძელდება, სადაც შეჩერდა.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>სამოტივაციო წერილს აქვს შეუნახავი ცვლილებები. გაუქმდეს?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>ვაკანსიის განცხადება ძალიან გრძელია და შემოკლდა, რომ მოდელის კონტექსტში ჩაეტიოს.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF არ შეიცავს წაკითხვად ტექსტს (სავარაუდოდ, დასკანერებული სურათია). გახსენით და ჩასვით განცხადების ტექსტი.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom-ის მონაცემთა ბაზა დაზიანებული იყო და ვერ გაიხსნა. LetterLoom ცარიელი ბაზით გაეშვა; დაზიანებული ფაილი აქ არის: {0}</value>
+  </data>
 </root>

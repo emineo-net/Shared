@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Sheol seirbhís na samhla freagra gan choinne: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Cealaíodh an íoslódáil. An chéad uair eile leanfaidh sí ar aghaidh ón áit ar stop sí.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Tá athruithe gan sábháil sa litir chumhdaigh. An bhfuil tú ag iarraidh iad a chaitheamh i dtraipisí?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Tá an fógra poist an-fhada agus giorraíodh é ionas go n-oirfeadh sé do chomhthéacs an mhúnla.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>Níl aon téacs inléite sa PDF (íomhá scanta is dócha). Oscail é agus greamaigh téacs an fhógra.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Bhí bunachar sonraí LetterLoom damáistithe agus níorbh fhéidir é a oscailt. Thosaigh LetterLoom le bunachar sonraí folamh; tá an comhad damáistithe anseo: {0}</value>
+  </data>
 </root>

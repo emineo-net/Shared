@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>ආකෘති සේවාව අනපේක්ෂිත ප්‍රතිචාරයක් එවීය: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>බාගැනීම අවලංගු කරන ලදී. ඊළඟ වතාවේ එය නැවතුණු තැනින් දිගටම කරගෙන යනු ඇත.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>ආවරණ ලිපියේ නොසුරැකි වෙනස්කම් ඇත. ඒවා ඉවත දමන්නද?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>රැකියා දැන්වීම ඉතා දිගු බැවින් මාදිලියේ සන්දර්භයට ගැළපෙන සේ කෙටි කරන ලදී.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF ගොනුවේ කියවිය හැකි පෙළක් නැත (බොහෝ විට ස්කෑන් කළ රූපයකි). කරුණාකර එය විවෘත කර දැන්වීමේ පෙළ අලවන්න.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom දත්ත සමුදාය හානි වී තිබූ අතර එය විවෘත කළ නොහැකි විය. LetterLoom හිස් දත්ත සමුදායක් සමඟ ආරම්භ විය; හානි වූ ගොනුව මෙහි ඇත: {0}</value>
+  </data>
 </root>

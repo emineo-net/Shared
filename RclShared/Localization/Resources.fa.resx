@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>سرویس مدل پاسخ غیرمنتظره‌ای فرستاد: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>دانلود لغو شد. دفعهٔ بعد از همان جایی که متوقف شد ادامه می‌یابد.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>نامهٔ پوششی تغییرات ذخیره‌نشده دارد. کنار گذاشته شوند؟</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>آگهی شغلی بسیار طولانی است و کوتاه شد تا در زمینهٔ مدل جا شود.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>این PDF متن قابل خواندن ندارد (احتمالاً تصویر اسکن‌شده است). لطفاً آن را باز کنید و متن آگهی را جای‌گذاری کنید.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>پایگاه دادهٔ LetterLoom آسیب دیده بود و باز نشد. LetterLoom با یک پایگاه دادهٔ خالی شروع شد؛ فایل آسیب‌دیده اینجاست: {0}</value>
+  </data>
 </root>

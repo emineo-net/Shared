@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Modelio paslauga atsiuntė netikėtą atsakymą: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Atsisiuntimas atšauktas. Kitą kartą jis bus tęsiamas nuo tos vietos, kur sustojo.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Motyvaciniame laiške yra neišsaugotų pakeitimų. Juos atmesti?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Darbo skelbimas labai ilgas ir buvo sutrumpintas, kad tilptų į modelio kontekstą.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF faile nėra skaitomo teksto (tikriausiai tai nuskenuotas vaizdas). Atidarykite jį ir įklijuokite skelbimo tekstą.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom duomenų bazė buvo sugadinta ir jos nepavyko atidaryti. LetterLoom paleista su tuščia duomenų baze; sugadintas failas yra čia: {0}</value>
+  </data>
 </root>

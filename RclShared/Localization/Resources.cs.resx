@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Služba modelu poslala neočekávanou odpověď: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Stahování bylo zrušeno. Příště bude pokračovat tam, kde skončilo.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Motivační dopis obsahuje neuložené změny. Zahodit je?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Inzerát je velmi dlouhý a byl zkrácen, aby se vešel do kontextu modelu.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF neobsahuje žádný čitelný text (pravděpodobně naskenovaný obrázek). Otevřete jej a vložte text inzerátu.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Databáze LetterLoom byla poškozená a nepodařilo se ji otevřít. LetterLoom se spustil s prázdnou databází; poškozený soubor je zde: {0}</value>
+  </data>
 </root>

@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>மாதிரிச் சேவை எதிர்பாராத பதிலை அனுப்பியது: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>பதிவிறக்கம் ரத்துசெய்யப்பட்டது. அடுத்த முறை நின்ற இடத்திலிருந்து தொடரும்.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>முகப்புக் கடிதத்தில் சேமிக்கப்படாத மாற்றங்கள் உள்ளன. அவற்றை நிராகரிக்கவா?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>வேலை விளம்பரம் மிக நீளமாக உள்ளதால் மாதிரியின் சூழலில் பொருந்த சுருக்கப்பட்டது.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF-இல் படிக்கக்கூடிய உரை இல்லை (பெரும்பாலும் ஸ்கேன் செய்த படம்). அதைத் திறந்து விளம்பர உரையை ஒட்டவும்.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom தரவுத்தளம் சேதமடைந்திருந்ததால் திறக்க முடியவில்லை. LetterLoom வெற்றுத் தரவுத்தளத்துடன் தொடங்கியது; சேதமடைந்த கோப்பு இங்கே உள்ளது: {0}</value>
+  </data>
 </root>

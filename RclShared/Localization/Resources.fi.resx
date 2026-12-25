@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Mallipalvelu lähetti odottamattoman vastauksen: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Lataus peruutettiin. Seuraavalla kerralla se jatkuu siitä, mihin se jäi.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Hakemuskirjeessä on tallentamattomia muutoksia. Hylätäänkö ne?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Työpaikkailmoitus on hyvin pitkä, ja sitä lyhennettiin, jotta se mahtuu mallin kontekstiin.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF-tiedostossa ei ole luettavaa tekstiä (todennäköisesti skannattu kuva). Avaa se ja liitä ilmoituksen teksti.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoomin tietokanta oli vioittunut, eikä sitä voitu avata. LetterLoom käynnistyi tyhjällä tietokannalla; vioittunut tiedosto on täällä: {0}</value>
+  </data>
 </root>

@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>మోడల్ సేవ ఊహించని ప్రతిస్పందనను పంపింది: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>డౌన్‌లోడ్ రద్దు చేయబడింది. తదుపరిసారి అది ఆగిన చోటు నుండి కొనసాగుతుంది.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>కవర్ లెటర్‌లో సేవ్ చేయని మార్పులు ఉన్నాయి. వాటిని విస్మరించాలా?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>ఉద్యోగ ప్రకటన చాలా పొడవుగా ఉంది, మోడల్ సందర్భంలో సరిపోయేలా దాన్ని కుదించారు.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDFలో చదవగలిగే టెక్స్ట్ లేదు (బహుశా స్కాన్ చేసిన చిత్రం). దయచేసి దాన్ని తెరిచి ప్రకటన టెక్స్ట్‌ను పేస్ట్ చేయండి.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom డేటాబేస్ పాడైంది, దాన్ని తెరవడం సాధ్యం కాలేదు. LetterLoom ఖాళీ డేటాబేస్‌తో ప్రారంభమైంది; పాడైన ఫైల్ ఇక్కడ ఉంది: {0}</value>
+  </data>
 </root>

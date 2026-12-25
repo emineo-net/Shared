@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Модель қызметі күтпеген жауап жіберді: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Жүктеп алу тоқтатылды. Келесі жолы ол тоқтаған жерінен жалғасады.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Ілеспе хатта сақталмаған өзгерістер бар. Оларды тастау керек пе?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Хабарландыру тым ұзын, сондықтан модель контекстіне сыюы үшін қысқартылды.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF ішінде оқылатын мәтін жоқ (мүмкін, сканерленген сурет). Оны ашып, хабарландыру мәтінін қойыңыз.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom дерекқоры зақымдалған және оны ашу мүмкін болмады. LetterLoom бос дерекқормен іске қосылды; зақымдалған файл мына жерде: {0}</value>
+  </data>
 </root>

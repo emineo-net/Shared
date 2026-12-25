@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Dịch vụ mô hình đã gửi phản hồi không mong muốn: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Đã hủy tải xuống. Lần sau sẽ tiếp tục từ chỗ đã dừng.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Thư xin việc có thay đổi chưa lưu. Bỏ các thay đổi này?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Tin tuyển dụng quá dài và đã được rút ngắn để vừa với ngữ cảnh của mô hình.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>Tệp PDF không có văn bản đọc được (có thể là ảnh quét). Vui lòng mở tệp và dán nội dung tin tuyển dụng.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Cơ sở dữ liệu LetterLoom bị hỏng và không thể mở. LetterLoom đã khởi động với cơ sở dữ liệu trống; tệp bị hỏng nằm ở đây: {0}</value>
+  </data>
 </root>

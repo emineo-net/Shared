@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Model xidməti gözlənilməz cavab göndərdi: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Endirmə ləğv edildi. Növbəti dəfə dayandığı yerdən davam edəcək.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Motivasiya məktubunda saxlanmamış dəyişikliklər var. Onlardan imtina edilsin?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>İş elanı çox uzundur və modelin kontekstinə sığması üçün qısaldıldı.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF oxuna bilən mətn ehtiva etmir (yəqin ki, skan edilmiş şəkildir). Onu açın və elan mətnini yapışdırın.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom verilənlər bazası zədələnmişdi və açıla bilmədi. LetterLoom boş verilənlər bazası ilə başladıldı; zədələnmiş fayl buradadır: {0}</value>
+  </data>
 </root>

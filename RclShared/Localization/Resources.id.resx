@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Layanan model mengirim respons yang tidak terduga: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Unduhan dibatalkan. Lain kali unduhan akan dilanjutkan dari titik terakhir.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Surat lamaran memiliki perubahan yang belum disimpan. Buang perubahan tersebut?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Iklan lowongan sangat panjang dan telah dipersingkat agar muat dalam konteks model.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF tidak berisi teks yang dapat dibaca (kemungkinan gambar hasil pindaian). Silakan buka dan tempel teks iklannya.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Basis data LetterLoom rusak dan tidak dapat dibuka. LetterLoom dimulai dengan basis data kosong; file yang rusak ada di sini: {0}</value>
+  </data>
 </root>

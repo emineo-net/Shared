@@ -6686,4 +6686,19 @@ value   : The object must be serialized into a byte array
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Сервис модели прислал неожиданный ответ: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Загрузка отменена. В следующий раз она продолжится с того места, где остановилась.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>В сопроводительном письме есть несохраненные изменения. Отменить их?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Текст вакансии очень длинный и был сокращен, чтобы поместиться в контекст модели.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF не содержит читаемого текста (вероятно, это отсканированное изображение). Откройте его и вставьте текст вакансии.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>База данных LetterLoom была повреждена и не может быть открыта. LetterLoom запущен с пустой базой данных; поврежденный файл находится здесь: {0}</value>
+  </data>
 </root>

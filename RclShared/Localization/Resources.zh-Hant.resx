@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>模型服務傳回了未預期的回應：{0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>下載已取消。下次會從中斷處繼續。</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>求職信有未儲存的變更。要捨棄這些變更嗎？</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>職位廣告過長，已縮短以符合模型的上下文。</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>此 PDF 不含可讀取的文字（可能是掃描影像）。請開啟它並貼上職位廣告文字。</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom 資料庫已損毀，無法開啟。LetterLoom 已使用空白資料庫啟動；損毀的檔案位於：{0}</value>
+  </data>
 </root>

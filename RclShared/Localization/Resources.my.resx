@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>မော်ဒယ်ဝန်ဆောင်မှုက မမျှော်လင့်ထားသော တုံ့ပြန်မှု ပေးပို့ခဲ့သည်- {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>ဒေါင်းလုဒ်ကို ပယ်ဖျက်လိုက်ပါပြီ။ နောက်တစ်ကြိမ်တွင် ရပ်ခဲ့သည့်နေရာမှ ဆက်လုပ်ပါမည်။</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>အလုပ်လျှောက်စာတွင် မသိမ်းဆည်းရသေးသော ပြောင်းလဲမှုများ ရှိသည်။ ၎င်းတို့ကို ပယ်မလား။</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>အလုပ်ခေါ်စာသည် အလွန်ရှည်သဖြင့် မော်ဒယ်၏ context တွင် ဆံ့စေရန် အတိုချုံ့ထားသည်။</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF တွင် ဖတ်၍ရသော စာသား မပါဝင်ပါ (စကင်ဖတ်ထားသော ပုံ ဖြစ်နိုင်သည်)။ ၎င်းကိုဖွင့်ပြီး အလုပ်ခေါ်စာ စာသားကို ကူးထည့်ပါ။</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>LetterLoom ဒေတာဘေ့စ် ပျက်စီးနေသဖြင့် ဖွင့်၍မရပါ။ LetterLoom ကို ဒေတာဘေ့စ်အလွတ်ဖြင့် စတင်ခဲ့သည်။ ပျက်စီးနေသော ဖိုင်သည် ဤနေရာတွင် ရှိသည်- {0}</value>
+  </data>
 </root>

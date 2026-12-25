@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Huduma ya modeli ilituma jibu lisilotarajiwa: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Upakuaji umeghairiwa. Wakati ujao utaendelea pale ulipoishia.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Barua ya maombi ina mabadiliko ambayo hayajahifadhiwa. Yatupwe?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Tangazo la kazi ni refu sana na limefupishwa ili litoshee katika muktadha wa modeli.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF haina maandishi yanayosomeka (huenda ni picha iliyochanganuliwa). Tafadhali ifungue na ubandike maandishi ya tangazo.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Hifadhidata ya LetterLoom iliharibika na haikuweza kufunguliwa. LetterLoom imeanza na hifadhidata tupu; faili iliyoharibika iko hapa: {0}</value>
+  </data>
 </root>

@@ -6697,4 +6697,19 @@
   <data name="The model service sent an unexpected response: {0}" xml:space="preserve">
     <value>Услугата на моделот испрати неочекуван одговор: {0}</value>
   </data>
+  <data name="Download cancelled. Next time it continues where it stopped." xml:space="preserve">
+    <value>Преземањето е откажано. Следниот пат ќе продолжи од местото каде што застана.</value>
+  </data>
+  <data name="The cover letter has unsaved changes. Discard them?" xml:space="preserve">
+    <value>Мотивациското писмо има незачувани промени. Да се отфрлат?</value>
+  </data>
+  <data name="The job ad is very long and was shortened to fit the model's context." xml:space="preserve">
+    <value>Огласот за работа е многу долг и е скратен за да се собере во контекстот на моделот.</value>
+  </data>
+  <data name="The PDF contains no readable text (probably a scanned image). Please open it and paste the ad text." xml:space="preserve">
+    <value>PDF-от не содржи читлив текст (веројатно скенирана слика). Отворете го и залепете го текстот на огласот.</value>
+  </data>
+  <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
+    <value>Базата на податоци на LetterLoom беше оштетена и не можеше да се отвори. LetterLoom започна со празна база на податоци; оштетената датотека е тука: {0}</value>
+  </data>
 </root>
