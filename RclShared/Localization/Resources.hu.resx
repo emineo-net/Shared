@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>vagy akár GPU nélkül is</value>
   </data>
-  <data name="4 languages">
-    <value>4 nyelv</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Motivációs levelek az álláshirdetés nyelvén</value>
-  </data>
   <data name="Page navigation">
     <value>Oldalnavigáció</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 perc</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 perc</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Automatikus önéletrajz-összevetés</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Letöltés és indítás</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Futtassa a Windows-telepítőt. A LetterLoomhoz .NET 11 szükséges (szükség esetén automatikusan települ).</value>
-  </data>
   <data name="Run setup wizard">
     <value>A beállítási varázsló futtatása</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Modellek beállítása</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>A helyi modellek automatikusan letöltődnek - vagy megadja saját API-végpontját.</value>
-  </data>
   <data name="Get started">
     <value>Kezdés</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Önéletrajz beszúrása, álláshirdetés beszúrása, motivációs levél generálása. Kész.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Erős számítógépekhez ajánlott</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB szabad lemezterület (a Qwen3 30B modellhez)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>A .NET 11 szükség esetén automatikusan települ. A helyi modellek dedikált GPU nélkül is futnak - csak lassabban. A maximális sebességhez gyengébb hardveren is használható API-végpont.</value>
-  </data>
   <data name="Local storage">
     <value>Helyi tárolás</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Minden adat (önéletrajz, motivációs levelek, beállítások) egy helyi SQLite-adatbázisban tárolódik az Ön számítógépén.</value>
   </data>
   <data name="Switch anytime">
     <value>Bármikor válthat</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Használhatom a licencet több számítógépen is?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Egy licenc érvényessége:</value>
-  </data>
-  <data name="one computer">
-    <value>egy számítógép</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Ha új számítógépre szeretné telepíteni a LetterLoomot, írjon nekünk itt:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- segítünk az átvitelben.</value>
   </data>
   <data name="Is there a refund?">
     <value>Van pénzvisszatérítés?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Tipp:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>A licencet egy számítógépen használhatja. Ha új számítógépre szeretné átvinni, írjon nekünk itt:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Hibaelhárítás</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Helyi AI vagy saját API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Licenc egy számítógépre</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 napos elállási jog</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>A hiányokra vonatkozó kérdések bővítik az önéletrajzát</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Helyi AI, ingyenes bétafelhő vagy saját API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 motivációs levél ingyen, utána egyszeri 39 EUR</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Rendszerezi a videóit</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Az epizódok, filmek, rövid videók, dokumentumfilmek és saját felvételek külön jelennek meg.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Felismeri a sorozatokat és filmeket</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Nyomja meg a Ctrl+K billentyűket, és keressen.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Nem kötelező: válasszon AI-modellt a Konfiguráció oldalon. Az alkalmazás így összetettebb kereséseket is megért, és több videót ismer fel. A keresés enélkül is működik.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Nincs internet azon a számítógépen? Futtatás előtt csomagolja ki az offline csomagot a telepítőfájl mellé.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Offline csomag letöltése</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Alapértelmezés szerint helyi.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Az arcfelismerés, a tartalomkeresés és a helynevek feldolgozása a számítógépén fut.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Online AI-modell, csak ha beállít egyet:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Hardver:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Egy helyi AI-modellhez legalább 16 GB memória és 10-20 GB szabad lemezterület szükséges. Némelyikhez megfelelő videokártya és a különálló Strata alkalmazás is kell. A Konfiguráció ellenőrzi a számítógépét, és megmutatja, mi felel meg.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>A felismerés hibázhat.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>A következő frissítéssel érkezik</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Az önéletrajz, az álláshirdetések és a motivációs levelek egy helyi SQLite-adatbázisban tárolódnak a merevlemezén. Nincs regisztráció és nincs telemetria. Ha az ingyenes felhőt használja, vagy saját API-t csatlakoztat, az önéletrajzot és az álláshirdetést az alkalmazás elküldi az adott AI-szolgáltatónak.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>angol, orosz, arab és hagyományos kínai</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Elemzés a számítógépén - felhőfiók és előfizetés nélkül</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>angol, német, olasz, orosz, arab és kínai (hagyományos)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Árak - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (1809-es verzió) vagy újabb - semmi sem törlődik az Ön megerősítése nélkül</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Fájljai az Ön irányítása alatt maradnak.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Az alkalmazás soha nem helyezi át, nem nevezi át és nem szerkeszti őket. Csak azokat a fájlokat törli, amelyeket Ön megjelöl és megerősít, és először a Lomtárba helyezi őket.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Személy megjelenítése</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>A LetterLoom adatbázisa sérült volt, és nem lehetett megnyitni. A LetterLoom üres adatbázissal indult; a sérült fájl itt található: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Választható: nyissa meg az AI és modellek oldalt, és válasszon egy AI-modellt. Az alkalmazás ekkor hosszabb kereséseket is megért, és több videót ismer fel. A keresés nélküle is működik.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Nincs internet azon a gépen? Csomagolja ki az offline csomagot, és tegye a benne lévő offline mappát a telepítőfájl mellé, mielőtt elindítja. A telepítő ekkor felajánlja az AI-összetevők másolását.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>A fájljai soha nem változnak meg.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>A neveket, csillagokat és címkéket az alkalmazás a saját médiatárában tárolja. Csak azokat a fájlokat törli, amelyeket Ön megjelölt és megerősített, és a Lomtárba helyezi őket. Ha egy meghajtón nincs Lomtár, előbb újra rákérdez.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Egy helyi AI-modellnek legalább 16 GB memória és 10 GB szabad lemezterület kell. Némelyikhez megfelelő videokártya és a különálló Strata alkalmazás is szükséges. Az AI és modellek oldal ellenőrzi a számítógépét, és megmutatja, mi illik hozzá.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>mintegy 80 nyelv</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Mintegy 80 nyelv</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>a felülethez – levelek a hirdetés nyelvén</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 perc</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Futtassa a telepítőt, vagy indítsa el a hordozható verziót. Minden benne van, amire az alkalmazásnak szüksége van.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Külön GPU nélkül is futnak a helyi modellek – csak lassabban. A legnagyobb sebességhez egy API-végpont gyengébb hardveren is működik.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Az önéletrajz, az álláshirdetések és a motivációs levelek egy helyi SQLite-adatbázisban tárolódnak a merevlemezén. Regisztrációra nincs szükség. Naponta egyszer a LetterLoom megkérdezi a termék weboldalát, van-e új verzió; Önről nem küld adatot, és ezt a Beállításokban kikapcsolhatja. Ha az ingyenes felhőt használja, vagy saját API-t csatlakoztat, az önéletrajz és az álláshirdetés ehhez az AI-szolgáltatóhoz kerül.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Igen. Egy licenc egy felhasználóra szól, és a LetterLoomot minden olyan eszközre telepítheti, amely az Ön rendelkezése alatt áll. A licenckulcsot nem adhatja tovább másoknak.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>A licenc egy felhasználóra szól. Minden olyan eszközön aktiválhatja, amely az Ön rendelkezése alatt áll, például egy új számítógépen.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Helyi AI, ingyenes felhőpróba vagy saját API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Az epizódok, filmek, rövid videók, dokumentumfilmek, VR 180/360 felvételek és saját felvételei külön maradnak.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Elolvassa a fotókon lévő szöveget</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Keressen blokkokat, táblákat, jegyeket és képernyőképeket a rajtuk lévő szöveg alapján. Az alkalmazás albumokat is javasol törzsvásárlói kártyákhoz, jegyekhez és blokkokhoz. Ehhez egy kb. 48 MB-os választható letöltés szükséges.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Megmutatja fotóit a világtérképen</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Töltse le a térképet egyszer (kb. 190 MB), és használja internet nélkül. Állítsa be kézzel a GPS nélküli fotók helyét, és nézze meg, mi készült a közelben.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Rendrakás és a legjobb képek bemutatása</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Az értékeléseket, címkéket és albumokat az alkalmazás a saját médiatárában tárolja. A fájljai változatlanok maradnak.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Megtalálja a duplikátumokat</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Az alkalmazás megtalálja a duplikátumokat, és javasolja, melyik fájlt tartsa meg. Az Ön megerősítése nélkül semmit sem töröl.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Csillagok, szívek és címkék</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Értékelje fotóit és videóit, és állítson össze albumokat kézzel vagy szabályok alapján.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Diavetítés és lejátszási listák</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Indítson teljes képernyős diavetítést zenével, vagy hozzon létre lejátszási listákat a videolejátszójához.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Kijelölés másolása</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Másolja a kijelölt fotókat egy mappába, például egy digitális képkerethez.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Ha elemzés közben bezárja az ablakot, az alkalmazás tovább dolgozik az értesítési területen, a Windows órája mellett.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Az arcfelismerés, a tartalom szerinti keresés, a helynevek és a fotókon lévő szöveg az Ön számítógépén fut. A felismert személyi igazolványok és bankkártyák szövege nem tárolódik, a számla- és kártyaszámokat pedig kitakarja. A szövegolvasást a beállításokban kikapcsolhatja.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Frissítések:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Naponta egyszer az alkalmazás megkérdezi a termék weboldalát a legújabb verzióról. Nem küld adatot Önről vagy a médiatáráról, és semmit sem telepít az Ön hozzájárulása nélkül. Ezt a Beállításokban kikapcsolhatja.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Biztonsági mentések:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Az alkalmazás naponta egyszer lemásolja a médiatárát, és megtartja az utolsó 3 másolatot. A visszaálláshoz válasszon egy másolatot a Beállítások → A médiatár biztonsági mentései helyen, és indítsa újra az alkalmazást.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Kitölti az önéletrajz hiányait</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Rövid kérdések a hiányzó készségekről kiegészítik az önéletrajzát. Bármilyen nyelven válaszolhat.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Egy helyre gyűjti az állásokat</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Adjon hozzá egyszerre több álláslinket. Írjon állásonként egy levelet, vagy a sorban álló összes levelet egy menetben.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Importálja az önéletrajzát</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Töltse be az önéletrajzát PDF-, DOCX- vagy TXT-fájlból. Az AI átlátható szerkezetbe rendezi.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Beilleszt egy német nyelvű álláshirdetést backend-fejlesztői pozícióra. A LetterLoom ezt válaszolja:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Részleges egyezés. Hiányzó készségek: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Az Önéletrajz oldalon válaszol egy rövid kérdésre („Két év Kubernetes az utolsó munkahelyemen”), és hozzáadja a választ az önéletrajzához. Az Állások oldalra visszatérve a Motivációs levél létrehozása gombra kattint, és egy német nyelvű levelet kap, amely megnevezi a pozíciót, átveszi a hirdetés követelményeit, és az Ön nevével, e-mail-címével és városával van aláírva.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Az alkalmazásban kattintson az álláshirdetés melletti Ingyenes próba gombra, hogy a felhőn keresztül hozzon létre levelet.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>A helyi modellek automatikusan letöltődnek (10–20 GB); ezután az oldalsávon elindítja a motort. Vagy megadja a saját API-végpontját.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Az aláíráshoz adja meg nevét, e-mail-címét és városát a Beállítások → Személyes adatok helyen. Ezután adja hozzá az önéletrajzát és egy álláshirdetést, és hozza létre a motivációs levelet.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Minden adat (önéletrajz, motivációs levelek, beállítások) egy helyi SQLite-adatbázisban tárolódik a számítógépén. A hordozható verzió mindent a programfájl mellett tárol.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Mi a teendő, ha egy állásportál nem olvasható be?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Egyes állásportálok, például a LinkedIn, letiltják az automatikus beolvasást. A LetterLoom jelzi, ha ez történik. Nyissa meg a hirdetést a böngészőben, másolja ki a szöveget, és használja az Álláshirdetés beillesztése funkciót.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Indítsa el a LetterLoom alkalmazást, és válassza a Licenc lehetőséget az oldalsávon.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Keresse meg a beérkező levelek között az e-mailünket a licenckulccsal.</value>
+	</data>
 </root>

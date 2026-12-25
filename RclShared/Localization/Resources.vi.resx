@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>hoặc thậm chí không cần GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 ngôn ngữ</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Thư xin việc bằng ngôn ngữ của tin tuyển dụng</value>
-  </data>
   <data name="Page navigation">
     <value>Điều hướng trang</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 phút</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 phút</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Tự động đối chiếu CV</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Tải xuống và khởi động</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Chạy trình cài đặt Windows. LetterLoom cần .NET 11 (tự động cài đặt nếu cần).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Chạy trình hướng dẫn thiết lập</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Cấu hình mô hình</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Các mô hình cục bộ được tải tự động - hoặc bạn cung cấp endpoint API của mình.</value>
-  </data>
   <data name="Get started">
     <value>Bắt đầu sử dụng</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Chèn CV, chèn tin tuyển dụng, tạo thư xin việc. Xong.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Đề xuất cho PC mạnh</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB dung lượng ổ đĩa trống (cho Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 được cài đặt tự động nếu cần. Không có GPU rời, các mô hình cục bộ vẫn chạy - chỉ chậm hơn. Để đạt tốc độ tối đa, endpoint API cũng hoạt động trên phần cứng yếu hơn.</value>
-  </data>
   <data name="Local storage">
     <value>Lưu trữ cục bộ</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Mọi dữ liệu (CV, thư xin việc, cài đặt) được lưu trong cơ sở dữ liệu SQLite cục bộ trên PC của bạn.</value>
   </data>
   <data name="Switch anytime">
     <value>Chuyển đổi bất cứ lúc nào</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Tôi có thể dùng giấy phép trên nhiều PC không?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Mỗi giấy phép có hiệu lực cho</value>
-  </data>
-  <data name="one computer">
-    <value>một máy tính</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Nếu bạn muốn cài LetterLoom trên PC mới, hãy viết cho chúng tôi qua</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- chúng tôi sẽ hỗ trợ việc chuyển giấy phép.</value>
   </data>
   <data name="Is there a refund?">
     <value>Có được hoàn tiền không?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Mẹo:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Bạn có thể dùng giấy phép trên một PC. Nếu muốn chuyển sang máy tính mới, hãy liên hệ với chúng tôi qua</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Khắc phục sự cố</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>AI cục bộ hoặc API của riêng bạn</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Giấy phép cho một PC</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Quyền rút khỏi hợp đồng trong 14 ngày</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Các câu hỏi về thiếu sót giúp mở rộng CV của bạn</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>AI cục bộ, đám mây beta miễn phí hoặc API của riêng bạn</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>Miễn phí 5 thư xin việc, sau đó 39 EUR trả một lần</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Sắp xếp video của bạn</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Tập phim, phim lẻ, video ngắn, phim tài liệu và video tự quay được tách riêng.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Nhận dạng phim bộ và phim lẻ</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Nhấn Ctrl+K và tìm kiếm.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Tùy chọn: chọn một mô hình AI trong Thiết lập. Khi đó ứng dụng hiểu được các tìm kiếm phức tạp hơn và nhận dạng được nhiều video hơn. Không có mô hình, tìm kiếm vẫn hoạt động.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>PC đó không có internet? Hãy giải nén gói ngoại tuyến bên cạnh tệp cài đặt trước khi chạy.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Tải gói ngoại tuyến</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Mặc định là cục bộ.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Nhận diện khuôn mặt, tìm kiếm nội dung và tên địa điểm chạy trên PC của bạn.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Mô hình AI trực tuyến, chỉ khi bạn thiết lập:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Phần cứng:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Mô hình AI cục bộ cần ít nhất 16 GB bộ nhớ và 10-20 GB dung lượng ổ đĩa trống. Một số mô hình còn cần card đồ họa phù hợp và ứng dụng Strata riêng. Phần Thiết lập kiểm tra PC của bạn và cho biết lựa chọn phù hợp.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Nhận dạng có thể sai.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Sẽ có trong bản cập nhật tiếp theo</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, tin tuyển dụng và thư xin việc được lưu trong cơ sở dữ liệu SQLite cục bộ trên ổ cứng của bạn. Không cần đăng ký và không có thu thập dữ liệu từ xa. Nếu bạn dùng đám mây miễn phí hoặc kết nối API của mình, CV và tin tuyển dụng sẽ được gửi đến nhà cung cấp AI đó.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>tiếng Anh, tiếng Nga, tiếng Ả Rập và tiếng Trung phồn thể</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Phân tích trên PC của bạn - không tài khoản đám mây, không thuê bao</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>tiếng Anh, tiếng Đức, tiếng Ý, tiếng Nga, tiếng Ả Rập và tiếng Trung (phồn thể)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Bảng giá - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (phiên bản 1809) trở lên - không có gì bị xóa nếu bạn không xác nhận</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Bạn luôn kiểm soát tệp của mình.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Ứng dụng không bao giờ di chuyển, đổi tên hay chỉnh sửa tệp. Ứng dụng chỉ xóa những tệp bạn đánh dấu và xác nhận, và chuyển chúng vào Thùng rác trước.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Hiện người này</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Cơ sở dữ liệu LetterLoom bị hỏng và không thể mở. LetterLoom đã khởi động với cơ sở dữ liệu trống; tệp bị hỏng nằm ở đây: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Khởi động LetterLoom và chọn Giấy phép ở thanh bên.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Kiểm tra hộp thư đến để tìm email từ chúng tôi có khóa giấy phép của bạn.</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Tùy chọn: mở AI và mô hình rồi chọn một mô hình AI. Khi đó ứng dụng hiểu được các tìm kiếm dài hơn và nhận ra nhiều video hơn. Tìm kiếm vẫn hoạt động khi không có mô hình.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Máy tính đó không có Internet? Giải nén gói ngoại tuyến và đặt thư mục offline của gói cạnh tệp cài đặt trước khi chạy. Trình cài đặt sẽ đề nghị sao chép các thành phần AI.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Tệp của bạn không bao giờ bị thay đổi.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Tên, sao và thẻ được lưu trong thư viện riêng của ứng dụng. Ứng dụng chỉ xóa các tệp bạn đã đánh dấu và xác nhận, và chuyển chúng vào Thùng rác. Nếu ổ đĩa không có Thùng rác, ứng dụng sẽ hỏi lại trước.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Mô hình AI cục bộ cần ít nhất 16 GB bộ nhớ và 10 GB dung lượng đĩa trống. Một số mô hình còn cần card đồ họa phù hợp và ứng dụng Strata riêng. Trang AI và mô hình kiểm tra máy tính của bạn và cho biết lựa chọn phù hợp.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>khoảng 80 ngôn ngữ</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Khoảng 80 ngôn ngữ</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>cho giao diện – thư viết bằng ngôn ngữ của tin tuyển dụng</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 phút</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Chạy trình cài đặt hoặc khởi động phiên bản di động. Mọi thứ ứng dụng cần đều đã có sẵn.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Không có card đồ họa rời, các mô hình cục bộ vẫn chạy – chỉ chậm hơn. Để có tốc độ tối đa, endpoint API cũng chạy được trên phần cứng yếu hơn.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, tin tuyển dụng và thư xin việc được lưu trong cơ sở dữ liệu SQLite cục bộ trên ổ cứng của bạn. Không cần đăng ký. Mỗi ngày một lần, LetterLoom hỏi trang web sản phẩm về phiên bản mới; không gửi dữ liệu nào về bạn, và bạn có thể tắt tính năng này trong Cài đặt. Nếu bạn dùng đám mây miễn phí hoặc kết nối API của riêng mình, CV và tin tuyển dụng sẽ được gửi đến nhà cung cấp AI đó.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Có. Một giấy phép dành cho một người dùng, và bạn có thể cài LetterLoom trên mọi thiết bị do bạn quản lý. Bạn không được chuyển khóa giấy phép cho người khác.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Giấy phép dành cho một người dùng. Bạn có thể kích hoạt trên mọi thiết bị do bạn quản lý, ví dụ trên một máy tính mới.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>AI cục bộ, dùng thử đám mây miễn phí hoặc API của riêng bạn</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Tập phim, phim lẻ, video ngắn, phim tài liệu, VR 180/360 và các bản ghi của riêng bạn được tách riêng.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Đọc chữ trong ảnh</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Tìm hóa đơn, biển hiệu, vé và ảnh chụp màn hình theo chữ trên đó. Ứng dụng cũng đề xuất album cho thẻ thành viên, vé và hóa đơn. Cần tải thêm tùy chọn khoảng 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Hiển thị ảnh của bạn trên bản đồ thế giới</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Tải bản đồ một lần (khoảng 190 MB) và dùng không cần Internet. Tự đặt vị trí cho ảnh không có GPS và xem những gì được chụp gần đó.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Dọn dẹp và khoe những bức ảnh đẹp nhất</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Đánh giá, thẻ và album được lưu trong thư viện riêng của ứng dụng. Tệp của bạn giữ nguyên.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Tìm bản trùng lặp</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Ứng dụng tìm bản trùng lặp và gợi ý nên giữ tệp nào. Ứng dụng không xóa gì khi chưa có xác nhận của bạn.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Sao, tim và thẻ</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Đánh giá ảnh và video, rồi tạo album thủ công hoặc theo quy tắc.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Trình chiếu và danh sách phát</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Phát trình chiếu toàn màn hình kèm nhạc, hoặc tạo danh sách phát cho trình phát video của bạn.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Sao chép mục đã chọn</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Sao chép ảnh đã chọn vào một thư mục, ví dụ cho khung ảnh kỹ thuật số.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Nếu bạn đóng cửa sổ trong khi phân tích, ứng dụng vẫn tiếp tục chạy trong vùng thông báo cạnh đồng hồ Windows.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Nhận dạng khuôn mặt, tìm kiếm theo nội dung, tên địa điểm và chữ trong ảnh đều chạy trên máy tính của bạn. Chữ của giấy tờ tùy thân và thẻ ngân hàng được nhận dạng không được lưu, số tài khoản và số thẻ được bôi đen. Bạn có thể tắt đọc chữ trong cài đặt.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Cập nhật:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Mỗi ngày một lần, ứng dụng hỏi trang web sản phẩm về phiên bản mới nhất. Ứng dụng không gửi dữ liệu nào về bạn hay thư viện của bạn và không cài đặt gì khi chưa có sự đồng ý của bạn. Bạn có thể tắt tính năng này trong Cài đặt.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Sao lưu:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Ứng dụng sao chép thư viện mỗi ngày một lần và giữ 3 bản gần nhất. Để quay lại, chọn một bản trong Cài đặt → Bản sao lưu thư viện rồi khởi động lại ứng dụng.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Lấp chỗ trống trong CV</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Các câu hỏi ngắn về kỹ năng còn thiếu giúp bổ sung CV của bạn. Bạn có thể trả lời bằng bất kỳ ngôn ngữ nào.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Gom việc làm về một chỗ</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Thêm nhiều liên kết việc làm cùng lúc. Viết mỗi việc một thư, hoặc viết tất cả thư trong hàng đợi một lượt.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Nhập CV của bạn</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Tải CV từ PDF, DOCX hoặc TXT. AI sắp xếp lại thành cấu trúc gọn gàng.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Bạn dán một tin tuyển dụng tiếng Đức cho vị trí lập trình viên backend. LetterLoom trả lời:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Phù hợp một phần. Kỹ năng còn thiếu: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Trên trang CV, bạn trả lời một câu hỏi ngắn ("Hai năm Kubernetes ở nơi làm việc gần nhất") và thêm vào CV. Quay lại Việc làm, bạn bấm Tạo thư xin việc và nhận được một bức thư tiếng Đức nêu đúng vị trí, đáp ứng các yêu cầu trong tin và được ký bằng tên, email và thành phố của bạn.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Trong ứng dụng, bấm Dùng thử miễn phí bên cạnh tin tuyển dụng để tạo thư qua đám mây.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Các mô hình cục bộ được tải tự động (10–20 GB); sau đó bạn khởi động engine ở thanh bên. Hoặc nhập endpoint API của riêng bạn.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Nhập tên, email và thành phố cho chữ ký trong Cài đặt → Dữ liệu cá nhân. Sau đó thêm CV và tin tuyển dụng rồi tạo thư xin việc.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Mọi dữ liệu (CV, thư xin việc, cài đặt) được lưu trong cơ sở dữ liệu SQLite cục bộ trên máy tính của bạn. Phiên bản di động lưu mọi thứ cạnh tệp chương trình.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Nếu không đọc được một trang tuyển dụng thì sao?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Một số trang tuyển dụng, ví dụ LinkedIn, chặn việc đọc tự động. LetterLoom sẽ báo cho bạn khi điều đó xảy ra. Mở tin trong trình duyệt, sao chép văn bản rồi dùng Dán tin tuyển dụng.</value>
   </data>
 </root>

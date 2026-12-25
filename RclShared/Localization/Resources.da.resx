@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>eller endda uden GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 sprog</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Ansøgninger på jobbets sprog</value>
-  </data>
   <data name="Page navigation">
     <value>Sidenavigation</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 min.</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 min.</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Automatisk CV-sammenligning</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Download og start</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Kør Windows-installationsprogrammet. LetterLoom kræver .NET 11 (installeres automatisk efter behov).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Kør opsætningsguiden</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Konfigurér modeller</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Lokale modeller downloades automatisk - eller du angiver dit API-endpoint.</value>
-  </data>
   <data name="Get started">
     <value>Kom i gang</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Indsæt CV, indsæt jobopslag, generér ansøgning. Færdig.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Anbefales til kraftige pc'er</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB ledig diskplads (til Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 installeres automatisk efter behov. De lokale modeller kører også uden dedikeret GPU - bare langsommere. Vil du have maksimal hastighed, fungerer et API-endpoint også på svagere hardware.</value>
-  </data>
   <data name="Local storage">
     <value>Lokal lagring</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Alle data (CV, ansøgninger, indstillinger) gemmes i en lokal SQLite-database på din pc.</value>
   </data>
   <data name="Switch anytime">
     <value>Skift når som helst</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Kan jeg bruge licensen på flere pc'er?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>En licens gælder for</value>
-  </data>
-  <data name="one computer">
-    <value>én computer</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Hvis du vil installere LetterLoom på en ny pc, kan du skrive til os via</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- så hjælper vi med flytningen.</value>
   </data>
   <data name="Is there a refund?">
     <value>Kan jeg få pengene tilbage?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Tip:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Du kan bruge licensen på én pc. Hvis du vil flytte den til en ny computer, kan du kontakte os via</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Fejlfinding</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Lokal AI eller dit eget API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Licens til én pc</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 dages fortrydelsesret</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Spørgsmål om mangler udvider dit CV</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Lokal AI, gratis beta-cloud eller dit eget API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 ansøgninger gratis, derefter 39 EUR én gang</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Sorterer dine videoer</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Afsnit, film, korte videoer, dokumentarer og dine egne optagelser holdes adskilt.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Genkender serier og film</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Tryk på Ctrl+K, og søg.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Valgfrit: Vælg en AI-model under Opsætning. Appen forstår så mere komplekse søgninger og genkender flere videoer. Søgningen fungerer også uden.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Intet internet på pc'en? Pak offlinepakken ud ved siden af installationsfilen, før du kører den.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Download offlinepakke</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Lokalt som standard.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Ansigtsgenkendelse, indholdssøgning og stednavne kører på din pc.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Online AI-model, kun hvis du konfigurerer en:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Hardware:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>En lokal AI-model kræver mindst 16 GB hukommelse og 10-20 GB ledig diskplads. Nogle kræver også et egnet grafikkort og den separate Strata-app. Opsætningen kontrollerer din pc og viser, hvad der passer.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Genkendelsen laver fejl.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Kommer med næste opdatering</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, jobopslag og ansøgninger gemmes i en lokal SQLite-database på din harddisk. Der er ingen registrering og ingen telemetri. Hvis du bruger den gratis cloud eller tilslutter dit eget API, sendes CV'et og jobopslaget til den pågældende AI-udbyder.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>engelsk, russisk, arabisk og traditionelt kinesisk</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Analyseret på din pc - ingen cloudkonto, intet abonnement</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>engelsk, tysk, italiensk, russisk, arabisk og kinesisk (traditionelt)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Priser - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (version 1809) eller nyere - intet slettes uden din bekræftelse</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Du har kontrollen over dine filer.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Appen flytter, omdøber eller redigerer dem aldrig. Den sletter kun filer, som du markerer og bekræfter, og flytter dem først til papirkurven.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Vis person</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom-databasen var beskadiget og kunne ikke åbnes. LetterLoom er startet med en tom database; den beskadigede fil ligger her: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Valgfrit: Åbn AI og modeller, og vælg en AI-model. Appen forstår så længere søgninger og genkender flere videoer. Søgningen virker også uden.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Ingen internet på den pc? Pak offlinepakken ud, og læg dens mappe offline ved siden af installationsfilen, før du kører den. Installationen tilbyder så at kopiere AI-komponenterne.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Dine filer bliver aldrig ændret.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Navne, stjerner og tags gemmes i appens eget bibliotek. Appen sletter kun filer, som du har markeret og bekræftet, og flytter dem til papirkurven. Hvis et drev ikke har nogen, spørger den først igen.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>En lokal AI-model kræver mindst 16 GB hukommelse og 10 GB ledig diskplads. Nogle kræver også et passende grafikkort og den separate app Strata. Siden AI og modeller tjekker din pc og viser, hvad der passer.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>omkring 80 sprog</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Omkring 80 sprog</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>til brugerfladen – ansøgninger på jobopslagets sprog</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 min.</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Kør installationsprogrammet, eller start den bærbare version. Alt, hvad appen skal bruge, er med.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Uden et dedikeret grafikkort kører de lokale modeller også – bare langsommere. For maksimal hastighed virker et API-endpoint også på svagere hardware.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, jobopslag og ansøgninger gemmes i en lokal SQLite-database på din harddisk. Der kræves ingen registrering. En gang om dagen spørger LetterLoom produktwebstedet efter en ny version; der sendes ingen data om dig, og du kan slå det fra i Indstillinger. Hvis du bruger den gratis sky eller tilslutter dit eget API, sendes CV og jobopslag til den AI-udbyder.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Ja. En licens gælder for én bruger, og du må installere LetterLoom på alle enheder, du selv råder over. Du må ikke give licensnøglen videre til andre.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Licensen gælder for én bruger. Du kan aktivere den på alle enheder, du selv råder over, for eksempel på en ny pc.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Lokal AI, gratis skyprøve eller dit eget API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Afsnit, film, korte videoer, dokumentarer, VR 180/360 og dine egne optagelser holdes adskilt.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Læser tekst i fotos</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Søg i kvitteringer, skilte, billetter og skærmbilleder efter teksten på dem. Appen foreslår også albummer til kundekort, billetter og kvitteringer. Det kræver en valgfri download på cirka 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Viser dine fotos på et verdenskort</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Download kortet én gang (cirka 190 MB), og brug det uden internet. Angiv stedet for fotos uden GPS manuelt, og se, hvad der er taget i nærheden.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Ryd op, og vis dine bedste billeder</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Bedømmelser, tags og albummer gemmes i appens eget bibliotek. Dine filer forbliver, som de er.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Finder dubletter</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Appen finder dubletter og foreslår, hvilken fil du skal beholde. Den sletter intet uden din bekræftelse.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Stjerner, hjerter og tags</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Bedøm dine fotos og videoer, og opret albummer manuelt eller efter regler.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Diasshow og afspilningslister</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Afspil et diasshow i fuld skærm med musik, eller opret afspilningslister til din videoafspiller.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Kopiér et udvalg</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Kopiér valgte fotos til en mappe, for eksempel til en digital fotoramme.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Hvis du lukker vinduet under en analyse, arbejder appen videre i meddelelsesområdet ved siden af Windows-uret.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Ansigtsgenkendelse, indholdssøgning, stednavne og tekst i fotos kører på din pc. Teksten fra genkendte id-kort og bankkort gemmes ikke, og konto- og kortnumre sløres. Du kan slå læsning af tekst fra i indstillingerne.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Opdateringer:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>En gang om dagen spørger appen produktwebstedet efter den nyeste version. Den sender ingen data om dig eller dit bibliotek og installerer intet uden dit samtykke. Du kan slå det fra i Indstillinger.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Sikkerhedskopier:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Appen kopierer sit bibliotek en gang om dagen og beholder de seneste 3 kopier. For at gå tilbage skal du vælge en kopi under Indstillinger → Sikkerhedskopier af biblioteket og genstarte appen.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Lukker huller i dit CV</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Korte spørgsmål om manglende kompetencer udvider dit CV. Du kan svare på ethvert sprog.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Samler job ét sted</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Tilføj flere joblinks på én gang. Skriv én ansøgning pr. job eller alle ansøgningerne i køen i ét hug.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Importerer dit CV</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Indlæs dit CV fra PDF, DOCX eller TXT. AI'en giver det en overskuelig struktur.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Du indsætter et tysk jobopslag til en backend-udvikler. LetterLoom svarer:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Delvis overensstemmelse. Manglende kompetencer: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>På siden CV besvarer du ét kort spørgsmål ('To års Kubernetes hos min sidste arbejdsgiver') og tilføjer svaret til dit CV. Tilbage på Stillinger klikker du på Opret ansøgning og får en tysk ansøgning, der nævner stillingen, tager kravene fra opslaget op og er underskrevet med dit navn, din e-mail og din by.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Klik i appen på Gratis prøve ved siden af et jobopslag for at oprette en ansøgning via skyen.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Lokale modeller downloades automatisk (10–20 GB); derefter starter du motoren i sidepanelet. Eller du angiver dit eget API-endpoint.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Angiv dit navn, din e-mail og din by under Indstillinger → Personlige oplysninger til underskriften. Tilføj derefter dit CV og et jobopslag, og opret ansøgningen.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Alle data (CV, ansøgninger, indstillinger) gemmes i en lokal SQLite-database på din pc. Den bærbare version gemmer alt ved siden af programfilen.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Hvad gør jeg, hvis et jobwebsted ikke kan læses?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Nogle jobwebsteder, for eksempel LinkedIn, blokerer automatisk læsning. LetterLoom fortæller dig, når det sker. Åbn opslaget i din browser, kopiér teksten, og brug Indsæt jobopslag.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Start LetterLoom, og vælg Licens i sidepanelet.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Kig i din indbakke efter en e-mail fra os med din licensnøgle.</value>
+	</data>
 </root>

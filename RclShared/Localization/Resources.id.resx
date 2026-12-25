@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>atau bahkan tanpa GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 bahasa</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Surat lamaran dalam bahasa lowongan</value>
-  </data>
   <data name="Page navigation">
     <value>Navigasi halaman</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 menit</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 menit</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Pencocokan CV otomatis</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Unduh dan mulai</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Jalankan penginstal Windows. LetterLoom memerlukan .NET 11 (dipasang otomatis jika perlu).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Jalankan asisten penyiapan</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Konfigurasi model</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Model lokal diunduh otomatis - atau Anda memberikan endpoint API sendiri.</value>
-  </data>
   <data name="Get started">
     <value>Mulai pakai</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Masukkan CV, masukkan iklan lowongan, buat surat lamaran. Selesai.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Direkomendasikan untuk PC yang kuat</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>Ruang disk kosong 20 GB (untuk Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 dipasang otomatis jika perlu. Tanpa GPU khusus, model lokal tetap berjalan - hanya lebih lambat. Untuk kecepatan maksimal, endpoint API juga berfungsi di perangkat keras yang lebih lemah.</value>
-  </data>
   <data name="Local storage">
     <value>Penyimpanan lokal</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Semua data (CV, surat lamaran, pengaturan) disimpan dalam database SQLite lokal di PC Anda.</value>
   </data>
   <data name="Switch anytime">
     <value>Beralih kapan saja</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Bisakah lisensi digunakan di beberapa PC?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Satu lisensi berlaku untuk</value>
-  </data>
-  <data name="one computer">
-    <value>satu komputer</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Jika ingin memasang LetterLoom di PC baru, hubungi kami lewat</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- kami akan membantu pemindahannya.</value>
   </data>
   <data name="Is there a refund?">
     <value>Apakah ada pengembalian dana?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Tip:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Lisensi dapat digunakan di satu PC. Jika ingin memindahkannya ke komputer baru, hubungi kami lewat</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Pemecahan masalah</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>AI lokal atau API sendiri</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Lisensi untuk satu PC</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Hak pembatalan 14 hari</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Pertanyaan kesenjangan melengkapi CV Anda</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>AI lokal, cloud beta gratis, atau API sendiri</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 surat lamaran gratis, lalu EUR 39 sekali bayar</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Menyortir video Anda</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Episode, film, video pendek, dokumenter, dan rekaman Anda sendiri dipisahkan.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Mengenali serial dan film</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Tekan Ctrl+K lalu cari.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Opsional: pilih model AI di Penyiapan. Aplikasi lalu memahami pencarian yang lebih rumit dan mengenali lebih banyak video. Pencarian tetap berfungsi tanpanya.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>PC tersebut tidak punya internet? Ekstrak paket offline di samping file penyiapan sebelum menjalankannya.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Unduh paket offline</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Lokal secara bawaan.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Pengenalan wajah, pencarian isi, dan nama tempat berjalan di PC Anda.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Model AI online, hanya jika Anda menyiapkannya:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Perangkat keras:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Model AI lokal memerlukan setidaknya memori 16 GB dan ruang disk kosong 10-20 GB. Sebagian juga memerlukan kartu grafis yang sesuai dan aplikasi Strata terpisah. Penyiapan memeriksa PC Anda dan menampilkan yang cocok.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Pengenalan bisa keliru.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Hadir di pembaruan berikutnya</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, iklan lowongan, dan surat lamaran disimpan dalam database SQLite lokal di hard drive Anda. Tidak ada pendaftaran dan tidak ada telemetri. Jika Anda memakai cloud gratis atau menghubungkan API sendiri, CV dan iklan lowongan dikirim ke penyedia AI tersebut.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Inggris, Rusia, Arab, dan Tionghoa Tradisional</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Dianalisis di PC Anda - tanpa akun cloud, tanpa langganan</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Inggris, Jerman, Italia, Rusia, Arab, dan Tionghoa (Tradisional)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Harga - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (versi 1809) atau lebih baru - tidak ada yang dihapus tanpa konfirmasi Anda</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Anda tetap memegang kendali atas file Anda.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Aplikasi tidak pernah memindahkan, mengganti nama, atau mengedit file. Aplikasi hanya menghapus file yang Anda tandai dan konfirmasi, dan memindahkannya ke Recycle Bin terlebih dahulu.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Tampilkan orang</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Basis data LetterLoom rusak dan tidak dapat dibuka. LetterLoom dimulai dengan basis data kosong; file yang rusak ada di sini: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Mulai LetterLoom dan pilih Lisensi di bilah samping.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Periksa kotak masuk Anda untuk email dari kami berisi kunci lisensi.</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Opsional: buka AI dan model lalu pilih model AI. Aplikasi kemudian memahami pencarian yang lebih panjang dan mengenali lebih banyak video. Pencarian tetap berfungsi tanpanya.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>PC itu tidak punya internet? Ekstrak paket offline dan letakkan folder offline-nya di samping file penyiapan sebelum menjalankannya. Penyiapan lalu menawarkan untuk menyalin komponen AI.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>File Anda tidak pernah diubah.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Nama, bintang, dan tag disimpan di pustaka milik aplikasi sendiri. Aplikasi hanya menghapus file yang Anda tandai dan konfirmasi, lalu memindahkannya ke Recycle Bin. Jika suatu drive tidak punya Recycle Bin, aplikasi bertanya lagi dulu.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Model AI lokal membutuhkan minimal 16 GB memori dan 10 GB ruang disk kosong. Sebagian juga membutuhkan kartu grafis yang sesuai dan aplikasi Strata terpisah. Halaman AI dan model memeriksa PC Anda dan menunjukkan yang cocok.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>sekitar 80 bahasa</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Sekitar 80 bahasa</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>untuk antarmuka – surat dalam bahasa iklan lowongan</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 mnt</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Jalankan penginstal atau mulai versi portabel. Semua yang dibutuhkan aplikasi sudah disertakan.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Tanpa kartu grafis khusus, model lokal tetap berjalan – hanya lebih lambat. Untuk kecepatan maksimal, endpoint API juga berjalan di perangkat keras yang lebih lemah.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, iklan lowongan, dan surat lamaran disimpan di database SQLite lokal di hard disk Anda. Tidak perlu mendaftar. Sekali sehari LetterLoom menanyakan versi baru ke situs web produk; tidak ada data tentang Anda yang dikirim, dan Anda dapat mematikannya di Pengaturan. Jika Anda memakai cloud gratis atau menghubungkan API sendiri, CV dan iklan lowongan dikirim ke penyedia AI tersebut.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Ya. Satu lisensi untuk satu pengguna, dan Anda boleh memasang LetterLoom di semua perangkat yang Anda kendalikan. Anda tidak boleh memberikan kunci lisensi kepada orang lain.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Lisensi berlaku untuk satu pengguna. Anda dapat mengaktifkannya di semua perangkat yang Anda kendalikan, misalnya di PC baru.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>AI lokal, uji coba cloud gratis, atau API Anda sendiri</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Episode, film, video pendek, dokumenter, VR 180/360, dan rekaman Anda sendiri dipisahkan.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Membaca teks di foto</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Cari struk, papan nama, tiket, dan tangkapan layar berdasarkan teks di dalamnya. Aplikasi juga menyarankan album untuk kartu member, tiket, dan struk. Ini memerlukan unduhan opsional sekitar 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Menampilkan foto Anda di peta dunia</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Unduh peta sekali (sekitar 190 MB) dan gunakan tanpa internet. Atur lokasi foto tanpa GPS secara manual dan lihat apa yang diambil di dekatnya.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Rapikan dan pamerkan foto terbaik Anda</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Rating, tag, dan album disimpan di pustaka milik aplikasi sendiri. File Anda tetap seperti semula.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Menemukan duplikat</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Aplikasi menemukan duplikat dan menyarankan file mana yang disimpan. Tanpa konfirmasi Anda, tidak ada yang dihapus.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Bintang, hati, dan tag</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Beri rating foto dan video Anda, lalu buat album secara manual atau dengan aturan.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Tayangan slide dan daftar putar</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Putar tayangan slide layar penuh dengan musik, atau buat daftar putar untuk pemutar video Anda.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Salin pilihan</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Salin foto yang dipilih ke folder, misalnya untuk bingkai foto digital.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Jika Anda menutup jendela saat analisis berjalan, aplikasi tetap bekerja di area notifikasi di samping jam Windows.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Pengenalan wajah, pencarian konten, nama tempat, dan teks di foto berjalan di PC Anda. Teks dari kartu identitas dan kartu bank yang dikenali tidak disimpan, dan nomor rekening serta kartu dihitamkan. Anda dapat mematikan pembacaan teks di pengaturan.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Pembaruan:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Sekali sehari aplikasi menanyakan versi terbaru ke situs web produk. Aplikasi tidak mengirim data tentang Anda atau pustaka Anda dan tidak memasang apa pun tanpa persetujuan Anda. Anda dapat mematikannya di Pengaturan.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Cadangan:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Aplikasi menyalin pustakanya sekali sehari dan menyimpan 3 salinan terakhir. Untuk kembali, pilih salinan di Pengaturan → Cadangan pustaka lalu mulai ulang aplikasi.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Melengkapi celah di CV Anda</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Pertanyaan singkat tentang keahlian yang belum ada memperluas CV Anda. Anda dapat menjawab dalam bahasa apa pun.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Mengumpulkan lowongan di satu tempat</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Tambahkan beberapa tautan lowongan sekaligus. Tulis satu surat per lowongan atau semua surat dalam antrean sekaligus.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Mengimpor CV Anda</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Muat CV dari PDF, DOCX, atau TXT. AI menyusunnya menjadi struktur yang rapi.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Anda menempelkan iklan lowongan berbahasa Jerman untuk backend developer. LetterLoom menjawab:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Cocok sebagian. Keahlian yang belum ada: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Di halaman CV Anda menjawab satu pertanyaan singkat ("Dua tahun Kubernetes di perusahaan terakhir saya") dan menambahkannya ke CV. Kembali ke Lowongan, Anda mengeklik Buat surat lamaran dan mendapatkan surat berbahasa Jerman yang menyebut posisinya, menanggapi persyaratan iklan, dan ditandatangani dengan nama, email, serta kota Anda.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Di aplikasi, klik Uji coba gratis di samping iklan lowongan untuk membuat surat melalui cloud.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Model lokal diunduh otomatis (10–20 GB); lalu Anda menjalankan mesin di bilah samping. Atau Anda memasukkan endpoint API sendiri.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Masukkan nama, email, dan kota untuk tanda tangan di Pengaturan → Data pribadi. Lalu tambahkan CV dan iklan lowongan, kemudian buat surat lamaran.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Semua data (CV, surat lamaran, pengaturan) disimpan di database SQLite lokal di PC Anda. Versi portabel menyimpan semuanya di samping file program.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Bagaimana jika situs lowongan tidak bisa dibaca?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Beberapa situs lowongan, misalnya LinkedIn, memblokir pembacaan otomatis. LetterLoom memberi tahu Anda jika itu terjadi. Buka iklan di browser, salin teksnya, lalu gunakan Tempel iklan lowongan.</value>
   </data>
 </root>

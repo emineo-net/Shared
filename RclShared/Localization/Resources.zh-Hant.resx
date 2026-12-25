@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>甚至無需 GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 種語言</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>使用職位廣告語言撰寫求職信</value>
-  </data>
   <data name="Page navigation">
     <value>頁面導航</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 分鐘</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 分鐘</value>
-  </data>
   <data name="Automatic CV matching">
     <value>自動履歷匹配</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>下載並啟動</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>運行 Windows 安裝程式。LetterLoom 需要 .NET 11（如需將自動安裝）。</value>
-  </data>
   <data name="Run setup wizard">
     <value>運行設定精靈</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>設定模型</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>本地模型將自動下載 - 或者您提供自己的 API 端點。</value>
-  </data>
   <data name="Get started">
     <value>開始使用</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>插入履歷，插入職位廣告，生成求職信。完成。</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>建議用於高效能 PC</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB 可用磁碟空間（用於 Qwen3 30B）</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>如需將自動安裝 .NET 11。沒有專用 GPU，本地模型也能運行 - 只是較慢。為了獲得最快速度，API 端點在效能較弱的硬體上也有效。</value>
-  </data>
   <data name="Local storage">
     <value>本地儲存</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>所有數據（履歷、求職信、設定）都儲存在您 PC 上的本地 SQLite 資料庫中。</value>
   </data>
   <data name="Switch anytime">
     <value>隨時切換</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>我可以在多台 PC 上使用授權嗎？</value>
-  </data>
-  <data name="A license is valid for">
-    <value>授權僅對</value>
-  </data>
-  <data name="one computer">
-    <value>一台電腦</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>有效。如果您想在新 PC 上安裝 LetterLoom，請透過</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- 我們將協助轉移。</value>
   </data>
   <data name="Is there a refund?">
     <value>有退款嗎？</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>提示：</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>您可以在一台 PC 上使用授權。如果您想將其移動到新電腦，請透過</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>疑難排解</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>本地 AI 或您自己的 API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>一台 PC 的授權</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 天撤銷權</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>差距問題擴展您的履歷</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>本地 AI、免費測試版雲端或您自己的 API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 封免費求職信，然後一次性 39 歐元</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>排序您的影片</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>影集、電影、短影片、紀錄片和您自己的錄影分開存放。</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>識別影集和電影</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>按 Ctrl+K 並搜尋。</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>選用：在設定中選擇 AI 模型。應用程式隨後能理解更複雜的搜尋並識別更多影片。沒有它也能搜尋。</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>那台 PC 沒有網路？在運行之前，將離線包解壓到設定檔案旁邊。</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>下載離線包</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>預設為本地。</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>人臉識別、內容搜尋和地名在您的 PC 上運行。</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>線上 AI 模型，僅在您設定時：</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>硬體：</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>本地 AI 模型至少需要 16 GB 記憶體和 10-20 GB 可用磁碟空間。有些還需要合適的顯示卡和單獨的 Strata 應用程式。設定會檢查您的 PC 並顯示適合的配置。</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>識別會出錯。</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>隨下一次更新推出</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>。履歷、職位廣告和求職信儲存在您硬碟上的本地 SQLite 資料庫中。沒有註冊，也沒有遙測。如果您使用免費雲端或連接自己的 API，履歷和職位廣告將發送到該 AI 供應商。</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>英文、俄文、阿拉伯文和繁體中文</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>在您的電腦上分析 - 無需雲端帳戶，無需訂閱</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>英文、德文、義大利文、俄文、阿拉伯文和中文（繁體）</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>定價 - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (版本 1809) 或更新版本 - 未經您確認，不會刪除任何內容</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>您的檔案始終由您掌控。</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>應用程式從不移動、重新命名或編輯檔案。它只會刪除您標記並確認的檔案，並且會先將它們移至資源回收筒。</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>顯示人物</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom 資料庫已損毀，無法開啟。LetterLoom 已使用空白資料庫啟動；損毀的檔案位於：{0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>啟動 LetterLoom 並在側邊欄中選擇授權。</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>檢查您的收件匣，尋找我們寄出、包含您授權金鑰的電子郵件。</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>選用：開啟 AI 與模型 並選擇一個 AI 模型。這樣應用程式能理解較長的搜尋，並辨識更多影片。不選也能正常搜尋。</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>那台電腦沒有網路？解壓縮離線套件，在執行安裝檔之前，把其中的 offline 資料夾放到安裝檔旁邊。安裝程式隨後會提供複製 AI 元件的選項。</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>您的檔案永遠不會被修改。</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>姓名、星等和標籤都保存在應用程式自己的媒體庫中。應用程式只刪除您標記並確認過的檔案，並將其移到資源回收筒。如果某個磁碟機沒有資源回收筒，會先再次詢問。</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>本機 AI 模型至少需要 16 GB 記憶體和 10 GB 可用磁碟空間。部分模型還需要合適的顯示卡和獨立的 Strata 應用程式。AI 與模型 頁面會檢查您的電腦並顯示適合的選項。</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>約 80 種語言</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>約 80 種語言</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>用於介面 – 信件使用職位廣告的語言</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 分鐘</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>執行安裝程式或啟動可攜版。應用程式所需的一切均已包含。</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>沒有獨立顯示卡，本機模型也能執行，只是速度較慢。若要最快速度，API 端點在規格較低的硬體上同樣可用。</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>。履歷、職位廣告和求職信儲存在您硬碟上的本機 SQLite 資料庫中。無須註冊。LetterLoom 每天向產品網站查詢一次是否有新版本；不會傳送任何關於您的資料，您可以在設定中關閉此功能。如果您使用免費雲端或連接自己的 API，履歷和職位廣告會傳送給該 AI 供應商。</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>可以。一份授權供一位使用者使用，您可以將 LetterLoom 安裝在您掌控的所有裝置上。不得將授權金鑰轉交他人。</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>授權供一位使用者使用。您可以在您掌控的所有裝置上啟用它，例如在新電腦上。</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>本機 AI、免費雲端試用或您自己的 API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>劇集、電影、短片、紀錄片、VR 180/360 和您自己的錄影會分開存放。</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>辨識相片中的文字</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>依相片上的文字搜尋收據、招牌、票券和螢幕擷取畫面。應用程式也會為會員卡、票券和收據建議相簿。此功能需要約 48 MB 的選用下載。</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>在世界地圖上顯示您的相片</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>下載一次地圖（約 190 MB），即可離線使用。手動為沒有 GPS 的相片設定地點，查看附近拍攝的內容。</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>整理並展示您的最佳相片</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>評分、標籤和相簿都保存在應用程式自己的媒體庫中。您的檔案保持原樣。</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>尋找重複項目</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>應用程式會尋找重複項目，並建議保留哪個檔案。未經您確認，不會刪除任何內容。</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>星等、愛心和標籤</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>為相片和影片評分，並手動或依規則建立相簿。</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>投影片和播放清單</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>播放搭配音樂的全螢幕投影片，或為您的影片播放器建立播放清單。</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>複製所選項目</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>將所選相片複製到資料夾，例如用於數位相框。</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>如果在分析過程中關閉視窗，應用程式會在 Windows 時鐘旁的通知區域繼續執行。</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>人臉辨識、內容搜尋、地名和相片中的文字都在您的電腦上執行。辨識出的身分證件和銀行卡文字不會儲存，帳號和卡號會被塗黑。您可以在設定中關閉文字辨識。</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>更新：</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>應用程式每天向產品網站查詢一次最新版本。它不會傳送任何關於您或您媒體庫的資料，未經您同意也不會安裝任何內容。您可以在設定中關閉此功能。</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>備份：</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>應用程式每天複製一次媒體庫，並保留最近 3 份副本。如需還原，請在 設定 → 媒體庫備份 中選擇一份副本，然後重新啟動應用程式。</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>補齊履歷中的空缺</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>關於缺失技能的簡短問題會幫您擴充履歷。您可以用任何語言回答。</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>集中管理職缺</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>一次新增多個職缺連結。可以每個職缺寫一封信，也可以一次寫完佇列中的所有信件。</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>匯入您的履歷</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>從 PDF、DOCX 或 TXT 載入履歷。AI 會將其整理成清楚的結構。</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>您貼上一則後端開發人員的德文職位廣告。LetterLoom 回覆：</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>部分匹配。缺失技能：Kubernetes。</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>在 履歷 頁面上，您回答一個簡短問題（「在上一個雇主那裡使用 Kubernetes 兩年」），並將其加入履歷。回到 職缺 頁面，按一下 建立求職信，即可得到一封德文求職信：信中提到該職位，回應職位廣告中的要求，並以您的姓名、電子郵件和城市署名。</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>在應用程式中，按一下職位廣告旁的 免費試用，即可透過雲端建立求職信。</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>本機模型會自動下載（10–20 GB）；之後在側邊欄中啟動引擎。或者輸入您自己的 API 端點。</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>在 設定 → 個人資料 中填寫用於署名的姓名、電子郵件和城市。然後新增履歷和職位廣告，建立求職信。</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>所有資料（履歷、求職信、設定）都儲存在您電腦上的本機 SQLite 資料庫中。可攜版會把所有內容保存在程式檔旁邊。</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>如果無法讀取某個求職網站怎麼辦？</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>部分求職網站（例如 LinkedIn）會阻擋自動讀取。發生這種情況時，LetterLoom 會提示您。請在瀏覽器中開啟職位廣告，複製文字，然後使用 貼上職位廣告。</value>
   </data>
 </root>

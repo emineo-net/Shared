@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>หรือแม้ไม่มี GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 ภาษา</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>จดหมายสมัครงานในภาษาของประกาศงาน</value>
-  </data>
   <data name="Page navigation">
     <value>การนำทางในหน้า</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 นาที</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 นาที</value>
-  </data>
   <data name="Automatic CV matching">
     <value>จับคู่ CV อัตโนมัติ</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>ดาวน์โหลดและเริ่ม</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>เรียกใช้ตัวติดตั้งสำหรับ Windows LetterLoom ต้องใช้ .NET 11 (ติดตั้งให้อัตโนมัติหากจำเป็น)</value>
-  </data>
   <data name="Run setup wizard">
     <value>เรียกใช้ตัวช่วยตั้งค่า</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>กำหนดค่าโมเดล</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>โมเดลในเครื่องจะดาวน์โหลดโดยอัตโนมัติ - หรือคุณระบุเอนด์พอยต์ API ของคุณเอง</value>
-  </data>
   <data name="Get started">
     <value>เริ่มใช้งาน</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>ใส่ CV ใส่ประกาศงาน สร้างจดหมายสมัครงาน เสร็จเรียบร้อย</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>แนะนำสำหรับพีซีประสิทธิภาพสูง</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>พื้นที่ว่างในดิสก์ 20 GB (สำหรับ Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>ระบบจะติดตั้ง .NET 11 ให้อัตโนมัติหากจำเป็น แม้ไม่มี GPU แยก โมเดลในเครื่องก็ทำงานได้ - เพียงแต่ช้ากว่า หากต้องการความเร็วสูงสุด เอนด์พอยต์ API ก็ใช้ได้บนฮาร์ดแวร์ที่ไม่แรงเช่นกัน</value>
-  </data>
   <data name="Local storage">
     <value>จัดเก็บในเครื่อง</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>ข้อมูลทั้งหมด (CV จดหมายสมัครงาน การตั้งค่า) จัดเก็บในฐานข้อมูล SQLite ในเครื่องบนพีซีของคุณ</value>
   </data>
   <data name="Switch anytime">
     <value>สลับได้ทุกเมื่อ</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>ใช้ไลเซนส์กับพีซีหลายเครื่องได้หรือไม่</value>
-  </data>
-  <data name="A license is valid for">
-    <value>ไลเซนส์หนึ่งรายการใช้ได้กับ</value>
-  </data>
-  <data name="one computer">
-    <value>คอมพิวเตอร์หนึ่งเครื่อง</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. หากต้องการติดตั้ง LetterLoom บนพีซีเครื่องใหม่ เขียนถึงเราผ่าน</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- เราจะช่วยย้ายให้</value>
   </data>
   <data name="Is there a refund?">
     <value>ขอเงินคืนได้หรือไม่</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>เคล็ดลับ:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>คุณใช้ไลเซนส์กับพีซีหนึ่งเครื่องได้ หากต้องการย้ายไปยังคอมพิวเตอร์เครื่องใหม่ ติดต่อเราผ่าน</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>การแก้ไขปัญหา</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>AI ในเครื่องหรือ API ของคุณเอง</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>ไลเซนส์สำหรับพีซีหนึ่งเครื่อง</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>สิทธิ์ในการยกเลิกสัญญาภายใน 14 วัน</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>คำถามเกี่ยวกับส่วนที่ขาดช่วยเพิ่มข้อมูลใน CV ของคุณ</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>AI ในเครื่อง คลาวด์เบต้าฟรี หรือ API ของคุณเอง</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>จดหมายสมัครงานฟรี 5 ฉบับ จากนั้นจ่ายครั้งเดียว 39 ยูโร</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>จัดเรียงวิดีโอของคุณ</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>แยกตอนของซีรีส์ ภาพยนตร์ วิดีโอสั้น สารคดี และวิดีโอที่คุณถ่ายเองออกจากกัน</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>จดจำซีรีส์และภาพยนตร์</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>กด Ctrl+K แล้วค้นหา</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>ไม่บังคับ: เลือกโมเดล AI ในหน้าตั้งค่าระบบ แอปจะเข้าใจการค้นหาที่ซับซ้อนขึ้นและจดจำวิดีโอได้มากขึ้น แม้ไม่มีโมเดลก็ค้นหาได้</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>พีซีเครื่องนั้นไม่มีอินเทอร์เน็ตใช่ไหม แตกแพ็กเกจออฟไลน์ไว้ข้างไฟล์ติดตั้งก่อนเรียกใช้</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>ดาวน์โหลดแพ็กเกจออฟไลน์</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>ทำงานในเครื่องเป็นค่าเริ่มต้น</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>การจดจำใบหน้า การค้นหาเนื้อหา และชื่อสถานที่ทำงานบนพีซีของคุณ</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>โมเดล AI ออนไลน์ เฉพาะเมื่อคุณตั้งค่าไว้:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>ฮาร์ดแวร์:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>โมเดล AI ในเครื่องต้องมีหน่วยความจำอย่างน้อย 16 GB และพื้นที่ว่างในดิสก์ 10-20 GB บางโมเดลต้องมีการ์ดจอที่เหมาะสมและแอป Strata แยกต่างหากด้วย หน้าตั้งค่าระบบจะตรวจสอบพีซีของคุณและแสดงตัวเลือกที่เหมาะสม</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>การจดจำอาจผิดพลาดได้</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>จะมาพร้อมการอัปเดตครั้งถัดไป</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV ประกาศงาน และจดหมายสมัครงานจัดเก็บในฐานข้อมูล SQLite ในเครื่องบนฮาร์ดไดรฟ์ของคุณ ไม่มีการลงทะเบียนและไม่มีการเก็บข้อมูลการใช้งาน หากคุณใช้คลาวด์ฟรีหรือเชื่อมต่อ API ของคุณเอง CV และประกาศงานจะถูกส่งไปยังผู้ให้บริการ AI รายนั้น</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>อังกฤษ รัสเซีย อาหรับ และจีนตัวเต็ม</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>วิเคราะห์บนพีซีของคุณ - ไม่ต้องมีบัญชีคลาวด์ ไม่ต้องสมัครสมาชิก</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>อังกฤษ เยอรมัน อิตาลี รัสเซีย อาหรับ และจีน (ตัวเต็ม)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>ราคา - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (เวอร์ชัน 1809) หรือใหม่กว่า - ไม่มีสิ่งใดถูกลบโดยไม่ได้รับการยืนยันจากคุณ</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>คุณควบคุมไฟล์ของคุณได้เสมอ</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>แอปไม่เคยย้าย เปลี่ยนชื่อ หรือแก้ไขไฟล์ แอปจะลบเฉพาะไฟล์ที่คุณทำเครื่องหมายและยืนยันแล้ว และย้ายไปที่ถังรีไซเคิลก่อน</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>แสดงบุคคล</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>ฐานข้อมูล LetterLoom เสียหายและไม่สามารถเปิดได้ LetterLoom เริ่มทำงานด้วยฐานข้อมูลว่าง ไฟล์ที่เสียหายอยู่ที่: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>เริ่ม LetterLoom แล้วเลือก ไลเซนส์ ในแถบด้านข้าง</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>ตรวจสอบกล่องจดหมายของคุณเพื่อหาอีเมลจากเราที่มีคีย์ไลเซนส์</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>ไม่บังคับ: เปิด AI และโมเดล แล้วเลือกโมเดล AI จากนั้นแอปจะเข้าใจการค้นหาที่ยาวขึ้นและจดจำวิดีโอได้มากขึ้น การค้นหาใช้งานได้แม้ไม่มีโมเดล</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>พีซีเครื่องนั้นไม่มีอินเทอร์เน็ตใช่ไหม แตกไฟล์แพ็กเกจออฟไลน์ แล้ววางโฟลเดอร์ offline ไว้ข้างไฟล์ติดตั้งก่อนเรียกใช้ จากนั้นโปรแกรมติดตั้งจะเสนอให้คัดลอกคอมโพเนนต์ AI</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>ไฟล์ของคุณจะไม่ถูกเปลี่ยนแปลงเลย</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>ชื่อ ดาว และแท็กจะเก็บไว้ในคลังของแอปเอง แอปจะลบเฉพาะไฟล์ที่คุณทำเครื่องหมายและยืนยันแล้ว และย้ายไปที่ถังรีไซเคิล หากไดรฟ์ใดไม่มีถังรีไซเคิล แอปจะถามอีกครั้งก่อน</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>โมเดล AI ในเครื่องต้องใช้หน่วยความจำอย่างน้อย 16 GB และพื้นที่ดิสก์ว่าง 10 GB บางโมเดลต้องใช้การ์ดจอที่เหมาะสมและแอป Strata แยกต่างหากด้วย หน้า AI และโมเดล จะตรวจพีซีของคุณและแสดงสิ่งที่เหมาะสม</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>ประมาณ 80 ภาษา</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>ประมาณ 80 ภาษา</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>สำหรับอินเทอร์เฟซ – จดหมายเป็นภาษาของประกาศงาน</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 นาที</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>เรียกใช้ตัวติดตั้งหรือเปิดเวอร์ชันพกพา ทุกอย่างที่แอปต้องใช้มีมาให้แล้ว</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>แม้ไม่มีการ์ดจอแยก โมเดลในเครื่องก็ทำงานได้ เพียงแต่ช้ากว่า หากต้องการความเร็วสูงสุด ปลายทาง API ก็ใช้ได้กับฮาร์ดแวร์สเปกต่ำ</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value> CV ประกาศงาน และจดหมายสมัครงานจะบันทึกในฐานข้อมูล SQLite ในฮาร์ดดิสก์ของคุณ ไม่ต้องลงทะเบียน วันละครั้ง LetterLoom จะสอบถามเว็บไซต์ผลิตภัณฑ์ว่ามีเวอร์ชันใหม่หรือไม่ โดยไม่ส่งข้อมูลใดเกี่ยวกับคุณ และคุณปิดได้ในการตั้งค่า หากคุณใช้คลาวด์ฟรีหรือเชื่อมต่อ API ของคุณเอง CV และประกาศงานจะถูกส่งไปยังผู้ให้บริการ AI รายนั้น</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>ได้ ใบอนุญาตหนึ่งใบสำหรับผู้ใช้หนึ่งคน และคุณติดตั้ง LetterLoom บนอุปกรณ์ทุกเครื่องที่คุณดูแลได้ แต่ห้ามมอบคีย์ใบอนุญาตให้ผู้อื่น</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>ใบอนุญาตใช้สำหรับผู้ใช้หนึ่งคน คุณเปิดใช้งานได้บนอุปกรณ์ทุกเครื่องที่คุณดูแล เช่น บนพีซีเครื่องใหม่</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>AI ในเครื่อง ทดลองคลาวด์ฟรี หรือ API ของคุณเอง</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>ตอนต่าง ๆ ภาพยนตร์ วิดีโอสั้น สารคดี VR 180/360 และวิดีโอที่คุณถ่ายเองจะถูกแยกไว้ต่างหาก</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>อ่านข้อความในภาพถ่าย</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>ค้นหาใบเสร็จ ป้าย ตั๋ว และภาพหน้าจอจากข้อความบนนั้น แอปยังแนะนำอัลบั้มสำหรับบัตรสมาชิก ตั๋ว และใบเสร็จด้วย ต้องดาวน์โหลดเพิ่มเติมแบบไม่บังคับประมาณ 48 MB</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>แสดงภาพถ่ายของคุณบนแผนที่โลก</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>ดาวน์โหลดแผนที่ครั้งเดียว (ประมาณ 190 MB) แล้วใช้งานได้โดยไม่ต้องมีอินเทอร์เน็ต กำหนดสถานที่ของภาพที่ไม่มี GPS ด้วยตนเอง และดูว่ามีอะไรถ่ายไว้ใกล้ ๆ</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>จัดระเบียบและอวดภาพที่ดีที่สุดของคุณ</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>คะแนน แท็ก และอัลบั้มจะเก็บไว้ในคลังของแอปเอง ไฟล์ของคุณยังคงเหมือนเดิม</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>ค้นหารายการซ้ำ</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>แอปจะค้นหารายการซ้ำและแนะนำว่าควรเก็บไฟล์ใด จะไม่ลบอะไรหากคุณไม่ยืนยัน</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>ดาว หัวใจ และแท็ก</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>ให้คะแนนภาพถ่ายและวิดีโอ และสร้างอัลบั้มด้วยตนเองหรือตามกฎ</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>สไลด์โชว์และเพลย์ลิสต์</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>เล่นสไลด์โชว์เต็มจอพร้อมเพลง หรือสร้างเพลย์ลิสต์สำหรับเครื่องเล่นวิดีโอของคุณ</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>คัดลอกรายการที่เลือก</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>คัดลอกภาพที่เลือกไปยังโฟลเดอร์ เช่น สำหรับกรอบรูปดิจิทัล</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>หากคุณปิดหน้าต่างระหว่างการวิเคราะห์ แอปจะทำงานต่อในพื้นที่แจ้งเตือนข้างนาฬิกาของ Windows</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>การจดจำใบหน้า การค้นหาเนื้อหา ชื่อสถานที่ และข้อความในภาพทำงานบนพีซีของคุณ ข้อความจากบัตรประจำตัวและบัตรธนาคารที่ตรวจพบจะไม่ถูกบันทึก และเลขบัญชีกับเลขบัตรจะถูกปิดทับเป็นสีดำ คุณปิดการอ่านข้อความได้ในการตั้งค่า</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>การอัปเดต:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>วันละครั้ง แอปจะสอบถามเว็บไซต์ผลิตภัณฑ์เพื่อหาเวอร์ชันล่าสุด โดยไม่ส่งข้อมูลใดเกี่ยวกับคุณหรือคลังของคุณ และจะไม่ติดตั้งอะไรหากคุณไม่ยินยอม คุณปิดได้ในการตั้งค่า</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>ข้อมูลสำรอง:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>แอปจะคัดลอกคลังของตนวันละครั้งและเก็บสำเนาล่าสุด 3 ชุด หากต้องการย้อนกลับ ให้เลือกสำเนาใน การตั้งค่า → ข้อมูลสำรองของคลัง แล้วรีสตาร์ทแอป</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>เติมช่องว่างใน CV ของคุณ</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>คำถามสั้น ๆ เกี่ยวกับทักษะที่ขาดช่วยเติม CV ของคุณ คุณตอบเป็นภาษาใดก็ได้</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>รวบรวมงานไว้ที่เดียว</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>เพิ่มลิงก์งานหลายรายการพร้อมกัน เขียนจดหมายหนึ่งฉบับต่อหนึ่งงาน หรือเขียนจดหมายทั้งหมดในคิวรวดเดียว</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>นำเข้า CV ของคุณ</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>โหลด CV จาก PDF, DOCX หรือ TXT แล้ว AI จะจัดโครงสร้างให้เป็นระเบียบ</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>คุณวางประกาศงานภาษาเยอรมันสำหรับนักพัฒนาแบ็กเอนด์ LetterLoom ตอบว่า:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>ตรงกันบางส่วน ทักษะที่ขาด: Kubernetes</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>ในหน้า CV คุณตอบคำถามสั้น ๆ หนึ่งข้อ ("ใช้ Kubernetes สองปีกับนายจ้างล่าสุด") แล้วเพิ่มลงใน CV เมื่อกลับไปที่ ตำแหน่งงานว่าง แล้วคลิก สร้างจดหมายสมัครงาน คุณจะได้จดหมายภาษาเยอรมันที่ระบุตำแหน่ง กล่าวถึงข้อกำหนดในประกาศ และลงชื่อด้วยชื่อ อีเมล และเมืองของคุณ</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>ในแอป คลิก ทดลองใช้ฟรี ข้างประกาศงานเพื่อสร้างจดหมายผ่านคลาวด์</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>โมเดลในเครื่องจะดาวน์โหลดโดยอัตโนมัติ (10–20 GB) จากนั้นคุณเริ่มเอนจินที่แถบด้านข้าง หรือป้อนปลายทาง API ของคุณเอง</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>ป้อนชื่อ อีเมล และเมืองสำหรับลายเซ็นใน การตั้งค่า → ข้อมูลส่วนตัว จากนั้นเพิ่ม CV และประกาศงาน แล้วสร้างจดหมายสมัครงาน</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>ข้อมูลทั้งหมด (CV จดหมายสมัครงาน การตั้งค่า) จะบันทึกในฐานข้อมูล SQLite บนพีซีของคุณ เวอร์ชันพกพาจะเก็บทุกอย่างไว้ข้างไฟล์โปรแกรม</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>หากอ่านเว็บไซต์หางานไม่ได้จะทำอย่างไร</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>เว็บไซต์หางานบางแห่ง เช่น LinkedIn บล็อกการอ่านอัตโนมัติ LetterLoom จะแจ้งให้คุณทราบเมื่อเกิดเหตุการณ์นี้ เปิดประกาศในเบราว์เซอร์ คัดลอกข้อความ แล้วใช้ วางประกาศงาน</value>
   </data>
 </root>

@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>یا حتی بدون GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 زبان</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>نامه‌های پوششی به زبان آگهی</value>
-  </data>
   <data name="Page navigation">
     <value>پیمایش صفحه</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 دقیقه</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 دقیقه</value>
-  </data>
   <data name="Automatic CV matching">
     <value>تطبیق خودکار رزومه</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>دانلود و اجرا</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>نصب‌کنندهٔ ویندوز را اجرا کنید. LetterLoom به .NET 11 نیاز دارد (در صورت لزوم خودکار نصب می‌شود).</value>
-  </data>
   <data name="Run setup wizard">
     <value>دستیار راه‌اندازی را اجرا کنید</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>مدل‌ها را پیکربندی کنید</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>مدل‌های محلی خودکار دانلود می‌شوند - یا نقطهٔ پایانی API خود را وارد کنید.</value>
-  </data>
   <data name="Get started">
     <value>شروع به کار</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>رزومه را وارد کنید، آگهی شغلی را وارد کنید، نامهٔ پوششی را تولید کنید. تمام.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>پیشنهادی برای رایانه‌های قوی</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB فضای خالی دیسک (برای Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 در صورت لزوم خودکار نصب می‌شود. بدون GPU مجزا هم مدل‌های محلی اجرا می‌شوند - فقط کندتر. برای بیشترین سرعت، یک نقطهٔ پایانی API روی سخت‌افزار ضعیف‌تر نیز کار می‌کند.</value>
-  </data>
   <data name="Local storage">
     <value>ذخیره‌سازی محلی</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>همهٔ داده‌ها (رزومه، نامه‌های پوششی، تنظیمات) در یک پایگاه دادهٔ محلی SQLite روی رایانهٔ شما ذخیره می‌شوند.</value>
   </data>
   <data name="Switch anytime">
     <value>تعویض در هر زمان</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>آیا می‌توانم مجوز را روی چند رایانه استفاده کنم؟</value>
-  </data>
-  <data name="A license is valid for">
-    <value>هر مجوز برای این تعداد معتبر است:</value>
-  </data>
-  <data name="one computer">
-    <value>یک رایانه</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. اگر می‌خواهید LetterLoom را روی رایانهٔ جدیدی نصب کنید، از این طریق به ما بنویسید:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- در انتقال کمک می‌کنیم.</value>
   </data>
   <data name="Is there a refund?">
     <value>آیا بازپرداخت وجود دارد؟</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>نکته:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>می‌توانید مجوز را روی یک رایانه استفاده کنید. اگر می‌خواهید آن را به رایانهٔ جدیدی منتقل کنید، از این طریق با ما تماس بگیرید:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>رفع مشکل</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>هوش مصنوعی محلی یا API خودتان</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>مجوز برای یک رایانه</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>حق انصراف 14 روزه</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>پرسش‌های کمبود رزومهٔ شما را تکمیل می‌کنند</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>هوش مصنوعی محلی، ابر بتای رایگان یا API خودتان</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 نامهٔ پوششی رایگان، سپس یک‌بار EUR 39</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>ویدیوهایتان را مرتب می‌کند</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>قسمت‌های سریال، فیلم‌ها، ویدیوهای کوتاه، مستندها و ضبط‌های خودتان جدا نگه داشته می‌شوند.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>سریال‌ها و فیلم‌ها را شناسایی می‌کند</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Ctrl+K را فشار دهید و جستجو کنید.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>اختیاری: در راه‌اندازی یک مدل هوش مصنوعی انتخاب کنید. برنامه آنگاه جستجوهای پیچیده‌تر را می‌فهمد و ویدیوهای بیشتری را شناسایی می‌کند. جستجو بدون آن هم کار می‌کند.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>آن رایانه اینترنت ندارد؟ پیش از اجرای فایل نصب، بستهٔ آفلاین را کنار آن از حالت فشرده خارج کنید.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>دانلود بستهٔ آفلاین</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>به‌طور پیش‌فرض محلی.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>تشخیص چهره، جستجوی محتوا و نام مکان‌ها روی رایانهٔ شما اجرا می‌شوند.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>مدل هوش مصنوعی آنلاین، فقط اگر خودتان تنظیمش کنید:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>سخت‌افزار:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>مدل هوش مصنوعی محلی دست‌کم به 16 GB حافظه و 10-20 GB فضای خالی دیسک نیاز دارد. برخی به کارت گرافیک مناسب و برنامهٔ جداگانهٔ Strata هم نیاز دارند. راه‌اندازی رایانهٔ شما را بررسی می‌کند و موارد سازگار را نشان می‌دهد.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>شناسایی ممکن است اشتباه کند.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>با به‌روزرسانی بعدی می‌آید</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. رزومه، آگهی‌های شغلی و نامه‌های پوششی در یک پایگاه دادهٔ محلی SQLite روی دیسک سخت شما ذخیره می‌شوند. نه ثبت‌نامی وجود دارد و نه دورسنجی. اگر از ابر رایگان استفاده کنید یا API خودتان را متصل کنید، رزومه و آگهی شغلی به آن ارائه‌دهندهٔ هوش مصنوعی فرستاده می‌شوند.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>انگلیسی، روسی، عربی و چینی سنتی</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>تحلیل روی رایانهٔ شما - بدون حساب ابری و بدون اشتراک</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>انگلیسی، آلمانی، ایتالیایی، روسی، عربی و چینی (سنتی)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>قیمت‌ها - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (نسخهٔ 1809) یا جدیدتر - هیچ چیز بدون تأیید شما حذف نمی‌شود</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>کنترل فایل‌هایتان در دست خودتان است.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>برنامه هرگز آن‌ها را جابه‌جا نمی‌کند، تغییر نام نمی‌دهد و ویرایش نمی‌کند. فقط فایل‌هایی را حذف می‌کند که شما علامت بزنید و تأیید کنید، و ابتدا آن‌ها را به سطل بازیافت می‌برد.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>نمایش شخص</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>پایگاه دادهٔ LetterLoom آسیب دیده بود و باز نشد. LetterLoom با یک پایگاه دادهٔ خالی شروع شد؛ فایل آسیب‌دیده اینجاست: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>LetterLoom را اجرا کنید و در نوار کناری مجوز را انتخاب کنید.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>صندوق ورودی خود را برای ایمیل ما حاوی کلید مجوز بررسی کنید.</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>اختیاری: هوش مصنوعی و مدل‌ها را باز کنید و یک مدل هوش مصنوعی انتخاب کنید. در این صورت برنامه جستجوهای طولانی‌تر را می‌فهمد و ویدیوهای بیشتری را تشخیص می‌دهد. جستجو بدون آن هم کار می‌کند.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>آن رایانه اینترنت ندارد؟ بستهٔ آفلاین را از حالت فشرده خارج کنید و پوشهٔ offline آن را پیش از اجرای فایل نصب، کنار آن بگذارید. نصب‌کننده سپس پیشنهاد می‌دهد اجزای هوش مصنوعی را کپی کند.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>فایل‌های شما هرگز تغییر نمی‌کنند.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>نام‌ها، ستاره‌ها و برچسب‌ها در کتابخانهٔ خود برنامه نگه داشته می‌شوند. برنامه فقط فایل‌هایی را که علامت زده و تأیید کرده‌اید حذف می‌کند و آن‌ها را به سطل بازیافت منتقل می‌کند. اگر درایوی سطل بازیافت نداشته باشد، ابتدا دوباره می‌پرسد.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>یک مدل هوش مصنوعی محلی دست‌کم به 16 گیگابایت حافظه و 10 گیگابایت فضای آزاد دیسک نیاز دارد. برخی به کارت گرافیک مناسب و برنامهٔ جداگانهٔ Strata نیز نیاز دارند. صفحهٔ هوش مصنوعی و مدل‌ها رایانهٔ شما را بررسی می‌کند و نشان می‌دهد چه چیزی مناسب است.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>حدود 80 زبان</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>حدود 80 زبان</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>برای رابط کاربری – نامه‌ها به زبان آگهی</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1 تا 5 دقیقه</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>نصب‌کننده را اجرا کنید یا نسخهٔ قابل‌حمل را باز کنید. هر چه برنامه نیاز دارد همراه آن است.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>مدل‌های محلی بدون کارت گرافیک مجزا هم کار می‌کنند – فقط کندتر. برای بیشترین سرعت، یک نقطهٔ پایانی API روی سخت‌افزار ضعیف‌تر هم کار می‌کند.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. رزومه، آگهی‌های شغلی و نامه‌های پوششی در یک پایگاه دادهٔ محلی SQLite روی هارد دیسک شما ذخیره می‌شوند. نیازی به ثبت‌نام نیست. LetterLoom روزی یک بار از وب‌سایت محصول دربارهٔ نسخهٔ جدید می‌پرسد؛ هیچ داده‌ای دربارهٔ شما ارسال نمی‌شود و می‌توانید این را در تنظیمات خاموش کنید. اگر از ابر رایگان استفاده کنید یا API خودتان را وصل کنید، رزومه و آگهی شغلی به همان ارائه‌دهندهٔ هوش مصنوعی فرستاده می‌شوند.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>بله. هر مجوز برای یک کاربر است و می‌توانید LetterLoom را روی همهٔ دستگاه‌هایی که در اختیار شماست نصب کنید. نمی‌توانید کلید مجوز را به دیگران بدهید.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>مجوز برای یک کاربر است. می‌توانید آن را روی همهٔ دستگاه‌هایی که در اختیار شماست فعال کنید، مثلاً روی یک رایانهٔ جدید.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>هوش مصنوعی محلی، آزمایش ابری رایگان یا API خودتان</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>قسمت‌ها، فیلم‌ها، ویدیوهای کوتاه، مستندها، VR 180/360 و ضبط‌های خودتان از هم جدا نگه داشته می‌شوند.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>متن داخل عکس‌ها را می‌خواند</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>رسیدها، تابلوها، بلیت‌ها و اسکرین‌شات‌ها را بر اساس متن روی آن‌ها جستجو کنید. برنامه همچنین برای کارت‌های وفاداری، بلیت‌ها و رسیدها آلبوم پیشنهاد می‌دهد. این کار به یک دانلود اختیاری حدود 48 مگابایتی نیاز دارد.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>عکس‌هایتان را روی نقشهٔ جهان نشان می‌دهد</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>نقشه را یک بار دانلود کنید (حدود 190 مگابایت) و بدون اینترنت از آن استفاده کنید. مکان عکس‌های بدون GPS را دستی تعیین کنید و ببینید در نزدیکی چه چیزی گرفته شده است.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>مرتب کنید و بهترین عکس‌هایتان را نشان دهید</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>امتیازها، برچسب‌ها و آلبوم‌ها در کتابخانهٔ خود برنامه نگه داشته می‌شوند. فایل‌های شما همان‌طور که هستند می‌مانند.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>موارد تکراری را پیدا می‌کند</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>برنامه موارد تکراری را پیدا می‌کند و پیشنهاد می‌دهد کدام فایل نگه داشته شود. بدون تأیید شما چیزی را حذف نمی‌کند.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>ستاره‌ها، قلب‌ها و برچسب‌ها</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>به عکس‌ها و ویدیوهایتان امتیاز دهید و آلبوم‌ها را دستی یا با قاعده بسازید.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>نمایش اسلاید و فهرست‌های پخش</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>یک نمایش اسلاید تمام‌صفحه با موسیقی پخش کنید یا برای پخش‌کنندهٔ ویدیوی خود فهرست پخش بسازید.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>کپی موارد انتخاب‌شده</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>عکس‌های انتخاب‌شده را در یک پوشه کپی کنید، مثلاً برای قاب عکس دیجیتال.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>اگر هنگام تحلیل پنجره را ببندید، برنامه در ناحیهٔ اعلان‌ها کنار ساعت Windows به کار ادامه می‌دهد.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>تشخیص چهره، جستجوی محتوا، نام مکان‌ها و متن داخل عکس‌ها روی رایانهٔ شما اجرا می‌شوند. متن کارت‌های شناسایی و کارت‌های بانکی تشخیص‌داده‌شده ذخیره نمی‌شود و شمارهٔ حساب و کارت سیاه می‌شود. می‌توانید خواندن متن را در تنظیمات خاموش کنید.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>به‌روزرسانی‌ها:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>برنامه روزی یک بار از وب‌سایت محصول دربارهٔ آخرین نسخه می‌پرسد. هیچ داده‌ای دربارهٔ شما یا کتابخانه‌تان نمی‌فرستد و بدون رضایت شما چیزی نصب نمی‌کند. می‌توانید این را در تنظیمات خاموش کنید.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>نسخه‌های پشتیبان:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>برنامه روزی یک بار از کتابخانهٔ خود کپی می‌گیرد و 3 نسخهٔ آخر را نگه می‌دارد. برای بازگشت، در تنظیمات → نسخه‌های پشتیبان کتابخانه یک نسخه را انتخاب کنید و برنامه را دوباره اجرا کنید.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>کمبودهای رزومه را پر می‌کند</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>پرسش‌های کوتاه دربارهٔ مهارت‌های ناموجود رزومهٔ شما را کامل می‌کنند. می‌توانید به هر زبانی پاسخ دهید.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>شغل‌ها را یک‌جا جمع می‌کند</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>چند پیوند شغلی را یک‌جا اضافه کنید. برای هر شغل یک نامه بنویسید یا همهٔ نامه‌های صف را یک‌باره.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>رزومهٔ شما را وارد می‌کند</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>رزومهٔ خود را از PDF، DOCX یا TXT بارگذاری کنید. هوش مصنوعی به آن ساختاری مرتب می‌دهد.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>یک آگهی شغلی آلمانی برای توسعه‌دهندهٔ بک‌اند جای‌گذاری می‌کنید. LetterLoom پاسخ می‌دهد:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>تطابق نسبی. مهارت‌های ناموجود: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>در صفحهٔ رزومه به یک پرسش کوتاه پاسخ می‌دهید («دو سال Kubernetes نزد آخرین کارفرمایم») و آن را به رزومه اضافه می‌کنید. در بازگشت به فرصت‌های شغلی روی ساخت نامهٔ پوششی کلیک می‌کنید و نامه‌ای آلمانی می‌گیرید که عنوان شغل را می‌آورد، الزامات آگهی را پوشش می‌دهد و با نام، ایمیل و شهر شما امضا شده است.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>در برنامه، کنار یک آگهی شغلی روی آزمایش رایگان کلیک کنید تا نامه از طریق ابر ساخته شود.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>مدل‌های محلی به‌طور خودکار دانلود می‌شوند (10 تا 20 گیگابایت)؛ سپس موتور را از نوار کناری اجرا می‌کنید. یا نقطهٔ پایانی API خودتان را وارد می‌کنید.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>نام، ایمیل و شهر خود را برای امضا در تنظیمات → اطلاعات شخصی وارد کنید. سپس رزومه و یک آگهی شغلی اضافه کنید و نامهٔ پوششی را بسازید.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>همهٔ داده‌ها (رزومه، نامه‌های پوششی، تنظیمات) در یک پایگاه دادهٔ محلی SQLite روی رایانهٔ شما ذخیره می‌شوند. نسخهٔ قابل‌حمل همه چیز را کنار فایل برنامه نگه می‌دارد.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>اگر یک سایت کاریابی خوانده نشود چه؟</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>برخی سایت‌های کاریابی، مثلاً LinkedIn، خواندن خودکار را مسدود می‌کنند. LetterLoom در این صورت به شما خبر می‌دهد. آگهی را در مرورگر باز کنید، متن را کپی کنید و از جای‌گذاری آگهی شغلی استفاده کنید.</value>
   </data>
 </root>

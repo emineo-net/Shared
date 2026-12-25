@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>甚至无需 GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 种语言</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>使用职位所用语言撰写求职信</value>
-  </data>
   <data name="Page navigation">
     <value>页面导航</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 分钟</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 分钟</value>
-  </data>
   <data name="Automatic CV matching">
     <value>自动比对简历</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>下载并启动</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>运行 Windows 安装程序。LetterLoom 需要 .NET 11（如有需要会自动安装）。</value>
-  </data>
   <data name="Run setup wizard">
     <value>运行配置向导</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>配置模型</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>本地模型会自动下载 - 或由您提供 API 端点。</value>
-  </data>
   <data name="Get started">
     <value>开始使用</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>插入简历，插入招聘信息，生成求职信。完成。</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>推荐用于高性能电脑</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB 可用磁盘空间（用于 Qwen3 30B）</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>如有需要，.NET 11 会自动安装。没有独立 GPU 也可以运行本地模型 - 只是速度较慢。如果追求最快速度，在性能较低的硬件上也可以使用 API 端点。</value>
-  </data>
   <data name="Local storage">
     <value>本地存储</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>所有数据（简历、求职信、设置）都存储在您电脑上的本地 SQLite 数据库中。</value>
   </data>
   <data name="Switch anytime">
     <value>随时切换</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>许可证可以在多台电脑上使用吗？</value>
-  </data>
-  <data name="A license is valid for">
-    <value>一个许可证可用于</value>
-  </data>
-  <data name="one computer">
-    <value>一台电脑</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>。如果您想在新电脑上安装 LetterLoom，请写信给我们：</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- 我们会协助您完成转移。</value>
   </data>
   <data name="Is there a refund?">
     <value>可以退款吗？</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>提示：</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>您可以在一台电脑上使用该许可证。如果您想将其转移到新电脑，请通过以下方式联系我们：</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>故障排除</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>本地 AI 或您自己的 API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>一台电脑的许可证</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 天撤回权</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>通过差距问题扩充您的简历</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>本地 AI、免费测试版云端或您自己的 API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 封免费求职信，之后一次性支付 39 欧元</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>整理您的视频</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>剧集单集、电影、短视频、纪录片和您自己拍摄的视频会分开管理。</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>识别剧集和电影</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>按 Ctrl+K 并搜索。</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>可选：在“配置”中选择 AI 模型。这样应用就能理解更复杂的搜索，并识别更多视频。没有它也可以搜索。</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>那台电脑没有互联网？运行安装文件之前，请先将离线包解压到安装文件旁边。</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>下载离线包</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>默认本地运行。</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>人脸识别、内容搜索和地名均在您的电脑上运行。</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>在线 AI 模型，仅在您进行了设置时使用：</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>硬件：</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>本地 AI 模型至少需要 16 GB 内存和 10-20 GB 可用磁盘空间。有些模型还需要合适的显卡和单独的 Strata 应用。“配置”会检查您的电脑并显示适合的选项。</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>识别可能出错。</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>将在下次更新中推出</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>。简历、招聘信息和求职信存储在您硬盘上的本地 SQLite 数据库中。无需注册，也没有遥测。如果您使用免费云端或连接自己的 API，简历和招聘信息会发送给相应的 AI 提供商。</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>英语、俄语、阿拉伯语和繁体中文</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>在您的电脑上分析 - 无需云端账户，无需订阅</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>英语、德语、意大利语、俄语、阿拉伯语和繁体中文</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>价格 - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10（版本 1809）或更高版本 - 未经您确认，不会删除任何内容</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>您的文件始终由您掌控。</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>应用从不移动、重命名或编辑文件。它只删除您标记并确认的文件，并且会先将它们移到回收站。</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>显示人物</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom 数据库已损坏，无法打开。LetterLoom 已使用空数据库启动；损坏的文件位于：{0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>启动 LetterLoom，并在侧边栏中选择“许可证”。</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>请在收件箱中查看我们发来的包含许可证密钥的邮件。</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>可选：打开 AI 与模型 并选择一个 AI 模型。这样应用能理解更长的搜索，并识别更多视频。不选也可以正常搜索。</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>那台电脑没有网络？解压离线包，在运行安装文件之前，把其中的 offline 文件夹放到安装文件旁边。安装程序随后会提供复制 AI 组件的选项。</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>您的文件永远不会被修改。</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>姓名、星级和标签都保存在应用自己的媒体库中。应用只删除您标记并确认过的文件，并将其移到回收站。如果某个驱动器没有回收站，会先再次询问。</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>本地 AI 模型至少需要 16 GB 内存和 10 GB 可用磁盘空间。部分模型还需要合适的显卡和单独的 Strata 应用。AI 与模型 页面会检查您的电脑并显示适合的选项。</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>约 80 种语言</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>约 80 种语言</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>用于界面 – 信件使用招聘信息的语言</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 分钟</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>运行安装程序或启动便携版。应用所需的一切均已包含。</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>没有独立显卡，本地模型也能运行，只是速度较慢。若要最快速度，API 端点在配置较低的硬件上同样可用。</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>。简历、招聘信息和求职信保存在您硬盘上的本地 SQLite 数据库中。无需注册。LetterLoom 每天向产品网站查询一次是否有新版本；不会发送任何关于您的数据，您可以在设置中关闭此功能。如果您使用免费云服务或连接自己的 API，简历和招聘信息会发送给该 AI 提供商。</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>可以。一份许可证供一位用户使用，您可以将 LetterLoom 安装在您掌控的所有设备上。不得将许可证密钥转交他人。</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>许可证供一位用户使用。您可以在您掌控的所有设备上激活它，例如在新电脑上。</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>本地 AI、免费云端试用或您自己的 API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>剧集、电影、短视频、纪录片、VR 180/360 和您自己的录像会分开存放。</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>识别照片中的文字</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>按照片上的文字搜索小票、招牌、票据和截图。应用还会为会员卡、票据和小票建议相册。此功能需要约 48 MB 的可选下载。</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>在世界地图上显示您的照片</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>下载一次地图（约 190 MB），即可离线使用。手动为没有 GPS 的照片设置地点，查看附近拍摄的内容。</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>整理并展示您的最佳照片</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>评分、标签和相册都保存在应用自己的媒体库中。您的文件保持原样。</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>查找重复项</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>应用会查找重复项，并建议保留哪个文件。未经您确认，不会删除任何内容。</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>星级、红心和标签</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>为照片和视频评分，并手动或按规则创建相册。</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>幻灯片和播放列表</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>播放带音乐的全屏幻灯片，或为您的视频播放器创建播放列表。</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>复制所选内容</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>将所选照片复制到文件夹，例如用于数码相框。</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>如果在分析过程中关闭窗口，应用会在 Windows 时钟旁的通知区域继续运行。</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>人脸识别、内容搜索、地名和照片中的文字都在您的电脑上运行。识别出的身份证件和银行卡文字不会保存，账号和卡号会被涂黑。您可以在设置中关闭文字识别。</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>更新：</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>应用每天向产品网站查询一次最新版本。它不会发送任何关于您或您媒体库的数据，未经您同意也不会安装任何内容。您可以在设置中关闭此功能。</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>备份：</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>应用每天复制一次媒体库，并保留最近 3 份副本。如需恢复，请在 设置 → 媒体库备份 中选择一份副本，然后重启应用。</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>补全简历中的空白</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>关于缺少技能的简短问题会帮您扩充简历。您可以用任何语言回答。</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>集中管理职位</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>一次添加多个职位链接。可以每个职位写一封信，也可以一次性写完队列中的所有信件。</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>导入您的简历</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>从 PDF、DOCX 或 TXT 载入简历。AI 会将其整理成清晰的结构。</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>您粘贴一则后端开发人员的德语招聘信息。LetterLoom 回复：</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>部分匹配。缺少的技能：Kubernetes。</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>在 简历 页面上，您回答一个简短问题（“在上一家雇主处使用 Kubernetes 两年”），并将其添加到简历中。回到 职位 页面，点击 生成求职信，即可得到一封德语求职信：信中提到该职位，回应招聘信息中的要求，并以您的姓名、电子邮件和城市署名。</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>在应用中，点击招聘信息旁的 免费试用，即可通过云端生成求职信。</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>本地模型会自动下载（10–20 GB）；之后在侧边栏中启动引擎。或者输入您自己的 API 端点。</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>在 设置 → 个人信息 中填写用于署名的姓名、电子邮件和城市。然后添加简历和招聘信息，生成求职信。</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>所有数据（简历、求职信、设置）都保存在您电脑上的本地 SQLite 数据库中。便携版会把所有内容保存在程序文件旁边。</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>如果无法读取某个招聘网站怎么办？</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>部分招聘网站（例如 LinkedIn）会阻止自动读取。发生这种情况时，LetterLoom 会提示您。请在浏览器中打开招聘信息，复制文字，然后使用 粘贴招聘信息。</value>
   </data>
 </root>

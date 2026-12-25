@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>eða jafnvel án skjákorts</value>
   </data>
-  <data name="4 languages">
-    <value>4 tungumál</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Kynningarbréf á tungumáli starfsins</value>
-  </data>
   <data name="Page navigation">
     <value>Leiðarkerfi síðunnar</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 mín.</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 mín.</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Sjálfvirkur samanburður við ferilskrá</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Sækja og ræsa</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Keyrðu Windows-uppsetningarforritið. LetterLoom þarf .NET 11 (sett upp sjálfkrafa ef þarf).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Keyrðu uppsetningarhjálpina</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Stilltu líkönin</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Staðbundin líkön eru sótt sjálfkrafa - eða þú gefur upp API-endapunktinn þinn.</value>
-  </data>
   <data name="Get started">
     <value>Byrjaðu</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Settu inn ferilskrá, settu inn starfsauglýsingu, búðu til kynningarbréf. Búið.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Mælt með fyrir öflugar tölvur</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB laust diskpláss (fyrir Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 er sett upp sjálfkrafa ef þarf. Staðbundnu líkönin keyra líka án sérstaks skjákorts - bara hægar. Fyrir hámarkshraða virkar API-endapunktur einnig á veikari vélbúnaði.</value>
-  </data>
   <data name="Local storage">
     <value>Staðbundin geymsla</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Öll gögn (ferilskrá, kynningarbréf, stillingar) eru geymd í staðbundnum SQLite-gagnagrunni á tölvunni þinni.</value>
   </data>
   <data name="Switch anytime">
     <value>Skiptu hvenær sem er</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Get ég notað leyfið á mörgum tölvum?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Leyfi gildir fyrir</value>
-  </data>
-  <data name="one computer">
-    <value>eina tölvu</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Ef þú vilt setja LetterLoom upp á nýrri tölvu skaltu skrifa okkur í gegnum</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- við aðstoðum við flutninginn.</value>
   </data>
   <data name="Is there a refund?">
     <value>Er hægt að fá endurgreitt?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Ábending:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Þú getur notað leyfið á einni tölvu. Ef þú vilt flytja það á nýja tölvu skaltu hafa samband við okkur í gegnum</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Bilanaleit</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Staðbundin gervigreind eða eigið API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Leyfi fyrir eina tölvu</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 daga réttur til að falla frá samningi</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Gloppuspurningar auka við ferilskrána</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Staðbundin gervigreind, ókeypis betaský eða eigið API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 kynningarbréf ókeypis, síðan 39 EUR í eitt skipti</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Flokkar myndböndin þín</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Þáttum, kvikmyndum, stuttum myndböndum, heimildarmyndum og eigin upptökum er haldið aðskildum.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Þekkir þáttaraðir og kvikmyndir</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Ýttu á Ctrl+K og leitaðu.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Valfrjálst: veldu gervigreindarlíkan í Uppsetningu. Þá skilur forritið flóknari leitir og þekkir fleiri myndbönd. Leit virkar líka án þess.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Ekkert net á tölvunni? Afþjappaðu ónettengda pakkann við hlið uppsetningarskrárinnar áður en þú keyrir hana.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Sækja ónettengdan pakka</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Staðbundið sjálfgefið.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Andlitsgreining, efnisleit og staðarheiti keyra á tölvunni þinni.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Gervigreindarlíkan á netinu, aðeins ef þú setur það upp:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Vélbúnaður:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Staðbundið gervigreindarlíkan þarf að minnsta kosti 16 GB af minni og 10-20 GB af lausu diskplássi. Sum þurfa líka hentugt skjákort og sérstaka forritið Strata. Uppsetningin athugar tölvuna og sýnir hvað passar.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Greiningin gerir mistök.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Kemur með næstu uppfærslu</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Ferilskrá, starfsauglýsingar og kynningarbréf eru geymd í staðbundnum SQLite-gagnagrunni á harða diskinum. Engin skráning og engin fjarmæling. Ef þú notar ókeypis skýið eða tengir eigið API eru ferilskráin og starfsauglýsingin send til þess gervigreindarþjónustuveitanda.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>enska, rússneska, arabíska og hefðbundin kínverska</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Greint á tölvunni þinni - enginn skýjaaðgangur, engin áskrift</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>enska, þýska, ítalska, rússneska, arabíska og kínverska (hefðbundin)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Verð - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (útgáfa 1809) eða nýrra - engu er eytt án staðfestingar þinnar</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Þú hefur stjórn á skránum þínum.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Forritið færir þær aldrei, endurnefnir þær aldrei og breytir þeim aldrei. Það eyðir aðeins skrám sem þú merkir og staðfestir og færir þær fyrst í ruslafötuna.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Sýna manneskju</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom-gagnagrunnurinn var skemmdur og ekki var hægt að opna hann. LetterLoom ræstist með tómum gagnagrunni; skemmda skráin er hér: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Valfrjálst: opnaðu Gervigreind og líkön og veldu gervigreindarlíkan. Forritið skilur þá lengri leitir og þekkir fleiri myndbönd. Leitin virkar líka án þess.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Ekkert internet á þessari tölvu? Afþjappaðu ónettengda pakkann og settu möppuna offline hans við hlið uppsetningarskrárinnar áður en þú keyrir hana. Uppsetningin býðst þá til að afrita gervigreindarhlutana.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Skránum þínum er aldrei breytt.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Nöfn, stjörnur og merki eru geymd í eigin safni forritsins. Forritið eyðir aðeins skrám sem þú merktir og staðfestir og færir þær í ruslafötuna. Ef drif hefur enga spyr það fyrst aftur.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Staðbundið gervigreindarlíkan þarf að minnsta kosti 16 GB minni og 10 GB laust diskpláss. Sum þurfa líka hentugt skjákort og sérstaka forritið Strata. Síðan Gervigreind og líkön athugar tölvuna þína og sýnir hvað hentar.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>um 80 tungumál</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Um 80 tungumál</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>fyrir viðmótið – bréf á tungumáli starfsauglýsingarinnar</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 mín.</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Keyrðu uppsetningarforritið eða ræstu ferðaútgáfuna. Allt sem forritið þarf fylgir með.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Án sérstaks skjákorts keyra staðbundnu líkönin líka – bara hægar. Fyrir hámarkshraða virkar API-endapunktur líka á veikari vélbúnaði.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Ferilskrá, starfsauglýsingar og kynningarbréf eru geymd í staðbundnum SQLite-gagnagrunni á harða disknum þínum. Engin skráning er nauðsynleg. Einu sinni á dag spyr LetterLoom vefsvæði vörunnar um nýja útgáfu; engin gögn um þig eru send og þú getur slökkt á þessu í Stillingum. Ef þú notar ókeypis skýið eða tengir þitt eigið API eru ferilskráin og starfsauglýsingin send til þess gervigreindarþjónustuaðila.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Já. Leyfi gildir fyrir einn notanda og þú mátt setja LetterLoom upp á öllum tækjum sem þú ræður yfir. Þú mátt ekki láta leyfislykilinn öðrum í té.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Leyfið gildir fyrir einn notanda. Þú getur virkjað það á öllum tækjum sem þú ræður yfir, til dæmis á nýrri tölvu.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Staðbundin gervigreind, ókeypis skýjaprufa eða þitt eigið API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Þættir, kvikmyndir, stutt myndbönd, heimildarmyndir, VR 180/360 og þínar eigin upptökur eru aðgreind.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Les texta í myndum</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Leitaðu í kvittunum, skiltum, miðum og skjámyndum eftir textanum á þeim. Forritið stingur líka upp á albúmum fyrir vildarkort, miða og kvittanir. Til þess þarf valfrjálst niðurhal upp á um 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Sýnir myndirnar þínar á heimskorti</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Sæktu kortið einu sinni (um 190 MB) og notaðu það án internets. Stilltu staðsetningu mynda án GPS handvirkt og sjáðu hvað var tekið í nágrenninu.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Taktu til og sýndu bestu myndirnar þínar</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Einkunnir, merki og albúm eru geymd í eigin safni forritsins. Skrárnar þínar haldast óbreyttar.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Finnur tvítök</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Forritið finnur tvítök og stingur upp á hvaða skrá eigi að halda. Það eyðir engu án staðfestingar þinnar.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Stjörnur, hjörtu og merki</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Gefðu myndum og myndböndum einkunn og búðu til albúm handvirkt eða eftir reglum.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Skyggnusýning og spilunarlistar</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Spilaðu skyggnusýningu á öllum skjánum með tónlist eða búðu til spilunarlista fyrir myndspilarann þinn.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Afrita úrval</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Afritaðu valdar myndir í möppu, til dæmis fyrir stafrænan myndaramma.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Ef þú lokar glugganum meðan á greiningu stendur heldur forritið áfram að vinna á tilkynningasvæðinu við hlið Windows-klukkunnar.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Andlitsgreining, efnisleit, staðarheiti og texti í myndum keyra á tölvunni þinni. Texti greindra skilríkja og bankakorta er ekki geymdur og reiknings- og kortanúmer eru sortuð. Þú getur slökkt á textalestri í stillingunum.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Uppfærslur:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Einu sinni á dag spyr forritið vefsvæði vörunnar um nýjustu útgáfuna. Það sendir engin gögn um þig eða safnið þitt og setur ekkert upp án samþykkis þíns. Þú getur slökkt á þessu í Stillingum.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Öryggisafrit:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Forritið afritar safnið sitt einu sinni á dag og heldur síðustu 3 afritunum. Til að fara til baka velurðu afrit undir Stillingar → Öryggisafrit myndasafnsins og endurræsir forritið.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Fyllir í eyður í ferilskránni</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Stuttar spurningar um færni sem vantar bæta við ferilskrána þína. Þú getur svarað á hvaða tungumáli sem er.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Safnar störfum á einn stað</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Bættu við mörgum starfstenglum í einu. Skrifaðu eitt bréf á hvert starf eða öll bréfin í biðröðinni í einni lotu.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Flytur inn ferilskrána þína</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Hladdu ferilskránni þinni inn úr PDF, DOCX eða TXT. Gervigreindin setur hana í skýra uppbyggingu.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Þú límir inn þýska starfsauglýsingu fyrir bakendaforritara. LetterLoom svarar:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Passar að hluta. Færni sem vantar: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Á síðunni Ferilskrá svarar þú einni stuttri spurningu ('Tvö ár af Kubernetes hjá síðasta vinnuveitanda mínum') og bætir svarinu við ferilskrána. Aftur á Störf smellirðu á Búa til kynningarbréf og færð þýskt bréf sem nefnir starfið, tekur upp kröfurnar úr auglýsingunni og er undirritað með nafni þínu, netfangi og bæ.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Smelltu í forritinu á Ókeypis prufa við hlið starfsauglýsingar til að búa til bréf í gegnum skýið.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Staðbundin líkön eru sótt sjálfkrafa (10–20 GB); síðan ræsirðu vélina í hliðarstikunni. Eða þú slærð inn þinn eigin API-endapunkt.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Sláðu inn nafn, netfang og bæ undir Stillingar → Persónuupplýsingar fyrir undirskriftina. Bættu síðan við ferilskránni og starfsauglýsingu og búðu til kynningarbréfið.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Öll gögn (ferilskrá, kynningarbréf, stillingar) eru geymd í staðbundnum SQLite-gagnagrunni á tölvunni þinni. Ferðaútgáfan geymir allt við hlið forritsskrárinnar.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Hvað ef ekki er hægt að lesa atvinnuvef?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Sumir atvinnuvefir, til dæmis LinkedIn, loka á sjálfvirkan lestur. LetterLoom lætur þig vita þegar það gerist. Opnaðu auglýsinguna í vafranum, afritaðu textann og notaðu Líma starfsauglýsingu.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Ræstu LetterLoom og veldu Leyfi í hliðarstikunni.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Leitaðu í pósthólfinu að tölvupósti frá okkur með leyfislyklinum.</value>
+	</data>
 </root>

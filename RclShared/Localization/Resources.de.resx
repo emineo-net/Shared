@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>oder sogar ohne GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 Sprachen</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Anschreiben in der Sprache der Stelle</value>
-  </data>
   <data name="Page navigation">
     <value>Seitennavigation</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5–15 Min.</value>
   </data>
-  <data name="1-3 min">
-    <value>1–3 Min.</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Automatischer Lebenslauf-Abgleich</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Herunterladen und starten</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Führen Sie den Windows-Installer aus. LetterLoom benötigt .NET 11 (wird bei Bedarf automatisch installiert).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Einrichtungsassistenten ausführen</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Modelle konfigurieren</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Lokale Modelle werden automatisch heruntergeladen – oder Sie stellen Ihren API-Endpunkt bereit.</value>
-  </data>
   <data name="Get started">
     <value>Loslegen</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Lebenslauf einfügen, Stellenanzeige einfügen, Anschreiben generieren. Fertig.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Empfohlen für starke PCs</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB freier Festplattenspeicher (für Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 wird bei Bedarf automatisch installiert. Ohne dedizierte GPU laufen die lokalen Modelle auch – nur langsamer. Für maximale Geschwindigkeit funktioniert ein API-Endpunkt auch auf schwächerer Hardware.</value>
-  </data>
   <data name="Local storage">
     <value>Lokaler Speicher</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Alle Daten (Lebenslauf, Anschreiben, Einstellungen) werden in einer lokalen SQLite-Datenbank auf Ihrem PC gespeichert.</value>
   </data>
   <data name="Switch anytime">
     <value>Jederzeit wechseln</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Kann ich die Lizenz auf mehreren PCs verwenden?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Eine Lizenz gilt für</value>
-  </data>
-  <data name="one computer">
-    <value>einen Computer</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Wenn Sie LetterLoom auf einem neuen PC installieren möchten, schreiben Sie uns über</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- wir helfen beim Umzug.</value>
   </data>
   <data name="Is there a refund?">
     <value>Gibt es eine Rückerstattung?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Tipp:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Sie können die Lizenz auf einem PC verwenden. Wenn Sie sie auf einen neuen Computer übertragen möchten, kontaktieren Sie uns über das</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Fehlerbehebung</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Lokale KI oder Ihre eigene API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Lizenz für einen PC</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-tägiges Widerrufsrecht</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Lückenfragen erweitern Ihren Lebenslauf</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Lokale KI, kostenlose Beta-Cloud oder Ihre eigene API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 Anschreiben kostenlos, dann 39 EUR einmalig</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Sortiert Ihre Videos</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Episoden, Filme, Kurzvideos, Dokumentationen und Ihre eigenen Aufnahmen werden getrennt.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Erkennt Serien und Filme</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Drücken Sie Strg+K und suchen Sie.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Optional: Wählen Sie in der Einrichtung ein KI-Modell. Die App versteht dann komplexere Suchanfragen und erkennt mehr Videos. Die Suche funktioniert auch ohne.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Kein Internet auf diesem PC? Entpacken Sie das Offline-Paket neben der Setup-Datei, bevor Sie sie ausführen.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Offline-Paket herunterladen</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Standardmäßig lokal.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Gesichtserkennung, Inhaltssuche und Ortsnamen laufen auf Ihrem PC.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Online-KI-Modell, nur wenn Sie eines einrichten:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Hardware:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Ein lokales KI-Modell benötigt mindestens 16 GB Arbeitsspeicher und 10–20 GB freien Festplattenspeicher. Einige benötigen auch eine passende Grafikkarte und die separate Strata-App. Die Einrichtung prüft Ihren PC und zeigt, was passt.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Erkennung macht Fehler.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Kommt mit dem nächsten Update</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Lebenslauf, Stellenanzeigen und Anschreiben werden in einer lokalen SQLite-Datenbank auf Ihrer Festplatte gespeichert. Es gibt keine Registrierung und keine Telemetrie. Wenn Sie die kostenlose Cloud nutzen oder Ihre eigene API verbinden, werden der Lebenslauf und die Stellenanzeige an diesen KI-Anbieter gesendet.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Englisch, Russisch, Arabisch und Traditionelles Chinesisch</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Analyse auf Ihrem PC - kein Cloud-Konto, kein Abo</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Englisch, Deutsch, Italienisch, Russisch, Arabisch und Chinesisch (traditionell)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Preise – SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (Version 1809) oder neuer – nichts wird ohne Ihre Bestätigung gelöscht</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Ihre Dateien bleiben unter Ihrer Kontrolle.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Die App verschiebt, benennt oder bearbeitet sie nie. Sie löscht nur Dateien, die Sie vormerken und bestätigen, und legt sie zuerst in den Papierkorb.</value>
-  </data>
   <data name="Show the list" xml:space="preserve">
     <value>Liste zeigen</value>
   </data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Die LetterLoom-Datenbank war beschädigt und konnte nicht geöffnet werden. LetterLoom wurde mit einer leeren Datenbank gestartet; die beschädigte Datei liegt hier: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Optional: Öffnen Sie KI und Modelle und wählen Sie ein KI-Modell. Die App versteht dann längere Suchanfragen und erkennt mehr Videos. Die Suche funktioniert auch ohne.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Kein Internet auf diesem PC? Entpacken Sie das Offline-Paket und legen Sie dessen Ordner offline neben die Setup-Datei, bevor Sie sie starten. Das Setup bietet dann an, die KI-Komponenten zu kopieren.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Ihre Dateien werden nie verändert.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Namen, Sterne und Tags speichert die App in ihrer eigenen Bibliothek. Sie löscht nur Dateien, die Sie markiert und bestätigt haben, und verschiebt sie in den Papierkorb. Hat ein Laufwerk keinen, fragt sie vorher noch einmal nach.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Ein lokales KI-Modell benötigt mindestens 16 GB Arbeitsspeicher und 10 GB freien Festplattenspeicher. Einige benötigen auch eine passende Grafikkarte und die separate Strata-App. Die Seite KI und Modelle prüft Ihren PC und zeigt, was passt.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>rund 80 Sprachen</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Rund 80 Sprachen</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>für die Oberfläche – Anschreiben in der Sprache der Anzeige</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 Min.</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Starten Sie das Setup oder die portable Version. Alles, was die App braucht, ist enthalten.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Ohne dedizierte GPU laufen die lokalen Modelle auch – nur langsamer. Für maximale Geschwindigkeit funktioniert ein API-Endpunkt auch auf schwächerer Hardware.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Lebenslauf, Stellenanzeigen und Anschreiben werden in einer lokalen SQLite-Datenbank auf Ihrer Festplatte gespeichert. Es gibt keine Registrierung. Einmal am Tag fragt LetterLoom auf der Produktwebseite nach einer neuen Version; dabei werden keine Daten über Sie gesendet, und Sie können das in den Einstellungen abschalten. Wenn Sie die kostenlose Cloud nutzen oder Ihre eigene API verbinden, werden der Lebenslauf und die Stellenanzeige an diesen KI-Anbieter gesendet.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Ja. Eine Lizenz gilt für einen Nutzer, und Sie dürfen LetterLoom auf allen Geräten installieren, über die Sie verfügen. Den Lizenzschlüssel dürfen Sie nicht an andere weitergeben.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Die Lizenz gilt für einen Nutzer. Sie können sie auf allen Geräten aktivieren, über die Sie verfügen, zum Beispiel auf einem neuen PC.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Lokale KI, kostenloser Cloud-Test oder Ihre eigene API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Episoden, Filme, Kurzvideos, Dokumentationen, VR 180/360 und Ihre eigenen Aufnahmen werden getrennt.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Liest Text in Fotos</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Suchen Sie Belege, Schilder, Tickets und Screenshots nach dem Text darauf. Die App schlägt außerdem Alben für Kundenkarten, Tickets und Belege vor. Dafür ist ein optionaler Download von etwa 48 MB nötig.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Zeigt Ihre Fotos auf einer Weltkarte</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Laden Sie die Karte einmal herunter (etwa 190 MB) und nutzen Sie sie ohne Internet. Setzen Sie den Ort von Fotos ohne GPS von Hand und sehen Sie, was in der Nähe aufgenommen wurde.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Aufräumen und die besten Aufnahmen zeigen</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Bewertungen, Tags und Alben speichert die App in ihrer eigenen Bibliothek. Ihre Dateien bleiben, wie sie sind.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Findet Duplikate</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Die App findet Duplikate und schlägt vor, welche Datei bleiben soll. Ohne Ihre Bestätigung löscht sie nichts.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Sterne, Herzen und Tags</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Bewerten Sie Ihre Fotos und Videos und stellen Sie Alben von Hand oder nach Regeln zusammen.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Diashow und Playlists</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Spielen Sie eine Diashow im Vollbild mit Musik ab oder erstellen Sie Playlists für Ihren Videoplayer.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Auswahl kopieren</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Kopieren Sie ausgewählte Fotos in einen Ordner, zum Beispiel für einen digitalen Bilderrahmen.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Wenn Sie das Fenster während einer Analyse schließen, arbeitet die App im Infobereich neben der Windows-Uhr weiter.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Gesichtserkennung, Inhaltssuche, Ortsnamen und Text in Fotos laufen auf Ihrem PC. Der Text erkannter Ausweise und Bankkarten wird nicht gespeichert, Konto- und Kartennummern werden geschwärzt. Sie können das Lesen von Text in den Einstellungen abschalten.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Updates:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Einmal am Tag fragt die App auf der Produktwebseite nach der neuesten Version. Sie sendet keine Daten über Sie oder Ihre Bibliothek und installiert nichts ohne Ihre Zustimmung. Sie können das in den Einstellungen abschalten.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Sicherungen:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Die App kopiert ihre Bibliothek einmal am Tag und behält die letzten 3 Kopien. Um zurückzugehen, wählen Sie eine Kopie unter Einstellungen → Sicherungen der Bibliothek und starten die App neu.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Schließt Lücken im Lebenslauf</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Kurze Fragen zu fehlenden Kompetenzen ergänzen Ihren Lebenslauf. Sie können in jeder Sprache antworten.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Sammelt Stellen an einem Ort</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Fügen Sie mehrere Stellenlinks auf einmal hinzu. Schreiben Sie ein Anschreiben pro Stelle oder alle Anschreiben der Warteschlange in einem Durchgang.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Importiert Ihren Lebenslauf</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Laden Sie Ihren Lebenslauf aus PDF, DOCX oder TXT. Die KI bringt ihn in eine saubere Struktur.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Sie fügen eine deutsche Stellenanzeige für einen Backend-Entwickler ein. LetterLoom antwortet:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Teilweise Übereinstimmung. Fehlende Kompetenzen: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Auf der Seite Lebenslauf beantworten Sie eine kurze Frage („Zwei Jahre Kubernetes bei meinem letzten Arbeitgeber“) und übernehmen die Antwort in Ihren Lebenslauf. Zurück auf Stellenangebote klicken Sie auf Anschreiben erstellen und erhalten ein deutsches Anschreiben, das die Stelle nennt, die Anforderungen der Anzeige aufgreift und mit Ihrem Namen, Ihrer E-Mail-Adresse und Ihrem Ort unterschrieben ist.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Klicken Sie dazu in der App neben einer Stellenanzeige auf Kostenlose Testversion, um ein Anschreiben über die Cloud zu erstellen.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Lokale Modelle werden automatisch heruntergeladen (10–20 GB), danach starten Sie die Engine in der Seitenleiste. Oder Sie tragen Ihren eigenen API-Endpunkt ein.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Tragen Sie unter Einstellungen → Persönliche Daten Ihren Namen, Ihre E-Mail-Adresse und Ihren Ort für die Unterschrift ein. Dann fügen Sie Ihren Lebenslauf und eine Stellenanzeige hinzu und erstellen das Anschreiben.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Alle Daten (Lebenslauf, Anschreiben, Einstellungen) werden in einer lokalen SQLite-Datenbank auf Ihrem PC gespeichert. Die portable Version legt alles neben der Programmdatei ab.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Was tun, wenn eine Jobseite nicht gelesen werden kann?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Manche Jobseiten, zum Beispiel LinkedIn, blockieren das automatische Lesen. LetterLoom sagt Ihnen, wenn das passiert. Öffnen Sie die Anzeige im Browser, kopieren Sie den Text und nutzen Sie Stellenanzeige einfügen.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Starten Sie LetterLoom und wählen Sie in der Seitenleiste den Eintrag für die Lizenz.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Prüfen Sie Ihren Posteingang auf eine E-Mail von uns mit Ihrem Lizenzschlüssel.</value>
+	</data>
 </root>

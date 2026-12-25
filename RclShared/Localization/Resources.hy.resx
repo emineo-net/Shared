@@ -1264,12 +1264,6 @@
   <data name="or even without a GPU">
     <value>կամ նույնիսկ առանց GPU-ի</value>
   </data>
-  <data name="4 languages">
-    <value>4 լեզու</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Ուղեկցող նամակներ աշխատանքի լեզվով</value>
-  </data>
   <data name="Page navigation">
     <value>Էջի նավիգացիա</value>
   </data>
@@ -1516,9 +1510,6 @@
   <data name="5-15 min">
     <value>5-15 րոպե</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 րոպե</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Ավտոմատ ինքնակենսագրության համապատասխանեցում</value>
   </data>
@@ -1570,9 +1561,6 @@
   <data name="Download and start">
     <value>Ներբեռնել և միացնել</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Միացրեք Windows տեղադրիչը: LetterLoom-ը պահանջում է .NET 11 (տեղադրվում է ավտոմատ, եթե անհրաժեշտ է):</value>
-  </data>
   <data name="Run setup wizard">
     <value>Միացնել կարգավորման վարդպետը</value>
   </data>
@@ -1582,14 +1570,8 @@
   <data name="Configure models">
     <value>Կարգավորել մոդելները</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Տեղական մոդելները ներբեռնվում են ավտոմատ - կամ դուք տրամադրում եք ձեր API վերջնակետը:</value>
-  </data>
   <data name="Get started">
     <value>Սկսել</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Տեղադրեք ինքնակենսագրություն, տեղադրեք աշխատանքի հայտարարություն, գեներացրեք ուղեկցող նամակ: Պատրաստ է:</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Խորհուրդ տրվող է հզոր համակարգիչների համար</value>
@@ -1645,14 +1627,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 ԳԲ ազատ սկավառակային տարածք (Qwen3 30B-ի համար)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11-ը տեղադրվում է ավտոմատ, եթե անհրաժեշտ է: Առանց նվիրված GPU-ի, տեղական մոդելները նույնպես աշխատում են - պարզապես ավելի դանդաղ: Առավելագույն արագության համար API վերջնակետը նույնպես աշխատում է ավելի թույլ սարքավորումների վրա:</value>
-  </data>
   <data name="Local storage">
     <value>Տեղական պահպանում</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Բոլոր տվյալները (ինքնակենսագրություն, ուղեկցող նամակներ, կարգավորումներ) պահպանվում են ձեր համակարգչի տեղական SQLite տվյալների բազայում:</value>
   </data>
   <data name="Switch anytime">
     <value>Փոխեք ցանկացած ժամանակ</value>
@@ -1719,18 +1695,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Կարո՞ղ եմ օգտագործել լիցենզիան մի քանի համակարգիչներում:</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Լիցենզիան վավեր է</value>
-  </data>
-  <data name="one computer">
-    <value>մեկ համակարգչի համար</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>: Եթե ցանկանում եք տեղադրել LetterLoom-ը նոր համակարգչում, գրեք մեզ</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- մենք կօգնենք տեղափոխման հարցում:</value>
   </data>
   <data name="Is there a refund?">
     <value>Արդյո՞ք կա վերադարձ:</value>
@@ -2134,9 +2098,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Խորհուրդ.</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Դուք կարող եք օգտագործել լիցենզիան մեկ համակարգչում: Եթե ցանկանում եք տեղափոխել այն նոր համակարգիչ, կապ հաստատեք մեզ հետ</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Խնդիրների լուծում</value>
 	</data>
@@ -2190,9 +2151,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Տեղական AI կամ ձեր սեփական API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Լիցենզիա մեկ համակարգչի համար</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-օրյա հետկանգման իրավունք</value>
@@ -2449,9 +2407,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Բացերի հարցերը ընդլայնում են ձեր ինքնակենսագրությունը</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Տեղական AI, անվճար բետա ամպ կամ ձեր սեփական API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 ուղեկցող նամակ անվճար, ապա 39 եվրո մեկանգամյա</value>
 	</data>
@@ -2587,9 +2542,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Դասակարգում է ձեր տեսանյութերը</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Էպիզոդները, ֆիլմերը, կարճ տեսանյութերը, վավերագրական ֆիլմերը և ձեր սեփական ձայնագրությունները պահպանվում են առանձին:</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Ճանաչում է սերիալներ և ֆիլմեր</value>
 	</data>
@@ -2610,12 +2562,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Սեղմեք Ctrl+K և որոնեք:</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Ըստ ցանկության. ընտրեք AI մոդել Կարգավորումներում: Հավելվածը այդ դեպքում հասկանում է ավելի բարդ որոնումներ և ճանաչում է ավելի շատ տեսանյութեր: Որոնումը աշխատում է առանց դրա:</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Ինտերնետ չկա այդ համակարգչում: Պակեթավորումից հանեք օֆլայն փաթեթը տեղադրման ֆայլի կողքին նախքան այն միացնելը:</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Ներբեռնել օֆլայն փաթեթ</value>
@@ -2644,9 +2590,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Տեղական լռելյայն:</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Դեմքի ճանաչումը, բովանդակության որոնումը և վայրերի անունները աշխատում են ձեր համակարգչում:</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Առցանց AI մոդել, միայն եթե դուք կարգավորեք այն.</value>
 	</data>
@@ -2667,9 +2610,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Սարքավորում.</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Տեղական AI մոդելը պահանջում է առնվազն 16 ԳԲ հիշողություն և 10-20 ԳԲ ազատ սկավառակային տարածք: Որոշները նաև պահանջում են համապատասխան գրաֆիկական քարտ և առանձին Strata հավելված: Կարգավորումը ստուգում է ձեր համակարգիչը և ցույց է տալիս, թե ինչն է համապատասխանում:</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Ճանաչումը սխալներ է թույլ տալիս:</value>
@@ -2694,9 +2634,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Գալիս է հաջորդ թարմացմամբ</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>: Ինքնակենսագրությունները, աշխատանքի հայտարարությունները և ուղեկցող նամակները պահպանվում են ձեր կոշտ սկավառակի տեղական SQLite տվյալների բազայում: Գրանցում չկա և հեռաչափում չկա: Եթե դուք օգտագործում եք անվճար ամպը կամ միացնում ձեր սեփական API-ն, ինքնակենսագրությունը և աշխատանքի հայտարարությունը ուղարկվում են այդ AI մատակարարին:</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Անգլերեն, ռուսերեն, արաբերեն և ավանդական չինարեն</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Վերլուծվում է ձեր համակարգչում - առանց ամպային հաշվի, առանց բաժանորդագրության</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Անգլերեն, գերմաներեն, իտալերեն, ռուսերեն, արաբերեն և չինարեն (ավանդական)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Գնագոյացում - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (տարբերակ 1809) կամ ավելի նոր - առանց ձեր հաստատման ոչինչ չի ջնջվում</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Ձեր ֆայլերի վերահսկողությունը ձեզ մոտ է:</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Հավելվածը երբեք չի տեղափոխում, վերանվանում կամ խմբագրում դրանք: Այն ջնջում է միայն այն ֆայլերը, որոնք դուք նշում և հաստատում եք, և նախ դրանք տեղափոխում է Աղբարկղ:</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Ցույց տալ անձին</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom-ի տվյալների բազան վնասված էր և հնարավոր չեղավ բացել։ LetterLoom-ը գործարկվեց դատարկ բազայով, վնասված ֆայլը գտնվում է այստեղ՝ {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Ըստ ցանկության. բացեք AI և մոդելներ էջը և ընտրեք AI մոդել: Հավելվածն այդ դեպքում հասկանում է ավելի երկար որոնումներ և ճանաչում է ավելի շատ տեսանյութեր: Որոնումն աշխատում է նաև առանց դրա:</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Այդ համակարգչում ինտերնետ չկա՞: Ապափաթեթավորեք անցանց փաթեթը և դրա offline թղթապանակը դրեք տեղադրման ֆայլի կողքին՝ նախքան այն գործարկելը: Տեղադրումն այդ դեպքում կառաջարկի պատճենել AI բաղադրիչները:</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Ձեր ֆայլերը երբեք չեն փոփոխվում:</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Անունները, աստղերը և պիտակները պահվում են հավելվածի սեփական գրադարանում: Հավելվածը ջնջում է միայն այն ֆայլերը, որոնք դուք նշել և հաստատել եք, և տեղափոխում է դրանք աղբարկղ: Եթե սկավառակն աղբարկղ չունի, նախ կրկին հարցնում է:</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Տեղային AI մոդելին անհրաժեշտ է առնվազն 16 ԳԲ հիշողություն և 10 ԳԲ ազատ տեղ սկավառակում: Որոշներին անհրաժեշտ է նաև համապատասխան գրաֆիկական քարտ և առանձին Strata հավելվածը: AI և մոդելներ էջը ստուգում է ձեր համակարգիչը և ցույց տալիս, թե ինչն է համապատասխանում:</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>մոտ 80 լեզու</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Մոտ 80 լեզու</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>ինտերֆեյսի համար – նամակներ հայտարարության լեզվով</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 րոպե</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Գործարկեք տեղադրիչը կամ բացեք շարժական տարբերակը: Այն ամենը, ինչ անհրաժեշտ է հավելվածին, ներառված է:</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Առանց առանձին GPU-ի տեղային մոդելները նույնպես աշխատում են – պարզապես ավելի դանդաղ: Առավելագույն արագության համար API վերջնակետն աշխատում է նաև ավելի թույլ սարքավորման վրա:</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Ինքնակենսագրությունը, աշխատանքի հայտարարությունները և ուղեկցող նամակները պահվում են տեղային SQLite տվյալների բազայում՝ ձեր կոշտ սկավառակի վրա: Գրանցում պետք չէ: Օրը մեկ անգամ LetterLoom-ը արտադրանքի կայքից հարցնում է նոր տարբերակի մասին. ձեր մասին տվյալներ չեն ուղարկվում, և դա կարող եք անջատել Կարգավորումներում: Եթե օգտագործում եք անվճար ամպը կամ միացնում եք ձեր սեփական API-ն, ինքնակենսագրությունը և հայտարարությունն ուղարկվում են այդ AI մատակարարին:</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Այո: Լիցենզիան նախատեսված է մեկ օգտատիրոջ համար, և դուք կարող եք LetterLoom-ը տեղադրել ձեր վերահսկողության տակ գտնվող բոլոր սարքերում: Լիցենզիայի բանալին չի կարելի փոխանցել ուրիշներին:</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Լիցենզիան նախատեսված է մեկ օգտատիրոջ համար: Այն կարող եք ակտիվացնել ձեր վերահսկողության տակ գտնվող բոլոր սարքերում, օրինակ՝ նոր համակարգչում:</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Տեղային AI, անվճար ամպային փորձարկում կամ ձեր սեփական API-ն</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Սերիաները, ֆիլմերը, կարճ տեսանյութերը, վավերագրական ֆիլմերը, VR 180/360-ը և ձեր սեփական տեսագրությունները պահվում են առանձին:</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Կարդում է լուսանկարների տեքստը</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Որոնեք կտրոններ, ցուցանակներ, տոմսեր և էկրանի նկարներ՝ դրանց վրա եղած տեքստով: Հավելվածը նաև առաջարկում է ալբոմներ հավատարմության քարտերի, տոմսերի և կտրոնների համար: Դրա համար անհրաժեշտ է մոտ 48 ՄԲ ընտրովի ներբեռնում:</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Ցույց է տալիս ձեր լուսանկարներն աշխարհի քարտեզի վրա</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Ներբեռնեք քարտեզը մեկ անգամ (մոտ 190 ՄԲ) և օգտագործեք այն առանց ինտերնետի: Ձեռքով նշեք առանց GPS-ի լուսանկարների վայրը և տեսեք, թե ինչ է նկարվել մոտակայքում:</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Կարգի բերեք և ցույց տվեք ձեր լավագույն կադրերը</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Գնահատականները, պիտակները և ալբոմները պահվում են հավելվածի սեփական գրադարանում: Ձեր ֆայլերը մնում են այնպես, ինչպես կան:</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Գտնում է կրկնօրինակները</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Հավելվածը գտնում է կրկնօրինակները և առաջարկում, թե որ ֆայլը պահել: Առանց ձեր հաստատման այն ոչինչ չի ջնջում:</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Աստղեր, սրտիկներ և պիտակներ</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Գնահատեք ձեր լուսանկարներն ու տեսանյութերը և կազմեք ալբոմներ ձեռքով կամ կանոններով:</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Սլայդշոու և նվագացանկեր</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Միացրեք լիաէկրան սլայդշոու երաժշտությամբ կամ ստեղծեք նվագացանկեր ձեր տեսանվագարկչի համար:</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Պատճենել ընտրվածը</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Պատճենեք ընտրված լուսանկարները թղթապանակ, օրինակ՝ թվային լուսանկարների շրջանակի համար:</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Եթե վերլուծության ընթացքում փակեք պատուհանը, հավելվածը շարունակում է աշխատել ծանուցումների տարածքում՝ Windows-ի ժամացույցի կողքին:</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Դեմքերի ճանաչումը, բովանդակությամբ որոնումը, վայրերի անունները և լուսանկարների տեքստը աշխատում են ձեր համակարգչում: Ճանաչված անձնագրերի և բանկային քարտերի տեքստը չի պահվում, իսկ հաշվի և քարտի համարները սևացվում են: Տեքստի ընթերցումը կարող եք անջատել կարգավորումներում:</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Թարմացումներ.</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Օրը մեկ անգամ հավելվածն արտադրանքի կայքից հարցնում է վերջին տարբերակի մասին: Այն ձեր կամ ձեր գրադարանի մասին տվյալներ չի ուղարկում և առանց ձեր համաձայնության ոչինչ չի տեղադրում: Դա կարող եք անջատել Կարգավորումներում:</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Պահուստային պատճեններ.</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Հավելվածն օրը մեկ անգամ պատճենում է իր գրադարանը և պահում վերջին 3 պատճենները: Հետ վերադառնալու համար ընտրեք պատճեն Կարգավորումներ → Գրադարանի պահուստային պատճեններ բաժնում և վերագործարկեք հավելվածը:</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Լրացնում է ինքնակենսագրության բացերը</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Բացակայող հմտությունների մասին կարճ հարցերը լրացնում են ձեր ինքնակենսագրությունը: Կարող եք պատասխանել ցանկացած լեզվով:</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Հավաքում է աշխատանքները մեկ տեղում</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Ավելացրեք մի քանի աշխատանքի հղում միանգամից: Գրեք մեկ նամակ յուրաքանչյուր աշխատանքի համար կամ հերթի բոլոր նամակները մեկ անգամով:</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Ներմուծում է ձեր ինքնակենսագրությունը</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Բեռնեք ձեր ինքնակենսագրությունը PDF, DOCX կամ TXT ֆայլից: AI-ն այն բերում է կոկիկ կառուցվածքի:</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Դուք տեղադրում եք գերմաներեն հայտարարություն backend ծրագրավորողի համար: LetterLoom-ը պատասխանում է.</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Մասնակի համապատասխանություն: Բացակայող հմտություններ. Kubernetes:</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Ինքնակենսագրություն էջում պատասխանում եք մեկ կարճ հարցի («Երկու տարի Kubernetes իմ նախորդ գործատուի մոտ») և ավելացնում այն ինքնակենսագրությանը: Վերադառնալով Թափուր տեղեր, սեղմում եք Ստեղծել ուղեկցող նամակ և ստանում գերմաներեն նամակ, որը նշում է պաշտոնը, արտացոլում հայտարարության պահանջները և ստորագրված է ձեր անունով, էլ. փոստով և քաղաքով:</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Հավելվածում սեղմեք Անվճար փորձարկում՝ հայտարարության կողքին, որպեսզի ամպի միջոցով նամակ ստեղծեք:</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Տեղային մոդելները ներբեռնվում են ավտոմատ (10–20 ԳԲ), այնուհետև շարժիչը գործարկում եք կողային վահանակում: Կամ մուտքագրում եք ձեր սեփական API վերջնակետը:</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Ստորագրության համար մուտքագրեք ձեր անունը, էլ. փոստը և քաղաքը Կարգավորումներ → Անձնական տվյալներ բաժնում: Այնուհետև ավելացրեք ձեր ինքնակենսագրությունը և հայտարարություն և ստեղծեք ուղեկցող նամակը:</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Բոլոր տվյալները (ինքնակենսագրություն, ուղեկցող նամակներ, կարգավորումներ) պահվում են տեղային SQLite տվյալների բազայում՝ ձեր համակարգչում: Շարժական տարբերակը ամեն ինչ պահում է ծրագրի ֆայլի կողքին:</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Ի՞նչ անել, եթե աշխատանքի կայքը հնարավոր չէ կարդալ:</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Որոշ աշխատանքի կայքեր, օրինակ՝ LinkedIn-ը, արգելափակում են ավտոմատ ընթերցումը: LetterLoom-ը ձեզ կտեղեկացնի, երբ դա տեղի ունենա: Բացեք հայտարարությունը դիտարկիչում, պատճենեք տեքստը և օգտագործեք Տեղադրել աշխատանքի հայտարարություն:</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Միացրեք LetterLoom և ընտրեք Լիցենզիա կողային գոտում:</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Ստուգեք ձեր մուտքային արկղը մեզանից էլ. նամակի համար ձեր լիցենզիայի բանալիով:</value>
+	</data>
 </root>

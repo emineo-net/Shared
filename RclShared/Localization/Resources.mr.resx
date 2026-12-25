@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>किंवा GPU शिवायही</value>
   </data>
-  <data name="4 languages">
-    <value>4 भाषा</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>नोकरीच्या जाहिरातीच्या भाषेत कव्हर लेटर</value>
-  </data>
   <data name="Page navigation">
     <value>पेज नेव्हिगेशन</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 मिनिटे</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 मिनिटे</value>
-  </data>
   <data name="Automatic CV matching">
     <value>स्वयंचलित CV जुळणी</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>डाउनलोड करा आणि सुरू करा</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Windows इन्स्टॉलर चालवा. LetterLoom साठी .NET 11 आवश्यक आहे (गरज असल्यास आपोआप इन्स्टॉल होते).</value>
-  </data>
   <data name="Run setup wizard">
     <value>सेटअप विझार्ड चालवा</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>मॉडेल कॉन्फिगर करा</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>स्थानिक मॉडेल आपोआप डाउनलोड होतात - किंवा तुम्ही तुमचा API एंडपॉइंट द्या.</value>
-  </data>
   <data name="Get started">
     <value>सुरुवात करा</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>CV घाला, नोकरीची जाहिरात घाला, कव्हर लेटर तयार करा. झाले.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>शक्तिशाली PC साठी शिफारस</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB मोकळी डिस्क जागा (Qwen3 30B साठी)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>गरज असल्यास .NET 11 आपोआप इन्स्टॉल होते. स्वतंत्र GPU नसतानाही स्थानिक मॉडेल चालतात - फक्त हळू. कमाल वेगासाठी कमी क्षमतेच्या हार्डवेअरवरही API एंडपॉइंट काम करतो.</value>
-  </data>
   <data name="Local storage">
     <value>स्थानिक साठवण</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>सर्व डेटा (CV, कव्हर लेटर, सेटिंग्ज) तुमच्या PC वरील स्थानिक SQLite डेटाबेसमध्ये साठवला जातो.</value>
   </data>
   <data name="Switch anytime">
     <value>केव्हाही बदला</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>मी परवाना अनेक PC वर वापरू शकतो का?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>एक परवाना वैध आहे</value>
-  </data>
-  <data name="one computer">
-    <value>एका संगणकासाठी</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. LetterLoom नवीन PC वर इन्स्टॉल करायचे असल्यास आम्हाला येथे लिहा:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- आम्ही स्थानांतरणात मदत करू.</value>
   </data>
   <data name="Is there a refund?">
     <value>पैसे परत मिळतात का?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>टीप:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>तुम्ही परवाना एका PC वर वापरू शकता. तो नवीन संगणकावर हलवायचा असल्यास आमच्याशी संपर्क साधा या माध्यमातून:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>समस्यानिवारण</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>स्थानिक AI किंवा स्वतःचे API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>एका PC साठी परवाना</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 दिवसांचा माघार घेण्याचा अधिकार</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>तफावत प्रश्नांनी तुमचा CV विस्तारतो</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>स्थानिक AI, विनामूल्य बीटा क्लाउड किंवा स्वतःचे API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 कव्हर लेटर विनामूल्य, त्यानंतर एकदाच EUR 39</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>तुमच्या व्हिडिओंची वर्गवारी करते</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>भाग, चित्रपट, लघु व्हिडिओ, माहितीपट आणि तुमची स्वतःची रेकॉर्डिंग वेगवेगळी ठेवली जातात.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>मालिका आणि चित्रपट ओळखते</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Ctrl+K दाबा आणि शोधा.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>ऐच्छिक: सेटअपमध्ये AI मॉडेल निवडा. मग अॅपला अधिक गुंतागुंतीचे शोध समजतात आणि ते अधिक व्हिडिओ ओळखते. त्याशिवायही शोध चालतो.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>त्या PC वर इंटरनेट नाही? सेटअप फाइल चालवण्यापूर्वी तिच्याशेजारी ऑफलाइन पॅकेज अनपॅक करा.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>ऑफलाइन पॅकेज डाउनलोड करा</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>डीफॉल्टनुसार स्थानिक.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>चेहरा ओळख, आशय शोध आणि ठिकाणांची नावे तुमच्या PC वर चालतात.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>ऑनलाइन AI मॉडेल, फक्त तुम्ही सेट केल्यास:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>हार्डवेअर:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>स्थानिक AI मॉडेलसाठी किमान 16 GB मेमरी आणि 10-20 GB मोकळी डिस्क जागा लागते. काहींना योग्य ग्राफिक्स कार्ड आणि स्वतंत्र Strata अॅपही लागते. सेटअप तुमचा PC तपासतो आणि काय चालू शकते ते दाखवतो.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>ओळखण्यात चुका होऊ शकतात.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>पुढच्या अद्यतनासह येत आहे</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, नोकरीच्या जाहिराती आणि कव्हर लेटर तुमच्या हार्ड ड्राइव्हवरील स्थानिक SQLite डेटाबेसमध्ये साठवले जातात. नोंदणी नाही आणि टेलिमेट्री नाही. तुम्ही विनामूल्य क्लाउड वापरल्यास किंवा स्वतःचे API जोडल्यास CV आणि नोकरीची जाहिरात त्या AI प्रदात्याकडे पाठवली जातात.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>इंग्रजी, रशियन, अरबी आणि पारंपरिक चिनी</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>तुमच्या PC वर विश्लेषण - क्लाउड खाते नाही, सदस्यत्व नाही</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>इंग्रजी, जर्मन, इटालियन, रशियन, अरबी आणि चिनी (पारंपरिक)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>किंमत - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (आवृत्ती 1809) किंवा नवीन - तुमच्या पुष्टीशिवाय काहीही हटवले जात नाही</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>तुमच्या फाइलवरील नियंत्रण तुमच्याकडेच राहते.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>अॅप त्या कधीही हलवत नाही, त्यांची नावे बदलत नाही किंवा त्या संपादित करत नाही. ते फक्त तुम्ही चिन्हांकित करून पुष्टी केलेल्या फाइल हटवते आणि आधी त्या रीसायकल बिनमध्ये हलवते.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>व्यक्ती दाखवा</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom डेटाबेस खराब झाला होता आणि उघडता आला नाही. LetterLoom रिकाम्या डेटाबेससह सुरू झाले; खराब फाइल येथे आहे: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>LetterLoom सुरू करा आणि साइडबारमध्ये परवाना निवडा.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>तुमच्या इनबॉक्समध्ये आमच्याकडून आलेला परवाना की असलेला ईमेल पाहा.</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>पर्यायी: AI आणि मॉडेल उघडा आणि एक AI मॉडेल निवडा. मग अ‍ॅप मोठे शोध समजते आणि अधिक व्हिडिओ ओळखते. शोध त्याशिवायही चालतो.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>त्या PC वर इंटरनेट नाही? ऑफलाइन पॅकेज अनझिप करा आणि त्याचा offline फोल्डर सेटअप फाइल चालवण्यापूर्वी तिच्या शेजारी ठेवा. सेटअप मग AI घटक कॉपी करण्याचा पर्याय देईल.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>तुमच्या फायली कधीही बदलल्या जात नाहीत.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>नावे, तारे आणि टॅग अ‍ॅपच्या स्वतःच्या लायब्ररीत ठेवले जातात. अ‍ॅप फक्त तुम्ही चिन्हांकित करून पुष्टी केलेल्या फायली हटवते आणि त्या रीसायकल बिनमध्ये हलवते. एखाद्या ड्राइव्हवर रीसायकल बिन नसल्यास, ते आधी पुन्हा विचारते.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>स्थानिक AI मॉडेलला किमान 16 GB मेमरी आणि 10 GB मोकळी डिस्क जागा लागते. काहींना योग्य ग्राफिक्स कार्ड आणि वेगळे Strata अ‍ॅपही लागते. AI आणि मॉडेल पेज तुमचा PC तपासते आणि काय योग्य आहे ते दाखवते.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>सुमारे 80 भाषा</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>सुमारे 80 भाषा</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>इंटरफेससाठी – पत्रे जाहिरातीच्या भाषेत</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 मिनिटे</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>इंस्टॉलर चालवा किंवा पोर्टेबल आवृत्ती सुरू करा. अ‍ॅपला लागणारे सर्व काही समाविष्ट आहे.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>वेगळ्या ग्राफिक्स कार्डशिवायही स्थानिक मॉडेल चालतात – फक्त हळू. सर्वाधिक वेगासाठी API एंडपॉइंट कमकुवत हार्डवेअरवरही चालतो.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, नोकरीच्या जाहिराती आणि कव्हर लेटर तुमच्या हार्ड डिस्कवरील स्थानिक SQLite डेटाबेसमध्ये जतन केले जातात. नोंदणीची गरज नाही. दिवसातून एकदा LetterLoom उत्पादन वेबसाइटला नवीन आवृत्तीबद्दल विचारते; तुमच्याबद्दल कोणताही डेटा पाठवला जात नाही, आणि तुम्ही हे सेटिंग्जमध्ये बंद करू शकता. तुम्ही मोफत क्लाउड वापरल्यास किंवा स्वतःचा API जोडल्यास, CV आणि जाहिरात त्या AI प्रदात्याकडे पाठवले जातात.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>होय. एक परवाना एका वापरकर्त्यासाठी आहे, आणि तुम्ही LetterLoom तुमच्या नियंत्रणातील सर्व डिव्हाइसवर इंस्टॉल करू शकता. परवाना की इतरांना देता येत नाही.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>परवाना एका वापरकर्त्यासाठी आहे. तुम्ही तो तुमच्या नियंत्रणातील सर्व डिव्हाइसवर सक्रिय करू शकता, उदा. नवीन PC वर.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>स्थानिक AI, मोफत क्लाउड चाचणी किंवा तुमचा स्वतःचा API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>एपिसोड, चित्रपट, छोटे व्हिडिओ, माहितीपट, VR 180/360 आणि तुमची स्वतःची रेकॉर्डिंग वेगवेगळी ठेवली जातात.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>फोटोमधील मजकूर वाचते</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>पावत्या, फलक, तिकिटे आणि स्क्रीनशॉट त्यांच्यावरील मजकुरावरून शोधा. अ‍ॅप लॉयल्टी कार्ड, तिकिटे आणि पावत्यांसाठी अल्बमही सुचवते. यासाठी सुमारे 48 MB चे पर्यायी डाउनलोड लागते.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>तुमचे फोटो जगाच्या नकाशावर दाखवते</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>नकाशा एकदा डाउनलोड करा (सुमारे 190 MB) आणि इंटरनेटशिवाय वापरा. GPS नसलेल्या फोटोंचे ठिकाण हाताने सेट करा आणि जवळपास काय घेतले ते पाहा.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>आवरा आणि तुमचे सर्वोत्तम फोटो दाखवा</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>रेटिंग, टॅग आणि अल्बम अ‍ॅपच्या स्वतःच्या लायब्ररीत ठेवले जातात. तुमच्या फायली जशा आहेत तशाच राहतात.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>डुप्लिकेट शोधते</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>अ‍ॅप डुप्लिकेट शोधते आणि कोणती फाइल ठेवायची ते सुचवते. तुमच्या पुष्टीशिवाय ते काहीही हटवत नाही.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>तारे, हृदये आणि टॅग</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>तुमचे फोटो आणि व्हिडिओ रेट करा आणि अल्बम हाताने किंवा नियमांनी बनवा.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>स्लाइडशो आणि प्लेलिस्ट</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>संगीतासह फुल-स्क्रीन स्लाइडशो चालवा, किंवा तुमच्या व्हिडिओ प्लेअरसाठी प्लेलिस्ट तयार करा.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>निवड कॉपी करा</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>निवडलेले फोटो एखाद्या फोल्डरमध्ये कॉपी करा, उदा. डिजिटल फोटो फ्रेमसाठी.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>विश्लेषणादरम्यान तुम्ही विंडो बंद केल्यास, अ‍ॅप Windows घड्याळाशेजारील सूचना क्षेत्रात काम सुरू ठेवते.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>चेहरा ओळख, आशय शोध, ठिकाणांची नावे आणि फोटोमधील मजकूर तुमच्या PC वर चालतात. ओळखलेल्या ओळखपत्रांचा आणि बँक कार्डांचा मजकूर जतन केला जात नाही, आणि खाते व कार्ड क्रमांक काळे केले जातात. मजकूर वाचणे तुम्ही सेटिंग्जमध्ये बंद करू शकता.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>अपडेट:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>दिवसातून एकदा अ‍ॅप उत्पादन वेबसाइटला नवीनतम आवृत्ती विचारते. ते तुमच्याबद्दल किंवा तुमच्या लायब्ररीबद्दल कोणताही डेटा पाठवत नाही आणि तुमच्या संमतीशिवाय काहीही इंस्टॉल करत नाही. तुम्ही हे सेटिंग्जमध्ये बंद करू शकता.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>बॅकअप:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>अ‍ॅप दिवसातून एकदा आपली लायब्ररी कॉपी करते आणि शेवटच्या 3 प्रती ठेवते. परत जाण्यासाठी सेटिंग्ज → लायब्ररी बॅकअप मध्ये एक प्रत निवडा आणि अ‍ॅप पुन्हा सुरू करा.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>तुमच्या CV मधील उणिवा भरते</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>गहाळ कौशल्यांबद्दलचे छोटे प्रश्न तुमचा CV वाढवतात. तुम्ही कोणत्याही भाषेत उत्तर देऊ शकता.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>नोकऱ्या एकाच ठिकाणी गोळा करते</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>एकाच वेळी अनेक नोकरी लिंक जोडा. प्रत्येक नोकरीसाठी एक पत्र लिहा किंवा रांगेतील सर्व पत्रे एकाच वेळी.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>तुमचा CV आयात करते</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>तुमचा CV PDF, DOCX किंवा TXT मधून लोड करा. AI त्याला नीटनेटकी रचना देते.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>तुम्ही बॅकएंड डेव्हलपरसाठी जर्मन नोकरीची जाहिरात पेस्ट करता. LetterLoom उत्तर देते:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>अंशतः जुळणी. गहाळ कौशल्ये: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>CV पेजवर तुम्ही एका छोट्या प्रश्नाचे उत्तर देता ("माझ्या मागील नियोक्त्याकडे दोन वर्षे Kubernetes") आणि ते तुमच्या CV मध्ये जोडता. रिक्त पदे वर परत येऊन तुम्ही कव्हर लेटर तयार करा वर क्लिक करता आणि पदाचे नाव घेणारे, जाहिरातीतील आवश्यकता मांडणारे आणि तुमचे नाव, ईमेल व शहर यांनी स्वाक्षरी केलेले जर्मन पत्र मिळते.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>अ‍ॅपमध्ये, क्लाउडद्वारे पत्र तयार करण्यासाठी नोकरीच्या जाहिरातीशेजारील विनामूल्य चाचणी वर क्लिक करा.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>स्थानिक मॉडेल आपोआप डाउनलोड होतात (10–20 GB); मग तुम्ही साइडबारमध्ये इंजिन सुरू करता. किंवा तुमचा स्वतःचा API एंडपॉइंट टाकता.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>स्वाक्षरीसाठी तुमचे नाव, ईमेल आणि शहर सेटिंग्ज → वैयक्तिक माहिती मध्ये टाका. मग तुमचा CV आणि नोकरीची जाहिरात जोडा आणि कव्हर लेटर तयार करा.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>सर्व डेटा (CV, कव्हर लेटर, सेटिंग्ज) तुमच्या PC वरील स्थानिक SQLite डेटाबेसमध्ये जतन केला जातो. पोर्टेबल आवृत्ती सर्व काही प्रोग्राम फाइलशेजारी ठेवते.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>एखादी नोकरी साइट वाचता आली नाही तर?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>काही नोकरी साइट, उदा. LinkedIn, स्वयंचलित वाचन रोखतात. असे झाल्यास LetterLoom तुम्हाला सांगते. जाहिरात तुमच्या ब्राउझरमध्ये उघडा, मजकूर कॉपी करा आणि नोकरीची जाहिरात पेस्ट करा वापरा.</value>
   </data>
 </root>

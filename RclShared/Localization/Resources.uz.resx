@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>yoki hatto GPUsiz</value>
   </data>
-  <data name="4 languages">
-    <value>4 ta til</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Motivatsion xatlar vakansiya tilida</value>
-  </data>
   <data name="Page navigation">
     <value>Sahifa navigatsiyasi</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 daq.</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 daq.</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Rezyumeni avtomatik solishtirish</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Yuklab oling va ishga tushiring</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Windows oʻrnatuvchisini ishga tushiring. LetterLoom .NET 11 talab qiladi (zarur boʻlsa, avtomatik oʻrnatiladi).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Sozlash ustasini ishga tushiring</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Modellarni sozlang</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Mahalliy modellar avtomatik yuklab olinadi - yoki oʻz API manzilingizni koʻrsatasiz.</value>
-  </data>
   <data name="Get started">
     <value>Ishni boshlang</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Rezyumeni qoʻying, ish eʼlonini qoʻying, motivatsion xat yarating. Tayyor.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Kuchli kompyuterlar uchun tavsiya etiladi</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB boʻsh disk joyi (Qwen3 30B uchun)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 zarur boʻlsa avtomatik oʻrnatiladi. Alohida GPU boʻlmasa ham mahalliy modellar ishlaydi - faqat sekinroq. Maksimal tezlik uchun kuchsizroq kompyuterda ham API manzilidan foydalanish mumkin.</value>
-  </data>
   <data name="Local storage">
     <value>Mahalliy saqlash</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Barcha maʼlumotlar (rezyume, motivatsion xatlar, sozlamalar) kompyuteringizdagi mahalliy SQLite maʼlumotlar bazasida saqlanadi.</value>
   </data>
   <data name="Switch anytime">
     <value>Istalgan vaqtda almashtirish</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Litsenziyadan bir nechta kompyuterda foydalansam boʻladimi?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Bitta litsenziya amal qiladigan qurilmalar soni:</value>
-  </data>
-  <data name="one computer">
-    <value>bitta kompyuter</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. LetterLoomni yangi kompyuterga oʻrnatmoqchi boʻlsangiz, bizga yozing:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- koʻchirishda yordam beramiz.</value>
   </data>
   <data name="Is there a refund?">
     <value>Pulni qaytarib olish mumkinmi?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Maslahat:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Litsenziyadan bitta kompyuterda foydalanishingiz mumkin. Uni yangi kompyuterga koʻchirmoqchi boʻlsangiz, biz bilan bogʻlaning:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Muammolarni hal qilish</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Mahalliy AI yoki oʻz APIingiz</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Bitta kompyuter uchun litsenziya</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 kunlik shartnomadan voz kechish huquqi</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Kamchiliklar boʻyicha savollar rezyumengizni kengaytiradi</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Mahalliy AI, bepul beta bulut yoki oʻz APIingiz</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 ta motivatsion xat bepul, keyin bir martalik 39 EUR</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Videolaringizni saralaydi</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Epizodlar, filmlar, qisqa videolar, hujjatli filmlar va oʻz yozuvlaringiz alohida saqlanadi.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Seriallar va filmlarni taniydi</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Ctrl+K tugmalarini bosing va qidiring.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Ixtiyoriy: Sozlash boʻlimida AI modelini tanlang. Shunda ilova murakkabroq qidiruvlarni tushunadi va koʻproq videolarni taniydi. Qidiruv usiz ham ishlaydi.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Oʻsha kompyuterda internet yoʻqmi? Oʻrnatish faylini ishga tushirishdan oldin oflayn paketni uning yoniga oching.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Oflayn paketni yuklab olish</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Standart holatda mahalliy.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Yuzlarni tanib olish, mazmun boʻyicha qidirish va joy nomlari kompyuteringizda ishlaydi.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Onlayn AI modeli, faqat oʻzingiz sozlasangiz:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Qurilma:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Mahalliy AI modeli uchun kamida 16 GB xotira va 10-20 GB boʻsh disk joyi kerak. Ayrimlariga mos videokarta va alohida Strata ilovasi ham kerak. Sozlash boʻlimi kompyuteringizni tekshiradi va nima mos kelishini koʻrsatadi.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Tanib olish xato qilishi mumkin.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Keyingi yangilanishda chiqadi</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Rezyume, ish eʼlonlari va motivatsion xatlar qattiq diskingizdagi mahalliy SQLite maʼlumotlar bazasida saqlanadi. Roʻyxatdan oʻtish ham, telemetriya ham yoʻq. Bepul bulutdan foydalansangiz yoki oʻz APIingizni ulasangiz, rezyume va ish eʼloni oʻsha AI provayderiga yuboriladi.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Ingliz, rus, arab va anʼanaviy xitoy</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Kompyuteringizda tahlil qilinadi - bulut hisobisiz, obunasiz</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Ingliz, nemis, italyan, rus, arab va xitoy (anʼanaviy)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Narxlar - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (1809 versiyasi) yoki yangiroq - tasdiqlashingizsiz hech narsa oʻchirilmaydi</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Fayllaringiz ustidan nazorat sizda qoladi.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Ilova ularni hech qachon koʻchirmaydi, nomini oʻzgartirmaydi va tahrirlamaydi. U faqat siz belgilagan va tasdiqlagan fayllarni oʻchiradi va avval ularni savatga oʻtkazadi.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Odamni koʻrsatish</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom maʼlumotlar bazasi shikastlangan edi va uni ochib boʻlmadi. LetterLoom boʻsh maʼlumotlar bazasi bilan ishga tushirildi; shikastlangan fayl shu yerda: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Ixtiyoriy: AI va modellar sahifasini oching va AI modelini tanlang. Ilova shunda uzunroq qidiruvlarni tushunadi va koʻproq videolarni taniydi. Qidiruv usiz ham ishlaydi.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Bu kompyuterda internet yoʻqmi? Oflayn paketni oching va uning offline papkasini ishga tushirishdan oldin oʻrnatish faylining yoniga qoʻying. Oʻrnatish shunda AI komponentlarini nusxalashni taklif qiladi.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Fayllaringiz hech qachon oʻzgartirilmaydi.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Ismlar, yulduzchalar va teglar ilovaning oʻz kutubxonasida saqlanadi. Ilova faqat siz belgilab tasdiqlagan fayllarni oʻchiradi va ularni chiqindilar qutisiga koʻchiradi. Agar diskda chiqindilar qutisi boʻlmasa, avval yana soʻraydi.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Mahalliy AI modeliga kamida 16 GB xotira va diskda 10 GB boʻsh joy kerak. Baʼzilariga mos videokarta va alohida Strata ilovasi ham kerak. AI va modellar sahifasi kompyuteringizni tekshiradi va nima mos kelishini koʻrsatadi.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>taxminan 80 til</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Taxminan 80 til</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>interfeys uchun – xatlar eʼlon tilida</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 daq</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Oʻrnatuvchini ishga tushiring yoki koʻchma versiyani oching. Ilovaga kerak boʻlgan hamma narsa ichida.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Alohida GPU boʻlmasa ham mahalliy modellar ishlaydi – faqat sekinroq. Eng yuqori tezlik uchun API soʻnggi nuqtasi kuchsizroq qurilmada ham ishlaydi.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Rezyume, ish eʼlonlari va motivatsion xatlar qattiq diskingizdagi mahalliy SQLite maʼlumotlar bazasida saqlanadi. Roʻyxatdan oʻtish shart emas. Kuniga bir marta LetterLoom mahsulot veb-saytidan yangi versiya bor-yoʻqligini soʻraydi; siz haqingizda hech qanday maʼlumot yuborilmaydi va buni Sozlamalarda oʻchirib qoʻyishingiz mumkin. Agar bepul bulutdan foydalansangiz yoki oʻz API’ingizni ulasangiz, rezyume va ish eʼloni oʻsha AI provayderiga yuboriladi.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Ha. Litsenziya bitta foydalanuvchi uchun, va LetterLoom’ni nazoratingizdagi barcha qurilmalarga oʻrnatishingiz mumkin. Litsenziya kalitini boshqalarga berish mumkin emas.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Litsenziya bitta foydalanuvchi uchun. Uni nazoratingizdagi barcha qurilmalarda, masalan yangi kompyuterda faollashtirishingiz mumkin.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Mahalliy AI, bepul bulut sinovi yoki oʻz API’ingiz</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Epizodlar, filmlar, qisqa videolar, hujjatli filmlar, VR 180/360 va oʻz yozuvlaringiz alohida saqlanadi.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Fotosuratlardagi matnni oʻqiydi</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Cheklar, yozuvlar, chiptalar va ekran rasmlarini ulardagi matn boʻyicha qidiring. Ilova sodiqlik kartalari, chiptalar va cheklar uchun albomlar ham taklif qiladi. Buning uchun taxminan 48 MB ixtiyoriy yuklab olish kerak.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Fotosuratlaringizni dunyo xaritasida koʻrsatadi</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Xaritani bir marta yuklab oling (taxminan 190 MB) va internetsiz foydalaning. GPS’siz fotosuratlar joyini qoʻlda belgilang va yaqin atrofda nima suratga olinganini koʻring.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Tartibga keltiring va eng yaxshi kadrlaringizni koʻrsating</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Baholar, teglar va albomlar ilovaning oʻz kutubxonasida saqlanadi. Fayllaringiz oʻz holicha qoladi.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Dublikatlarni topadi</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Ilova dublikatlarni topadi va qaysi faylni qoldirishni taklif qiladi. Tasdiqingizsiz hech narsani oʻchirmaydi.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Yulduzchalar, yurakchalar va teglar</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Fotosurat va videolaringizni baholang va albomlarni qoʻlda yoki qoidalar boʻyicha tuzing.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Slayd-shou va pleylistlar</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Musiqa bilan toʻliq ekranli slayd-shou ijro eting yoki video pleyeringiz uchun pleylistlar yarating.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Tanlovni nusxalash</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Tanlangan fotosuratlarni papkaga nusxalang, masalan raqamli fotoramka uchun.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Agar tahlil paytida oynani yopsangiz, ilova Windows soati yonidagi bildirishnomalar sohasida ishlashda davom etadi.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Yuzni tanish, mazmun boʻyicha qidiruv, joy nomlari va fotosuratlardagi matn kompyuteringizda ishlaydi. Tanilgan shaxsiy guvohnomalar va bank kartalarining matni saqlanmaydi, hisob va karta raqamlari esa qoraytiriladi. Matnni oʻqishni sozlamalarda oʻchirib qoʻyishingiz mumkin.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Yangilanishlar:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Kuniga bir marta ilova mahsulot veb-saytidan eng soʻnggi versiyani soʻraydi. U siz yoki kutubxonangiz haqida maʼlumot yubormaydi va roziligingizsiz hech narsa oʻrnatmaydi. Buni Sozlamalarda oʻchirib qoʻyishingiz mumkin.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Zaxira nusxalar:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Ilova kutubxonasini kuniga bir marta nusxalaydi va oxirgi 3 nusxani saqlaydi. Orqaga qaytish uchun Sozlamalar → Kutubxonaning zaxira nusxalari boʻlimida nusxani tanlang va ilovani qayta ishga tushiring.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Rezyumedagi boʻshliqlarni toʻldiradi</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Yetishmayotgan koʻnikmalar haqidagi qisqa savollar rezyumengizni toʻldiradi. Istalgan tilda javob berishingiz mumkin.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Vakansiyalarni bir joyga yigʻadi</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Bir nechta vakansiya havolasini birdaniga qoʻshing. Har bir vakansiya uchun bitta xat yoki navbatdagi barcha xatlarni bir yoʻla yozing.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Rezyumengizni import qiladi</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Rezyumengizni PDF, DOCX yoki TXT fayldan yuklang. AI unga tartibli tuzilma beradi.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Siz backend dasturchi uchun nemischa ish eʼlonini qoʻyasiz. LetterLoom javob beradi:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Qisman mos. Yetishmayotgan koʻnikmalar: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Rezyume sahifasida bitta qisqa savolga javob berasiz („Oxirgi ish beruvchimda ikki yil Kubernetes“) va javobni rezyumega qoʻshasiz. Vakansiyalar boʻlimiga qaytib, Motivatsion xat yaratish tugmasini bosasiz va lavozimni nomlaydigan, eʼlon talablarini aks ettiradigan hamda ismingiz, e-pochtangiz va shahringiz bilan imzolangan nemischa xat olasiz.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Ilovada bulut orqali xat yaratish uchun ish eʼloni yonidagi Bepul sinov tugmasini bosing.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Mahalliy modellar avtomatik yuklab olinadi (10–20 GB); keyin yon panelda dvigatelni ishga tushirasiz. Yoki oʻz API soʻnggi nuqtangizni kiritasiz.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Imzo uchun ismingiz, e-pochtangiz va shahringizni Sozlamalar → Shaxsiy maʼlumotlar boʻlimida kiriting. Soʻng rezyume va ish eʼlonini qoʻshing va motivatsion xatni yarating.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Barcha maʼlumotlar (rezyume, motivatsion xatlar, sozlamalar) kompyuteringizdagi mahalliy SQLite maʼlumotlar bazasida saqlanadi. Koʻchma versiya hamma narsani dastur fayli yonida saqlaydi.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Ish sayti oʻqilmasa nima qilish kerak?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Baʼzi ish saytlari, masalan LinkedIn, avtomatik oʻqishni bloklaydi. Bu sodir boʻlganda LetterLoom sizga xabar beradi. Eʼlonni brauzerda oching, matnni nusxalang va Ish eʼlonini qoʻyish funksiyasidan foydalaning.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>LetterLoomni ishga tushiring va yon panelda Litsenziya bandini tanlang.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Pochta qutingizda biz yuborgan, litsenziya kaliti bor xatni toping.</value>
+	</data>
 </root>

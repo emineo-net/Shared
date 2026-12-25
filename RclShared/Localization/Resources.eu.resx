@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>edo are GPU gabe ere</value>
   </data>
-  <data name="4 languages">
-    <value>4 hizkuntza</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Aurkezpen-gutunak lanaren hizkuntzan</value>
-  </data>
   <data name="Page navigation">
     <value>Orrialde nabigazioa</value>
   </data>
@@ -1516,9 +1510,6 @@
   <data name="5-15 min">
     <value>5-15 min</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 min</value>
-  </data>
   <data name="Automatic CV matching">
     <value>CV bat-etortze automatikoa</value>
   </data>
@@ -1570,9 +1561,6 @@
   <data name="Download and start">
     <value>Deskargatu eta hasi</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Exekutatu Windows instalatzailea. LetterLoomek .NET 11 behar du (automatikoki instalatzen da beharrezkoa bada).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Exekutatu konfigurazio morroia</value>
   </data>
@@ -1582,14 +1570,8 @@
   <data name="Configure models">
     <value>Konfiguratu ereduak</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Tokiko ereduak automatikoki deskargatzen dira - edo zure API mutur-puntua hornitzen duzu.</value>
-  </data>
   <data name="Get started">
     <value>Hasi</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Sartu CVa, sartu lan-eskaintza, sortu aurkezpen-gutuna. Egina.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>PC indartsuentzat gomendatua</value>
@@ -1645,14 +1627,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB disko espazio librea (Qwen3 30B-rako)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 automatikoki instalatzen da beharrezkoa bada. GPU dedikatu gabe, tokiko ereduak ere exekatzen dira - motelago bai ordea. Abiadura maximorako, API mutur-puntu batek hardware ahulagoan ere funtzionatzen du.</value>
-  </data>
   <data name="Local storage">
     <value>Tokiko biltegiratzea</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Datu guztiak (CV, aurkezpen-gutunak, ezarpenak) zure PCko tokiko SQLite datu-base batean gordetzen dira.</value>
   </data>
   <data name="Switch anytime">
     <value>Aldatu noiznahi</value>
@@ -1719,18 +1695,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Lizentzia PC anitzetan erabili dezaket?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Lizentzia baliozkoa da</value>
-  </data>
-  <data name="one computer">
-    <value>ordenadore baterako</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. LetterLoom PC berri batean instalatu nahi baduzu, idatz iezaguzu honen bidez:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- transferentzian lagunduko dizugu.</value>
   </data>
   <data name="Is there a refund?">
     <value>Diru-itzulketarik badago?</value>
@@ -2134,9 +2098,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Aholkua:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Lizentzia PC batean erabili dezakezu. Ordenadore berri batera mugitu nahi baduzu, jarri harremanetan honen bidez:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Arazoen konponketa</value>
 	</data>
@@ -2190,9 +2151,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Tokiko AA edo zure API propioa</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Lizentzia PC baterako</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 eguneko atzera-egite eskubidea</value>
@@ -2449,9 +2407,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Hutsune-galderak zure CVa luzatzen dute</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Tokiko AA, beta hodei doakoa edo zure API propioa</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 aurkezpen-gutun doan, gero 39 EUR behin-behinekoa</value>
 	</data>
@@ -2587,9 +2542,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Zure bideoak sailkatzen ditu</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Atalak, filmak, bideo laburrak, dokumentalak eta zure grabazio propioak bereizten dira.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Serieak eta filmak ezagutzen ditu</value>
 	</data>
@@ -2610,12 +2562,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Sakatu Ctrl+K eta bilatu.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Aukerazkoa: aukeratu AA eredu bat Konfigurazioan. Aplikazioak bilaketa konplexuagoak ulertzen ditu eta bideo gehiago ezagutzen ditu. Bilaketak hura gabe funtzionatzen du.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Ez dago internetik PC horretan? Deskargatu offline paketea konfigurazio-fitxategiaren ondoan exekutatu aurretik.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Deskargatu offline paketea</value>
@@ -2644,9 +2590,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Lehenespenez lokala.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Aurpegi-ezagutza, eduki bilaketa eta toki-izenak zure PCan exekatzen dira.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Lineako AA eredua, bakarrik bat konfiguratzen baduzu:</value>
 	</data>
@@ -2667,9 +2610,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Hardwarea:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Tokiko AA eredu batek gutxienez 16 GB memoria eta 10-20 GB disko espazio librea behar ditu. Batzuek grafiko txartel egokia eta Strata aplikazio bereizia ere behar dituzte. Konfigurazioak zure PCa egiaztatzen du eta zer doan erakusten du.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Ezagutzak akatsak egiten ditu.</value>
@@ -2694,9 +2634,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Hurrengo eguneraketarekin etorriko da</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CVa, lan-eskaintzak eta aurkezpen-gutunak zure disko gogorreko tokiko SQLite datu-base batean gordetzen dira. Ez dago erregistrorik eta ez telemetriarik. Hodei doakoa erabiltzen baduzu edo zure API propioa konektatzen baduzu, CVa eta lan-eskaintza AA hornitzaile horri bidaltzen zaizkio.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Ingelesa, Errusiera, Arabiera eta Txinera Tradizionala</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Zure PCan aztertua - hodeiko konturik gabe, harpidetzarik gabe</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Ingelesa, alemana, italiera, errusiera, arabiera eta txinera (tradizionala)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Prezioak - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (1809 bertsioa) edo berriagoa - ez da ezer ezabatzen zure baieztapenik gabe</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Zure fitxategien kontrola zuk duzu.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Aplikazioak ez ditu inoiz mugitzen, berrizendatzen edo editatzen. Zuk markatu eta baieztatutako fitxategiak soilik ezabatzen ditu, eta lehenik zakarrontzira eramaten ditu.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Erakutsi pertsona</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom-en datu-basea hondatuta zegoen eta ezin izan da ireki. LetterLoom datu-base huts batekin abiarazi da; hondatutako fitxategia hemen dago: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Aukerakoa: ireki AA eta ereduak eta aukeratu AA eredu bat. Aplikazioak bilaketa luzeagoak ulertuko ditu eta bideo gehiago ezagutuko ditu. Bilaketak hura gabe ere funtzionatzen du.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Ez dago Internetik PC horretan? Deskonprimatu lineaz kanpoko paketea eta jarri haren offline karpeta instalazio-fitxategiaren ondoan, exekutatu aurretik. Instalazioak AA osagaiak kopiatzea proposatuko dizu orduan.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Zure fitxategiak ez dira inoiz aldatzen.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Izenak, izarrak eta etiketak aplikazioaren liburutegian gordetzen dira. Aplikazioak markatu eta berretsi dituzun fitxategiak soilik ezabatzen ditu, eta zakarrontzira eramaten ditu. Unitate batek zakarrontzirik ez badu, lehenik berriro galdetzen du.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Tokiko AA eredu batek gutxienez 16 GB memoria eta 10 GB leku libre behar ditu diskoan. Batzuek txartel grafiko egoki bat eta Strata aplikazio bereizia ere behar dituzte. AA eta ereduak orriak zure PCa egiaztatzen du eta zer egokitzen den erakusten du.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>80 bat hizkuntza</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>80 bat hizkuntza</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>interfazerako – gutunak eskaintzaren hizkuntzan</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 min</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Exekutatu instalatzailea edo abiarazi bertsio eramangarria. Aplikazioak behar duen guztia barne dago.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>GPU dedikaturik gabe ere tokiko ereduek funtzionatzen dute – motelago, besterik ez. Abiadura handiena lortzeko, API amaiera-puntu batek hardware ahulagoan ere funtzionatzen du.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CVa, lan-eskaintzak eta aurkezpen-gutunak tokiko SQLite datu-base batean gordetzen dira zure disko gogorrean. Ez da erregistratu behar. Egunean behin, LetterLoomek produktuaren webgunean bertsio berririk dagoen galdetzen du; ez da zuri buruzko daturik bidaltzen, eta Ezarpenak atalean desaktiba dezakezu. Hodei doakoa erabiltzen baduzu edo zure APIa konektatzen baduzu, CVa eta lan-eskaintza AA hornitzaile horri bidaltzen zaizkio.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Bai. Lizentzia bat erabiltzaile batentzat da, eta zure kontrolpeko gailu guztietan instala dezakezu LetterLoom. Ezin diezu besteei lizentzia-gakoa eman.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Lizentzia erabiltzaile batentzat da. Zure kontrolpeko gailu guztietan aktiba dezakezu, adibidez PC berri batean.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Tokiko AA, hodeiko proba doakoa edo zure APIa</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Atalak, filmak, bideo laburrak, dokumentalak, VR 180/360 eta zure grabazioak bereizita gordetzen dira.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Argazkietako testua irakurtzen du</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Bilatu tiketak, seinaleak, sarrerak eta pantaila-argazkiak dituzten testuaren arabera. Aplikazioak fideltasun-txartel, sarrera eta tiketentzako albumak ere proposatzen ditu. Horretarako, 48 MB inguruko deskarga aukerakoa behar da.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Zure argazkiak munduko mapa batean erakusten ditu</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Deskargatu mapa behin (190 MB inguru) eta erabili Internetik gabe. Ezarri eskuz GPSrik gabeko argazkien tokia eta ikusi zer atera zen inguruan.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Garbitu eta erakutsi zure argazki onenak</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Balorazioak, etiketak eta albumak aplikazioaren liburutegian gordetzen dira. Zure fitxategiak dauden bezala geratzen dira.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Bikoiztuak aurkitzen ditu</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Aplikazioak bikoiztuak aurkitzen ditu eta zein fitxategi gorde proposatzen du. Ez du ezer ezabatzen zure berrespenik gabe.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Izarrak, bihotzak eta etiketak</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Baloratu zure argazkiak eta bideoak eta sortu albumak eskuz edo arauen bidez.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Aurkezpena eta erreprodukzio-zerrendak</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Erreproduzitu pantaila osoko aurkezpen bat musikarekin, edo sortu erreprodukzio-zerrendak zure bideo-erreproduzitzailerako.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Kopiatu hautapen bat</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Kopiatu hautatutako argazkiak karpeta batera, adibidez argazki-marko digital baterako.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Analisi batean leihoa ixten baduzu, aplikazioak lanean jarraitzen du jakinarazpen-eremuan, Windowsen erlojuaren ondoan.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Aurpegi-ezagutza, eduki-bilaketa, leku-izenak eta argazkietako testua zure PCan exekutatzen dira. Ezagututako NANen eta banku-txartelen testua ez da gordetzen, eta kontu- eta txartel-zenbakiak beltzez estaltzen dira. Testu-irakurketa ezarpenetan desaktiba dezakezu.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Eguneratzeak:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Egunean behin, aplikazioak produktuaren webgunean azken bertsioa zein den galdetzen du. Ez du zuri edo zure liburutegiari buruzko daturik bidaltzen eta ez du ezer instalatzen zure baimenik gabe. Ezarpenak atalean desaktiba dezakezu.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Babeskopiak:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Aplikazioak bere liburutegia kopiatzen du egunean behin eta azken 3 kopiak gordetzen ditu. Atzera egiteko, aukeratu kopia bat Ezarpenak → Liburutegiaren babeskopiak atalean eta berrabiarazi aplikazioa.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Zure CVko hutsuneak betetzen ditu</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Falta diren trebetasunei buruzko galdera laburrek zure CVa osatzen dute. Edozein hizkuntzatan erantzun dezakezu.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Lan-postuak leku bakarrean biltzen ditu</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Gehitu lan-postuen hainbat esteka batera. Idatzi gutun bat lan-postu bakoitzeko edo ilarako gutun guztiak aldi bakarrean.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Zure CVa inportatzen du</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Kargatu zure CVa PDF, DOCX edo TXT fitxategitik. AAk egitura txukun bat ematen dio.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Backend garatzaile baterako lan-eskaintza alemaniar bat itsasten duzu. LetterLoomek erantzuten du:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Bat-etortze partziala. Falta diren trebetasunak: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>CV orrian galdera labur bati erantzuten diozu («Bi urte Kubernetesekin nire azken enpresan») eta zure CVra gehitzen duzu. Lan-postuak atalera itzulita, Sortu aurkezpen-gutuna sakatzen duzu eta alemanezko gutun bat jasotzen duzu: lanpostua aipatzen du, eskaintzako baldintzak jasotzen ditu eta zure izenarekin, posta elektronikoarekin eta herriarekin sinatuta dago.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Aplikazioan, sakatu Proba doakoa lan-eskaintza baten ondoan, gutun bat hodeiaren bidez sortzeko.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Tokiko ereduak automatikoki deskargatzen dira (10–20 GB); ondoren, motorra abiarazten duzu alboko barran. Edo zure API amaiera-puntua sartzen duzu.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Sartu zure izena, posta elektronikoa eta herria Ezarpenak → Datu pertsonalak atalean sinadurarako. Ondoren, gehitu zure CVa eta lan-eskaintza bat eta sortu aurkezpen-gutuna.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Datu guztiak (CVa, aurkezpen-gutunak, ezarpenak) tokiko SQLite datu-base batean gordetzen dira zure PCan. Bertsio eramangarriak dena gordetzen du programa-fitxategiaren ondoan.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Zer gertatzen da lan-webgune bat ezin bada irakurri?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Lan-webgune batzuek, adibidez LinkedInek, irakurketa automatikoa blokeatzen dute. LetterLoomek jakinarazten dizu hori gertatzen denean. Ireki eskaintza nabigatzailean, kopiatu testua eta erabili Itsatsi lan-eskaintza.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Abiarazi LetterLoom eta aukeratu Lizentzia alboko barran.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Bilatu zure sarrera-ontzian guk bidalitako mezu bat zure lizentzia-gakoarekin.</value>
+	</data>
 </root>

@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>ali celo brez GPE</value>
   </data>
-  <data name="4 languages">
-    <value>4 jeziki</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Spremna pisma v jeziku delovnega mesta</value>
-  </data>
   <data name="Page navigation">
     <value>Krmarjenje po strani</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5–15 min</value>
   </data>
-  <data name="1-3 min">
-    <value>1–3 min</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Samodejna primerjava življenjepisa</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Prenesite in zaženite</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Zaženite namestitveni program za Windows. LetterLoom potrebuje .NET 11 (po potrebi se namesti samodejno).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Zaženite čarovnika za pripravo</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Nastavite modele</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Lokalni modeli se prenesejo samodejno – ali pa navedete svojo končno točko API.</value>
-  </data>
   <data name="Get started">
     <value>Začnite</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Vstavite življenjepis in oglas za delo, ustvarite spremno pismo. Končano.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Priporočeno za zmogljive računalnike</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB prostega prostora na disku (za Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 se po potrebi namesti samodejno. Brez namenske GPE lokalni modeli prav tako delujejo – le počasneje. Za največjo hitrost na šibkejši strojni opremi deluje tudi končna točka API.</value>
-  </data>
   <data name="Local storage">
     <value>Lokalno shranjevanje</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Vsi podatki (življenjepis, spremna pisma, nastavitve) so shranjeni v lokalni bazi SQLite na vašem računalniku.</value>
   </data>
   <data name="Switch anytime">
     <value>Preklop kadar koli</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Ali lahko licenco uporabljam na več računalnikih?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Licenca velja za</value>
-  </data>
-  <data name="one computer">
-    <value>en računalnik</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Če želite LetterLoom namestiti na nov računalnik, nam pišite:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>– pomagali vam bomo pri prenosu.</value>
   </data>
   <data name="Is there a refund?">
     <value>Ali je mogoče dobiti vračilo denarja?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Namig:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Licenco lahko uporabljate na enem računalniku. Če jo želite prenesti na nov računalnik, nas kontaktirajte:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Odpravljanje težav</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Lokalna UI ali vaš API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Licenca za en računalnik</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-dnevna pravica do odstopa od pogodbe</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Vprašanja o vrzelih dopolnijo vaš življenjepis</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Lokalna UI, brezplačni beta oblak ali vaš API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 spremnih pisem brezplačno, nato enkratnih 39 EUR</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Razvrsti vaše videoposnetke</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Epizode, filmi, kratki videoposnetki, dokumentarci in vaši posnetki so ločeni.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Prepozna serije in filme</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Pritisnite Ctrl+K in iščite.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Neobvezno: v pripravi izberite model UI. Aplikacija bo potem razumela zapletenejša iskanja in prepoznala več videoposnetkov. Iskanje deluje tudi brez njega.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Na tem računalniku ni interneta? Pred zagonom namestitvenega programa razširite paket za uporabo brez povezave poleg namestitvene datoteke.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Prenesi paket za uporabo brez povezave</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Privzeto lokalno.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Prepoznavanje obrazov, iskanje po vsebini in imena krajev tečejo na vašem računalniku.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Spletni model UI, le če ga nastavite:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Strojna oprema:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Lokalni model UI potrebuje najmanj 16 GB pomnilnika in 10–20 GB prostega prostora na disku. Nekateri potrebujejo tudi ustrezno grafično kartico in ločeno aplikacijo Strata. Priprava preveri vaš računalnik in pokaže, kaj ustreza.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Prepoznavanje se lahko zmoti.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Na voljo z naslednjo posodobitvijo</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Življenjepis, oglasi za delo in spremna pisma so shranjeni v lokalni bazi SQLite na vašem trdem disku. Ni registracije in ni telemetrije. Če uporabljate brezplačni oblak ali povežete svoj API, se življenjepis in oglas za delo pošljeta temu ponudniku UI.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>angleščina, ruščina, arabščina in tradicionalna kitajščina</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Analizirano na vašem računalniku – brez računa v oblaku, brez naročnine</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>angleščina, nemščina, italijanščina, ruščina, arabščina in kitajščina (tradicionalna)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Cenik – SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (različica 1809) ali novejši – nič se ne izbriše brez vaše potrditve</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Nadzor nad datotekami ostane pri vas.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Aplikacija jih nikoli ne premika, preimenuje ali ureja. Izbriše samo datoteke, ki jih označite in potrdite, in jih najprej premakne v koš.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Pokaži osebo</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Podatkovna zbirka LetterLoom je bila poškodovana in je ni bilo mogoče odpreti. LetterLoom se je zagnal s prazno zbirko; poškodovana datoteka je tukaj: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Izbirno: odprite UI in modeli ter izberite model UI. Aplikacija nato razume daljša iskanja in prepozna več videoposnetkov. Iskanje deluje tudi brez njega.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Na tem računalniku ni interneta? Razpakirajte paket brez povezave in njegovo mapo offline postavite poleg namestitvene datoteke, preden jo zaženete. Namestitev bo nato ponudila kopiranje komponent UI.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Vaše datoteke se nikoli ne spremenijo.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Imena, zvezdice in oznake se hranijo v lastni knjižnici aplikacije. Aplikacija izbriše samo datoteke, ki ste jih označili in potrdili, in jih premakne v koš. Če pogon nima koša, najprej še enkrat vpraša.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Lokalni model UI potrebuje najmanj 16 GB pomnilnika in 10 GB prostega prostora na disku. Nekateri potrebujejo tudi ustrezno grafično kartico in ločeno aplikacijo Strata. Stran UI in modeli preveri vaš računalnik in pokaže, kaj ustreza.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>približno 80 jezikov</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Približno 80 jezikov</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>za vmesnik – pisma v jeziku oglasa</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 min</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Zaženite namestitveni program ali prenosno različico. Vse, kar aplikacija potrebuje, je vključeno.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Brez namenske grafične kartice lokalni modeli tudi delujejo – le počasneje. Za največjo hitrost končna točka API deluje tudi na šibkejši strojni opremi.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Življenjepis, oglasi za delo in spremna pisma se shranijo v lokalno zbirko podatkov SQLite na vašem trdem disku. Registracija ni potrebna. Enkrat na dan LetterLoom spletno mesto izdelka vpraša, ali obstaja nova različica; podatki o vas se ne pošiljajo, to pa lahko izklopite v Nastavitvah. Če uporabljate brezplačni oblak ali povežete svoj API, se življenjepis in oglas pošljeta temu ponudniku UI.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Da. Licenca velja za enega uporabnika, LetterLoom pa lahko namestite na vse naprave pod svojim nadzorom. Licenčnega ključa ne smete dati drugim.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Licenca velja za enega uporabnika. Aktivirate jo lahko na vseh napravah pod svojim nadzorom, na primer na novem računalniku.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Lokalna UI, brezplačni preizkus v oblaku ali vaš API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Epizode, filmi, kratki videoposnetki, dokumentarci, VR 180/360 in vaši lastni posnetki se hranijo ločeno.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Bere besedilo na fotografijah</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Iščite račune, napise, vstopnice in posnetke zaslona po besedilu na njih. Aplikacija predlaga tudi albume za kartice zvestobe, vstopnice in račune. Za to je potreben izbirni prenos približno 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Prikaže vaše fotografije na zemljevidu sveta</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Zemljevid prenesite enkrat (približno 190 MB) in ga uporabljajte brez interneta. Ročno nastavite kraj fotografij brez GPS in si oglejte, kaj je bilo posneto v bližini.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Pospravite in pokažite najboljše posnetke</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Ocene, oznake in albumi se hranijo v lastni knjižnici aplikacije. Vaše datoteke ostanejo takšne, kot so.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Najde dvojnike</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Aplikacija najde dvojnike in predlaga, katero datoteko obdržati. Brez vaše potrditve ne izbriše ničesar.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Zvezdice, srčki in oznake</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Ocenjujte fotografije in videoposnetke ter sestavljajte albume ročno ali s pravili.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Diaprojekcija in seznami predvajanja</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Predvajajte diaprojekcijo čez cel zaslon z glasbo ali ustvarite sezname predvajanja za svoj predvajalnik videa.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Kopiraj izbor</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Kopirajte izbrane fotografije v mapo, na primer za digitalni okvir za slike.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Če med analizo zaprete okno, aplikacija nadaljuje delo v območju za obvestila poleg ure sistema Windows.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Prepoznavanje obrazov, iskanje po vsebini, imena krajev in besedilo na fotografijah delujejo na vašem računalniku. Besedilo prepoznanih osebnih izkaznic in bančnih kartic se ne shrani, številke računov in kartic pa se počrnijo. Branje besedila lahko izklopite v nastavitvah.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Posodobitve:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Enkrat na dan aplikacija spletno mesto izdelka vpraša za najnovejšo različico. Ne pošilja podatkov o vas ali vaši knjižnici in brez vašega soglasja ničesar ne namesti. To lahko izklopite v Nastavitvah.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Varnostne kopije:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Aplikacija enkrat na dan kopira svojo knjižnico in obdrži zadnje 3 kopije. Za vrnitev izberite kopijo v Nastavitve → Varnostne kopije knjižnice in znova zaženite aplikacijo.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Zapolni vrzeli v življenjepisu</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Kratka vprašanja o manjkajočih veščinah dopolnijo vaš življenjepis. Odgovorite lahko v katerem koli jeziku.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Zbira delovna mesta na enem mestu</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Dodajte več povezav do oglasov hkrati. Napišite eno pismo na oglas ali vsa pisma v čakalni vrsti naenkrat.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Uvozi vaš življenjepis</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Naložite življenjepis iz PDF, DOCX ali TXT. UI mu da urejeno strukturo.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Prilepite nemški oglas za razvijalca zaledja. LetterLoom odgovori:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Delno ujemanje. Manjkajoče veščine: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Na strani Življenjepis odgovorite na eno kratko vprašanje (»Dve leti Kubernetesa pri mojem zadnjem delodajalcu«) in ga dodate v življenjepis. Nazaj v Delovna mesta kliknete Ustvari spremno pismo in dobite pismo v nemščini, ki navaja delovno mesto, povzame zahteve iz oglasa in je podpisano z vašim imenom, e-pošto in krajem.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>V aplikaciji kliknite Brezplačni preizkus poleg oglasa, da ustvarite pismo prek oblaka.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Lokalni modeli se prenesejo samodejno (10–20 GB); nato zaženete pogon v stranski vrstici. Ali pa vnesete svojo končno točko API.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Ime, e-pošto in kraj za podpis vnesite v Nastavitve → Osebni podatki. Nato dodajte življenjepis in oglas ter ustvarite spremno pismo.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Vsi podatki (življenjepis, spremna pisma, nastavitve) se shranijo v lokalno zbirko podatkov SQLite na vašem računalniku. Prenosna različica hrani vse poleg programske datoteke.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Kaj, če spletnega mesta z oglasi ni mogoče prebrati?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Nekatera spletna mesta z oglasi, na primer LinkedIn, blokirajo samodejno branje. LetterLoom vam pove, ko se to zgodi. Odprite oglas v brskalniku, kopirajte besedilo in uporabite Prilepi oglas.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Zaženite LetterLoom in v stranski vrstici izberite Licenca.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>V nabiralniku poiščite naše e-poštno sporočilo z licenčnim ključem.</value>
+	</data>
 </root>

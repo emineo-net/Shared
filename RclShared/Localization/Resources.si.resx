@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>නැතහොත් GPU නොමැතිව පවා</value>
   </data>
-  <data name="4 languages">
-    <value>භාෂා 4ක්</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>රැකියා දැන්වීමේ භාෂාවෙන් ආවරණ ලිපි</value>
-  </data>
   <data name="Page navigation">
     <value>පිටු සංචලනය</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>මිනිත්තු 5-15</value>
   </data>
-  <data name="1-3 min">
-    <value>මිනිත්තු 1-3</value>
-  </data>
   <data name="Automatic CV matching">
     <value>ස්වයංක්‍රීය CV ගැළපීම</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>බාගෙන අරඹන්න</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Windows ස්ථාපකය ධාවනය කරන්න. LetterLoom හට .NET 11 අවශ්‍යයි (අවශ්‍ය නම් ස්වයංක්‍රීයව ස්ථාපනය වේ).</value>
-  </data>
   <data name="Run setup wizard">
     <value>පිහිටුවීම් සහායක ධාවනය කරන්න</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>ආකෘති වින්‍යාස කරන්න</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>දේශීය ආකෘති ස්වයංක්‍රීයව බාගනු ලැබේ - නැතහොත් ඔබේ API අන්ත ලක්ෂ්‍යය ලබා දෙන්න.</value>
-  </data>
   <data name="Get started">
     <value>ආරම්භ කරන්න</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>CV ඇතුළු කරන්න, රැකියා දැන්වීම ඇතුළු කරන්න, ආවරණ ලිපිය ජනනය කරන්න. නිමයි.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>ප්‍රබල PC සඳහා නිර්දේශිතයි</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>නිදහස් තැටි ඉඩ 20 GB (Qwen3 30B සඳහා)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>අවශ්‍ය නම් .NET 11 ස්වයංක්‍රීයව ස්ථාපනය වේ. කැපවූ GPU එකක් නොමැතිවද දේශීය ආකෘති ධාවනය වේ - සෙමින් පමණි. උපරිම වේගය සඳහා API අන්ත ලක්ෂ්‍යයක් දුර්වල දෘඩාංග මතද ක්‍රියා කරයි.</value>
-  </data>
   <data name="Local storage">
     <value>දේශීය ගබඩාව</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>සියලු දත්ත (CV, ආවරණ ලිපි, සැකසීම්) ඔබේ PC එකේ දේශීය SQLite දත්ත සමුදායක ගබඩා වේ.</value>
   </data>
   <data name="Switch anytime">
     <value>ඕනෑම වේලාවක මාරු කරන්න</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>මට PC කිහිපයක බලපත්‍රය භාවිත කළ හැකිද?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>බලපත්‍රයක් වලංගු වන්නේ:</value>
-  </data>
-  <data name="one computer">
-    <value>එක් පරිගණකයකට</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. ඔබට නව PC එකක LetterLoom ස්ථාපනය කිරීමට අවශ්‍ය නම්, මේ හරහා අපට ලියන්න:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- මාරු කිරීමට අපි උදව් කරන්නෙමු.</value>
   </data>
   <data name="Is there a refund?">
     <value>මුදල් ආපසු ගෙවීමක් තිබේද?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>ඉඟිය:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>ඔබට එක් PC එකක බලපත්‍රය භාවිත කළ හැක. එය නව පරිගණකයකට ගෙන යාමට අවශ්‍ය නම්, මේ හරහා අප අමතන්න:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>දෝෂ නිරාකරණය</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>දේශීය AI හෝ ඔබේම API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>එක් PC එකකට බලපත්‍රය</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>දින 14ක ඉවත්වීමේ අයිතිය</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>හිඩැස් ප්‍රශ්න ඔබේ CV එක පුළුල් කරයි</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>දේශීය AI, නොමිලේ බීටා cloud හෝ ඔබේම API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>ආවරණ ලිපි 5ක් නොමිලේ, ඉන්පසු එක් වරක් EUR 39</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>ඔබේ වීඩියෝ වර්ග කරයි</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>කථාංග, චිත්‍රපට, කෙටි වීඩියෝ, වාර්තා චිත්‍රපට සහ ඔබේම පටිගත කිරීම් වෙන වෙනම තබනු ලැබේ.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>කතා මාලා සහ චිත්‍රපට හඳුනාගනී</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Ctrl+K ඔබා සොයන්න.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>විකල්ප: පිහිටුවීමේදී AI ආකෘතියක් තෝරන්න. එවිට යෙදුම වඩා සංකීර්ණ සෙවුම් තේරුම් ගනී, තවත් වීඩියෝ හඳුනාගනී. එය නොමැතිවද සෙවුම ක්‍රියා කරයි.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>එම PC එකේ අන්තර්ජාලය නැද්ද? ධාවනය කිරීමට පෙර පිහිටුවීම් ගොනුව අසල නොබැඳි පැකේජය දිග හරින්න.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>නොබැඳි පැකේජය බාගන්න</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>පෙරනිමියෙන් දේශීය.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>මුහුණු හඳුනාගැනීම, අන්තර්ගත සෙවුම සහ ස්ථාන නාම ඔබේ PC එකේ ධාවනය වේ.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>මාර්ගගත AI ආකෘතිය, ඔබ එකක් සකසන්නේ නම් පමණි:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>දෘඩාංග:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>දේශීය AI ආකෘතියකට අවම වශයෙන් මතකය 16 GB සහ නිදහස් තැටි ඉඩ 10-20 GB අවශ්‍යයි. සමහරකට සුදුසු ග්‍රැෆික් කාඩ්පතක් සහ වෙනම Strata යෙදුමද අවශ්‍යයි. පිහිටුවීම ඔබේ PC එක පරීක්ෂා කර ගැළපෙන දේ පෙන්වයි.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>හඳුනාගැනීමේදී වැරදි සිදු වේ.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>ඊළඟ යාවත්කාලීනය සමඟ පැමිණේ</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, රැකියා දැන්වීම් සහ ආවරණ ලිපි ඔබේ දෘඩ තැටියේ දේශීය SQLite දත්ත සමුදායක ගබඩා වේ. ලියාපදිංචියක් හෝ telemetry නැත. ඔබ නොමිලේ cloud භාවිත කළහොත් හෝ තමන්ගේම API සම්බන්ධ කළහොත්, CV එක සහ රැකියා දැන්වීම එම AI සැපයුම්කරු වෙත යවනු ලැබේ.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>ඉංග්‍රීසි, රුසියානු, අරාබි සහ සම්ප්‍රදායික චීන</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>ඔබේ PC එකේ විශ්ලේෂණය කෙරේ - cloud ගිණුමක් නැත, දායකත්වයක් නැත</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>ඉංග්‍රීසි, ජර්මන්, ඉතාලි, රුසියානු, අරාබි සහ චීන (සම්ප්‍රදායික)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>මිල ගණන් - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (අනුවාදය 1809) හෝ නවතර - ඔබේ තහවුරු කිරීමකින් තොරව කිසිවක් මකා නොදැමේ</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>ඔබේ ගොනු පිළිබඳ පාලනය ඔබ සතුවම පවතී.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>යෙදුම කිසි විටෙක ඒවා ගෙන යාම, නම වෙනස් කිරීම හෝ සංස්කරණය කිරීම නොකරයි. එය මකන්නේ ඔබ සලකුණු කර තහවුරු කරන ගොනු පමණක් වන අතර, පළමුව ඒවා ප්‍රතිචක්‍රීකරණ බඳුනට ගෙන යයි.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>පුද්ගලයා පෙන්වන්න</value>
 	</data>
@@ -6711,5 +6639,164 @@
   </data>
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoom දත්ත සමුදාය හානි වී තිබූ අතර එය විවෘත කළ නොහැකි විය. LetterLoom හිස් දත්ත සමුදායක් සමඟ ආරම්භ විය; හානි වූ ගොනුව මෙහි ඇත: {0}</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>LetterLoom අරඹා පැති තීරුවේ බලපත්‍රය තෝරන්න.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>ඔබේ බලපත්‍ර යතුර සහිත අපගේ විද්‍යුත් තැපෑල සඳහා ඔබේ එන ලිපි පරීක්ෂා කරන්න.</value>
+	</data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>විකල්ප: AI සහ ආකෘති විවෘත කර AI ආකෘතියක් තෝරන්න. එවිට යෙදුම දිගු සෙවීම් තේරුම් ගෙන තවත් වීඩියෝ හඳුනා ගනී. සෙවීම එය නොමැතිවද ක්‍රියා කරයි.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>එම PC එකේ අන්තර්ජාලය නැද්ද? නොබැඳි පැකේජය දිගහැර, සැකසුම් ගොනුව ධාවනය කිරීමට පෙර එහි offline ෆෝල්ඩරය එය අසල තබන්න. එවිට සැකසුම AI සංරචක පිටපත් කිරීමට ඉදිරිපත් කරයි.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>ඔබේ ගොනු කිසිදා වෙනස් නොකෙරේ.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>නම්, තරු සහ ටැග යෙදුමේම පුස්තකාලයේ තබා ගනී. ඔබ සලකුණු කර තහවුරු කළ ගොනු පමණක් යෙදුම මකා, ඒවා ප්‍රතිචක්‍රීකරණ බඳුනට ගෙන යයි. ධාවකයක ප්‍රතිචක්‍රීකරණ බඳුනක් නොමැති නම්, පළමුව නැවත අසයි.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>දේශීය AI ආකෘතියකට අවම වශයෙන් 16 GB මතකයක් සහ 10 GB නිදහස් තැටි ඉඩක් අවශ්‍ය වේ. සමහරකට සුදුසු ග්‍රැෆික්ස් කාඩ්පතක් සහ වෙනම Strata යෙදුමද අවශ්‍ය වේ. AI සහ ආකෘති පිටුව ඔබේ PC එක පරීක්ෂා කර ගැළපෙන දේ පෙන්වයි.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>භාෂා 80ක් පමණ</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>භාෂා 80ක් පමණ</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>අතුරු මුහුණත සඳහා – ලිපි දැන්වීමේ භාෂාවෙන්</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>මිනි. 1–5</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>ස්ථාපකය ධාවනය කරන්න හෝ අතේ ගෙන යා හැකි අනුවාදය ආරම්භ කරන්න. යෙදුමට අවශ්‍ය සියල්ල ඇතුළත් ය.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>වෙනම ග්‍රැෆික්ස් කාඩ්පතක් නොමැතිවද දේශීය ආකෘති ක්‍රියා කරයි – සෙමින් පමණි. උපරිම වේගය සඳහා API අන්ත ලක්ෂ්‍යයක් දුර්වල දෘඩාංගවලද ක්‍රියා කරයි.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, රැකියා දැන්වීම් සහ ආවරණ ලිපි ඔබේ දෘඪ තැටියේ ඇති දේශීය SQLite දත්ත සමුදායක සුරැකේ. ලියාපදිංචිය අවශ්‍ය නැත. දිනකට වරක් LetterLoom නව අනුවාදයක් ගැන නිෂ්පාදන වෙබ් අඩවියෙන් අසයි; ඔබ ගැන කිසිදු දත්තයක් නොයවන අතර, ඔබට මෙය සැකසීම් තුළ අක්‍රිය කළ හැක. ඔබ නොමිලේ වලාකුළ භාවිත කරන්නේ නම් හෝ ඔබේම API සම්බන්ධ කරන්නේ නම්, CV සහ දැන්වීම එම AI සපයන්නාට යවනු ලැබේ.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>ඔව්. බලපත්‍රයක් එක් පරිශීලකයෙකු සඳහා වන අතර, ඔබේ පාලනය යටතේ ඇති සියලු උපාංගවල LetterLoom ස්ථාපනය කළ හැක. බලපත්‍ර යතුර අන් අයට දිය නොහැක.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>බලපත්‍රය එක් පරිශීලකයෙකු සඳහා ය. ඔබේ පාලනය යටතේ ඇති සියලු උපාංගවල, උදාහරණයක් ලෙස නව PC එකක, එය සක්‍රිය කළ හැක.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>දේශීය AI, නොමිලේ වලාකුළු අත්හදා බැලීම හෝ ඔබේම API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>කථාංග, චිත්‍රපට, කෙටි වීඩියෝ, වාර්තා චිත්‍රපට, VR 180/360 සහ ඔබේම පටිගත කිරීම් වෙන වෙනම තබා ගනී.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>ඡායාරූපවල ඇති පෙළ කියවයි</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>රිසිට්පත්, පුවරු, ප්‍රවේශපත්‍ර සහ තිර රූ ඒවායේ ඇති පෙළ අනුව සොයන්න. පක්ෂපාතී කාඩ්පත්, ප්‍රවේශපත්‍ර සහ රිසිට්පත් සඳහා ඇල්බමද යෙදුම යෝජනා කරයි. මේ සඳහා 48 MB පමණ විකල්ප බාගැනීමක් අවශ්‍ය වේ.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>ඔබේ ඡායාරූප ලෝක සිතියමේ පෙන්වයි</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>සිතියම වරක් බාගන්න (190 MB පමණ) සහ අන්තර්ජාලය නොමැතිව භාවිත කරන්න. GPS නොමැති ඡායාරූපවල ස්ථානය අතින් සකසා, අසල ගත් දේ බලන්න.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>පිළිවෙළ කර ඔබේ හොඳම ඡායාරූප පෙන්වන්න</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>ශ්‍රේණිගත කිරීම්, ටැග සහ ඇල්බම යෙදුමේම පුස්තකාලයේ තබා ගනී. ඔබේ ගොනු පවතින ආකාරයෙන්ම පවතී.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>අනුපිටපත් සොයා ගනී</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>යෙදුම අනුපිටපත් සොයා කුමන ගොනුව තබා ගත යුතුදැයි යෝජනා කරයි. ඔබේ තහවුරු කිරීමකින් තොරව කිසිවක් මකන්නේ නැත.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>තරු, හදවත් සහ ටැග</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>ඔබේ ඡායාරූප සහ වීඩියෝ ශ්‍රේණිගත කර ඇල්බම අතින් හෝ නීති අනුව සාදන්න.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>ස්ලයිඩ් සංදර්ශනය සහ ධාවන ලැයිස්තු</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>සංගීතය සමඟ පූර්ණ තිර ස්ලයිඩ් සංදර්ශනයක් වාදනය කරන්න, නැතහොත් ඔබේ වීඩියෝ වාදකය සඳහා ධාවන ලැයිස්තු සාදන්න.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>තේරීම පිටපත් කරන්න</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>තෝරාගත් ඡායාරූප ෆෝල්ඩරයකට පිටපත් කරන්න, උදාහරණයක් ලෙස ඩිජිටල් ඡායාරූප රාමුවක් සඳහා.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>විශ්ලේෂණය අතරතුර ඔබ කවුළුව වසා දැමුවහොත්, යෙදුම Windows ඔරලෝසුව අසල ඇති දැනුම්දීම් ප්‍රදේශයේ දිගටම ක්‍රියා කරයි.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>මුහුණු හඳුනාගැනීම, අන්තර්ගත සෙවීම, ස්ථාන නම් සහ ඡායාරූපවල පෙළ ඔබේ PC එකේ ක්‍රියා කරයි. හඳුනාගත් හැඳුනුම්පත් සහ බැංකු කාඩ්පත්වල පෙළ සුරැකෙන්නේ නැති අතර, ගිණුම් සහ කාඩ්පත් අංක කළු කර සඟවනු ලැබේ. ඔබට පෙළ කියවීම සැකසීම් තුළ අක්‍රිය කළ හැක.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>යාවත්කාලීන:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>දිනකට වරක් යෙදුම නවතම අනුවාදය ගැන නිෂ්පාදන වෙබ් අඩවියෙන් අසයි. එය ඔබ හෝ ඔබේ පුස්තකාලය ගැන කිසිදු දත්තයක් නොයවන අතර, ඔබේ කැමැත්තෙන් තොරව කිසිවක් ස්ථාපනය නොකරයි. ඔබට මෙය සැකසීම් තුළ අක්‍රිය කළ හැක.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>උපස්ථ:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>යෙදුම දිනකට වරක් සිය පුස්තකාලය පිටපත් කර අවසාන පිටපත් 3 තබා ගනී. ආපසු යාමට, සැකසීම් → පුස්තකාල උපස්ථ තුළ පිටපතක් තෝරා යෙදුම නැවත ආරම්භ කරන්න.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>ඔබේ CV හි හිඩැස් පුරවයි</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>නොමැති කුසලතා ගැන කෙටි ප්‍රශ්න ඔබේ CV දිගු කරයි. ඔබට ඕනෑම භාෂාවකින් පිළිතුරු දිය හැක.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>රැකියා එක තැනකට එකතු කරයි</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>රැකියා සබැඳි කිහිපයක් එකවර එක් කරන්න. එක් එක් රැකියාවට ලිපියක් ලියන්න, නැතහොත් පෝලිමේ ඇති සියලු ලිපි එකවර.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>ඔබේ CV ආයාත කරයි</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>ඔබේ CV PDF, DOCX හෝ TXT වෙතින් පූරණය කරන්න. AI එයට පිළිවෙළ ව්‍යුහයක් දෙයි.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>ඔබ පසුපෙළ (backend) සංවර්ධකයෙකු සඳහා ජර්මානු රැකියා දැන්වීමක් අලවයි. LetterLoom පිළිතුරු දෙයි:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>අර්ධ ගැළපීමක්. නොමැති කුසලතා: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>CV පිටුවේ ඔබ කෙටි ප්‍රශ්නයකට පිළිතුරු දී („මගේ අවසන් සේවා යෝජකයා යටතේ වසර දෙකක් Kubernetes“) එය ඔබේ CV වෙත එක් කරයි. පුරප්පාඩු වෙත ආපසු ගොස් ආවරණ ලිපිය සාදන්න ක්ලික් කළ විට, තනතුර සඳහන් කරන, දැන්වීමේ අවශ්‍යතා ආවරණය කරන සහ ඔබේ නම, ඊමේල් සහ නගරයෙන් අත්සන් කළ ජර්මානු ලිපියක් ලැබේ.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>යෙදුමේ, වලාකුළ හරහා ලිපියක් සෑදීමට රැකියා දැන්වීමක් අසල ඇති නොමිලේ අත්හදා බැලීම ක්ලික් කරන්න.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>දේශීය ආකෘති ස්වයංක්‍රීයව බාගැනේ (10–20 GB); ඉන්පසු ඔබ පැති තීරුවේ එන්ජිම ආරම්භ කරයි. නැතහොත් ඔබේම API අන්ත ලක්ෂ්‍යයක් ඇතුළත් කරයි.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>අත්සන සඳහා ඔබේ නම, ඊමේල් සහ නගරය සැකසීම් → පුද්ගලික දත්ත තුළ ඇතුළත් කරන්න. ඉන්පසු ඔබේ CV සහ රැකියා දැන්වීමක් එක් කර ආවරණ ලිපිය සාදන්න.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>සියලු දත්ත (CV, ආවරණ ලිපි, සැකසීම්) ඔබේ PC එකේ දේශීය SQLite දත්ත සමුදායක සුරැකේ. අතේ ගෙන යා හැකි අනුවාදය සියල්ල වැඩසටහන් ගොනුව අසල තබා ගනී.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>රැකියා අඩවියක් කියවිය නොහැකි නම් කුමක් කළ යුතුද?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>LinkedIn වැනි සමහර රැකියා අඩවි ස්වයංක්‍රීය කියවීම අවහිර කරයි. එසේ වූ විට LetterLoom ඔබට දන්වයි. දැන්වීම ඔබේ බ්‍රවුසරයේ විවෘත කර, පෙළ පිටපත් කර, රැකියා දැන්වීම අලවන්න භාවිත කරන්න.</value>
   </data>
 </root>

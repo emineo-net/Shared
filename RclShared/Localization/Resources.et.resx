@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>või isegi ilma GPU-ta</value>
   </data>
-  <data name="4 languages">
-    <value>4 keelt</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Kaaskirjad töökuulutuse keeles</value>
-  </data>
   <data name="Page navigation">
     <value>Lehel navigeerimine</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 min</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 min</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Automaatne CV võrdlemine</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Allalaadimine ja käivitamine</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Käivitage Windowsi installer. LetterLoom vajab .NET 11 (vajaduse korral paigaldatakse see automaatselt).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Seadistusviisardi käivitamine</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Mudelite seadistamine</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Kohalikud mudelid laaditakse alla automaatselt - või sisestate oma API lõpp-punkti.</value>
-  </data>
   <data name="Get started">
     <value>Alustamine</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Lisage CV, lisage töökuulutus, koostage kaaskiri. Valmis.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Soovitatav võimsatele arvutitele</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB vaba kettaruumi (Qwen3 30B jaoks)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>.NET 11 paigaldatakse vajaduse korral automaatselt. Kohalikud mudelid töötavad ka eraldi GPU-ta - lihtsalt aeglasemalt. Maksimaalse kiiruse saab API lõpp-punktiga ka nõrgema riistvaraga.</value>
-  </data>
   <data name="Local storage">
     <value>Kohalik salvestamine</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Kõik andmed (CV, kaaskirjad, sätted) salvestatakse teie arvutis kohalikku SQLite'i andmebaasi.</value>
   </data>
   <data name="Switch anytime">
     <value>Saate igal ajal vahetada</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Kas saan litsentsi kasutada mitmes arvutis?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Litsents kehtib</value>
-  </data>
-  <data name="one computer">
-    <value>ühes arvutis</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Kui soovite LetterLoomi paigaldada uude arvutisse, kirjutage meile siin:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- aitame litsentsi üle kanda.</value>
   </data>
   <data name="Is there a refund?">
     <value>Kas raha saab tagasi?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Nõuanne:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Litsentsi saate kasutada ühes arvutis. Kui soovite selle uude arvutisse üle viia, võtke meiega ühendust siin:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Tõrkeotsing</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Kohalik AI või oma API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Litsents ühele arvutile</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-päevane taganemisõigus</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Küsimused lünkade kohta täiendavad teie CV-d</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Kohalik AI, tasuta beetapilv või oma API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 kaaskirja tasuta, seejärel 39 € ühekordselt</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Sordib teie videoid</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Episoodid, filmid, lühivideod, dokumentaalid ja teie enda salvestised hoitakse eraldi.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Tuvastab sarju ja filme</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Vajutage Ctrl+K ja otsige.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Valikuline: valige jaotises Seadistus AI-mudel. Siis mõistab rakendus keerukamaid otsinguid ja tuvastab rohkem videoid. Otsing töötab ka ilma selleta.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Kas selles arvutis pole internetti? Pakkige võrguühenduseta pakett enne installeri käivitamist selle kõrvale lahti.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Laadi alla võrguühenduseta pakett</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Vaikimisi kohalik.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Näotuvastus, sisuotsing ja kohanimed töötavad teie arvutis.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Võrgupõhine AI-mudel, ainult kui olete selle seadistanud:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Riistvara:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Kohalik AI-mudel vajab vähemalt 16 GB mälu ja 10-20 GB vaba kettaruumi. Mõni vajab ka sobivat graafikakaarti ja eraldi Strata rakendust. Seadistus kontrollib teie arvutit ja näitab, mis sobib.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Tuvastamisel tuleb ette vigu.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Tuleb järgmise uuendusega</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. CV, töökuulutused ja kaaskirjad salvestatakse teie kõvakettal kohalikku SQLite'i andmebaasi. Registreerimist ega telemeetriat pole. Kui kasutate tasuta pilve või ühendate oma API, saadetakse CV ja töökuulutus sellele AI teenusepakkujale.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>inglise, vene, araabia ja traditsiooniline hiina</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Analüüsitakse teie arvutis - pilvekonto ja tellimuseta</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Inglise, saksa, itaalia, vene, araabia ja hiina (traditsiooniline)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Hinnad - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (versioon 1809) või uuem - midagi ei kustutata ilma teie kinnituseta</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Teie failid jäävad teie kontrolli alla.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Rakendus ei teisalda, nimeta ümber ega muuda neid kunagi. See kustutab ainult failid, mille te märgite ja kinnitate, ning teisaldab need kõigepealt prügikasti.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Kuva isik</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>LetterLoomi andmebaas oli kahjustatud ja seda ei saanud avada. LetterLoom käivitus tühja andmebaasiga; kahjustatud fail asub siin: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Valikuline: avage AI ja mudelid ning valige AI mudel. Rakendus mõistab siis pikemaid otsinguid ja tunneb ära rohkem videoid. Otsing töötab ka ilma selleta.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Selles arvutis pole internetti? Pakkige võrguühenduseta pakett lahti ja pange selle kaust offline installifaili kõrvale, enne kui selle käivitate. Install pakub siis AI komponentide kopeerimist.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Teie faile ei muudeta kunagi.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Nimed, tärnid ja sildid hoitakse rakenduse enda teegis. Rakendus kustutab ainult failid, mille olete märkinud ja kinnitanud, ning viib need prügikasti. Kui kettal prügikasti pole, küsib see enne uuesti.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Kohalik AI mudel vajab vähemalt 16 GB mälu ja 10 GB vaba kettaruumi. Mõned vajavad ka sobivat graafikakaarti ja eraldi rakendust Strata. Leht AI ja mudelid kontrollib teie arvutit ja näitab, mis sobib.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>umbes 80 keelt</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Umbes 80 keelt</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>liidese jaoks – kirjad kuulutuse keeles</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 min</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Käivitage installer või kaasaskantav versioon. Kõik, mida rakendus vajab, on kaasas.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Ilma eraldi graafikakaardita töötavad kohalikud mudelid samuti – lihtsalt aeglasemalt. Suurima kiiruse jaoks töötab API lõpp-punkt ka nõrgemal riistvaral.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. CV, töökuulutused ja kaaskirjad salvestatakse kohalikku SQLite andmebaasi teie kõvakettal. Registreerumist pole vaja. Kord päevas küsib LetterLoom toote veebisaidilt uue versiooni kohta; teie kohta andmeid ei saadeta ja selle saate välja lülitada jaotises Sätted. Kui kasutate tasuta pilve või ühendate oma API, saadetakse CV ja töökuulutus sellele AI teenusepakkujale.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Jah. Litsents on ühele kasutajale ja LetterLoomi võite installida kõigisse oma kontrolli all olevatesse seadmetesse. Litsentsivõtit ei tohi teistele edasi anda.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Litsents on ühele kasutajale. Saate selle aktiveerida kõigis oma kontrolli all olevates seadmetes, näiteks uues arvutis.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Kohalik AI, tasuta pilveproov või teie oma API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Episoodid, filmid, lühivideod, dokumentaalfilmid, VR 180/360 ja teie enda salvestised hoitakse eraldi.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Loeb fotodelt teksti</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Otsige tšekke, silte, pileteid ja ekraanipilte nendel oleva teksti järgi. Rakendus pakub ka albumeid kliendikaartidele, piletitele ja tšekkidele. Selleks on vaja valikulist umbes 48 MB allalaadimist.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Näitab teie fotosid maailmakaardil</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Laadige kaart alla üks kord (umbes 190 MB) ja kasutage seda ilma internetita. Määrake ilma GPS-ita fotode asukoht käsitsi ja vaadake, mis on läheduses pildistatud.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Tehke korda ja näidake oma parimaid kaadreid</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Hinnangud, sildid ja albumid hoitakse rakenduse enda teegis. Teie failid jäävad selliseks, nagu need on.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Leiab duplikaadid</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Rakendus leiab duplikaadid ja soovitab, milline fail alles jätta. Ilma teie kinnituseta ei kustuta see midagi.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Tärnid, südamed ja sildid</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Hinnake oma fotosid ja videoid ning koostage albumeid käsitsi või reeglite järgi.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Slaidiseanss ja esitusloendid</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Esitage täisekraanil slaidiseanssi muusikaga või looge esitusloendeid oma videopleierile.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Kopeeri valik</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Kopeerige valitud fotod kausta, näiteks digitaalse pildiraami jaoks.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Kui sulgete akna analüüsi ajal, jätkab rakendus tööd teavitusalal Windowsi kella kõrval.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Näotuvastus, sisuotsing, kohanimed ja fotodel olev tekst töötavad teie arvutis. Tuvastatud isikut tõendavate dokumentide ja pangakaartide teksti ei salvestata ning konto- ja kaardinumbrid kaetakse mustaga. Teksti lugemise saate sätetes välja lülitada.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Värskendused:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Kord päevas küsib rakendus toote veebisaidilt uusima versiooni kohta. See ei saada andmeid teie ega teie teegi kohta ega installi midagi ilma teie nõusolekuta. Selle saate välja lülitada jaotises Sätted.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Varukoopiad:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Rakendus kopeerib oma teeki kord päevas ja hoiab alles viimased 3 koopiat. Tagasi minemiseks valige koopia jaotises Sätted → Teegi varukoopiad ja taaskäivitage rakendus.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Täidab CV lüngad</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Lühikesed küsimused puuduvate oskuste kohta täiendavad teie CV-d. Võite vastata mis tahes keeles.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Kogub töökohad ühte kohta</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Lisage mitu töökuulutuse linki korraga. Kirjutage üks kiri iga töökoha kohta või kõik järjekorras olevad kirjad korraga.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Impordib teie CV</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Laadige CV failist PDF, DOCX või TXT. AI annab sellele korrektse struktuuri.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Kleebite saksakeelse töökuulutuse backend-arendajale. LetterLoom vastab:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Osaline vastavus. Puuduvad oskused: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Lehel CV vastate ühele lühikesele küsimusele („Kaks aastat Kubernetest viimase tööandja juures“) ja lisate vastuse CV-sse. Tagasi jaotises Töökohad klõpsate Koosta kaaskiri ja saate saksakeelse kirja, mis nimetab ametikoha, võtab üles kuulutuse nõuded ning on allkirjastatud teie nime, e-posti ja linnaga.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Klõpsake rakenduses töökuulutuse kõrval Tasuta proov, et luua kiri pilve kaudu.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Kohalikud mudelid laaditakse alla automaatselt (10–20 GB); seejärel käivitate külgribal mootori. Või sisestate oma API lõpp-punkti.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Sisestage allkirja jaoks oma nimi, e-post ja linn jaotises Sätted → Isikuandmed. Seejärel lisage CV ja töökuulutus ning koostage kaaskiri.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Kõik andmed (CV, kaaskirjad, sätted) salvestatakse kohalikku SQLite andmebaasi teie arvutis. Kaasaskantav versioon hoiab kõike programmifaili kõrval.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Mis siis, kui tööportaali ei saa lugeda?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Mõned tööportaalid, näiteks LinkedIn, blokeerivad automaatse lugemise. LetterLoom annab teada, kui nii juhtub. Avage kuulutus brauseris, kopeerige tekst ja kasutage Kleebi töökuulutus.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Käivitage LetterLoom ja valige külgribalt Litsents.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Otsige oma postkastist meie e-kirja litsentsivõtmega.</value>
+	</data>
 </root>

@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>nó gan GPU fiú</value>
   </data>
-  <data name="4 languages">
-    <value>4 theanga</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Litreacha cumhdaigh i dteanga an phoist</value>
-  </data>
   <data name="Page navigation">
     <value>Nascleanúint leathanaigh</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 nóim.</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 nóim.</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Meaitseáil uathoibríoch CV</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Íoslódáil agus tosaigh</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Rith an suiteálaí Windows. Teastaíonn .NET 11 ó LetterLoom (suiteáiltear go huathoibríoch é más gá).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Rith an treoraí cumraíochta</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Cumraigh na samhlacha</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Íoslódáiltear samhlacha áitiúla go huathoibríoch - nó soláthraíonn tú do chríochphointe API.</value>
-  </data>
   <data name="Get started">
     <value>Tosaigh ag obair</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Ionsáigh an CV, ionsáigh an fógra poist, gin an litir chumhdaigh. Déanta.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Molta do ríomhairí cumhachtacha</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB spáis shaoir ar an diosca (do Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>Suiteáiltear .NET 11 go huathoibríoch más gá. Gan GPU tiomnaithe, ritheann na samhlacha áitiúla freisin - ach níos moille. Le haghaidh uasluais, oibríonn críochphointe API ar chrua-earraí níos laige freisin.</value>
-  </data>
   <data name="Local storage">
     <value>Stóras áitiúil</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Stóráiltear na sonraí go léir (CV, litreacha cumhdaigh, socruithe) i mbunachar sonraí áitiúil SQLite ar do ríomhaire.</value>
   </data>
   <data name="Switch anytime">
     <value>Athraigh am ar bith</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>An féidir liom an ceadúnas a úsáid ar roinnt ríomhairí?</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Tá ceadúnas bailí do</value>
-  </data>
-  <data name="one computer">
-    <value>ríomhaire amháin</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Más mian leat LetterLoom a shuiteáil ar ríomhaire nua, scríobh chugainn anseo:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- cabhróimid leis an aistriú.</value>
   </data>
   <data name="Is there a refund?">
     <value>An bhfuil aisíocaíocht ann?</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Nod:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Is féidir leat an ceadúnas a úsáid ar ríomhaire amháin. Más mian leat é a bhogadh go ríomhaire nua, déan teagmháil linn anseo:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Fabhtcheartú</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>AI áitiúil nó do API féin</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Ceadúnas d'aon ríomhaire amháin</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Ceart tarraingthe siar 14 lá</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Leathnaíonn ceisteanna bearnaí do CV</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>AI áitiúil, néal béite saor in aisce nó do API féin</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 litir chumhdaigh saor in aisce, ansin EUR 39 aon uaire</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Sórtálann sé d'fhíseáin</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Coinnítear eipeasóid, scannáin, físeáin ghearra, cláir fhaisnéise agus do thaifeadtaí féin óna chéile.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Aithníonn sé sraitheanna agus scannáin</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Brúigh Ctrl+K agus cuardaigh.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Roghnach: roghnaigh samhail AI sa Chumraíocht. Tuigeann an aip cuardaigh níos casta ansin agus aithníonn sí níos mó físeán. Oibríonn an cuardach gan í.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Gan idirlíon ar an ríomhaire sin? Díphacáil an pacáiste as líne in aice leis an gcomhad suiteála sula ritheann tú é.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Íoslódáil an pacáiste as líne</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Áitiúil de réir réamhshocraithe.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Ritheann aithint aghaidheanna, cuardach ábhair agus logainmneacha ar do ríomhaire.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Samhail AI ar líne, ach amháin má shocraíonn tú ceann:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Crua-earraí:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Teastaíonn 16 GB cuimhne ar a laghad agus 10-20 GB spáis shaoir ar an diosca ó shamhail AI áitiúil. Teastaíonn cárta grafaice oiriúnach agus an aip Strata ar leith ó chuid acu freisin. Seiceálann an Chumraíocht do ríomhaire agus taispeánann sí cad a oireann.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Déanann an aithint botúin.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Ag teacht leis an gcéad nuashonrú eile</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Stóráiltear an CV, na fógraí poist agus na litreacha cumhdaigh i mbunachar sonraí áitiúil SQLite ar do dhiosca crua. Níl aon chlárú ná teiliméadracht ann. Má úsáideann tú an néal saor in aisce nó má cheanglaíonn tú do API féin, seoltar an CV agus an fógra poist chuig an soláthraí AI sin.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Béarla, Rúisis, Araibis agus Sínis Thraidisiúnta</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Anailísithe ar do ríomhaire - gan chuntas néil, gan síntiús</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Béarla, Gearmáinis, Iodáilis, Rúisis, Araibis agus Sínis (Thraidisiúnta)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Praghsanna - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (leagan 1809) nó níos nuaí - ní scriostar aon rud gan do dhearbhú</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Tá smacht agat ar do chomhaid.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Ní bhogann, ní athainmníonn ná ní chuireann an aip in eagar iad riamh. Ní scriosann sí ach comhaid a mharcálann tú agus a dhearbhaíonn tú, agus cuireann sí sa Bhosca Athchúrsála iad ar dtús.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Taispeáin an duine</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Bhí bunachar sonraí LetterLoom damáistithe agus níorbh fhéidir é a oscailt. Thosaigh LetterLoom le bunachar sonraí folamh; tá an comhad damáistithe anseo: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Roghnach: oscail AI agus samhlacha agus roghnaigh samhail AI. Tuigeann an aip cuardaigh níos faide ansin agus aithníonn sí níos mó físeán. Oibríonn an cuardach gan í freisin.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Gan idirlíon ar an ríomhaire sin? Dízipeáil an pacáiste as líne agus cuir a fhillteán offline in aice leis an gcomhad suiteála sula ritheann tú é. Tairgfidh an tsuiteáil ansin na comhpháirteanna AI a chóipeáil.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Ní athraítear do chomhaid riamh.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Coinnítear ainmneacha, réaltaí agus clibeanna i leabharlann na haipe féin. Ní scriosann an aip ach comhaid a mharcáil agus a dheimhnigh tú, agus bogann sí go dtí an bosca athchúrsála iad. Mura bhfuil ceann ag tiomántán, fiafraíonn sí arís ar dtús.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Teastaíonn 16 GB cuimhne ar a laghad agus 10 GB spáis saor ar an diosca ó shamhail AI áitiúil. Teastaíonn cárta grafaice oiriúnach agus an aip ar leith Strata ó roinnt acu freisin. Seiceálann an leathanach AI agus samhlacha do ríomhaire agus taispeánann sé cad a oireann.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>thart ar 80 teanga</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Thart ar 80 teanga</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>don chomhéadan – litreacha i dteanga an fhógra poist</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 nóim.</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Rith an suiteálaí nó tosaigh an leagan iniompartha. Tá gach rud a theastaíonn ón aip san áireamh.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Gan GPU tiomnaithe, ritheann na samhlacha áitiúla freisin – níos moille, sin an méid. Le haghaidh an luais is mó, oibríonn críochphointe API ar chrua-earraí níos laige freisin.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Stóráiltear an CV, fógraí poist agus litreacha cumhdaigh i mbunachar sonraí SQLite áitiúil ar do dhiosca crua. Níl gá le clárú. Uair sa lá, fiafraíonn LetterLoom de shuíomh gréasáin an táirge an bhfuil leagan nua ann; ní sheoltar aon sonraí fút, agus is féidir leat é seo a mhúchadh i Socruithe. Má úsáideann tú an néal saor in aisce nó má nascann tú do API féin, seoltar an CV agus an fógra poist chuig an soláthraí AI sin.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Is féidir. Is do úsáideoir amháin ceadúnas, agus is féidir leat LetterLoom a shuiteáil ar gach gléas atá faoi do smacht. Ní féidir leat an eochair cheadúnais a thabhairt do dhaoine eile.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Is do úsáideoir amháin an ceadúnas. Is féidir leat é a ghníomhachtú ar gach gléas atá faoi do smacht, mar shampla ar ríomhaire nua.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>AI áitiúil, triail néil saor in aisce nó do API féin</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Coinnítear eipeasóidí, scannáin, físeáin ghearra, cláir faisnéise, VR 180/360 agus do thaifeadtaí féin ar leith.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Léann sé téacs i ngrianghraif</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Cuardaigh admhálacha, comharthaí, ticéid agus gabhálacha scáileáin de réir an téacs atá orthu. Moltar albaim freisin do chártaí dílseachta, ticéid agus admhálacha. Teastaíonn íoslódáil roghnach de thart ar 48 MB chuige seo.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Taispeánann sé do ghrianghraif ar léarscáil an domhain</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Íoslódáil an léarscáil uair amháin (thart ar 190 MB) agus úsáid gan idirlíon í. Socraigh de láimh áit grianghraf gan GPS agus féach cad a tógadh in aice láimhe.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Glan suas agus taispeáin na grianghraif is fearr</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Coinnítear rátálacha, clibeanna agus albaim i leabharlann na haipe féin. Fanann do chomhaid mar atá siad.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Aimsíonn sé dúblaigh</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Aimsíonn an aip dúblaigh agus molann sí cén comhad le coinneáil. Ní scriosann sí aon rud gan do dheimhniú.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Réaltaí, croíthe agus clibeanna</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Rátáil do ghrianghraif agus d'fhíseáin agus cruthaigh albaim de láimh nó de réir rialacha.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Taispeántas sleamhnán agus seinmliostaí</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Seinn taispeántas sleamhnán lánscáileáin le ceol, nó cruthaigh seinmliostaí do do sheinnteoir físe.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Cóipeáil rogha</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Cóipeáil grianghraif roghnaithe chuig fillteán, mar shampla do fhráma grianghraf digiteach.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Má dhúnann tú an fhuinneog le linn anailíse, leanann an aip ag obair sa limistéar fógraí in aice le clog Windows.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Ritheann aithint aghaidhe, cuardach ábhair, logainmneacha agus téacs i ngrianghraif ar do ríomhaire. Ní stóráiltear téacs cártaí aitheantais agus cártaí bainc a aithnítear, agus cuirtear dubh ar uimhreacha cuntais agus cártaí. Is féidir leat léamh téacs a mhúchadh sna socruithe.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Nuashonruithe:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Uair sa lá, fiafraíonn an aip de shuíomh gréasáin an táirge cén leagan is déanaí. Ní sheolann sí aon sonraí fút ná faoi do leabharlann agus ní shuiteálann sí aon rud gan do thoiliú. Is féidir leat é seo a mhúchadh i Socruithe.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Cúltacaí:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Cóipeálann an aip a leabharlann uair sa lá agus coinníonn sí na 3 chóip is déanaí. Chun dul siar, roghnaigh cóip faoi Socruithe → Cúltacaí na leabharlainne agus atosaigh an aip.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Líonann sé bearnaí i do CV</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Leathnaíonn ceisteanna gearra faoi scileanna atá ar iarraidh do CV. Is féidir leat freagairt in aon teanga.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Bailíonn sé poist in aon áit amháin</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Cuir naisc chuig roinnt post leis in éineacht. Scríobh litir amháin in aghaidh an phoist nó na litreacha go léir sa scuaine d'aon iarraidh.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Iompórtálann sé do CV</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Lódáil do CV ó PDF, DOCX nó TXT. Tugann an AI struchtúr néata dó.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Greamaíonn tú fógra poist Gearmáinise d'fhorbróir backend. Freagraíonn LetterLoom:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Meaitseáil pháirteach. Scileanna ar iarraidh: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Ar an leathanach CV freagraíonn tú ceist ghearr amháin ('Dhá bhliain de Kubernetes le m'fhostóir deireanach') agus cuireann tú le do CV é. Ar ais ar Folúntais, cliceálann tú Cruthaigh litir chumhdaigh agus faigheann tú litir Ghearmáinise a luann an post, a phiocann suas na riachtanais ón bhfógra agus atá sínithe le d'ainm, do ríomhphost agus do bhaile.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>San aip, cliceáil Triail saor in aisce in aice le fógra poist chun litir a chruthú tríd an néal.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Íoslódáiltear samhlacha áitiúla go huathoibríoch (10–20 GB); ansin tosaíonn tú an t-inneall sa bharra taoibh. Nó cuireann tú isteach do chríochphointe API féin.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Cuir isteach d'ainm, do ríomhphost agus do bhaile faoi Socruithe → Sonraí pearsanta don síniú. Ansin cuir do CV agus fógra poist leis agus cruthaigh an litir chumhdaigh.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Stóráiltear na sonraí go léir (CV, litreacha cumhdaigh, socruithe) i mbunachar sonraí SQLite áitiúil ar do ríomhaire. Coinníonn an leagan iniompartha gach rud in aice le comhad an chláir.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Cad a tharlaíonn mura féidir suíomh post a léamh?</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Cuireann roinnt suíomhanna post, mar shampla LinkedIn, bac ar léamh uathoibríoch. Insíonn LetterLoom duit nuair a tharlaíonn sé sin. Oscail an fógra i do bhrabhsálaí, cóipeáil an téacs agus úsáid Greamaigh fógra poist.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Tosaigh LetterLoom agus roghnaigh Ceadúnas sa bharra taoibh.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Seiceáil do bhosca isteach le haghaidh ríomhphost uainn le d'eochair cheadúnais.</value>
+	</data>
 </root>

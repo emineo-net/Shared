@@ -1267,12 +1267,6 @@
   <data name="or even without a GPU">
     <value>ή ακόμη και χωρίς GPU</value>
   </data>
-  <data name="4 languages">
-    <value>4 γλώσσες</value>
-  </data>
-  <data name="Cover letters in the job's language">
-    <value>Συνοδευτικές επιστολές στη γλώσσα της αγγελίας</value>
-  </data>
   <data name="Page navigation">
     <value>Πλοήγηση σελίδας</value>
   </data>
@@ -1519,9 +1513,6 @@
   <data name="5-15 min">
     <value>5-15 λεπτά</value>
   </data>
-  <data name="1-3 min">
-    <value>1-3 λεπτά</value>
-  </data>
   <data name="Automatic CV matching">
     <value>Αυτόματη αντιστοίχιση βιογραφικού</value>
   </data>
@@ -1573,9 +1564,6 @@
   <data name="Download and start">
     <value>Λήψη και εκκίνηση</value>
   </data>
-  <data name="Run the Windows installer. LetterLoom requires .NET 11 (installed automatically if needed).">
-    <value>Εκτελέστε το πρόγραμμα εγκατάστασης για Windows. Το LetterLoom απαιτεί .NET 11 (εγκαθίσταται αυτόματα αν χρειάζεται).</value>
-  </data>
   <data name="Run setup wizard">
     <value>Εκτέλεση του οδηγού διαμόρφωσης</value>
   </data>
@@ -1585,14 +1573,8 @@
   <data name="Configure models">
     <value>Ρύθμιση μοντέλων</value>
   </data>
-  <data name="Local models are downloaded automatically - or you provide your API endpoint.">
-    <value>Η λήψη των τοπικών μοντέλων γίνεται αυτόματα - ή δίνετε το δικό σας τελικό σημείο API.</value>
-  </data>
   <data name="Get started">
     <value>Ξεκινήστε</value>
-  </data>
-  <data name="Insert CV, insert job ad, generate cover letter. Done.">
-    <value>Εισαγάγετε το βιογραφικό και την αγγελία, δημιουργήστε τη συνοδευτική επιστολή. Έτοιμο.</value>
   </data>
   <data name="Recommended for strong PCs">
     <value>Συνιστάται για ισχυρούς υπολογιστές</value>
@@ -1648,14 +1630,8 @@
   <data name="20 GB free disk space (for Qwen3 30B)">
     <value>20 GB ελεύθερος χώρος στον δίσκο (για Qwen3 30B)</value>
   </data>
-  <data name=".NET 11 is installed automatically if needed. Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware.">
-    <value>Το .NET 11 εγκαθίσταται αυτόματα αν χρειάζεται. Τα τοπικά μοντέλα λειτουργούν και χωρίς ξεχωριστή GPU - απλώς πιο αργά. Για μέγιστη ταχύτητα, ένα τελικό σημείο API λειτουργεί και σε λιγότερο ισχυρό υλικό.</value>
-  </data>
   <data name="Local storage">
     <value>Τοπική αποθήκευση</value>
-  </data>
-  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC.">
-    <value>Όλα τα δεδομένα (βιογραφικό, συνοδευτικές επιστολές, ρυθμίσεις) αποθηκεύονται σε τοπική βάση δεδομένων SQLite στον υπολογιστή σας.</value>
   </data>
   <data name="Switch anytime">
     <value>Αλλαγή ανά πάσα στιγμή</value>
@@ -1722,18 +1698,6 @@
   </data>
   <data name="Can I use the license on multiple PCs?">
     <value>Μπορώ να χρησιμοποιήσω την άδεια σε πολλούς υπολογιστές;</value>
-  </data>
-  <data name="A license is valid for">
-    <value>Μια άδεια ισχύει για</value>
-  </data>
-  <data name="one computer">
-    <value>έναν υπολογιστή</value>
-  </data>
-  <data name=". If you want to install LetterLoom on a new PC, write to us via">
-    <value>. Αν θέλετε να εγκαταστήσετε το LetterLoom σε νέο υπολογιστή, γράψτε μας εδώ:</value>
-  </data>
-  <data name="- we'll help with the transfer.">
-    <value>- θα σας βοηθήσουμε με τη μεταφορά.</value>
   </data>
   <data name="Is there a refund?">
     <value>Υπάρχει δυνατότητα επιστροφής χρημάτων;</value>
@@ -2137,9 +2101,6 @@
   <data name="Tip:" xml:space="preserve">
 		<value>Συμβουλή:</value>
 	</data>
-  <data name="You can use the license on one PC. If you want to move it to a new computer, contact us via the" xml:space="preserve">
-		<value>Μπορείτε να χρησιμοποιήσετε την άδεια σε έναν υπολογιστή. Αν θέλετε να τη μεταφέρετε σε νέο υπολογιστή, επικοινωνήστε μαζί μας εδώ:</value>
-	</data>
   <data name="Troubleshooting" xml:space="preserve">
 		<value>Αντιμετώπιση προβλημάτων</value>
 	</data>
@@ -2193,9 +2154,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Τοπική AI ή δικό σας API</value>
-	</data>
-  <data name="License for one PC" xml:space="preserve">
-		<value>Άδεια για έναν υπολογιστή</value>
 	</data>
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Δικαίωμα υπαναχώρησης 14 ημερών</value>
@@ -2452,9 +2410,6 @@
   <data name="Gap questions extend your CV" xml:space="preserve">
 		<value>Οι ερωτήσεις για τα κενά επεκτείνουν το βιογραφικό σας</value>
 	</data>
-  <data name="Local AI, free beta cloud or your own API" xml:space="preserve">
-		<value>Τοπική AI, δωρεάν cloud beta ή δικό σας API</value>
-	</data>
   <data name="5 cover letters free, then EUR 39 one-time" xml:space="preserve">
 		<value>5 συνοδευτικές επιστολές δωρεάν, μετά 39 EUR εφάπαξ</value>
 	</data>
@@ -2590,9 +2545,6 @@
   <data name="Sorts your videos" xml:space="preserve">
 		<value>Ταξινομεί τα βίντεό σας</value>
 	</data>
-  <data name="Episodes, movies, short videos, documentaries and your own recordings are kept apart." xml:space="preserve">
-		<value>Επεισόδια, ταινίες, σύντομα βίντεο, ντοκιμαντέρ και δικές σας λήψεις διατηρούνται ξεχωριστά.</value>
-	</data>
   <data name="Recognizes series and movies" xml:space="preserve">
 		<value>Αναγνωρίζει σειρές και ταινίες</value>
 	</data>
@@ -2613,12 +2565,6 @@
 	</data>
   <data name="Press Ctrl+K and search." xml:space="preserve">
 		<value>Πατήστε Ctrl+K και αναζητήστε.</value>
-	</data>
-  <data name="Optional: choose an AI model in Setup. The app then understands more complex searches and recognizes more videos. Search works without it." xml:space="preserve">
-		<value>Προαιρετικά: επιλέξτε ένα μοντέλο AI στη Διαμόρφωση. Τότε η εφαρμογή κατανοεί πιο σύνθετες αναζητήσεις και αναγνωρίζει περισσότερα βίντεο. Η αναζήτηση λειτουργεί και χωρίς αυτό.</value>
-	</data>
-  <data name="No internet on that PC? Unpack the offline package next to the setup file before you run it." xml:space="preserve">
-		<value>Δεν υπάρχει διαδίκτυο σε εκείνον τον υπολογιστή; Αποσυμπιέστε το πακέτο εκτός σύνδεσης δίπλα στο αρχείο εγκατάστασης πριν το εκτελέσετε.</value>
 	</data>
   <data name="Download offline package" xml:space="preserve">
 		<value>Λήψη πακέτου εκτός σύνδεσης</value>
@@ -2647,9 +2593,6 @@
   <data name="Local by default." xml:space="preserve">
 		<value>Τοπικά από προεπιλογή.</value>
 	</data>
-  <data name="Face recognition, content search and place names run on your PC." xml:space="preserve">
-		<value>Η αναγνώριση προσώπου, η αναζήτηση περιεχομένου και τα τοπωνύμια λειτουργούν στον υπολογιστή σας.</value>
-	</data>
   <data name="Online AI model, only if you set one up:" xml:space="preserve">
 		<value>Διαδικτυακό μοντέλο AI, μόνο αν το ρυθμίσετε:</value>
 	</data>
@@ -2670,9 +2613,6 @@
 	</data>
   <data name="Hardware:" xml:space="preserve">
 		<value>Υλικό:</value>
-	</data>
-  <data name="A local AI model needs at least 16 GB of memory and 10-20 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. Setup checks your PC and shows what fits." xml:space="preserve">
-		<value>Ένα τοπικό μοντέλο AI χρειάζεται τουλάχιστον 16 GB μνήμης και 10-20 GB ελεύθερου χώρου στον δίσκο. Ορισμένα χρειάζονται επίσης κατάλληλη κάρτα γραφικών και την ξεχωριστή εφαρμογή Strata. Η Διαμόρφωση ελέγχει τον υπολογιστή σας και δείχνει τι ταιριάζει.</value>
 	</data>
   <data name="Recognition makes mistakes." xml:space="preserve">
 		<value>Η αναγνώριση κάνει λάθη.</value>
@@ -2697,9 +2637,6 @@
 	</data>
   <data name="Coming with the next update" xml:space="preserve">
 		<value>Έρχεται με την επόμενη ενημέρωση</value>
-	</data>
-  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration and no telemetry. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
-		<value>. Το βιογραφικό, οι αγγελίες και οι συνοδευτικές επιστολές αποθηκεύονται σε τοπική βάση δεδομένων SQLite στον σκληρό σας δίσκο. Δεν υπάρχει εγγραφή ούτε τηλεμετρία. Αν χρησιμοποιήσετε το δωρεάν cloud ή συνδέσετε δικό σας API, το βιογραφικό και η αγγελία αποστέλλονται στον αντίστοιχο πάροχο AI.</value>
 	</data>
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Αγγλικά, Ρωσικά, Αραβικά και Παραδοσιακά Κινεζικά</value>
@@ -5446,9 +5383,6 @@
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Ανάλυση στον υπολογιστή σας - χωρίς λογαριασμό cloud, χωρίς συνδρομή</value>
   </data>
-  <data name="English, German, Italian, Russian, Arabic and Chinese (Traditional)" xml:space="preserve">
-    <value>Αγγλικά, Γερμανικά, Ιταλικά, Ρωσικά, Αραβικά και Κινεζικά (Παραδοσιακά)</value>
-  </data>
   <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
     <value>Τιμές - SmartMediaOrganizer</value>
   </data>
@@ -6646,12 +6580,6 @@
   <data name="Windows 10 (version 1809) or later - nothing is deleted without your confirmation" xml:space="preserve">
     <value>Windows 10 (έκδοση 1809) ή νεότερα - τίποτα δεν διαγράφεται χωρίς την επιβεβαίωσή σας</value>
   </data>
-  <data name="You stay in control of your files." xml:space="preserve">
-    <value>Έχετε τον έλεγχο των αρχείων σας.</value>
-  </data>
-  <data name="The app never moves, renames or edits them. It deletes only files you mark and confirm, and puts them in the recycle bin first." xml:space="preserve">
-    <value>Η εφαρμογή δεν τα μετακινεί, δεν τα μετονομάζει και δεν τα επεξεργάζεται ποτέ. Διαγράφει μόνο αρχεία που σημαίνετε και επιβεβαιώνετε, και πρώτα τα μετακινεί στον Κάδο Ανακύκλωσης.</value>
-  </data>
   <data name="Show person" xml:space="preserve">
 		<value>Εμφάνιση ατόμου</value>
 	</data>
@@ -6712,4 +6640,163 @@
   <data name="The LetterLoom database was damaged and could not be opened. LetterLoom started with an empty one; the damaged file is here: {0}" xml:space="preserve">
     <value>Η βάση δεδομένων του LetterLoom ήταν κατεστραμμένη και δεν ήταν δυνατό να ανοίξει. Το LetterLoom ξεκίνησε με κενή βάση δεδομένων· το κατεστραμμένο αρχείο βρίσκεται εδώ: {0}</value>
   </data>
+  <data name="Optional: open AI and models and choose an AI model. The app then understands longer searches and recognizes more videos. Search works without it." xml:space="preserve">
+    <value>Προαιρετικά: ανοίξτε AI και μοντέλα και επιλέξτε ένα μοντέλο AI. Η εφαρμογή κατανοεί τότε μεγαλύτερες αναζητήσεις και αναγνωρίζει περισσότερα βίντεο. Η αναζήτηση λειτουργεί και χωρίς αυτό.</value>
+  </data>
+  <data name="No internet on that PC? Unpack the offline package and put its offline folder next to the setup file before you run it. The setup then offers to copy the AI components." xml:space="preserve">
+    <value>Δεν υπάρχει internet σε εκείνον τον υπολογιστή; Αποσυμπιέστε το πακέτο εκτός σύνδεσης και τοποθετήστε τον φάκελό του offline δίπλα στο αρχείο εγκατάστασης πριν το εκτελέσετε. Η εγκατάσταση θα προτείνει τότε την αντιγραφή των στοιχείων AI.</value>
+  </data>
+  <data name="Your files are never changed." xml:space="preserve">
+    <value>Τα αρχεία σας δεν αλλάζουν ποτέ.</value>
+  </data>
+  <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
+    <value>Τα ονόματα, τα αστέρια και οι ετικέτες αποθηκεύονται στη δική της βιβλιοθήκη της εφαρμογής. Η εφαρμογή διαγράφει μόνο αρχεία που επισημάνατε και επιβεβαιώσατε, και τα μετακινεί στον κάδο ανακύκλωσης. Αν μια μονάδα δεν έχει κάδο, ρωτά πρώτα ξανά.</value>
+  </data>
+  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+    <value>Ένα τοπικό μοντέλο AI χρειάζεται τουλάχιστον 16 GB μνήμης και 10 GB ελεύθερου χώρου στον δίσκο. Ορισμένα χρειάζονται επίσης κατάλληλη κάρτα γραφικών και την ξεχωριστή εφαρμογή Strata. Η σελίδα AI και μοντέλα ελέγχει τον υπολογιστή σας και δείχνει τι ταιριάζει.</value>
+  </data>
+  <data name="around 80 languages" xml:space="preserve">
+    <value>περίπου 80 γλώσσες</value>
+  </data>
+  <data name="About 80 languages" xml:space="preserve">
+    <value>Περίπου 80 γλώσσες</value>
+  </data>
+  <data name="for the interface - letters in the language of the job ad" xml:space="preserve">
+    <value>για το περιβάλλον – επιστολές στη γλώσσα της αγγελίας</value>
+  </data>
+  <data name="1-5 min" xml:space="preserve">
+    <value>1–5 λεπτά</value>
+  </data>
+  <data name="Run the installer or start the portable version. Everything the app needs is included." xml:space="preserve">
+    <value>Εκτελέστε το πρόγραμμα εγκατάστασης ή ξεκινήστε τη φορητή έκδοση. Ό,τι χρειάζεται η εφαρμογή περιλαμβάνεται.</value>
+  </data>
+  <data name="Without a dedicated GPU, the local models run too - just slower. For maximum speed, an API endpoint also works on weaker hardware." xml:space="preserve">
+    <value>Χωρίς αποκλειστική GPU, τα τοπικά μοντέλα λειτουργούν επίσης – απλώς πιο αργά. Για μέγιστη ταχύτητα, ένα endpoint API λειτουργεί και σε πιο αδύναμο υλικό.</value>
+  </data>
+  <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no registration. Once a day LetterLoom asks the product website for a new version; no data about you is sent, and you can turn this off in Settings. If you use the free cloud or connect your own API, the CV and the job ad are sent to that AI provider." xml:space="preserve">
+    <value>. Το βιογραφικό, οι αγγελίες και οι συνοδευτικές επιστολές αποθηκεύονται σε μια τοπική βάση δεδομένων SQLite στον σκληρό σας δίσκο. Δεν απαιτείται εγγραφή. Μία φορά την ημέρα, το LetterLoom ρωτά τον ιστότοπο του προϊόντος αν υπάρχει νέα έκδοση· δεν αποστέλλονται δεδομένα για εσάς και μπορείτε να το απενεργοποιήσετε στις Ρυθμίσεις. Αν χρησιμοποιείτε το δωρεάν cloud ή συνδέσετε το δικό σας API, το βιογραφικό και η αγγελία αποστέλλονται σε αυτόν τον πάροχο AI.</value>
+  </data>
+  <data name="Yes. A license is for one user, and you may install LetterLoom on all devices under your control. You may not pass the license key on to others." xml:space="preserve">
+    <value>Ναι. Μια άδεια ισχύει για έναν χρήστη, και μπορείτε να εγκαταστήσετε το LetterLoom σε όλες τις συσκευές που ελέγχετε. Δεν επιτρέπεται να δώσετε το κλειδί άδειας σε άλλους.</value>
+  </data>
+  <data name="The license is for one user. You can activate it on all devices under your control, for example on a new PC." xml:space="preserve">
+    <value>Η άδεια ισχύει για έναν χρήστη. Μπορείτε να την ενεργοποιήσετε σε όλες τις συσκευές που ελέγχετε, για παράδειγμα σε έναν νέο υπολογιστή.</value>
+  </data>
+  <data name="Local AI, free cloud trial or your own API" xml:space="preserve">
+    <value>Τοπικό AI, δωρεάν δοκιμή στο cloud ή το δικό σας API</value>
+  </data>
+  <data name="Episodes, movies, short videos, documentaries, VR 180/360 and your own recordings are kept apart." xml:space="preserve">
+    <value>Επεισόδια, ταινίες, σύντομα βίντεο, ντοκιμαντέρ, VR 180/360 και οι δικές σας λήψεις κρατιούνται χωριστά.</value>
+  </data>
+  <data name="Reads text in photos" xml:space="preserve">
+    <value>Διαβάζει κείμενο σε φωτογραφίες</value>
+  </data>
+  <data name="Search receipts, signs, tickets and screenshots by the text on them. The app also suggests albums for loyalty cards, tickets and receipts. This needs an optional download of about 48 MB." xml:space="preserve">
+    <value>Αναζητήστε αποδείξεις, πινακίδες, εισιτήρια και στιγμιότυπα οθόνης με βάση το κείμενό τους. Η εφαρμογή προτείνει επίσης άλμπουμ για κάρτες επιβράβευσης, εισιτήρια και αποδείξεις. Απαιτείται προαιρετική λήψη περίπου 48 MB.</value>
+  </data>
+  <data name="Shows your photos on a world map" xml:space="preserve">
+    <value>Δείχνει τις φωτογραφίες σας σε έναν παγκόσμιο χάρτη</value>
+  </data>
+  <data name="Download the map once (about 190 MB) and use it without internet. Set the place of photos without GPS by hand and see what was taken nearby." xml:space="preserve">
+    <value>Κατεβάστε τον χάρτη μία φορά (περίπου 190 MB) και χρησιμοποιήστε τον χωρίς internet. Ορίστε με το χέρι την τοποθεσία φωτογραφιών χωρίς GPS και δείτε τι τραβήχτηκε κοντά.</value>
+  </data>
+  <data name="Clean up and show your best shots" xml:space="preserve">
+    <value>Τακτοποιήστε και δείξτε τις καλύτερες λήψεις σας</value>
+  </data>
+  <data name="Ratings, tags and albums are kept in the app's own library. Your files stay as they are." xml:space="preserve">
+    <value>Οι βαθμολογίες, οι ετικέτες και τα άλμπουμ αποθηκεύονται στη δική της βιβλιοθήκη της εφαρμογής. Τα αρχεία σας μένουν όπως είναι.</value>
+  </data>
+  <data name="Finds duplicates" xml:space="preserve">
+    <value>Βρίσκει διπλότυπα</value>
+  </data>
+  <data name="The app finds duplicates and suggests which file to keep. It deletes nothing without your confirmation." xml:space="preserve">
+    <value>Η εφαρμογή βρίσκει διπλότυπα και προτείνει ποιο αρχείο να κρατήσετε. Δεν διαγράφει τίποτα χωρίς την επιβεβαίωσή σας.</value>
+  </data>
+  <data name="Stars, hearts and tags" xml:space="preserve">
+    <value>Αστέρια, καρδιές και ετικέτες</value>
+  </data>
+  <data name="Rate your photos and videos and build albums by hand or by rules." xml:space="preserve">
+    <value>Βαθμολογήστε τις φωτογραφίες και τα βίντεό σας και δημιουργήστε άλμπουμ με το χέρι ή με κανόνες.</value>
+  </data>
+  <data name="Slideshow and playlists" xml:space="preserve">
+    <value>Προβολή διαφανειών και λίστες αναπαραγωγής</value>
+  </data>
+  <data name="Play a full-screen slideshow with music, or create playlists for your video player." xml:space="preserve">
+    <value>Παίξτε μια προβολή διαφανειών σε πλήρη οθόνη με μουσική ή δημιουργήστε λίστες αναπαραγωγής για τη συσκευή αναπαραγωγής βίντεο.</value>
+  </data>
+  <data name="Copy a selection" xml:space="preserve">
+    <value>Αντιγραφή επιλογής</value>
+  </data>
+  <data name="Copy selected photos to a folder, for example for a digital picture frame." xml:space="preserve">
+    <value>Αντιγράψτε επιλεγμένες φωτογραφίες σε έναν φάκελο, για παράδειγμα για μια ψηφιακή κορνίζα.</value>
+  </data>
+  <data name="If you close the window during an analysis, the app keeps working in the notification area next to the Windows clock." xml:space="preserve">
+    <value>Αν κλείσετε το παράθυρο κατά τη διάρκεια μιας ανάλυσης, η εφαρμογή συνεχίζει να εργάζεται στην περιοχή ειδοποιήσεων δίπλα στο ρολόι των Windows.</value>
+  </data>
+  <data name="Face recognition, content search, place names and text in photos run on your PC. The text of recognized IDs and bank cards is not stored, and account and card numbers are blacked out. You can switch text reading off in the settings." xml:space="preserve">
+    <value>Η αναγνώριση προσώπων, η αναζήτηση περιεχομένου, τα ονόματα τοποθεσιών και το κείμενο σε φωτογραφίες εκτελούνται στον υπολογιστή σας. Το κείμενο αναγνωρισμένων ταυτοτήτων και τραπεζικών καρτών δεν αποθηκεύεται, και οι αριθμοί λογαριασμών και καρτών μαυρίζονται. Μπορείτε να απενεργοποιήσετε την ανάγνωση κειμένου στις ρυθμίσεις.</value>
+  </data>
+  <data name="Updates:" xml:space="preserve">
+    <value>Ενημερώσεις:</value>
+  </data>
+  <data name="Once a day, the app asks the product website for the latest version. It sends no data about you or your library and installs nothing without your consent. You can turn this off in Settings." xml:space="preserve">
+    <value>Μία φορά την ημέρα, η εφαρμογή ρωτά τον ιστότοπο του προϊόντος για την πιο πρόσφατη έκδοση. Δεν στέλνει δεδομένα για εσάς ή τη βιβλιοθήκη σας και δεν εγκαθιστά τίποτα χωρίς τη συγκατάθεσή σας. Μπορείτε να το απενεργοποιήσετε στις Ρυθμίσεις.</value>
+  </data>
+  <data name="Backups:" xml:space="preserve">
+    <value>Αντίγραφα ασφαλείας:</value>
+  </data>
+  <data name="The app copies its library once a day and keeps the last 3 copies. To go back, choose a copy under Settings → Library backups and restart the app." xml:space="preserve">
+    <value>Η εφαρμογή αντιγράφει τη βιβλιοθήκη της μία φορά την ημέρα και κρατά τα 3 τελευταία αντίγραφα. Για να επιστρέψετε, επιλέξτε ένα αντίγραφο στις Ρυθμίσεις → Αντίγραφα ασφαλείας βιβλιοθήκης και επανεκκινήστε την εφαρμογή.</value>
+  </data>
+  <data name="Closes gaps in your CV" xml:space="preserve">
+    <value>Καλύπτει κενά στο βιογραφικό σας</value>
+  </data>
+  <data name="Short questions about missing skills extend your CV. You can answer in any language." xml:space="preserve">
+    <value>Σύντομες ερωτήσεις για δεξιότητες που λείπουν συμπληρώνουν το βιογραφικό σας. Μπορείτε να απαντήσετε σε οποιαδήποτε γλώσσα.</value>
+  </data>
+  <data name="Collects jobs in one place" xml:space="preserve">
+    <value>Συγκεντρώνει τις θέσεις σε ένα σημείο</value>
+  </data>
+  <data name="Add several job links at once. Write one letter per job or all letters in the queue in one go." xml:space="preserve">
+    <value>Προσθέστε πολλούς συνδέσμους θέσεων μαζί. Γράψτε μία επιστολή ανά θέση ή όλες τις επιστολές της ουράς με μία κίνηση.</value>
+  </data>
+  <data name="Imports your CV" xml:space="preserve">
+    <value>Εισάγει το βιογραφικό σας</value>
+  </data>
+  <data name="Load your CV from PDF, DOCX or TXT. The AI brings it into a clean structure." xml:space="preserve">
+    <value>Φορτώστε το βιογραφικό σας από PDF, DOCX ή TXT. Το AI του δίνει μια τακτοποιημένη δομή.</value>
+  </data>
+  <data name="You paste a German job ad for a backend developer. LetterLoom answers:" xml:space="preserve">
+    <value>Επικολλάτε μια γερμανική αγγελία για προγραμματιστή backend. Το LetterLoom απαντά:</value>
+  </data>
+  <data name="Partial match. Missing skills: Kubernetes." xml:space="preserve">
+    <value>Μερική αντιστοιχία. Δεξιότητες που λείπουν: Kubernetes.</value>
+  </data>
+  <data name="On the CV page you answer one short question ('Two years of Kubernetes at my last employer') and add it to your CV. Back on Vacancies you click Create cover letter and get a German letter that names the role, picks up the requirements from the ad and is signed with your name, email and city." xml:space="preserve">
+    <value>Στη σελίδα Βιογραφικό απαντάτε σε μια σύντομη ερώτηση («Δύο χρόνια Kubernetes στον τελευταίο μου εργοδότη») και την προσθέτετε στο βιογραφικό σας. Πίσω στις Θέσεις εργασίας, κάνετε κλικ στη Δημιουργία συνοδευτικής επιστολής και παίρνετε μια γερμανική επιστολή που αναφέρει τη θέση, υιοθετεί τις απαιτήσεις της αγγελίας και είναι υπογεγραμμένη με το όνομα, το email και την πόλη σας.</value>
+  </data>
+  <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
+    <value>Στην εφαρμογή, κάντε κλικ στη Δωρεάν δοκιμή δίπλα σε μια αγγελία για να δημιουργήσετε μια επιστολή μέσω του cloud.</value>
+  </data>
+  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+    <value>Τα τοπικά μοντέλα κατεβαίνουν αυτόματα (10–20 GB)· έπειτα ξεκινάτε τη μηχανή στην πλαϊνή στήλη. Ή εισάγετε το δικό σας endpoint API.</value>
+  </data>
+  <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
+    <value>Εισαγάγετε το όνομα, το email και την πόλη σας στις Ρυθμίσεις → Προσωπικά στοιχεία για την υπογραφή. Έπειτα προσθέστε το βιογραφικό σας και μια αγγελία και δημιουργήστε τη συνοδευτική επιστολή.</value>
+  </data>
+  <data name="All data (CV, cover letters, settings) is stored in a local SQLite database on your PC. The portable version keeps everything next to the program file." xml:space="preserve">
+    <value>Όλα τα δεδομένα (βιογραφικό, συνοδευτικές επιστολές, ρυθμίσεις) αποθηκεύονται σε μια τοπική βάση δεδομένων SQLite στον υπολογιστή σας. Η φορητή έκδοση κρατά τα πάντα δίπλα στο αρχείο του προγράμματος.</value>
+  </data>
+  <data name="What if a job site cannot be read?" xml:space="preserve">
+    <value>Τι γίνεται αν ένας ιστότοπος εργασίας δεν μπορεί να διαβαστεί;</value>
+  </data>
+  <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
+    <value>Ορισμένοι ιστότοποι εργασίας, για παράδειγμα το LinkedIn, μπλοκάρουν την αυτόματη ανάγνωση. Το LetterLoom σάς ενημερώνει όταν συμβαίνει αυτό. Ανοίξτε την αγγελία στο πρόγραμμα περιήγησης, αντιγράψτε το κείμενο και χρησιμοποιήστε την Επικόλληση αγγελίας.</value>
+  </data>
+  <data name="Start LetterLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Ξεκινήστε το LetterLoom και επιλέξτε «Άδεια» στην πλαϊνή γραμμή.</value>
+	</data>
+  <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
+		<value>Ελέγξτε τα εισερχόμενά σας για ένα email από εμάς με το κλειδί άδειας.</value>
+	</data>
 </root>
