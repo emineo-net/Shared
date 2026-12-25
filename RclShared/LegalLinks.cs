@@ -6,7 +6,7 @@ namespace RclShared;
 /// </summary>
 public static class LegalLinks
 {
-    private const string BaseUrl = "https://emineo-net.github.io/legal/";
+    private const string BaseUrl = "https://emineo-net.com/legal/";
 
     public const string Imprint = BaseUrl + "imprint";
     public const string Privacy = BaseUrl + "privacy";
