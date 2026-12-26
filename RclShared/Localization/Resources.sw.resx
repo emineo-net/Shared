@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Tangazo la kazi ni tupu.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Hakuna ZIP ya Windows iliyopatikana katika toleo la llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Chagua lugha inayotumika kwenye kiolesura cha programu.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Hakuna diski zilizogunduliwa.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Maunzi yako yanakidhi mahitaji ya Qwen3 30B (RAM ya GB 32+, nafasi huru ya GB 40+). Pendekezo: Ya ndani - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ni kubwa mno, lakini Qwen2.5 14B inatosha (RAM ya GB 16+, nafasi huru ya GB 18+). Pendekezo: Ya ndani - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Modeli za ndani zinakosa RAM au nafasi huru. Pendekezo: Modeli ya API yako mwenyewe.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Inapendekezwa</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Ya ndani - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Ubora bora zaidi, RAM/VRAM zaidi. Inapendekezwa kwa maunzi yenye nguvu.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Matokeo bora ya ndani - hakuna gharama za tokeni - faragha</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>Diski ya GB 40 - RAM ya GB 32+ - polepole kuliko API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Chagua</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Ya ndani - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Haraka zaidi, kumbukumbu kidogo. Inapendekezwa kwa maunzi ya kiwango cha kati.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Kama Qwen3 ya ndani - hakuna gharama za tokeni - faragha - ndogo na haraka zaidi</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Barua za maombi si kamilifu sana - diski ya GB 18 - RAM ya GB 16+</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Ya ndani</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Modeli zinaendeshwa kwenye kompyuta yako. Faragha kamili. Inahitaji maunzi yenye nguvu.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Lete API yako</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Endpoint inayolingana na OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Modeli ya ukubwa gani?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Aina zote mbili zinaendeshwa ndani ya kompyuta. Kubwa zaidi inamaanisha ubora bora lakini inahitaji RAM/VRAM zaidi.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Kubwa - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Ubora bora zaidi. Inahitaji takriban nafasi ya GB 40, RAM ya GB 32+.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Ndogo - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Haraka zaidi, kumbukumbu kidogo. Inahitaji takriban nafasi ya GB 18, RAM ya GB 16+.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Endpoint zinazolingana na OpenAI. Ufunguo unahifadhiwa ndani ya kompyuta na kutumwa kwa endpoint hii tu.</value>
-  </data>
-  <data name="Base URL">
-    <value>URL msingi</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Lazima iishe kwa /. Mifano: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Si lazima kwa endpoint za ndani.</value>
-  </data>
-  <data name="Model name">
-    <value>Jina la modeli</value>
   </data>
   <data name="Privacy:">
     <value>Faragha:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Upakuaji unaweza kuwa GB 20-40 kulingana na modeli na unaweza kuchukua dakika kadhaa. Unaweza kuendelea kutumia programu wakati huo.</value>
   </data>
-  <data name="API configuration">
-    <value>Usanidi wa API</value>
-  </data>
-  <data name="(not set)">
-    <value>(haijawekwa)</value>
-  </data>
   <data name="Model">
     <value>Modeli</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Wakati wa usanidi endpoint inajaribiwa. Ikishindwa, unaweza kurekebisha maelezo.</value>
   </data>
   <data name="Setup in progress...">
     <value>Usanidi unaendelea...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Pakua na usanidi</value>
   </data>
-  <data name="Test and save">
-    <value>Jaribu na uhifadhi</value>
-  </data>
   <data name="Continue in background">
     <value>Endelea chinichini</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Inapakua modeli ya msimbo...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Inajaribu endpoint ya API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Endpoint haifikiki. Kagua URL, ufunguo na jina la modeli.</value>
   </data>
   <data name="About">
     <value>Kuhusu</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Ya ndani au API - uamuzi ni wako</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom inaweza kufanya kazi kabisa ndani ya kompyuta yako ikitumia modeli kama Qwen3 30B au Qwen2.5 14B - bila data ya maombi kuondoka kwenye kifaa. Vinginevyo, unaweza kuunganisha endpoint yoyote inayolingana na OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Teknolojia</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>hakuna usajili, hakuna gharama zilizofichwa</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>VRAM ya GB 8 inatosha</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>au hata bila GPU</value>
   </data>
   <data name="Page navigation">
     <value>Urambazaji wa ukurasa</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Inahitaji maunzi kiasi</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Modeli za ndani zinafanya kazi vizuri kwa VRAM ya GB 8 tu na RAM ya GB 16 - pia inafanya kazi bila GPU, ila polepole zaidi.</value>
-  </data>
   <data name="Slower">
     <value>Polepole zaidi</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>AI ya ndani inafanya kazi kwa</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(au hata bila GPU, ila polepole zaidi) na</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Wenye RAM ya GB 32 na nafasi huru ya GB 20 wanaweza kutumia Qwen3 30B kubwa zaidi na kupata barua bora zaidi za maombi. Kwa kasi ya juu bila maunzi yako mwenyewe, endpoint ya API inafaa (k.m. OpenAI, OpenRouter, Azure OpenAI, au Ollama ya ndani). Mchawi wa usanidi hugundua maunzi yako kiotomatiki na kupendekeza mpangilio unaofaa.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Kwa nini usitumie ChatGPT tu?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Usakinishaji na usanidi</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Tayari kutumika ndani ya dakika chache. Inafanya kazi kwa VRAM ya GB 8 tu (au bila GPU). Mchawi wa usanidi hukuongoza hatua kwa hatua katika usanidi - pamoja na ukaguzi wa maunzi na upakuaji wa modeli.</value>
-  </data>
   <data name="Download and start">
     <value>Pakua na uanze</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Anza</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Inapendekezwa kwa kompyuta zenye nguvu</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Ubora bora wa ndani. Pia inafanya kazi kwa VRAM ya GB 8 - polepole zaidi, lakini inafanya kazi kikamilifu.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Kwa maunzi ya kiwango cha kati</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Haraka zaidi na haihitaji mengi. Ubora mzuri kwa maombi mengi.</value>
   </data>
   <data name="For weaker PCs">
     <value>Kwa kompyuta dhaifu zaidi</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>Viini 4 vya CPU</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>Nafasi huru ya diski ya GB 10</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Intaneti (kwa upakuaji na hali ya API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>Viini 8+ vya CPU</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>Nafasi huru ya diski ya GB 20 (kwa Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Hifadhi ya ndani</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Je, ninahitaji kadi ya michoro yenye nguvu?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Hapana. Modeli za ndani zinafanya kazi vizuri kwa</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Pia inafanya kazi kabisa bila GPU maalum - hapo barua ya maombi huchukua muda zaidi kidogo. Ukitaka kasi ya juu, unaweza badala yake kuunganisha API yako (OpenAI, OpenRouter, Ollama ...) na hutahitaji nguvu yoyote ya kompyuta ya ndani.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Data yangu inaenda wapi (CV, tangazo la kazi, barua ya maombi)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Lango {0} tayari linatumiwa na programu nyingine. Ifunge kisha ujaribu tena.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Endpoint haitoi modeli '{0}'. Kagua jina la modeli.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Upakuaji haujakamilika (baiti {0} kati ya {1}). Tafadhali jaribu tena.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Modeli imepakuliwa.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>Diski ya GB 20 - RAM ya GB 32+ - polepole kuliko API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Barua za maombi si kamilifu sana - diski ya GB 10 - RAM ya GB 16+</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Ubora bora zaidi. Inahitaji takriban nafasi ya GB 20, RAM ya GB 32+.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Haraka zaidi, kumbukumbu kidogo. Inahitaji takriban nafasi ya GB 10, RAM ya GB 16+.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Upakuaji unaweza kuwa GB 10-20 kulingana na modeli na unaweza kuchukua dakika kadhaa. Unaweza kuendelea kutumia programu wakati huo.</value>
   </data>
   <data name="Downloading model...">
     <value>Inapakua modeli...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Kiingereza, Kirusi, Kiarabu na Kichina cha Jadi</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Aina nne za usanidi</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Programu za kompyuta na maktaba za msimbo zilizoandikwa kwa C#, pamoja na WPF na Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>k.m.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Wenye RAM ya GB 32 na nafasi huru ya GB 44 wanaweza kutumia Qwen3 30B kubwa zaidi na kupata barua bora zaidi za maombi. Kwa kasi ya juu bila maunzi yako mwenyewe, endpoint ya API inafaa (k.m. OpenAI, OpenRouter, Azure OpenAI, au Ollama ya ndani). Mchawi wa usanidi hugundua maunzi yako kiotomatiki na kupendekeza mpangilio unaofaa.</value>
-  </data>
   <data name="The three setup variants">
     <value>Aina tatu za usanidi</value>
   </data>
   <data name="18 GB free disk space">
     <value>Nafasi huru ya diski ya GB 18</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>Nafasi huru ya diski ya GB 44 (kwa Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, matangazo ya kazi na barua za maombi huhifadhiwa katika hifadhidata ya ndani ya SQLite kwenye diski yako. Hakuna muunganisho wa wingu, usajili wala ufuatiliaji wa matumizi. Ni pale tu unapounganisha API kwa hiari yako ndipo maudhui hutumwa kwa endpoint unayochagua.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Inahitaji injini ya Strata. Takriban nafasi ya GB 11, VRAM ya GB 12 inapendekezwa (kuanzia GB 4 pamoja na RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Sakinisha programu ya Strata kwanza; hugunduliwa kiotomatiki. Vinginevyo chagua strata-desktop.exe. Wakati wa kuanza mara ya kwanza Strata hupakua kifurushi cha injini yake.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>(herufi {0})</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Faili za CV</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Msambazaji</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Maunzi yako yanakidhi mahitaji ya Qwen3 30B (RAM ya GB 32+, nafasi huru ya GB 20+). Pendekezo: Ya ndani - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ni kubwa mno, lakini Qwen2.5 14B inatosha (RAM ya GB 16+, nafasi huru ya GB 10+). Pendekezo: Ya ndani - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Upakuaji umeghairiwa.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Hakuna maelezo mafupi wala maneno muhimu kwenye faili. Jina la faili peke yake halitafutwi.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>(herufi {0})</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Jaribio la pili kwa matumizi madogo ya kumbukumbu pia limeshindwa: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Usanidi umekamilika. Bado unaweza kuboresha:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Utambuzi usio sahihi sana kidogo - diski ya GB 10 - RAM ya GB 16+</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Modeli moja inatumika kwa maombi ya utafutaji na kwa kutambua picha na video.</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Majina, nyota na lebo huhifadhiwa kwenye maktaba ya programu yenyewe. Programu inafuta tu faili ulizoweka alama na kuthibitisha, na kuzihamishia kwenye Pipa la Taka. Ikiwa hifadhi haina Pipa la Taka, inauliza tena kwanza.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Modeli ya AI ya ndani inahitaji angalau GB 16 za kumbukumbu na GB 10 za nafasi wazi ya diski. Baadhi pia zinahitaji kadi ya michoro inayofaa na programu tofauti ya Strata. Ukurasa wa AI na modeli hukagua kompyuta yako na kuonyesha kinachofaa.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>takriban lugha 80</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Katika programu, bofya Jaribio la bure kando ya tangazo la kazi ili kuunda barua kupitia wingu.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Modeli za ndani hupakuliwa kiotomatiki (GB 10–20); kisha unaanzisha injini kwenye upau wa kando. Au unaweka sehemu ya mwisho ya API yako mwenyewe.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Weka jina, barua pepe na mji wako chini ya Mipangilio → Data binafsi kwa ajili ya sahihi. Kisha ongeza CV na tangazo la kazi na uunde barua ya maombi.</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>Baadhi ya tovuti za kazi, kwa mfano LinkedIn, huzuia usomaji wa kiotomatiki. LetterLoom hukujulisha hilo linapotokea. Fungua tangazo kwenye kivinjari chako, nakili maandishi na utumie Bandika tangazo la kazi.</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Ufunguo hauwezi kusomwa kwenye kompyuta hii. Uweke tena.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Hakuna ufunguo wa API uliohifadhiwa.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Tumia</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Bado hakuna modeli ya API iliyohifadhiwa. Ongeza moja kutoka kwenye kiolezo.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>URL yako mwenyewe</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Ongeza modeli ya API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Mtoa huduma</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Pata ufunguo kwenye {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Ufunguo umehifadhiwa - acha tupu ili kuubakiza</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Ondoa ufunguo uliohifadhiwa</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Jaribu na upakie modeli</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Hifadhi na utumie</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Weka URL halali (http:// au https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Weka URL na jina la modeli.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Muunganisho unafanya kazi. Modeli zilizopatikana: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Muunganisho unafanya kazi.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Seva imekataa ufunguo. Kagua ufunguo wa API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Seva haiorodheshi modeli {0}. Chagua moja kutoka kwenye orodha.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Seva haifikiki. Kagua URL na muunganisho wa intaneti.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Ya ndani - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Inafanya kazi kwenye kila kompyuta yenye llama-server: kwenye kadi ya michoro ikiwa ipo, vinginevyo kwenye prosesa.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Hakuna gharama za tokeni - faragha - upakuaji mdogo</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Polepole kuliko Strata au API, hasa bila kadi ya michoro</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Kadi yako ya michoro inaweza kuendesha Inkling 2 Mini kwa injini ya Strata. Pendekezo: Ya ndani - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata haifai kompyuta hii, lakini llama-server pamoja na Qwen3.5 4B inafaa. Pendekezo: Ya ndani - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Toleo la CUDA kwa {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Toleo la Vulkan kwa {0}: kiendeshi cha CUDA hakipo au ni cha zamani kuliko {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Toleo la Vulkan kwa {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Toleo la CPU: hakuna kadi ya michoro inayofaa iliyopatikana.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Toleo la CPU: {0} ina kumbukumbu ya michoro chini ya GB {1}.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Toleo la CPU: hakuna kiendeshi cha CUDA au Vulkan kwa {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Inahitaji kadi ya michoro ya NVIDIA RTX au AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Inahitaji angalau GB {0} za kumbukumbu ya michoro (zimepatikana GB {1:0.#}).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Inahitaji angalau GB {0} za RAM (zimepatikana GB {1}).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Inahitaji angalau GB {0} za nafasi huru ya diski (zimepatikana GB {1:0.#}).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Upakuaji ni takriban GB {0} na unaweza kuchukua dakika kadhaa. Unaweza kuendelea kutumia programu wakati huo.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom inaweza kufanya kazi kabisa ndani ya kompyuta yako ikitumia Inkling 2 Mini au Qwen3.5 4B - bila data ya maombi kuondoka kwenye kifaa. Vinginevyo, unaweza kuunganisha endpoint yoyote inayolingana na OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>RAM ya GB 8 inatosha</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>hakuna haja ya kadi ya michoro</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Modeli ya ndani inafanya kazi kwenye kompyuta yoyote yenye RAM ya GB 8 - ikiwa na kadi ya michoro inakuwa haraka zaidi.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>ikiwa na kadi ya michoro au bila.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Ukiwa na kadi ya NVIDIA RTX au AMD Radeon RX 7000/9000, LetterLoom hutumia Inkling 2 Mini kubwa zaidi pamoja na injini ya Strata na kuandika barua bora zaidi za maombi. Kwa kasi ya juu bila maunzi yako mwenyewe, endpoint ya API inafaa (k.m. OpenAI, OpenRouter, Mistral, au Ollama ya ndani). Mchawi wa usanidi hugundua maunzi yako kiotomatiki na kupendekeza mpangilio unaofaa.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Tayari kutumika ndani ya dakika chache. Inafanya kazi kwa RAM ya GB 8 tu, ikiwa na kadi ya michoro au bila. Mchawi wa usanidi hukuongoza hatua kwa hatua katika usanidi - pamoja na ukaguzi wa maunzi na upakuaji wa modeli.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Modeli za ndani hupakuliwa kiotomatiki (GB 3–11); kisha unaanzisha injini kwenye upau wa kando. Au unaweka sehemu ya mwisho ya API yako mwenyewe.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Kwa kila kompyuta</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>Nafasi huru ya diski ya GB 5</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>Nafasi huru ya diski ya GB 12 (kwa Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Hapana. Modeli ya ndani Qwen3.5 4B inafanya kazi kwenye kompyuta yoyote yenye</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Kadi ya michoro huifanya iwe haraka zaidi; ukiwa na kadi ya NVIDIA RTX au AMD Radeon RX 7000/9000, LetterLoom hutumia Inkling 2 Mini kubwa zaidi. Ukitaka kasi ya juu kabisa, unaweza badala yake kuunganisha API yako mwenyewe (OpenAI, OpenRouter, Ollama ...) na hutahitaji nguvu yoyote ya kompyuta ya ndani.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Modeli ya AI ya ndani inahitaji angalau GB 8 za kumbukumbu na GB 5 za nafasi wazi ya diski. Inkling 2 Mini pia inahitaji kadi ya michoro inayofaa na programu tofauti ya Strata. Ukurasa wa AI na modeli hukagua kompyuta yako na kuonyesha kinachofaa.</value>
+	</data>
 </root>

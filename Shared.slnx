@@ -1,4 +1,7 @@
 <Solution>
   <Project Path="LocalizationCatalog/LocalizationCatalog.csproj" />
+  <Project Path="NetAi.LlmCore/NetAi.LlmCore.csproj" />
+  <Project Path="NetAi.LlmCore.Tests/NetAi.LlmCore.Tests.csproj" />
+  <Project Path="NetAi.LlmUi/NetAi.LlmUi.csproj" />
   <Project Path="RclShared/RclShared.csproj" />
 </Solution>

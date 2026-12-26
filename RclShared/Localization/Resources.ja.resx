@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>求人情報が空です。</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server のリリースに Windows 用の ZIP が見つかりません。</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>アプリの画面に使用する言語を選択してください。</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>ドライブが検出されませんでした。</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>お使いのハードウェアは Qwen3 30B の要件を満たしています (RAM 32 GB 以上、空き容量 40 GB 以上)。推奨: ローカル - Qwen3 30B。</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B は大きすぎますが、Qwen2.5 14B は利用できます (RAM 16 GB 以上、空き容量 18 GB 以上)。推奨: ローカル - Qwen2.5 14B。</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>ローカルモデルには RAM か空き容量が足りません。推奨: 独自の API モデル。</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>おすすめ</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>ローカル - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>品質が高く、RAM と VRAM を多く使います。高性能な PC におすすめです。</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>ローカルで最良の結果 - トークン料金なし - プライバシー保護</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>ディスク 40 GB - RAM 32 GB 以上 - API より低速</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>選択</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>ローカル - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>高速で、メモリ使用量が少なめです。中程度の性能の PC におすすめです。</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Qwen3 ローカルと同様 - トークン料金なし - プライバシー保護 - 小型で高速</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>カバーレターの品質はやや劣ります - ディスク 18 GB - RAM 16 GB 以上</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>ローカル</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>モデルをお使いの PC で実行します。完全なプライバシー保護。高性能なハードウェアが必要です。</value>
-  </data>
-  <data name="Bring your own API">
-    <value>独自の API を使用</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI 互換エンドポイント (OpenAI、Azure、OpenRouter、Ollama、vLLM など)。</value>
-  </data>
-  <data name="Which model size?">
-    <value>どのサイズのモデルを使いますか？</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>どちらの構成もローカルで動作します。大きいモデルほど品質は高くなりますが、RAM と VRAM が多く必要です。</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>大 - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>高品質。約 40 GB の空き容量と 32 GB 以上の RAM が必要です。</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>小 - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>高速で省メモリ。約 18 GB の空き容量と 16 GB 以上の RAM が必要です。</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI 互換エンドポイント。キーはローカルに保存され、このエンドポイントにのみ送信されます。</value>
-  </data>
-  <data name="Base URL">
-    <value>ベース URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>末尾は / にする必要があります。例: api.openai.com/v1/、openrouter.ai/api/v1/、localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>ローカルのエンドポイントでは省略できます。</value>
-  </data>
-  <data name="Model name">
-    <value>モデル名</value>
   </data>
   <data name="Privacy:">
     <value>プライバシー:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>ダウンロードはモデルによって 20～40 GB になり、数分かかる場合があります。その間もアプリを使い続けられます。</value>
   </data>
-  <data name="API configuration">
-    <value>API 構成</value>
-  </data>
-  <data name="(not set)">
-    <value>(未設定)</value>
-  </data>
   <data name="Model">
     <value>モデル</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>セットアップ中にエンドポイントをテストします。失敗した場合は、内容を修正できます。</value>
   </data>
   <data name="Setup in progress...">
     <value>セットアップ中...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>ダウンロードしてセットアップ</value>
   </data>
-  <data name="Test and save">
-    <value>テストして保存</value>
-  </data>
   <data name="Continue in background">
     <value>バックグラウンドで続行</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>コーダーモデルをダウンロードしています...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API エンドポイントをテストしています...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>エンドポイントに接続できません。URL、キー、モデル名を確認してください。</value>
   </data>
   <data name="About">
     <value>このアプリについて</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>ローカルか API か - 選ぶのはあなた</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom は、Qwen3 30B や Qwen2.5 14B などのモデルを使い、お使いのコンピューター上で完全にローカルで動作します - 応募データが端末の外に出ることはありません。また、OpenAI 互換のエンドポイントに接続することもできます。</value>
   </data>
   <data name="Technology">
     <value>技術</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>サブスクリプションも隠れた費用もなし</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>VRAM 8 GB で十分</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>GPU なしでも動作</value>
   </data>
   <data name="Page navigation">
     <value>ページ内ナビゲーション</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>ある程度のハードウェアが必要</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>ローカルモデルは VRAM 8 GB と RAM 16 GB で快適に動作します - GPU がなくても、速度は落ちますが動作します。</value>
-  </data>
   <data name="Slower">
     <value>速度は遅め</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>ローカル AI に必要なのはわずか</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(GPU がなくても低速で動作します) と</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>RAM 32 GB と空き容量 20 GB があれば、より大きな Qwen3 30B を使って、さらに質の高いカバーレターを作成できます。独自のハードウェアなしで最高の速度を求める場合は、API エンドポイントが適しています (OpenAI、OpenRouter、Azure OpenAI、ローカルの Ollama など)。セットアップウィザードがハードウェアを自動的に検出し、最適な構成を提案します。</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>ChatGPT ではだめなのですか？</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>インストールとセットアップ</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>数分で使い始められます。VRAM 8 GB で動作します (GPU なしでも可)。ハードウェアチェックやモデルのダウンロードを含め、セットアップウィザードが順を追って案内します。</value>
-  </data>
   <data name="Download and start">
     <value>ダウンロードして起動</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>使い始める</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>高性能な PC におすすめ</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>ローカルで最高の品質。VRAM 8 GB でも動作します - 低速ですが、すべての機能が使えます。</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>中程度の性能の PC 向け</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>高速で負荷が軽め。ほとんどの応募に十分な品質です。</value>
   </data>
   <data name="For weaker PCs">
     <value>性能が低い PC 向け</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>CPU 4 コア</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>空きディスク容量 10 GB</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>インターネット (ダウンロードと API モード用)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>CPU 8 コア以上</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>空きディスク容量 20 GB (Qwen3 30B の場合)</value>
   </data>
   <data name="Local storage">
     <value>ローカル保存</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>高性能なグラフィックカードは必要ですか？</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>いいえ。ローカルモデルは次の環境で快適に動作します:</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>。専用 GPU がまったくなくても動作しますが、カバーレターの作成に少し時間がかかります。最高の速度を求める場合は、代わりに独自の API (OpenAI、OpenRouter、Ollama など) に接続すれば、ローカルの処理能力は一切必要ありません。</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>データ (職務経歴書、求人情報、カバーレター) はどこに保存されますか？</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>ポート {0} は別のプログラムが使用しています。そのプログラムを閉じてから、もう一度お試しください。</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>エンドポイントはモデル '{0}' を提供していません。モデル名を確認してください。</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>ダウンロードが完了していません ({1} バイト中 {0} バイト)。もう一度お試しください。</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>モデルをダウンロードしました。</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>ディスク 20 GB - RAM 32 GB 以上 - API より低速</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>カバーレターの品質はやや劣ります - ディスク 10 GB - RAM 16 GB 以上</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>高品質。約 20 GB の空き容量と 32 GB 以上の RAM が必要です。</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>高速で省メモリ。約 10 GB の空き容量と 16 GB 以上の RAM が必要です。</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>ダウンロードはモデルによって 10～20 GB になり、数分かかる場合があります。その間もアプリを使い続けられます。</value>
   </data>
   <data name="Downloading model...">
     <value>モデルをダウンロードしています...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>英語、ロシア語、アラビア語、繁体字中国語</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>4 つのセットアップ構成</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>C# で開発した、WPF と Blazor を使用するデスクトップアプリとライブラリ。</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>例:</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>RAM 32 GB と空き容量 44 GB があれば、より大きな Qwen3 30B を使って、さらに質の高いカバーレターを作成できます。独自のハードウェアなしで最高の速度を求める場合は、API エンドポイントが適しています (OpenAI、OpenRouter、Azure OpenAI、ローカルの Ollama など)。セットアップウィザードがハードウェアを自動的に検出し、最適な構成を提案します。</value>
-  </data>
   <data name="The three setup variants">
     <value>3 つのセットアップ構成</value>
   </data>
   <data name="18 GB free disk space">
     <value>空きディスク容量 18 GB</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>空きディスク容量 44 GB (Qwen3 30B の場合)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>。職務経歴書、求人情報、カバーレターは、ハードディスク上のローカル SQLite データベースに保存されます。クラウド接続も登録もテレメトリもありません。任意で API に接続した場合にのみ、内容が選択したエンドポイントに送信されます。</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata エンジンが必要です。空き容量は約 11 GB、VRAM は 12 GB を推奨 (RAM を併用する場合は 4 GB から)。</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>先に Strata アプリをインストールしてください。自動的に検出されます。検出されない場合は strata-desktop.exe を選択してください。初回起動時に Strata がエンジンパッケージをダウンロードします。</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} 文字)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>職務経歴書ファイル</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>配給元</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>お使いのハードウェアは Qwen3 30B の要件を満たしています (RAM 32 GB 以上、空き容量 20 GB 以上)。推奨: ローカル - Qwen3 30B。</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B は大きすぎますが、Qwen2.5 14B は利用できます (RAM 16 GB 以上、空き容量 10 GB 以上)。推奨: ローカル - Qwen2.5 14B。</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>ダウンロードをキャンセルしました。</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>ファイルにキャプションもキーワードもありません。ファイル名だけでは検索しません。</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} 文字)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>メモリ使用量を減らした再試行も失敗しました: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>セットアップは完了しています。さらに改善できる点:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>認識の精度はやや劣ります - ディスク 10 GB - RAM 16 GB 以上</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>検索リクエストと、画像や動画の認識に 1 つのモデルを使います。</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>名前、星、タグはアプリ独自のライブラリに保存されます。アプリが削除するのは、マークして確認したファイルだけで、ごみ箱に移動します。ごみ箱のないドライブでは、先にもう一度確認します。</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>ローカル AI モデルには、16 GB 以上のメモリと 10 GB の空きディスク容量が必要です。一部のモデルには、適したグラフィックカードと別アプリの Strata も必要です。AI とモデル ページが PC を確認し、合うものを表示します。</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>約 80 言語</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>アプリで求人情報の横にある 無料お試し をクリックすると、クラウドで手紙を作成できます。</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>ローカルモデルは自動でダウンロードされます（10～20 GB）。その後、サイドバーでエンジンを起動します。または独自の API エンドポイントを入力します。</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>署名用に、設定 → 個人情報 で名前、メール、市区町村を入力します。次に職務経歴書と求人情報を追加して、カバーレターを作成します。</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>LinkedIn など一部の求人サイトは自動読み込みをブロックします。その場合は LetterLoom がお知らせします。ブラウザーで求人情報を開き、テキストをコピーして 求人情報を貼り付け を使ってください。</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>この PC ではキーを読み取れません。もう一度入力してください。</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>API キーが保存されていません。</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>使用</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>API モデルはまだ保存されていません。テンプレートから追加してください。</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>独自の URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API モデルを追加</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>プロバイダー</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>{0} でキーを取得</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>保存済み - 変更しない場合は空欄のまま</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>保存したキーを削除</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>テストしてモデルを読み込む</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>保存して使用</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>有効な URL (http:// または https://) を入力してください。</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>URL とモデル名を入力してください。</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>接続できました。{0} 個のモデルが見つかりました。</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>接続できました。</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>サーバーがキーを拒否しました。API キーを確認してください。</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>サーバーにモデル {0} がありません。一覧から選んでください。</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>サーバーに接続できません。URL とインターネット接続を確認してください。</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>ローカル - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-server でどの PC でも動作します。グラフィックカードがあればそれを使い、なければプロセッサーで動作します。</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>トークン料金なし - プライバシー保護 - ダウンロードが小さい</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata や API より低速。グラフィックカードがない場合は特に</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>お使いのグラフィックカードは Strata エンジンで Inkling 2 Mini を実行できます。推奨: ローカル - Inkling 2 Mini (Strata)。</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata はこの PC に合いませんが、llama-server と Qwen3.5 4B なら動作します。推奨: ローカル - Qwen3.5 4B。</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} 用の CUDA ビルド。</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} 用の Vulkan ビルド: CUDA ドライバーがないか、{1} より古いバージョンです。</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} 用の Vulkan ビルド。</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU ビルド: 適したグラフィックカードが見つかりません。</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU ビルド: {0} のグラフィックメモリが {1} GB 未満です。</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU ビルド: {0} 用の CUDA または Vulkan ドライバーがありません。</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX または AMD Radeon RX 7000/9000 のグラフィックカードが必要です。</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>{0} GB 以上のグラフィックメモリが必要です ({1:0.#} GB 検出)。</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>{0} GB 以上の RAM が必要です ({1} GB 検出)。</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>{0} GB 以上の空きディスク容量が必要です ({1:0.#} GB 検出)。</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>ダウンロードは約 {0} GB で、数分かかる場合があります。その間もアプリを使い続けられます。</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom は、Inkling 2 Mini や Qwen3.5 4B を使い、お使いのコンピューター上で完全にローカルで動作します - 応募データが端末の外に出ることはありません。また、OpenAI 互換のエンドポイントに接続することもできます。</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>RAM 8 GB で十分</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>グラフィックカード不要</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>ローカルモデルは RAM 8 GB の PC ならどれでも動作します - グラフィックカードがあればさらに高速です。</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>グラフィックカードの有無は問いません。</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX または AMD Radeon RX 7000/9000 のカードがあれば、LetterLoom は Strata エンジンでより大きな Inkling 2 Mini を使い、さらに質の高いカバーレターを作成します。独自のハードウェアなしで最高の速度を求める場合は、API エンドポイントが適しています (OpenAI、OpenRouter、Mistral、ローカルの Ollama など)。セットアップウィザードがハードウェアを自動的に検出し、最適な構成を提案します。</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>数分で使い始められます。RAM 8 GB で動作し、グラフィックカードの有無は問いません。ハードウェアチェックやモデルのダウンロードを含め、セットアップウィザードが順を追って案内します。</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>ローカルモデルは自動でダウンロードされます（3～11 GB）。その後、サイドバーでエンジンを起動します。または独自の API エンドポイントを入力します。</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>どの PC にも対応</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>空きディスク容量 5 GB</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>空きディスク容量 12 GB (Inkling 2 Mini の場合)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>いいえ。ローカルモデル Qwen3.5 4B は次の環境があればどの PC でも動作します:</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>。グラフィックカードがあれば高速になり、NVIDIA RTX または AMD Radeon RX 7000/9000 のカードでは LetterLoom がより大きな Inkling 2 Mini を使います。最高の速度を求める場合は、代わりに独自の API (OpenAI、OpenRouter、Ollama など) に接続すれば、ローカルの処理能力は一切必要ありません。</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>ローカル AI モデルには、8 GB 以上のメモリと 5 GB の空きディスク容量が必要です。Inkling 2 Mini には、適したグラフィックカードと別アプリの Strata も必要です。AI とモデル ページが PC を確認し、合うものを表示します。</value>
+	</data>
 </root>

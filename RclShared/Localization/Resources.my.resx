@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>အလုပ်ခေါ်စာသည် ဗလာဖြစ်နေသည်။</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server ထုတ်ဝေမှုတွင် Windows ZIP ကို မတွေ့ပါ။</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>အက်ပ်မျက်နှာပြင်အတွက် အသုံးပြုမည့် ဘာသာစကားကို ရွေးပါ။</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>ဒရိုက် မတွေ့ပါ။</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>သင့်ဟာ့ဒ်ဝဲသည် Qwen3 30B ၏ လိုအပ်ချက်များနှင့် ကိုက်ညီသည် (RAM 32+ GB၊ လွတ်နေသော သိုလှောင်မှု 40+ GB)။ အကြံပြုချက်- စက်တွင်း - Qwen3 30B။</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B သည် ကြီးလွန်းသော်လည်း Qwen2.5 14B က အဆင်ပြေသည် (RAM 16+ GB၊ လွတ်နေသော သိုလှောင်မှု 18+ GB)။ အကြံပြုချက်- စက်တွင်း - Qwen2.5 14B။</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>စက်တွင်းမော်ဒယ်များအတွက် RAM သို့မဟုတ် လွတ်နေသော သိုလှောင်မှု မလုံလောက်ပါ။ အကြံပြုချက်- ကိုယ်ပိုင် API မော်ဒယ်။</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>အကြံပြုထားသည်</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>စက်တွင်း - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>အရည်အသွေး ပိုကောင်းသည်၊ RAM/VRAM ပိုလိုသည်။ အားကောင်းသော ဟာ့ဒ်ဝဲအတွက် အကြံပြုသည်။</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>အကောင်းဆုံး စက်တွင်းရလဒ်များ - တိုကင်ကုန်ကျစရိတ် မရှိ - ကိုယ်ရေးကိုယ်တာလုံခြုံမှု</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>ဒစ်ခ် 40 GB - RAM 32+ GB - API ထက် နှေးသည်</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>ရွေးရန်</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>စက်တွင်း - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>ပိုမြန်ပြီး မမ်မိုရီ ပိုနည်းသည်။ အလယ်အလတ် ဟာ့ဒ်ဝဲအတွက် အကြံပြုသည်။</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>စက်တွင်း Qwen3 ကဲ့သို့ပင် - တိုကင်ကုန်ကျစရိတ် မရှိ - ကိုယ်ရေးကိုယ်တာလုံခြုံမှု - ပိုသေးပြီး ပိုမြန်သည်</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>အလုပ်လျှောက်စာများ အနည်းငယ် ပြည့်စုံမှုနည်းသည် - ဒစ်ခ် 18 GB - RAM 16+ GB</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>စက်တွင်း</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>မော်ဒယ်များကို သင့် PC တွင် လည်ပတ်သည်။ ကိုယ်ရေးကိုယ်တာလုံခြုံမှု အပြည့်အဝ။ အားကောင်းသော ဟာ့ဒ်ဝဲ လိုအပ်သည်။</value>
-  </data>
-  <data name="Bring your own API">
-    <value>ကိုယ်ပိုင် API ကို အသုံးပြုရန်</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI နှင့် တွဲဖက်သုံးနိုင်သော endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...)။</value>
-  </data>
-  <data name="Which model size?">
-    <value>မည်သည့် မော်ဒယ်အရွယ်အစားလဲ။</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>ပုံစံနှစ်မျိုးလုံးကို စက်တွင်း၌ လည်ပတ်သည်။ ပိုကြီးလျှင် အရည်အသွေး ပိုကောင်းသော်လည်း RAM/VRAM ပိုလိုအပ်သည်။</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>အကြီး - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>အရည်အသွေး ပိုကောင်းသည်။ သိုလှောင်မှု 40 GB ခန့်၊ RAM 32+ GB လိုအပ်သည်။</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>အသေး - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>ပိုမြန်ပြီး မမ်မိုရီ ပိုနည်းသည်။ သိုလှောင်မှု 18 GB ခန့်၊ RAM 16+ GB လိုအပ်သည်။</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI နှင့် တွဲဖက်သုံးနိုင်သော endpoint များ။ ကီးကို စက်တွင်း၌ သိမ်းဆည်းပြီး ဤ endpoint သို့သာ ပေးပို့သည်။</value>
-  </data>
-  <data name="Base URL">
-    <value>အခြေခံ URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>/ ဖြင့် အဆုံးသတ်ရမည်။ ဥပမာများ- api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>စက်တွင်း endpoint များအတွက် မဖြစ်မနေ မလိုအပ်ပါ။</value>
-  </data>
-  <data name="Model name">
-    <value>မော်ဒယ်အမည်</value>
   </data>
   <data name="Privacy:">
     <value>ကိုယ်ရေးကိုယ်တာလုံခြုံမှု-</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>မော်ဒယ်ပေါ်မူတည်၍ ဒေါင်းလုဒ်သည် 20-40 GB ရှိနိုင်ပြီး မိနစ်အတော်ကြာနိုင်သည်။ ထိုအတောအတွင်း အက်ပ်ကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။</value>
   </data>
-  <data name="API configuration">
-    <value>API ဖွဲ့စည်းပုံသတ်မှတ်ချက်</value>
-  </data>
-  <data name="(not set)">
-    <value>(မသတ်မှတ်ရသေး)</value>
-  </data>
   <data name="Model">
     <value>မော်ဒယ်</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>စနစ်ပြင်ဆင်စဉ် endpoint ကို စမ်းသပ်ပါသည်။ မအောင်မြင်လျှင် အသေးစိတ်များကို ပြင်နိုင်သည်။</value>
   </data>
   <data name="Setup in progress...">
     <value>စနစ်ပြင်ဆင်နေသည်...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>ဒေါင်းလုဒ်လုပ်ပြီး ပြင်ဆင်ရန်</value>
   </data>
-  <data name="Test and save">
-    <value>စမ်းသပ်ပြီး သိမ်းဆည်းရန်</value>
-  </data>
   <data name="Continue in background">
     <value>နောက်ခံတွင် ဆက်လုပ်ရန်</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်နေသည်...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API endpoint ကို စမ်းသပ်နေသည်...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Endpoint ကို ချိတ်ဆက်၍မရပါ။ URL၊ ကီးနှင့် မော်ဒယ်အမည်ကို စစ်ဆေးပါ။</value>
   </data>
   <data name="About">
     <value>အကြောင်း</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>စက်တွင်း သို့မဟုတ် API - သင် ဆုံးဖြတ်ပါ</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom ကို Qwen3 30B သို့မဟုတ် Qwen2.5 14B ကဲ့သို့ မော်ဒယ်များဖြင့် သင့်ကွန်ပျူတာပေါ်တွင် စက်တွင်း၌ အပြည့်အဝ လည်ပတ်နိုင်သည် - လျှောက်လွှာအချက်အလက်များ စက်မှ မထွက်သွားပါ။ သို့မဟုတ် OpenAI နှင့် တွဲဖက်သုံးနိုင်သော မည်သည့် endpoint ကိုမဆို ချိတ်ဆက်နိုင်သည်။</value>
   </data>
   <data name="Technology">
     <value>နည်းပညာ</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>စာရင်းသွင်းမှု မရှိ၊ လျှို့ဝှက်ကုန်ကျစရိတ် မရှိ</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>VRAM 8 GB ဖြင့် လုံလောက်သည်</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>သို့မဟုတ် GPU မပါလည်း ရသည်</value>
   </data>
   <data name="Page navigation">
     <value>စာမျက်နှာ လမ်းညွှန်</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>ဟာ့ဒ်ဝဲ အချို့ လိုအပ်သည်</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>စက်တွင်းမော်ဒယ်များသည် VRAM 8 GB နှင့် RAM 16 GB ရုံဖြင့် ချောမွေ့စွာ လည်ပတ်သည် - GPU မပါလည်း အလုပ်လုပ်သည်၊ ပိုနှေးရုံသာ ဖြစ်သည်။</value>
-  </data>
   <data name="Slower">
     <value>ပိုနှေးသည်</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>စက်တွင်း AI လည်ပတ်ရန် လိုအပ်သည်မှာ</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(သို့မဟုတ် GPU မပါလည်း ရသည်၊ ပိုနှေးရုံသာ) နှင့်</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>RAM 32 GB နှင့် လွတ်နေသော သိုလှောင်မှု 20 GB ရှိသူများသည် ပိုကြီးသော Qwen3 30B ကို သုံးပြီး ပိုကောင်းသော အလုပ်လျှောက်စာများ ရနိုင်သည်။ ကိုယ်ပိုင်ဟာ့ဒ်ဝဲမပါဘဲ အမြန်ဆုံးလိုချင်လျှင် API endpoint က သင့်လျော်သည် (ဥပမာ OpenAI, OpenRouter, Azure OpenAI သို့မဟုတ် စက်တွင်း Ollama)။ စနစ်ပြင်ဆင်မှု လမ်းညွှန်က သင့်ဟာ့ဒ်ဝဲကို အလိုအလျောက် သိရှိပြီး မှန်ကန်သော ကြိုတင်သတ်မှတ်ချက်ကို အကြံပြုပေးသည်။</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>ဘာကြောင့် ChatGPT ကိုပဲ မသုံးတာလဲ။</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>ထည့်သွင်းခြင်းနှင့် စနစ်ပြင်ဆင်ခြင်း</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>မိနစ်အနည်းငယ်အတွင်း အသုံးပြုနိုင်သည်။ VRAM 8 GB ရုံဖြင့် (သို့မဟုတ် GPU မပါဘဲ) လည်ပတ်သည်။ စနစ်ပြင်ဆင်မှု လမ်းညွှန်က ဟာ့ဒ်ဝဲစစ်ဆေးမှုနှင့် မော်ဒယ်ဒေါင်းလုဒ်အပါအဝင် သတ်မှတ်ခြင်းကို အဆင့်ဆင့် လမ်းညွှန်ပေးသည်။</value>
-  </data>
   <data name="Download and start">
     <value>ဒေါင်းလုဒ်လုပ်ပြီး စတင်ရန်</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>စတင်လိုက်ပါ</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>အားကောင်းသော PC များအတွက် အကြံပြုသည်</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>အကောင်းဆုံး စက်တွင်းအရည်အသွေး။ VRAM 8 GB ဖြင့်လည်း လည်ပတ်သည် - ပိုနှေးသော်လည်း အပြည့်အဝ အလုပ်လုပ်သည်။</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>အလယ်အလတ် ဟာ့ဒ်ဝဲအတွက်</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>ပိုမြန်ပြီး လိုအပ်ချက် ပိုနည်းသည်။ အလုပ်လျှောက်ထားမှု အများစုအတွက် အရည်အသွေးကောင်းသည်။</value>
   </data>
   <data name="For weaker PCs">
     <value>အားနည်းသော PC များအတွက်</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>CPU core 4 ခု</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>လွတ်နေသော ဒစ်ခ်နေရာ 10 GB</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>အင်တာနက် (ဒေါင်းလုဒ်နှင့် API မုဒ်အတွက်)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>CPU core 8+ ခု</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>လွတ်နေသော ဒစ်ခ်နေရာ 20 GB (Qwen3 30B အတွက်)</value>
   </data>
   <data name="Local storage">
     <value>စက်တွင်း သိုလှောင်မှု</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>အားကောင်းသော ဂရပ်ဖစ်ကတ် လိုအပ်ပါသလား။</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>မလိုပါ။ စက်တွင်းမော်ဒယ်များ ချောမွေ့စွာ လည်ပတ်ရန် လိုအပ်သည်မှာ</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>။ သီးသန့် GPU လုံးဝမပါလည်း အလုပ်လုပ်သည် - ထိုအခါ အလုပ်လျှောက်စာတစ်စောင်လျှင် အနည်းငယ် ပိုကြာသည်။ အမြန်ဆုံးလိုချင်လျှင် သင့်ကိုယ်ပိုင် API (OpenAI, OpenRouter, Ollama ...) ကို ချိတ်ဆက်နိုင်ပြီး စက်တွင်း တွက်ချက်မှုစွမ်းအား လုံးဝ မလိုအပ်ပါ။</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>ကျွန်ုပ်၏ ဒေတာ (CV၊ အလုပ်ခေါ်စာ၊ အလုပ်လျှောက်စာ) သည် ဘယ်ရောက်သွားပါသလဲ။</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Port {0} ကို အခြားပရိုဂရမ်က အသုံးပြုနေသည်။ ၎င်းကို ပိတ်ပြီး ထပ်စမ်းကြည့်ပါ။</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Endpoint တွင် မော်ဒယ် '{0}' မရှိပါ။ မော်ဒယ်အမည်ကို စစ်ဆေးပါ။</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>ဒေါင်းလုဒ် မပြည့်စုံပါ ({1} bytes အနက် {0})။ ထပ်စမ်းကြည့်ပါ။</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်ပြီးပါပြီ။</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>ဒစ်ခ် 20 GB - RAM 32+ GB - API ထက် နှေးသည်</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>အလုပ်လျှောက်စာများ အနည်းငယ် ပြည့်စုံမှုနည်းသည် - ဒစ်ခ် 10 GB - RAM 16+ GB</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>အရည်အသွေး ပိုကောင်းသည်။ သိုလှောင်မှု 20 GB ခန့်၊ RAM 32+ GB လိုအပ်သည်။</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>ပိုမြန်ပြီး မမ်မိုရီ ပိုနည်းသည်။ သိုလှောင်မှု 10 GB ခန့်၊ RAM 16+ GB လိုအပ်သည်။</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>မော်ဒယ်ပေါ်မူတည်၍ ဒေါင်းလုဒ်သည် 10-20 GB ရှိနိုင်ပြီး မိနစ်အတော်ကြာနိုင်သည်။ ထိုအတောအတွင်း အက်ပ်ကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။</value>
   </data>
   <data name="Downloading model...">
     <value>မော်ဒယ်ကို ဒေါင်းလုဒ်လုပ်နေသည်...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>အင်္ဂလိပ်၊ ရုရှား၊ အာရဗီနှင့် ရိုးရာတရုတ်</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>စနစ်ပြင်ဆင်မှု ပုံစံလေးမျိုး</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>WPF နှင့် Blazor ကိုသုံး၍ C# ဖြင့် ရေးသားထားသော ဒက်စ်တော့အက်ပ်များနှင့် library များ။</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>ဥပမာ</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>RAM 32 GB နှင့် လွတ်နေသော သိုလှောင်မှု 44 GB ရှိသူများသည် ပိုကြီးသော Qwen3 30B ကို သုံးပြီး ပိုကောင်းသော အလုပ်လျှောက်စာများ ရနိုင်သည်။ ကိုယ်ပိုင်ဟာ့ဒ်ဝဲမပါဘဲ အမြန်ဆုံးလိုချင်လျှင် API endpoint က သင့်လျော်သည် (ဥပမာ OpenAI, OpenRouter, Azure OpenAI သို့မဟုတ် စက်တွင်း Ollama)။ စနစ်ပြင်ဆင်မှု လမ်းညွှန်က သင့်ဟာ့ဒ်ဝဲကို အလိုအလျောက် သိရှိပြီး မှန်ကန်သော ကြိုတင်သတ်မှတ်ချက်ကို အကြံပြုပေးသည်။</value>
-  </data>
   <data name="The three setup variants">
     <value>စနစ်ပြင်ဆင်မှု ပုံစံသုံးမျိုး</value>
   </data>
   <data name="18 GB free disk space">
     <value>လွတ်နေသော ဒစ်ခ်နေရာ 18 GB</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>လွတ်နေသော ဒစ်ခ်နေရာ 44 GB (Qwen3 30B အတွက်)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>။ CV၊ အလုပ်ခေါ်စာများနှင့် အလုပ်လျှောက်စာများကို သင့်ဟာ့ဒ်ဒစ်ခ်ရှိ စက်တွင်း SQLite ဒေတာဘေ့စ်တွင် သိမ်းဆည်းသည်။ Cloud ချိတ်ဆက်မှု၊ မှတ်ပုံတင်ခြင်းနှင့် အသုံးပြုမှုဒေတာ စုဆောင်းခြင်း မရှိပါ။ သင့်ဆန္ဒအလျောက် API ကို ချိတ်ဆက်မှသာ အကြောင်းအရာများကို သင်ရွေးချယ်သော endpoint သို့ ပေးပို့သည်။</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata အင်ဂျင် လိုအပ်သည်။ သိုလှောင်မှု 11 GB ခန့်၊ VRAM 12 GB အကြံပြုသည် (RAM နှင့်တွဲလျှင် 4 GB မှစ၍)။</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>ဦးစွာ Strata အက်ပ်ကို ထည့်သွင်းပါ၊ ၎င်းကို အလိုအလျောက် တွေ့ရှိပါမည်။ မဟုတ်လျှင် strata-desktop.exe ကို ရွေးပါ။ ပထမဆုံးအကြိမ် စတင်ရာတွင် Strata က ၎င်း၏ အင်ဂျင် package ကို ဒေါင်းလုဒ်လုပ်သည်။</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>(စာလုံး {0} လုံး)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV ဖိုင်များ</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>ဖြန့်ချိသူ</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>သင့်ဟာ့ဒ်ဝဲသည် Qwen3 30B ၏ လိုအပ်ချက်များနှင့် ကိုက်ညီသည် (RAM 32+ GB၊ လွတ်နေသော သိုလှောင်မှု 20+ GB)။ အကြံပြုချက်- စက်တွင်း - Qwen3 30B။</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B သည် ကြီးလွန်းသော်လည်း Qwen2.5 14B က အဆင်ပြေသည် (RAM 16+ GB၊ လွတ်နေသော သိုလှောင်မှု 10+ GB)။ အကြံပြုချက်- စက်တွင်း - Qwen2.5 14B။</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>ဒေါင်းလုဒ်ကို ပယ်ဖျက်လိုက်ပါပြီ။</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>ဖိုင်တွင် ပုံစာ သို့မဟုတ် သော့ချက်စကားလုံးများ မရှိပါ။ ဖိုင်အမည်တစ်ခုတည်းဖြင့် မရှာပါ။</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>(စာလုံး {0} လုံး)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>မမ်မိုရီလျှော့သုံး၍ ထပ်စမ်းခြင်းလည်း မအောင်မြင်ပါ- {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>စနစ်ပြင်ဆင်မှု ပြီးပါပြီ။ ပိုကောင်းအောင် လုပ်နိုင်သေးသည်များ-</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>သိရှိမှု တိကျမှု အနည်းငယ် နည်းသည် - ဒစ်ခ် 10 GB - RAM 16+ GB</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>ရှာဖွေမှုတောင်းဆိုချက်များနှင့် ပုံ၊ ဗီဒီယိုများကို သိရှိခြင်းအတွက် မော်ဒယ်တစ်ခုတည်းကို သုံးသည်။</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>အမည်များ၊ ကြယ်များနှင့် တဂ်များကို အက်ပ်၏ ကိုယ်ပိုင် လိုက်ဘရီတွင် သိမ်းထားသည်။ အက်ပ်သည် သင်အမှတ်အသားပြုပြီး အတည်ပြုထားသော ဖိုင်များကိုသာ ဖျက်ပြီး အမှိုက်ပုံးသို့ ရွှေ့သည်။ ဒရိုက်တစ်ခုတွင် အမှိုက်ပုံးမရှိပါက အရင် ထပ်မေးသည်။</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>ဒေသတွင်း AI မော်ဒယ်တစ်ခုအတွက် အနည်းဆုံး 16 GB မမ်မိုရီနှင့် လွတ်နေသော ဒစ်ခ်နေရာ 10 GB လိုအပ်သည်။ အချို့တွင် သင့်တော်သော ဂရပ်ဖစ်ကတ်နှင့် သီးခြား Strata အက်ပ်လည်း လိုအပ်သည်။ AI နှင့် မော်ဒယ်များ စာမျက်နှာက သင့် PC ကို စစ်ဆေးပြီး ကိုက်ညီသည်ကို ပြသည်။</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>ဘာသာစကား 80 ခန့်</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>အက်ပ်တွင် cloud မှတစ်ဆင့် စာဖန်တီးရန် အလုပ်ခေါ်စာဘေးရှိ အခမဲ့ အစမ်းသုံးခြင်း ကို နှိပ်ပါ။</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>ဒေသတွင်း မော်ဒယ်များကို အလိုအလျောက် ဒေါင်းလုဒ်လုပ်သည် (10–20 GB)၊ ထို့နောက် ဘေးဘားတွင် အင်ဂျင်ကို စတင်သည်။ သို့မဟုတ် ကိုယ်ပိုင် API endpoint ကို ထည့်သည်။</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>လက်မှတ်အတွက် သင့်အမည်၊ အီးမေးလ်နှင့် မြို့ကို ဆက်တင်များ → ကိုယ်ရေးအချက်အလက် တွင် ထည့်ပါ။ ထို့နောက် CV နှင့် အလုပ်ခေါ်စာ ထည့်ပြီး အလုပ်လျှောက်စာကို ဖန်တီးပါ။</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>LinkedIn ကဲ့သို့ အချို့ အလုပ်ဆိုက်များသည် အလိုအလျောက်ဖတ်ခြင်းကို ပိတ်ဆို့သည်။ ထိုသို့ဖြစ်လျှင် LetterLoom က သင့်ကို အသိပေးသည်။ ကြော်ငြာကို ဘရောက်ဇာတွင် ဖွင့်ပြီး စာသားကို ကူးယူကာ အလုပ်ခေါ်စာ ကူးထည့်ရန် ကို သုံးပါ။</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>ဤ PC တွင် ကီးကို ဖတ်၍မရပါ။ ထပ်မံထည့်ပါ။</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>သိမ်းထားသော API ကီး မရှိပါ။</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>သုံးရန်</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>သိမ်းထားသော API မော်ဒယ် မရှိသေးပါ။ နမူနာပုံစံတစ်ခုမှ ထည့်ပါ။</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>ကိုယ်ပိုင် URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API မော်ဒယ် ထည့်ရန်</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>ဝန်ဆောင်မှုပေးသူ</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>{0} တွင် ကီးရယူပါ</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>သိမ်းထားပြီး - မပြောင်းလိုပါက ဗလာထားပါ</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>သိမ်းထားသော ကီးကို ဖယ်ရှားရန်</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>စမ်းသပ်ပြီး မော်ဒယ်များ ရယူရန်</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>သိမ်းဆည်းပြီး သုံးရန်</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>မှန်ကန်သော URL ထည့်ပါ (http:// သို့မဟုတ် https://)။</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>URL နှင့် မော်ဒယ်အမည်ကို ထည့်ပါ။</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>ချိတ်ဆက်မှု အလုပ်လုပ်ပါသည်။ မော်ဒယ် {0} ခု တွေ့ရှိသည်။</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>ချိတ်ဆက်မှု အလုပ်လုပ်ပါသည်။</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>ဆာဗာက ကီးကို ပယ်ချခဲ့သည်။ API ကီးကို စစ်ဆေးပါ။</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>ဆာဗာစာရင်းတွင် မော်ဒယ် {0} မပါပါ။ စာရင်းမှ တစ်ခုကို ရွေးပါ။</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>ဆာဗာကို ချိတ်ဆက်၍မရပါ။ URL နှင့် အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>စက်တွင်း - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-server ဖြင့် PC တိုင်းတွင် လည်ပတ်သည်- ဂရပ်ဖစ်ကတ်ရှိလျှင် ၎င်းပေါ်တွင်၊ မရှိလျှင် ပရိုဆက်ဆာပေါ်တွင်။</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>တိုကင်ကုန်ကျစရိတ် မရှိ - ကိုယ်ရေးကိုယ်တာလုံခြုံမှု - ဒေါင်းလုဒ် သေးငယ်သည်</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata သို့မဟုတ် API ထက် နှေးသည်၊ အထူးသဖြင့် ဂရပ်ဖစ်ကတ် မရှိလျှင်</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>သင့်ဂရပ်ဖစ်ကတ်သည် Strata အင်ဂျင်ဖြင့် Inkling 2 Mini ကို လည်ပတ်နိုင်သည်။ အကြံပြုချက်- စက်တွင်း - Inkling 2 Mini (Strata)။</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata သည် ဤ PC နှင့် မကိုက်ညီသော်လည်း Qwen3.5 4B ပါသော llama-server က အဆင်ပြေသည်။ အကြံပြုချက်- စက်တွင်း - Qwen3.5 4B။</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} အတွက် CUDA ဗားရှင်း။</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} အတွက် Vulkan ဗားရှင်း- CUDA ဒရိုက်ဗာ မရှိပါ သို့မဟုတ် {1} ထက် ဟောင်းသည်။</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} အတွက် Vulkan ဗားရှင်း။</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU ဗားရှင်း- သင့်လျော်သော ဂရပ်ဖစ်ကတ် မတွေ့ပါ။</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU ဗားရှင်း- {0} တွင် ဂရပ်ဖစ်မမ်မိုရီ {1} GB အောက်သာ ရှိသည်။</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU ဗားရှင်း- {0} အတွက် CUDA သို့မဟုတ် Vulkan ဒရိုက်ဗာ မရှိပါ။</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX သို့မဟုတ် AMD Radeon RX 7000/9000 ဂရပ်ဖစ်ကတ် လိုအပ်သည်။</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>ဂရပ်ဖစ်မမ်မိုရီ အနည်းဆုံး {0} GB လိုအပ်သည် ({1:0.#} GB တွေ့ရှိ)။</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>RAM အနည်းဆုံး {0} GB လိုအပ်သည် ({1} GB တွေ့ရှိ)။</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>လွတ်နေသော ဒစ်ခ်နေရာ အနည်းဆုံး {0} GB လိုအပ်သည် ({1:0.#} GB တွေ့ရှိ)။</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>ဒေါင်းလုဒ်သည် {0} GB ခန့်ရှိပြီး မိနစ်အတော်ကြာနိုင်သည်။ ထိုအတောအတွင်း အက်ပ်ကို ဆက်လက်အသုံးပြုနိုင်ပါသည်။</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom ကို Inkling 2 Mini သို့မဟုတ် Qwen3.5 4B ဖြင့် သင့်ကွန်ပျူတာပေါ်တွင် စက်တွင်း၌ အပြည့်အဝ လည်ပတ်နိုင်သည် - လျှောက်လွှာအချက်အလက်များ စက်မှ မထွက်သွားပါ။ သို့မဟုတ် OpenAI နှင့် တွဲဖက်သုံးနိုင်သော မည်သည့် endpoint ကိုမဆို ချိတ်ဆက်နိုင်သည်။</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>RAM 8 GB ဖြင့် လုံလောက်သည်</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>ဂရပ်ဖစ်ကတ် မလိုအပ်ပါ</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>စက်တွင်းမော်ဒယ်သည် RAM 8 GB ပါသော မည်သည့် PC တွင်မဆို လည်ပတ်သည် - ဂရပ်ဖစ်ကတ်ပါလျှင် ပိုမြန်သည်။</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>ဂရပ်ဖစ်ကတ် ပါသည်ဖြစ်စေ မပါသည်ဖြစ်စေ ရသည်။</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX သို့မဟုတ် AMD Radeon RX 7000/9000 ကတ်ရှိလျှင် LetterLoom သည် Strata အင်ဂျင်ဖြင့် ပိုကြီးသော Inkling 2 Mini ကို သုံးပြီး ပိုကောင်းသော အလုပ်လျှောက်စာများ ရေးပေးသည်။ ကိုယ်ပိုင်ဟာ့ဒ်ဝဲမပါဘဲ အမြန်ဆုံးလိုချင်လျှင် API endpoint က သင့်လျော်သည် (ဥပမာ OpenAI, OpenRouter, Mistral သို့မဟုတ် စက်တွင်း Ollama)။ စနစ်ပြင်ဆင်မှု လမ်းညွှန်က သင့်ဟာ့ဒ်ဝဲကို အလိုအလျောက် သိရှိပြီး မှန်ကန်သော ကြိုတင်သတ်မှတ်ချက်ကို အကြံပြုပေးသည်။</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>မိနစ်အနည်းငယ်အတွင်း အသုံးပြုနိုင်သည်။ RAM 8 GB ရုံဖြင့် လည်ပတ်သည်၊ ဂရပ်ဖစ်ကတ် ပါသည်ဖြစ်စေ မပါသည်ဖြစ်စေ ရသည်။ စနစ်ပြင်ဆင်မှု လမ်းညွှန်က ဟာ့ဒ်ဝဲစစ်ဆေးမှုနှင့် မော်ဒယ်ဒေါင်းလုဒ်အပါအဝင် သတ်မှတ်ခြင်းကို အဆင့်ဆင့် လမ်းညွှန်ပေးသည်။</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>ဒေသတွင်း မော်ဒယ်များကို အလိုအလျောက် ဒေါင်းလုဒ်လုပ်သည် (3–11 GB)၊ ထို့နောက် ဘေးဘားတွင် အင်ဂျင်ကို စတင်သည်။ သို့မဟုတ် ကိုယ်ပိုင် API endpoint ကို ထည့်သည်။</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>PC တိုင်းအတွက်</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>လွတ်နေသော ဒစ်ခ်နေရာ 5 GB</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>လွတ်နေသော ဒစ်ခ်နေရာ 12 GB (Inkling 2 Mini အတွက်)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>မလိုပါ။ စက်တွင်းမော်ဒယ် Qwen3.5 4B သည် မည်သည့် PC တွင်မဆို လည်ပတ်သည်၊ လိုအပ်သည်မှာ</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>။ ဂရပ်ဖစ်ကတ်ပါလျှင် ပိုမြန်သည်၊ NVIDIA RTX သို့မဟုတ် AMD Radeon RX 7000/9000 ကတ်ရှိလျှင် LetterLoom သည် ပိုကြီးသော Inkling 2 Mini ကို သုံးသည်။ အမြန်ဆုံးလိုချင်လျှင် သင့်ကိုယ်ပိုင် API (OpenAI, OpenRouter, Ollama ...) ကို ချိတ်ဆက်နိုင်ပြီး စက်တွင်း တွက်ချက်မှုစွမ်းအား လုံးဝ မလိုအပ်ပါ။</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>ဒေသတွင်း AI မော်ဒယ်တစ်ခုအတွက် အနည်းဆုံး 8 GB မမ်မိုရီနှင့် လွတ်နေသော ဒစ်ခ်နေရာ 5 GB လိုအပ်သည်။ Inkling 2 Mini အတွက် သင့်တော်သော ဂရပ်ဖစ်ကတ်နှင့် သီးခြား Strata အက်ပ်လည်း လိုအပ်သည်။ AI နှင့် မော်ဒယ်များ စာမျက်နှာက သင့် PC ကို စစ်ဆေးပြီး ကိုက်ညီသည်ကို ပြသည်။</value>
+	</data>
 </root>

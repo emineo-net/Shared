@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Inzerát je prázdny.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Vo vydaní llama-server sa nenašiel žiadny ZIP pre Windows.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Vyberte jazyk rozhrania aplikácie.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Nezistili sa žiadne disky.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Váš hardvér spĺňa požiadavky modelu Qwen3 30B (32+ GB RAM, 40+ GB voľného miesta). Odporúčanie: Lokálne - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B je príliš veľký, ale Qwen2.5 14B sa zmestí (16+ GB RAM, 18+ GB voľného miesta). Odporúčanie: Lokálne - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Pre lokálne modely chýba RAM alebo voľné miesto. Odporúčanie: Vlastný model API.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Odporúčané</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Lokálne - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Lepšia kvalita, viac RAM/VRAM. Odporúča sa pre výkonný hardvér.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Najlepšie lokálne výsledky - žiadne náklady na tokeny - súkromie</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB na disku - 32+ GB RAM - pomalšie ako API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Vybrať</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Lokálne - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Rýchlejší, menej pamäte. Odporúča sa pre stredne výkonný hardvér.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Ako lokálny Qwen3 - žiadne náklady na tokeny - súkromie - menší a rýchlejší</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Nie až také dokonalé motivačné listy - 18 GB na disku - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Lokálne</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Modely bežia na vašom počítači. Úplné súkromie. Vyžaduje výkonný hardvér.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Použiť vlastné API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Koncový bod kompatibilný s OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Aká veľkosť modelu?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Oba varianty bežia lokálne. Väčší znamená lepšiu kvalitu, ale potrebuje viac RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Veľký - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Lepšia kvalita. Vyžaduje približne 40 GB úložiska, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Malý - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Rýchlejší, menej pamäte. Vyžaduje približne 18 GB úložiska, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Koncové body kompatibilné s OpenAI. Kľúč sa ukladá lokálne a odosiela sa len na tento koncový bod.</value>
-  </data>
-  <data name="Base URL">
-    <value>Základná URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Musí sa končiť znakom /. Príklady: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Pre lokálne koncové body voliteľné.</value>
-  </data>
-  <data name="Model name">
-    <value>Názov modelu</value>
   </data>
   <data name="Privacy:">
     <value>Súkromie:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>V závislosti od modelu môže mať sťahovanie 20 - 40 GB a trvať niekoľko minút. Aplikáciu môžete medzitým ďalej používať.</value>
   </data>
-  <data name="API configuration">
-    <value>Konfigurácia API</value>
-  </data>
-  <data name="(not set)">
-    <value>(nenastavené)</value>
-  </data>
   <data name="Model">
     <value>Model</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Počas konfigurácie sa koncový bod otestuje. Ak test zlyhá, môžete údaje opraviť.</value>
   </data>
   <data name="Setup in progress...">
     <value>Prebieha konfigurácia...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Stiahnuť a nastaviť</value>
   </data>
-  <data name="Test and save">
-    <value>Otestovať a uložiť</value>
-  </data>
   <data name="Continue in background">
     <value>Pokračovať na pozadí</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Sťahuje sa model Coder...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Testuje sa koncový bod API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Koncový bod nie je dostupný. Skontrolujte URL, kľúč a názov modelu.</value>
   </data>
   <data name="About">
     <value>O aplikácii</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Lokálne alebo cez API - rozhodnete vy</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom môže bežať úplne lokálne na vašom počítači s modelmi ako Qwen3 30B alebo Qwen2.5 14B - bez toho, aby údaje z vašej žiadosti opustili zariadenie. Prípadne môžete pripojiť ľubovoľný koncový bod kompatibilný s OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Technológie</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>bez predplatného, bez skrytých nákladov</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>Stačí 8 GB VRAM</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>alebo aj bez GPU</value>
   </data>
   <data name="Page navigation">
     <value>Navigácia na stránke</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Potrebný je určitý hardvér</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Lokálne modely bežia plynulo už s 8 GB VRAM a 16 GB RAM - fungujú aj bez GPU, len pomalšie.</value>
-  </data>
   <data name="Slower">
     <value>Pomalšie</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Lokálna AI funguje už s</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(alebo dokonca bez GPU, len pomalšie) a</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kto má 32 GB RAM a 20 GB voľného miesta, môže použiť väčší Qwen3 30B a získať ešte lepšie motivačné listy. Pre maximálnu rýchlosť bez vlastného hardvéru je vhodný koncový bod API (napr. OpenAI, OpenRouter, Azure OpenAI alebo lokálna Ollama). Sprievodca konfiguráciou automaticky rozpozná váš hardvér a navrhne správnu predvoľbu.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Prečo nie jednoducho ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Inštalácia a nastavenie</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Pripravené na použitie za pár minút. Stačí 8 GB VRAM (alebo aj bez GPU). Sprievodca konfiguráciou vás krok za krokom prevedie nastavením - vrátane kontroly hardvéru a stiahnutia modelu.</value>
-  </data>
   <data name="Download and start">
     <value>Stiahnite a spustite</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Začnite</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Odporúča sa pre výkonné počítače</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Najlepšia lokálna kvalita. Funguje aj s 8 GB VRAM - pomalšie, ale plne funkčne.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Pre stredne výkonný hardvér</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Rýchlejší a menej náročný. Dobrá kvalita pre väčšinu žiadostí.</value>
   </data>
   <data name="For weaker PCs">
     <value>Pre slabšie počítače</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 jadrá CPU</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB voľného miesta na disku</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (na sťahovanie a režim API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8 a viac jadier CPU</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB voľného miesta na disku (pre Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Lokálne úložisko</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Potrebujem výkonnú grafickú kartu?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Nie. Lokálne modely bežia plynulo s</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Funguje to aj úplne bez samostatnej GPU - motivačný list potom trvá o niečo dlhšie. Ak chcete maximálnu rýchlosť, môžete namiesto toho pripojiť vlastné API (OpenAI, OpenRouter, Ollama ...) a nepotrebujete žiadny lokálny výpočtový výkon.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Kam idú moje údaje (životopis, inzerát, motivačný list)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Port {0} už používa iný program. Zavrite ho a skúste to znova.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Koncový bod neponúka model „{0}“. Skontrolujte názov modelu.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Sťahovanie nie je úplné ({0} z {1} bajtov). Skúste to znova.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Model bol stiahnutý.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB na disku - 32+ GB RAM - pomalšie ako API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Nie až také dokonalé motivačné listy - 10 GB na disku - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Lepšia kvalita. Vyžaduje približne 20 GB úložiska, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Rýchlejší, menej pamäte. Vyžaduje približne 10 GB úložiska, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>V závislosti od modelu môže mať sťahovanie 10 - 20 GB a trvať niekoľko minút. Aplikáciu môžete medzitým ďalej používať.</value>
   </data>
   <data name="Downloading model...">
     <value>Sťahuje sa model...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>angličtina, ruština, arabčina a tradičná čínština</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Štyri varianty konfigurácie</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Desktopové aplikácie a knižnice napísané v C# s WPF a Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>napr.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kto má 32 GB RAM a 44 GB voľného miesta, môže použiť väčší Qwen3 30B a získať ešte lepšie motivačné listy. Pre maximálnu rýchlosť bez vlastného hardvéru je vhodný koncový bod API (napr. OpenAI, OpenRouter, Azure OpenAI alebo lokálna Ollama). Sprievodca konfiguráciou automaticky rozpozná váš hardvér a navrhne správnu predvoľbu.</value>
-  </data>
   <data name="The three setup variants">
     <value>Tri varianty konfigurácie</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB voľného miesta na disku</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB voľného miesta na disku (pre Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Životopis, inzeráty a motivačné listy sa ukladajú do lokálnej databázy SQLite na vašom pevnom disku. Žiadne pripojenie na cloud, registrácia ani telemetria. Obsah sa odosiela na koncový bod podľa vášho výberu len vtedy, ak dobrovoľne pripojíte API.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Vyžaduje engine Strata. Približne 11 GB úložiska, odporúča sa 12 GB VRAM (od 4 GB s RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Najprv nainštalujte aplikáciu Strata; rozpozná sa automaticky. Inak vyberte strata-desktop.exe. Pri prvom spustení si Strata stiahne balík enginu.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>(počet znakov: {0})</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Súbory životopisu</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Distribútor</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Váš hardvér spĺňa požiadavky modelu Qwen3 30B (32+ GB RAM, 20+ GB voľného miesta). Odporúčanie: Lokálne - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B je príliš veľký, ale Qwen2.5 14B sa zmestí (16+ GB RAM, 10+ GB voľného miesta). Odporúčanie: Lokálne - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Sťahovanie bolo zrušené.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>V súbore nie je popisok ani kľúčové slová. Samotný názov súboru sa nevyhľadáva.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>(počet znakov: {0})</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Zlyhal aj opakovaný pokus so zníženou spotrebou pamäte: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Konfigurácia je dokončená. Ešte môžete zlepšiť:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Trochu menej presné rozpoznávanie - 10 GB na disku - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Na vyhľadávacie požiadavky aj na rozpoznávanie obrázkov a videí sa používa jeden model.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Mená, hviezdičky a štítky sa ukladajú vo vlastnej knižnici aplikácie. Aplikácia odstráni iba súbory, ktoré ste označili a potvrdili, a presunie ich do koša. Ak jednotka kôš nemá, najprv sa znova opýta.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Lokálny model AI potrebuje aspoň 16 GB pamäte a 10 GB voľného miesta na disku. Niektoré potrebujú aj vhodnú grafickú kartu a samostatnú aplikáciu Strata. Stránka AI a modely skontroluje váš počítač a ukáže, čo sa hodí.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>asi 80 jazykov</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>V aplikácii kliknite na Bezplatná skúška vedľa inzerátu a vytvorte list cez cloud.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Lokálne modely sa stiahnu automaticky (10–20 GB); potom spustíte engine na bočnom paneli. Alebo zadáte vlastný koncový bod API.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Zadajte meno, e-mail a mesto v Nastavenia → Osobné údaje pre podpis. Potom pridajte životopis a inzerát a vytvorte motivačný list.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Skontrolujte doručenú poštu, či vám od nás prišiel e-mail s licenčným kľúčom.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Kľúč sa na tomto počítači nedá prečítať. Zadajte ho znova.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Nie je uložený žiadny kľúč API.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Použiť</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Zatiaľ nie je uložený žiadny model API. Pridajte ho zo šablóny.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Vlastná URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Pridať model API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Poskytovateľ</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Kľúč získate na {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Uložený - nechajte prázdne, ak ho chcete ponechať</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Odstrániť uložený kľúč</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Otestovať a načítať modely</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Uložiť a použiť</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Zadajte platnú URL (http:// alebo https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Zadajte URL a názov modelu.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Pripojenie funguje. Nájdené modely: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Pripojenie funguje.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Server odmietol kľúč. Skontrolujte kľúč API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Server neuvádza model {0}. Vyberte jeden zo zoznamu.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Server nie je dostupný. Skontrolujte URL a internetové pripojenie.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Lokálne - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Beží na každom počítači s llama-server: na grafickej karte, ak ju má, inak na procesore.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Žiadne náklady na tokeny - súkromie - malé sťahovanie</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Pomalšie ako Strata alebo API, najmä bez grafickej karty</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Vaša grafická karta zvládne Inkling 2 Mini s enginom Strata. Odporúčanie: Lokálne - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata sa na tento počítač nehodí, llama-server s Qwen3.5 4B áno. Odporúčanie: Lokálne - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Verzia CUDA pre {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Verzia Vulkan pre {0}: ovládač CUDA chýba alebo je starší ako {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Verzia Vulkan pre {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Verzia pre CPU: nenašla sa vhodná grafická karta.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Verzia pre CPU: {0} má menej ako {1} GB grafickej pamäte.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Verzia pre CPU: chýba ovládač CUDA alebo Vulkan pre {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Vyžaduje grafickú kartu NVIDIA RTX alebo AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Vyžaduje aspoň {0} GB grafickej pamäte (zistené {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Vyžaduje aspoň {0} GB RAM (zistené {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Vyžaduje aspoň {0} GB voľného miesta na disku (zistené {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Sťahovanie má približne {0} GB a môže trvať niekoľko minút. Aplikáciu môžete medzitým ďalej používať.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom môže bežať úplne lokálne na vašom počítači s Inkling 2 Mini alebo Qwen3.5 4B - bez toho, aby údaje z vašej žiadosti opustili zariadenie. Prípadne môžete pripojiť ľubovoľný koncový bod kompatibilný s OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Stačí 8 GB RAM</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>grafická karta nie je potrebná</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Lokálny model beží na každom počítači s 8 GB RAM - s grafickou kartou je rýchlejší.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>s grafickou kartou alebo bez nej.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>S kartou NVIDIA RTX alebo AMD Radeon RX 7000/9000 použije LetterLoom väčší Inkling 2 Mini s enginom Strata a napíše ešte lepšie motivačné listy. Pre maximálnu rýchlosť bez vlastného hardvéru je vhodný koncový bod API (napr. OpenAI, OpenRouter, Mistral alebo lokálna Ollama). Sprievodca konfiguráciou automaticky rozpozná váš hardvér a navrhne správnu predvoľbu.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Pripravené na použitie za pár minút. Stačí 8 GB RAM, s grafickou kartou alebo bez nej. Sprievodca konfiguráciou vás krok za krokom prevedie nastavením - vrátane kontroly hardvéru a stiahnutia modelu.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Lokálne modely sa stiahnu automaticky (3–11 GB); potom spustíte engine na bočnom paneli. Alebo zadáte vlastný koncový bod API.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Pre každý počítač</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB voľného miesta na disku</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB voľného miesta na disku (pre Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Nie. Lokálny model Qwen3.5 4B beží na každom počítači s</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Grafická karta ho zrýchli; s kartou NVIDIA RTX alebo AMD Radeon RX 7000/9000 použije LetterLoom väčší Inkling 2 Mini. Ak chcete maximálnu rýchlosť, môžete namiesto toho pripojiť vlastné API (OpenAI, OpenRouter, Ollama ...) a nepotrebujete vôbec žiadny lokálny výpočtový výkon.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Lokálny model AI potrebuje aspoň 8 GB pamäte a 5 GB voľného miesta na disku. Inkling 2 Mini potrebuje aj vhodnú grafickú kartu a samostatnú aplikáciu Strata. Stránka AI a modely skontroluje váš počítač a ukáže, čo sa hodí.</value>
 	</data>
 </root>

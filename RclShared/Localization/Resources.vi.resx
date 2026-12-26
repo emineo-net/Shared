@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Tin tuyển dụng đang trống.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Không tìm thấy tệp ZIP cho Windows trong bản phát hành llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Chọn ngôn ngữ cho giao diện ứng dụng.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Không phát hiện ổ đĩa nào.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Phần cứng của bạn đáp ứng yêu cầu của Qwen3 30B (32+ GB RAM, 40+ GB dung lượng trống). Đề xuất: Cục bộ - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B quá lớn, nhưng Qwen2.5 14B thì vừa (16+ GB RAM, 18+ GB dung lượng trống). Đề xuất: Cục bộ - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Không đủ RAM hoặc dung lượng trống cho mô hình cục bộ. Đề xuất: Mô hình API riêng.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Đề xuất</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Cục bộ - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Chất lượng tốt hơn, cần nhiều RAM/VRAM hơn. Phù hợp với phần cứng mạnh.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Kết quả cục bộ tốt nhất - không tốn phí token - riêng tư</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB ổ đĩa - 32+ GB RAM - chậm hơn API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Chọn</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Cục bộ - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Nhanh hơn, ít bộ nhớ hơn. Phù hợp với phần cứng tầm trung.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Giống Qwen3 cục bộ - không tốn phí token - riêng tư - nhỏ hơn và nhanh hơn</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Thư xin việc chưa hoàn hảo bằng - 18 GB ổ đĩa - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Cục bộ</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Mô hình chạy trên PC của bạn. Hoàn toàn riêng tư. Cần phần cứng mạnh.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Dùng API của bạn</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Endpoint tương thích OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Chọn kích thước mô hình nào?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Cả hai phương án đều chạy cục bộ. Lớn hơn nghĩa là chất lượng tốt hơn nhưng cần nhiều RAM/VRAM hơn.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Lớn - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Chất lượng tốt hơn. Cần khoảng 40 GB dung lượng, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Nhỏ - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Nhanh hơn, ít bộ nhớ hơn. Cần khoảng 18 GB dung lượng, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Endpoint tương thích OpenAI. Khóa được lưu cục bộ và chỉ gửi đến endpoint này.</value>
-  </data>
-  <data name="Base URL">
-    <value>URL cơ sở</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Phải kết thúc bằng /. Ví dụ: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Không bắt buộc với endpoint cục bộ.</value>
-  </data>
-  <data name="Model name">
-    <value>Tên mô hình</value>
   </data>
   <data name="Privacy:">
     <value>Quyền riêng tư:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Dung lượng tải xuống có thể là 20-40 GB tùy theo mô hình và có thể mất vài phút. Trong lúc đó bạn vẫn có thể dùng ứng dụng.</value>
   </data>
-  <data name="API configuration">
-    <value>Cấu hình API</value>
-  </data>
-  <data name="(not set)">
-    <value>(chưa đặt)</value>
-  </data>
   <data name="Model">
     <value>Mô hình</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Endpoint sẽ được kiểm tra trong quá trình thiết lập. Nếu thất bại, bạn có thể sửa thông tin.</value>
   </data>
   <data name="Setup in progress...">
     <value>Đang thiết lập...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Tải xuống và thiết lập</value>
   </data>
-  <data name="Test and save">
-    <value>Kiểm tra và lưu</value>
-  </data>
   <data name="Continue in background">
     <value>Tiếp tục trong nền</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Đang tải mô hình Coder...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Đang kiểm tra endpoint API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Không thể kết nối endpoint. Hãy kiểm tra URL, khóa và tên mô hình.</value>
   </data>
   <data name="About">
     <value>Giới thiệu</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Cục bộ hay API - bạn quyết định</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom có thể chạy hoàn toàn cục bộ trên máy tính của bạn với các mô hình như Qwen3 30B hoặc Qwen2.5 14B - dữ liệu ứng tuyển không rời khỏi thiết bị. Ngoài ra, bạn có thể kết nối bất kỳ endpoint nào tương thích OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Công nghệ</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>không thuê bao, không chi phí ẩn</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM là đủ</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>hoặc thậm chí không cần GPU</value>
   </data>
   <data name="Page navigation">
     <value>Điều hướng trang</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Cần phần cứng nhất định</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Các mô hình cục bộ chạy mượt chỉ với 8 GB VRAM và 16 GB RAM - không có GPU vẫn chạy được, chỉ chậm hơn.</value>
-  </data>
   <data name="Slower">
     <value>Chậm hơn</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>AI cục bộ chạy được chỉ với</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(hoặc thậm chí không cần GPU, chỉ chậm hơn) và</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Nếu có 32 GB RAM và 20 GB dung lượng trống, bạn có thể dùng Qwen3 30B lớn hơn để có thư xin việc còn tốt hơn. Để đạt tốc độ tối đa mà không cần phần cứng riêng, endpoint API là lựa chọn phù hợp (ví dụ OpenAI, OpenRouter, Azure OpenAI hoặc Ollama cục bộ). Trình hướng dẫn thiết lập tự động nhận biết phần cứng và gợi ý cấu hình sẵn phù hợp.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Sao không dùng luôn ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Cài đặt và thiết lập</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Sẵn sàng sử dụng sau vài phút. Chạy được chỉ với 8 GB VRAM (hoặc không cần GPU). Trình hướng dẫn thiết lập dẫn bạn qua từng bước cấu hình - gồm cả kiểm tra phần cứng và tải mô hình.</value>
-  </data>
   <data name="Download and start">
     <value>Tải xuống và khởi động</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Bắt đầu sử dụng</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Đề xuất cho PC mạnh</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Chất lượng cục bộ tốt nhất. Cũng chạy được với 8 GB VRAM - chậm hơn nhưng đầy đủ chức năng.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Cho phần cứng tầm trung</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Nhanh hơn và ít đòi hỏi hơn. Chất lượng tốt cho hầu hết trường hợp ứng tuyển.</value>
   </data>
   <data name="For weaker PCs">
     <value>Cho PC yếu hơn</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>CPU 4 nhân</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB dung lượng ổ đĩa trống</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (để tải xuống và cho chế độ API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>CPU 8+ nhân</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB dung lượng ổ đĩa trống (cho Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Lưu trữ cục bộ</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Tôi có cần card đồ họa mạnh không?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Không. Các mô hình cục bộ chạy mượt với</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Ứng dụng cũng hoạt động hoàn toàn không cần GPU rời - khi đó mỗi thư xin việc mất nhiều thời gian hơn một chút. Nếu muốn tốc độ tối đa, bạn có thể kết nối API của mình (OpenAI, OpenRouter, Ollama ...) và hoàn toàn không cần sức mạnh tính toán cục bộ.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Dữ liệu của tôi (CV, tin tuyển dụng, thư xin việc) đi đâu?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Cổng {0} đang được chương trình khác sử dụng. Hãy đóng chương trình đó và thử lại.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Endpoint không cung cấp mô hình '{0}'. Hãy kiểm tra tên mô hình.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Tải xuống chưa hoàn tất ({0} / {1} byte). Vui lòng thử lại.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Đã tải xuống mô hình.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB ổ đĩa - 32+ GB RAM - chậm hơn API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Thư xin việc chưa hoàn hảo bằng - 10 GB ổ đĩa - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Chất lượng tốt hơn. Cần khoảng 20 GB dung lượng, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Nhanh hơn, ít bộ nhớ hơn. Cần khoảng 10 GB dung lượng, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Dung lượng tải xuống có thể là 10-20 GB tùy theo mô hình và có thể mất vài phút. Trong lúc đó bạn vẫn có thể dùng ứng dụng.</value>
   </data>
   <data name="Downloading model...">
     <value>Đang tải mô hình...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>tiếng Anh, tiếng Nga, tiếng Ả Rập và tiếng Trung phồn thể</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Bốn phương án thiết lập</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Ứng dụng máy tính và thư viện viết bằng C#, với WPF và Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>ví dụ</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Nếu có 32 GB RAM và 44 GB dung lượng trống, bạn có thể dùng Qwen3 30B lớn hơn để có thư xin việc còn tốt hơn. Để đạt tốc độ tối đa mà không cần phần cứng riêng, endpoint API là lựa chọn phù hợp (ví dụ OpenAI, OpenRouter, Azure OpenAI hoặc Ollama cục bộ). Trình hướng dẫn thiết lập tự động nhận biết phần cứng và gợi ý cấu hình sẵn phù hợp.</value>
-  </data>
   <data name="The three setup variants">
     <value>Ba phương án thiết lập</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB dung lượng ổ đĩa trống</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB dung lượng ổ đĩa trống (cho Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, tin tuyển dụng và thư xin việc được lưu trong cơ sở dữ liệu SQLite cục bộ trên ổ cứng của bạn. Không có kết nối đám mây, không cần đăng ký và không có thu thập dữ liệu từ xa. Chỉ khi bạn tự nguyện kết nối API, nội dung mới được gửi đến endpoint bạn chọn.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Cần công cụ Strata. Khoảng 11 GB dung lượng, khuyên dùng 12 GB VRAM (từ 4 GB nếu dùng thêm RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Hãy cài đặt ứng dụng Strata trước; ứng dụng được phát hiện tự động. Nếu không, hãy chọn strata-desktop.exe. Ở lần khởi động đầu tiên, Strata tải gói công cụ của mình.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} ký tự)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Tệp CV</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Nhà phát hành</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Phần cứng của bạn đáp ứng yêu cầu của Qwen3 30B (32+ GB RAM, 20+ GB dung lượng trống). Đề xuất: Cục bộ - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B quá lớn, nhưng Qwen2.5 14B thì vừa (16+ GB RAM, 10+ GB dung lượng trống). Đề xuất: Cục bộ - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Đã hủy tải xuống.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Tệp không có chú thích hay từ khóa. Không tìm kiếm chỉ bằng tên tệp.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} ký tự)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Lần thử lại với mức dùng bộ nhớ thấp hơn cũng thất bại: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Thiết lập đã hoàn tất. Bạn vẫn có thể cải thiện:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Nhận dạng kém chính xác hơn một chút - 10 GB ổ đĩa - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Một mô hình được dùng cho yêu cầu tìm kiếm và để nhận dạng ảnh và video.</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Tên, sao và thẻ được lưu trong thư viện riêng của ứng dụng. Ứng dụng chỉ xóa các tệp bạn đã đánh dấu và xác nhận, và chuyển chúng vào Thùng rác. Nếu ổ đĩa không có Thùng rác, ứng dụng sẽ hỏi lại trước.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Mô hình AI cục bộ cần ít nhất 16 GB bộ nhớ và 10 GB dung lượng đĩa trống. Một số mô hình còn cần card đồ họa phù hợp và ứng dụng Strata riêng. Trang AI và mô hình kiểm tra máy tính của bạn và cho biết lựa chọn phù hợp.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>khoảng 80 ngôn ngữ</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Trong ứng dụng, bấm Dùng thử miễn phí bên cạnh tin tuyển dụng để tạo thư qua đám mây.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Các mô hình cục bộ được tải tự động (10–20 GB); sau đó bạn khởi động engine ở thanh bên. Hoặc nhập endpoint API của riêng bạn.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Nhập tên, email và thành phố cho chữ ký trong Cài đặt → Dữ liệu cá nhân. Sau đó thêm CV và tin tuyển dụng rồi tạo thư xin việc.</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>Một số trang tuyển dụng, ví dụ LinkedIn, chặn việc đọc tự động. LetterLoom sẽ báo cho bạn khi điều đó xảy ra. Mở tin trong trình duyệt, sao chép văn bản rồi dùng Dán tin tuyển dụng.</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Không thể đọc khóa trên PC này. Hãy nhập lại.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Chưa lưu khóa API nào.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Dùng</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Chưa lưu mô hình API nào. Hãy thêm một mô hình từ mẫu.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>URL riêng</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Thêm mô hình API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Nhà cung cấp</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Lấy khóa tại {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Đã lưu - để trống để giữ nguyên</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Gỡ bỏ khóa đã lưu</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Kiểm tra và tải danh sách mô hình</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Lưu và dùng</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Hãy nhập URL hợp lệ (http:// hoặc https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Hãy nhập URL và tên mô hình.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Kết nối thành công. Tìm thấy {0} mô hình.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Kết nối thành công.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Máy chủ đã từ chối khóa. Hãy kiểm tra khóa API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Máy chủ không có mô hình {0} trong danh sách. Hãy chọn một mô hình từ danh sách.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Không thể kết nối máy chủ. Hãy kiểm tra URL và kết nối internet.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Cục bộ - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Chạy trên mọi PC với llama-server: trên card đồ họa nếu có, nếu không thì trên bộ xử lý.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Không tốn phí token - riêng tư - tải xuống nhỏ</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Chậm hơn Strata hoặc API, nhất là khi không có card đồ họa</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Card đồ họa của bạn chạy được Inkling 2 Mini với công cụ Strata. Đề xuất: Cục bộ - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata không phù hợp với PC này, nhưng llama-server với Qwen3.5 4B thì vừa. Đề xuất: Cục bộ - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Bản dựng CUDA cho {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Bản dựng Vulkan cho {0}: thiếu trình điều khiển CUDA hoặc cũ hơn {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Bản dựng Vulkan cho {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Bản dựng CPU: không tìm thấy card đồ họa phù hợp.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Bản dựng CPU: {0} có ít hơn {1} GB bộ nhớ đồ họa.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Bản dựng CPU: không có trình điều khiển CUDA hoặc Vulkan cho {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Cần card đồ họa NVIDIA RTX hoặc AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Cần ít nhất {0} GB bộ nhớ đồ họa (tìm thấy {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Cần ít nhất {0} GB RAM (tìm thấy {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Cần ít nhất {0} GB dung lượng ổ đĩa trống (tìm thấy {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Bản tải xuống khoảng {0} GB và có thể mất vài phút. Trong lúc đó bạn vẫn có thể dùng ứng dụng.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom có thể chạy hoàn toàn cục bộ trên máy tính của bạn với Inkling 2 Mini hoặc Qwen3.5 4B - dữ liệu ứng tuyển không rời khỏi thiết bị. Ngoài ra, bạn có thể kết nối bất kỳ endpoint nào tương thích OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM là đủ</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>không cần card đồ họa</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Mô hình cục bộ chạy trên mọi PC có 8 GB RAM - có card đồ họa thì nhanh hơn.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>dù có hay không có card đồ họa.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Với card NVIDIA RTX hoặc AMD Radeon RX 7000/9000, LetterLoom dùng Inkling 2 Mini lớn hơn cùng engine Strata và viết thư xin việc còn tốt hơn. Để đạt tốc độ tối đa mà không cần phần cứng riêng, endpoint API là lựa chọn phù hợp (ví dụ OpenAI, OpenRouter, Mistral hoặc Ollama cục bộ). Trình hướng dẫn thiết lập tự động nhận biết phần cứng và gợi ý cấu hình sẵn phù hợp.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Sẵn sàng sử dụng sau vài phút. Chạy được chỉ với 8 GB RAM, dù có hay không có card đồ họa. Trình hướng dẫn thiết lập dẫn bạn qua từng bước cấu hình - gồm cả kiểm tra phần cứng và tải mô hình.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Các mô hình cục bộ được tải tự động (3–11 GB); sau đó bạn khởi động engine ở thanh bên. Hoặc nhập endpoint API của riêng bạn.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Cho mọi PC</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB dung lượng ổ đĩa trống</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB dung lượng ổ đĩa trống (cho Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Không. Mô hình cục bộ Qwen3.5 4B chạy trên mọi PC có</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Card đồ họa giúp chạy nhanh hơn; với card NVIDIA RTX hoặc AMD Radeon RX 7000/9000, LetterLoom dùng Inkling 2 Mini lớn hơn. Nếu muốn tốc độ tối đa, bạn có thể kết nối API của mình (OpenAI, OpenRouter, Ollama ...) và hoàn toàn không cần sức mạnh tính toán cục bộ.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Mô hình AI cục bộ cần ít nhất 8 GB bộ nhớ và 5 GB dung lượng đĩa trống. Inkling 2 Mini còn cần card đồ họa phù hợp và ứng dụng Strata riêng. Trang AI và mô hình kiểm tra máy tính của bạn và cho biết lựa chọn phù hợp.</value>
+	</data>
 </root>

@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>職位廣告為空白。</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>在 llama-server 發行版中未找到 Windows ZIP 檔案。</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>選擇應用程式介面使用的語言。</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>未偵測到磁碟機。</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>您的硬體符合 Qwen3 30B 要求（32+ GB RAM，40+ GB 可用儲存空間）。建議：本地 - Qwen3 30B。</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B 太大，但 Qwen2.5 14B 適用（16+ GB RAM，18+ GB 可用儲存空間）。建議：本地 - Qwen2.5 14B。</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>本地模型缺乏足夠的 RAM 或可用儲存空間。建議：使用自己的 API 模型。</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>推薦</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>本地 - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>品質更好，需要更多 RAM/VRAM。建議用於高效能硬體。</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>最佳本地結果 - 無 Token 費用 - 隱私保護</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB 磁碟空間 - 32+ GB RAM - 比 API 慢</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>選擇</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>本地 - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>更快，記憶體需求更少。建議用於中階硬體。</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>類似 Qwen3 本地版 - 無 Token 費用 - 隱私保護 - 更小更快</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>求職信品質稍遜 - 18 GB 磁碟空間 - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>本地</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>模型在您的電腦上運行。完全隱私。需要高效能硬體。</value>
-  </data>
-  <data name="Bring your own API">
-    <value>自備 API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI 相容端點（OpenAI, Azure, OpenRouter, Ollama, vLLM ...）。</value>
-  </data>
-  <data name="Which model size?">
-    <value>選擇哪種模型規模？</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>兩種變體均在本地運行。規模越大意味著品質越好，但需要更多 RAM/VRAM。</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>大型 - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>品質更好。需要約 40 GB 儲存空間，32+ GB RAM。</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>小型 - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>更快，記憶體需求更少。需要約 18 GB 儲存空間，16+ GB RAM。</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI 相容端點。金鑰儲存在本地，僅發送至該端點。</value>
-  </data>
-  <data name="Base URL">
-    <value>基礎 URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>必須以 / 結尾。範例：api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>對於本地端點為選用。</value>
-  </data>
-  <data name="Model name">
-    <value>模型名稱</value>
   </data>
   <data name="Privacy:">
     <value>隱私：</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>下載大小可能為 20-40 GB（取決於模型），可能需要幾分鐘。您可以在此期間繼續使用應用程式。</value>
   </data>
-  <data name="API configuration">
-    <value>API 設定</value>
-  </data>
-  <data name="(not set)">
-    <value>(未設定)</value>
-  </data>
   <data name="Model">
     <value>模型</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>設定期間將測試端點。如果失敗，您可以修正詳細資訊。</value>
   </data>
   <data name="Setup in progress...">
     <value>設定進行中...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>下載並設定</value>
   </data>
-  <data name="Test and save">
-    <value>測試並儲存</value>
-  </data>
   <data name="Continue in background">
     <value>在背景繼續</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>正在下載程式碼員模型...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>正在測試 API 端點...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>端點無法連線。請檢查 URL、金鑰和模型名稱。</value>
   </data>
   <data name="About">
     <value>關於</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>本地或 API - 由您決定</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom 可以在您的電腦上使用 Qwen3 30B 或 Qwen2.5 14B 等模型完全本地運行 - 應用程式數據不會離開設備。或者，您可以連接任何 OpenAI 相容端點。</value>
   </data>
   <data name="Technology">
     <value>技術</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>無訂閱，無隱藏費用</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM 即可</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>甚至無需 GPU</value>
   </data>
   <data name="Page navigation">
     <value>頁面導航</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>需要一定硬體</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>本地模型僅需 8 GB VRAM 和 16 GB RAM 即可流暢運行 - 即使沒有 GPU 也能工作，只是速度較慢。</value>
-  </data>
   <data name="Slower">
     <value>較慢</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>本地 AI 僅需</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>（甚至無需 GPU，只是較慢）和</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>擁有 32 GB RAM 和 20 GB 可用儲存空間的使用者可以使用更大的 Qwen3 30B，獲得更好的求職信。若要在沒有自有硬體的情況下獲得最快速度，API 端點是合適的選擇（例如 OpenAI、OpenRouter、Azure OpenAI 或本地 Ollama）。設定精靈會自動檢測您的硬體並建議正確的預設值。</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>為什麼不只用 ChatGPT？</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>安裝與設定</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>幾分鐘內即可使用。僅需 8 GB VRAM（或無需 GPU）即可運行。設定精靈逐步引導您完成設定 - 包括硬體檢查和模型下載。</value>
-  </data>
   <data name="Download and start">
     <value>下載並啟動</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>開始使用</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>建議用於高效能 PC</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>最佳本地品質。也可在 8 GB VRAM 下運行 - 較慢，但功能完整。</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>適用於中階硬體</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>更快且資源需求更少。對於大多數應用程式來說品質良好。</value>
   </data>
   <data name="For weaker PCs">
     <value>適用於效能較弱的 PC</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 個 CPU 核心</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB 可用磁碟空間</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>網路（用於下載和 API 模式）</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ 個 CPU 核心</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB 可用磁碟空間（用於 Qwen3 30B）</value>
   </data>
   <data name="Local storage">
     <value>本地儲存</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>我需要強大的顯示卡嗎？</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>不需要。本地模型可流暢運行，只需</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>。它也完全可以在沒有專用 GPU 的情況下工作 - 那麼求職信會花費更長時間。如果您想要最快速度，可以連接您自己的 API（OpenAI、OpenRouter、Ollama ...），完全不需要本地運算能力。</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>我的數據去哪裡了（履歷、職位廣告、求職信）？</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>端口 {0} 已被另一個程序使用。關閉它並重試。</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>端點不提供模型「{0}」。請檢查模型名稱。</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>下載不完整 ({0}/{1} 位元組)。請重試。</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>模型已下載。</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB 磁碟空間 - 32+ GB RAM - 比 API 慢</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>求職信品質稍遜 - 10 GB 磁碟空間 - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>品質更好。需要約 20 GB 儲存空間，32+ GB RAM。</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>更快，記憶體需求更少。需要約 10 GB 儲存空間，16+ GB RAM。</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>下載大小可能為 10-20 GB（取決於模型），可能需要幾分鐘。您可以在此期間繼續使用應用程式。</value>
   </data>
   <data name="Downloading model...">
     <value>正在下載模型...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>英文、俄文、阿拉伯文和繁體中文</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>四種設定變體</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>使用 C#、WPF 和 Blazor 編寫的桌面應用程式和庫。</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>例如</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>擁有 32 GB RAM 和 44 GB 可用儲存空間的使用者可以使用更大的 Qwen3 30B，獲得更好的求職信。若要在沒有自有硬體的情況下獲得最快速度，API 端點是合適的選擇（例如 OpenAI、OpenRouter、Azure OpenAI 或本地 Ollama）。設定精靈會自動檢測您的硬體並建議正確的預設值。</value>
-  </data>
   <data name="The three setup variants">
     <value>三種設定變體</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB 可用磁碟空間</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB 可用磁碟空間（用於 Qwen3 30B）</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>。履歷、職位廣告和求職信儲存在您硬碟上的本地 SQLite 資料庫中。沒有雲端連線，沒有註冊，也沒有遙測。僅在您自願連接 API 時，內容才會發送到您選擇的端點。</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>需要 Strata 引擎。約 11 GB 儲存空間，建議 12 GB VRAM（從 4 GB 起，使用 RAM）。</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>先安裝 Strata 應用程式；它會被自動檢測。否則選擇 strata-desktop.exe。首次啟動時 Strata 會下載其引擎包。</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} 個字元)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>履歷檔案</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>發行商</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>您的硬體符合 Qwen3 30B 要求（32+ GB RAM，20+ GB 可用儲存空間）。建議：本地 - Qwen3 30B。</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B 太大，但 Qwen2.5 14B 適用（16+ GB RAM，10+ GB 可用儲存空間）。建議：本地 - Qwen2.5 14B。</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>下載已取消。</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>檔案中無描述或關鍵字。僅檔案名不被搜尋。</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} 個字元)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>減少記憶體使用的重試也失敗：{0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>設定已完成。您仍可改進：</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>識別精度稍低 - 10 GB 磁碟空間 - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>同一個模型用於搜尋請求和識別圖片和影片。</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>姓名、星等和標籤都保存在應用程式自己的媒體庫中。應用程式只刪除您標記並確認過的檔案，並將其移到資源回收筒。如果某個磁碟機沒有資源回收筒，會先再次詢問。</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>本機 AI 模型至少需要 16 GB 記憶體和 10 GB 可用磁碟空間。部分模型還需要合適的顯示卡和獨立的 Strata 應用程式。AI 與模型 頁面會檢查您的電腦並顯示適合的選項。</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>約 80 種語言</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>在應用程式中，按一下職位廣告旁的 免費試用，即可透過雲端建立求職信。</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>本機模型會自動下載（10–20 GB）；之後在側邊欄中啟動引擎。或者輸入您自己的 API 端點。</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>在 設定 → 個人資料 中填寫用於署名的姓名、電子郵件和城市。然後新增履歷和職位廣告，建立求職信。</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>部分求職網站（例如 LinkedIn）會阻擋自動讀取。發生這種情況時，LetterLoom 會提示您。請在瀏覽器中開啟職位廣告，複製文字，然後使用 貼上職位廣告。</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>無法在此電腦上讀取金鑰。請重新輸入。</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>尚未儲存 API 金鑰。</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>使用</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>尚未儲存任何 API 模型。請從範本新增一個。</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>自訂 URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>新增 API 模型</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>供應商</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>在 {0} 取得金鑰</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>已儲存 - 留空即保留</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>移除已儲存的金鑰</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>測試並載入模型</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>儲存並使用</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>請輸入有效的 URL（http:// 或 https://）。</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>請輸入 URL 和模型名稱。</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>連線正常。找到 {0} 個模型。</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>連線正常。</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>伺服器拒絕了金鑰。請檢查 API 金鑰。</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>伺服器未列出模型 {0}。請從清單中選擇一個。</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>無法連線到伺服器。請檢查 URL 和網路連線。</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>本地 - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>透過 llama-server 可在任何電腦上執行：有顯示卡時使用顯示卡，否則使用處理器。</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>無 Token 費用 - 隱私保護 - 下載量小</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>比 Strata 或 API 慢，尤其是沒有顯示卡時</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>您的顯示卡可透過 Strata 引擎執行 Inkling 2 Mini。建議：本地 - Inkling 2 Mini (Strata)。</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata 不適合這台電腦，但搭配 Qwen3.5 4B 的 llama-server 可以執行。建議：本地 - Qwen3.5 4B。</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>適用於 {0} 的 CUDA 版。</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>適用於 {0} 的 Vulkan 版：缺少 CUDA 驅動程式或版本低於 {1}。</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>適用於 {0} 的 Vulkan 版。</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU 版：找不到合適的顯示卡。</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU 版：{0} 的顯示記憶體少於 {1} GB。</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU 版：{0} 沒有 CUDA 或 Vulkan 驅動程式。</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>需要 NVIDIA RTX 或 AMD Radeon RX 7000/9000 顯示卡。</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>至少需要 {0} GB 顯示記憶體（偵測到 {1:0.#} GB）。</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>至少需要 {0} GB RAM（偵測到 {1} GB）。</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>至少需要 {0} GB 可用磁碟空間（偵測到 {1:0.#} GB）。</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>下載約 {0} GB，可能需要幾分鐘。您可以在此期間繼續使用應用程式。</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom 可以在您的電腦上使用 Inkling 2 Mini 或 Qwen3.5 4B 完全本地運行 - 應用程式數據不會離開設備。或者，您可以連接任何 OpenAI 相容端點。</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM 即可</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>無需顯示卡</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>本地模型可在任何配備 8 GB RAM 的電腦上運行 - 有顯示卡會更快。</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>有無顯示卡皆可。</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>若配備 NVIDIA RTX 或 AMD Radeon RX 7000/9000 顯示卡，LetterLoom 會透過 Strata 引擎使用更大的 Inkling 2 Mini，寫出更好的求職信。若要在沒有自有硬體的情況下獲得最快速度，API 端點是合適的選擇（例如 OpenAI、OpenRouter、Mistral 或本地 Ollama）。設定精靈會自動檢測您的硬體並建議正確的預設值。</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>幾分鐘內即可使用。僅需 8 GB RAM 即可運行，有無顯示卡皆可。設定精靈逐步引導您完成設定 - 包括硬體檢查和模型下載。</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>本機模型會自動下載（3–11 GB）；之後在側邊欄中啟動引擎。或者輸入您自己的 API 端點。</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>適用於每台電腦</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB 可用磁碟空間</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB 可用磁碟空間（用於 Inkling 2 Mini）</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>不需要。本地模型 Qwen3.5 4B 可在任何電腦上運行，只需</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>。有顯示卡會更快；配備 NVIDIA RTX 或 AMD Radeon RX 7000/9000 顯示卡時，LetterLoom 會使用更大的 Inkling 2 Mini。如果您想要最快速度，可以連接您自己的 API（OpenAI、OpenRouter、Ollama ...），完全不需要本地運算能力。</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>本機 AI 模型至少需要 8 GB 記憶體和 5 GB 可用磁碟空間。Inkling 2 Mini 還需要合適的顯示卡和獨立的 Strata 應用程式。AI 與模型 頁面會檢查您的電腦並顯示適合的選項。</value>
+	</data>
 </root>

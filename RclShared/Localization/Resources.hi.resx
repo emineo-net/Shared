@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>जॉब विज्ञापन खाली है।</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server रिलीज़ में कोई Windows ZIP नहीं मिली।</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>ऐप के इंटरफ़ेस की भाषा चुनें।</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>कोई ड्राइव नहीं मिली।</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>आपका हार्डवेयर Qwen3 30B की आवश्यकताओं को पूरा करता है (32+ GB RAM, 40+ GB खाली स्टोरेज)। सुझाव: लोकल - Qwen3 30B।</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B बहुत बड़ा है, लेकिन Qwen2.5 14B उपयुक्त है (16+ GB RAM, 18+ GB खाली स्टोरेज)। सुझाव: लोकल - Qwen2.5 14B।</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>लोकल मॉडल के लिए RAM या खाली स्टोरेज पर्याप्त नहीं है। सुझाव: अपना API मॉडल।</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>अनुशंसित</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>लोकल - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>बेहतर गुणवत्ता, अधिक RAM/VRAM। शक्तिशाली हार्डवेयर के लिए अनुशंसित।</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>सर्वोत्तम लोकल परिणाम - कोई टोकन लागत नहीं - गोपनीयता</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB डिस्क - 32+ GB RAM - API से धीमा</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>चुनें</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>लोकल - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>तेज़, कम मेमोरी। मध्यम स्तर के हार्डवेयर के लिए अनुशंसित।</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Qwen3 लोकल जैसा - कोई टोकन लागत नहीं - गोपनीयता - छोटा और तेज़</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>कवर लेटर उतने उत्कृष्ट नहीं - 18 GB डिस्क - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>लोकल</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>मॉडल आपके PC पर चलते हैं। पूरी गोपनीयता। शक्तिशाली हार्डवेयर आवश्यक।</value>
-  </data>
-  <data name="Bring your own API">
-    <value>अपना API उपयोग करें</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-संगत एंडपॉइंट (OpenAI, Azure, OpenRouter, Ollama, vLLM ...)।</value>
-  </data>
-  <data name="Which model size?">
-    <value>मॉडल का कौन-सा आकार?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>दोनों विकल्प लोकल रूप से चलते हैं। बड़े मॉडल की गुणवत्ता बेहतर होती है, लेकिन उसे अधिक RAM/VRAM चाहिए।</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>बड़ा - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>बेहतर गुणवत्ता। लगभग 40 GB स्टोरेज और 32+ GB RAM आवश्यक।</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>छोटा - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>तेज़, कम मेमोरी। लगभग 18 GB स्टोरेज और 16+ GB RAM आवश्यक।</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-संगत एंडपॉइंट। कुंजी लोकल रूप से सहेजी जाती है और केवल इसी एंडपॉइंट को भेजी जाती है।</value>
-  </data>
-  <data name="Base URL">
-    <value>बेस URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>अंत में / होना चाहिए। उदाहरण: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>लोकल एंडपॉइंट के लिए वैकल्पिक।</value>
-  </data>
-  <data name="Model name">
-    <value>मॉडल का नाम</value>
   </data>
   <data name="Privacy:">
     <value>गोपनीयता:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>मॉडल के अनुसार डाउनलोड 20-40 GB का हो सकता है और इसमें कई मिनट लग सकते हैं। इस दौरान आप ऐप का उपयोग जारी रख सकते हैं।</value>
   </data>
-  <data name="API configuration">
-    <value>API कॉन्फ़िगरेशन</value>
-  </data>
-  <data name="(not set)">
-    <value>(सेट नहीं है)</value>
-  </data>
   <data name="Model">
     <value>मॉडल</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>सेटअप के दौरान एंडपॉइंट की जाँच की जाती है। विफल होने पर आप विवरण ठीक कर सकते हैं।</value>
   </data>
   <data name="Setup in progress...">
     <value>सेटअप जारी है...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>डाउनलोड और सेट अप करें</value>
   </data>
-  <data name="Test and save">
-    <value>जाँचें और सहेजें</value>
-  </data>
   <data name="Continue in background">
     <value>बैकग्राउंड में जारी रखें</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder मॉडल डाउनलोड हो रहा है...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API एंडपॉइंट की जाँच हो रही है...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>एंडपॉइंट तक पहुँचा नहीं जा सका। URL, कुंजी और मॉडल का नाम जाँचें।</value>
   </data>
   <data name="About">
     <value>परिचय</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>लोकल या API - निर्णय आपका</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom, Qwen3 30B या Qwen2.5 14B जैसे मॉडल के साथ पूरी तरह आपके अपने कंप्यूटर पर चल सकता है - आवेदन का डेटा डिवाइस से बाहर नहीं जाता। या फिर आप कोई भी OpenAI-संगत एंडपॉइंट जोड़ सकते हैं।</value>
   </data>
   <data name="Technology">
     <value>तकनीक</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>कोई सब्सक्रिप्शन नहीं, कोई छिपा खर्च नहीं</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM पर्याप्त है</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>या बिना GPU के भी</value>
   </data>
   <data name="Page navigation">
     <value>पेज नेविगेशन</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>कुछ हार्डवेयर आवश्यक</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>लोकल मॉडल केवल 8 GB VRAM और 16 GB RAM के साथ सुचारू रूप से चलते हैं - बिना GPU के भी काम करता है, बस धीमा।</value>
-  </data>
   <data name="Slower">
     <value>धीमा</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>लोकल AI के लिए इतना ही पर्याप्त है:</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(या बिना GPU के भी, बस धीमा) और</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>जिनके पास 32 GB RAM और 20 GB खाली स्टोरेज है, वे बड़े Qwen3 30B का उपयोग करके और भी बेहतर कवर लेटर पा सकते हैं। अपने हार्डवेयर के बिना अधिकतम गति के लिए API एंडपॉइंट उपयुक्त है (जैसे OpenAI, OpenRouter, Azure OpenAI या लोकल Ollama)। सेटअप विज़ार्ड आपके हार्डवेयर को अपने-आप पहचानकर सही प्रीसेट सुझाता है।</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>सिर्फ़ ChatGPT क्यों नहीं?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>इंस्टॉलेशन और सेटअप</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>कुछ ही मिनटों में उपयोग के लिए तैयार। केवल 8 GB VRAM के साथ (या बिना GPU के) चलता है। सेटअप विज़ार्ड कॉन्फ़िगरेशन में चरण-दर-चरण आपका मार्गदर्शन करता है - हार्डवेयर जाँच और मॉडल डाउनलोड सहित।</value>
-  </data>
   <data name="Download and start">
     <value>डाउनलोड करें और शुरू करें</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>शुरू करें</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>शक्तिशाली PC के लिए अनुशंसित</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>सर्वोत्तम लोकल गुणवत्ता। 8 GB VRAM के साथ भी चलता है - धीमा, लेकिन पूरी तरह कार्यशील।</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>मध्यम स्तर के हार्डवेयर के लिए</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>तेज़ और कम संसाधनों वाला। अधिकांश आवेदनों के लिए अच्छी गुणवत्ता।</value>
   </data>
   <data name="For weaker PCs">
     <value>कम शक्तिशाली PC के लिए</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU कोर</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB खाली डिस्क स्थान</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>इंटरनेट (डाउनलोड और API मोड के लिए)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU कोर</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB खाली डिस्क स्थान (Qwen3 30B के लिए)</value>
   </data>
   <data name="Local storage">
     <value>लोकल स्टोरेज</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>क्या मुझे शक्तिशाली ग्राफ़िक्स कार्ड चाहिए?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>नहीं। लोकल मॉडल सुचारू रूप से चलाने के लिए इतना पर्याप्त है:</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>। यह अलग GPU के बिना भी पूरी तरह काम करता है - तब कवर लेटर में थोड़ा अधिक समय लगता है। यदि आप अधिकतम गति चाहते हैं, तो इसके बजाय अपना API (OpenAI, OpenRouter, Ollama ...) जोड़ सकते हैं और आपको किसी लोकल कंप्यूटिंग क्षमता की आवश्यकता नहीं होगी।</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>मेरा डेटा (CV, जॉब विज्ञापन, कवर लेटर) कहाँ जाता है?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>पोर्ट {0} का उपयोग पहले से कोई दूसरा प्रोग्राम कर रहा है। उसे बंद करके फिर से कोशिश करें।</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>एंडपॉइंट पर मॉडल '{0}' उपलब्ध नहीं है। मॉडल का नाम जाँचें।</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>डाउनलोड अधूरा है ({1} में से {0} बाइट)। कृपया फिर से कोशिश करें।</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>मॉडल डाउनलोड हो गया।</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB डिस्क - 32+ GB RAM - API से धीमा</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>कवर लेटर उतने उत्कृष्ट नहीं - 10 GB डिस्क - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>बेहतर गुणवत्ता। लगभग 20 GB स्टोरेज और 32+ GB RAM आवश्यक।</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>तेज़, कम मेमोरी। लगभग 10 GB स्टोरेज और 16+ GB RAM आवश्यक।</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>मॉडल के अनुसार डाउनलोड 10-20 GB का हो सकता है और इसमें कई मिनट लग सकते हैं। इस दौरान आप ऐप का उपयोग जारी रख सकते हैं।</value>
   </data>
   <data name="Downloading model...">
     <value>मॉडल डाउनलोड हो रहा है...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>अंग्रेज़ी, रूसी, अरबी और पारंपरिक चीनी</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>सेटअप के चार विकल्प</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>WPF और Blazor के साथ C# में लिखे डेस्कटॉप ऐप और लाइब्रेरी।</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>जैसे</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>जिनके पास 32 GB RAM और 44 GB खाली स्टोरेज है, वे बड़े Qwen3 30B का उपयोग करके और भी बेहतर कवर लेटर पा सकते हैं। अपने हार्डवेयर के बिना अधिकतम गति के लिए API एंडपॉइंट उपयुक्त है (जैसे OpenAI, OpenRouter, Azure OpenAI या लोकल Ollama)। सेटअप विज़ार्ड आपके हार्डवेयर को अपने-आप पहचानकर सही प्रीसेट सुझाता है।</value>
-  </data>
   <data name="The three setup variants">
     <value>सेटअप के तीन विकल्प</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB खाली डिस्क स्थान</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB खाली डिस्क स्थान (Qwen3 30B के लिए)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>। CV, जॉब विज्ञापन और कवर लेटर आपकी हार्ड ड्राइव पर एक लोकल SQLite डेटाबेस में सहेजे जाते हैं। न क्लाउड कनेक्शन है, न पंजीकरण, न टेलीमेट्री। केवल जब आप स्वेच्छा से कोई API जोड़ते हैं, तब सामग्री आपके चुने हुए एंडपॉइंट को भेजी जाती है।</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata इंजन आवश्यक है। लगभग 11 GB स्टोरेज, 12 GB VRAM अनुशंसित (RAM के साथ 4 GB से)।</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>पहले Strata ऐप इंस्टॉल करें; वह अपने-आप पहचान लिया जाता है। अन्यथा strata-desktop.exe चुनें। पहली बार शुरू होने पर Strata अपना इंजन पैकेज डाउनलोड करता है।</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} वर्ण)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV फ़ाइलें</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>वितरक</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>आपका हार्डवेयर Qwen3 30B की आवश्यकताओं को पूरा करता है (32+ GB RAM, 20+ GB खाली स्टोरेज)। सुझाव: लोकल - Qwen3 30B।</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B बहुत बड़ा है, लेकिन Qwen2.5 14B उपयुक्त है (16+ GB RAM, 10+ GB खाली स्टोरेज)। सुझाव: लोकल - Qwen2.5 14B।</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>डाउनलोड रद्द किया गया।</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>फ़ाइल में कोई कैप्शन या कीवर्ड नहीं है। केवल फ़ाइल नाम से खोज नहीं की जाती।</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} वर्ण)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>कम मेमोरी उपयोग के साथ दोबारा की गई कोशिश भी विफल रही: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>सेटअप पूरा हो गया है। आप यह और बेहतर कर सकते हैं:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>थोड़ी कम सटीक पहचान - 10 GB डिस्क - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>खोज अनुरोधों और इमेज तथा वीडियो की पहचान के लिए एक ही मॉडल का उपयोग होता है।</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>नाम, स्टार और टैग ऐप की अपनी लाइब्रेरी में रखे जाते हैं। ऐप केवल वही फ़ाइलें हटाता है जिन्हें आपने चिह्नित और पुष्टि की हो, और उन्हें रीसायकल बिन में ले जाता है। अगर किसी ड्राइव में रीसायकल बिन नहीं है, तो वह पहले फिर से पूछता है।</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>स्थानीय AI मॉडल को कम से कम 16 GB मेमोरी और 10 GB खाली डिस्क स्थान चाहिए। कुछ को उपयुक्त ग्राफ़िक्स कार्ड और अलग Strata ऐप भी चाहिए। AI और मॉडल पेज आपके PC की जाँच करता है और दिखाता है कि क्या उपयुक्त है।</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>लगभग 80 भाषाएँ</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>ऐप में, क्लाउड के ज़रिए पत्र बनाने के लिए जॉब विज्ञापन के पास निःशुल्क ट्रायल पर क्लिक करें।</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>स्थानीय मॉडल अपने आप डाउनलोड होते हैं (10–20 GB); फिर आप साइडबार में इंजन शुरू करते हैं। या अपना API एंडपॉइंट दर्ज करते हैं।</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>हस्ताक्षर के लिए अपना नाम, ईमेल और शहर सेटिंग्स → व्यक्तिगत डेटा में दर्ज करें। फिर अपना CV और एक जॉब विज्ञापन जोड़ें और कवर लेटर बनाएँ।</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>कुछ जॉब साइटें, जैसे LinkedIn, स्वचालित पढ़ाई रोकती हैं। ऐसा होने पर LetterLoom आपको बताता है। विज्ञापन अपने ब्राउज़र में खोलें, टेक्स्ट कॉपी करें और जॉब विज्ञापन पेस्ट करें का उपयोग करें।</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>इस PC पर कुंजी पढ़ी नहीं जा सकती। इसे फिर से दर्ज करें।</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>कोई API कुंजी सहेजी नहीं गई है।</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>उपयोग करें</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>अभी तक कोई API मॉडल सहेजा नहीं गया है। किसी टेम्पलेट से एक जोड़ें।</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>अपना URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API मॉडल जोड़ें</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>प्रदाता</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>{0} पर कुंजी प्राप्त करें</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>सहेजी गई - बनाए रखने के लिए खाली छोड़ें</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>सहेजी गई कुंजी हटाएँ</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>जाँचें और मॉडल लोड करें</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>सहेजें और उपयोग करें</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>मान्य URL दर्ज करें (http:// या https://)।</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>URL और मॉडल का नाम दर्ज करें।</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>कनेक्शन काम कर रहा है। {0} मॉडल मिले।</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>कनेक्शन काम कर रहा है।</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>सर्वर ने कुंजी अस्वीकार कर दी। API कुंजी जाँचें।</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>सर्वर मॉडल {0} सूचीबद्ध नहीं करता। सूची से कोई एक चुनें।</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>सर्वर तक पहुँचा नहीं जा सका। URL और इंटरनेट कनेक्शन जाँचें।</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>लोकल - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-server के साथ हर PC पर चलता है: ग्राफ़िक्स कार्ड हो तो उस पर, नहीं तो प्रोसेसर पर।</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>कोई टोकन लागत नहीं - गोपनीयता - छोटा डाउनलोड</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata या API से धीमा, खासकर बिना ग्राफ़िक्स कार्ड के</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>आपका ग्राफ़िक्स कार्ड Strata इंजन के साथ Inkling 2 Mini चला सकता है। सुझाव: लोकल - Inkling 2 Mini (Strata)।</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata इस PC के लिए उपयुक्त नहीं है, लेकिन Qwen3.5 4B के साथ llama-server उपयुक्त है। सुझाव: लोकल - Qwen3.5 4B।</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} के लिए CUDA बिल्ड।</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} के लिए Vulkan बिल्ड: CUDA ड्राइवर नहीं है या {1} से पुराना है।</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} के लिए Vulkan बिल्ड।</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU बिल्ड: कोई उपयुक्त ग्राफ़िक्स कार्ड नहीं मिला।</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU बिल्ड: {0} में {1} GB से कम ग्राफ़िक्स मेमोरी है।</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU बिल्ड: {0} के लिए कोई CUDA या Vulkan ड्राइवर नहीं है।</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX या AMD Radeon RX 7000/9000 ग्राफ़िक्स कार्ड आवश्यक है।</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>कम से कम {0} GB ग्राफ़िक्स मेमोरी आवश्यक है ({1:0.#} GB मिली)।</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>कम से कम {0} GB RAM आवश्यक है ({1} GB मिली)।</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>कम से कम {0} GB खाली डिस्क स्थान आवश्यक है ({1:0.#} GB मिला)।</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>डाउनलोड लगभग {0} GB का है और इसमें कई मिनट लग सकते हैं। इस दौरान आप ऐप का उपयोग जारी रख सकते हैं।</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom, Inkling 2 Mini या Qwen3.5 4B के साथ पूरी तरह आपके अपने कंप्यूटर पर चल सकता है - आवेदन का डेटा डिवाइस से बाहर नहीं जाता। या फिर आप कोई भी OpenAI-संगत एंडपॉइंट जोड़ सकते हैं।</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM पर्याप्त है</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>ग्राफ़िक्स कार्ड की ज़रूरत नहीं</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>लोकल मॉडल 8 GB RAM वाले किसी भी PC पर चलता है - ग्राफ़िक्स कार्ड के साथ यह और तेज़ है।</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>ग्राफ़िक्स कार्ड के साथ या उसके बिना।</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX या AMD Radeon RX 7000/9000 कार्ड होने पर LetterLoom, Strata इंजन के साथ बड़े Inkling 2 Mini का उपयोग करता है और और भी बेहतर कवर लेटर लिखता है। अपने हार्डवेयर के बिना अधिकतम गति के लिए API एंडपॉइंट उपयुक्त है (जैसे OpenAI, OpenRouter, Mistral या लोकल Ollama)। सेटअप विज़ार्ड आपके हार्डवेयर को अपने-आप पहचानकर सही प्रीसेट सुझाता है।</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>कुछ ही मिनटों में उपयोग के लिए तैयार। केवल 8 GB RAM के साथ चलता है, ग्राफ़िक्स कार्ड के साथ या उसके बिना। सेटअप विज़ार्ड कॉन्फ़िगरेशन में चरण-दर-चरण आपका मार्गदर्शन करता है - हार्डवेयर जाँच और मॉडल डाउनलोड सहित।</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>स्थानीय मॉडल अपने आप डाउनलोड होते हैं (3–11 GB); फिर आप साइडबार में इंजन शुरू करते हैं। या अपना API एंडपॉइंट दर्ज करते हैं।</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>हर PC के लिए</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB खाली डिस्क स्थान</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB खाली डिस्क स्थान (Inkling 2 Mini के लिए)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>नहीं। लोकल मॉडल Qwen3.5 4B किसी भी PC पर चलता है, बस इतना चाहिए:</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>। ग्राफ़िक्स कार्ड से यह तेज़ चलता है; NVIDIA RTX या AMD Radeon RX 7000/9000 कार्ड होने पर LetterLoom बड़े Inkling 2 Mini का उपयोग करता है। यदि आप अधिकतम गति चाहते हैं, तो इसके बजाय अपना API (OpenAI, OpenRouter, Ollama ...) जोड़ सकते हैं और आपको किसी लोकल कंप्यूटिंग क्षमता की आवश्यकता नहीं होगी।</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>स्थानीय AI मॉडल को कम से कम 8 GB मेमोरी और 5 GB खाली डिस्क स्थान चाहिए। Inkling 2 Mini को उपयुक्त ग्राफ़िक्स कार्ड और अलग Strata ऐप भी चाहिए। AI और मॉडल पेज आपके PC की जाँच करता है और दिखाता है कि क्या उपयुक्त है।</value>
+	</data>
 </root>

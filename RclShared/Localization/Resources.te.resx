@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>ఉద్యోగ ప్రకటన ఖాళీగా ఉంది.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server విడుదలలో Windows ZIP కనుగొనబడలేదు.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>యాప్ ఇంటర్‌ఫేస్ కోసం ఉపయోగించే భాషను ఎంచుకోండి.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>డ్రైవ్‌లు ఏవీ కనుగొనబడలేదు.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>మీ హార్డ్‌వేర్ Qwen3 30B అవసరాలను తీరుస్తుంది (32+ GB RAM, 40+ GB ఖాళీ స్టోరేజ్). సిఫార్సు: స్థానికం - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B చాలా పెద్దది, కానీ Qwen2.5 14B సరిపోతుంది (16+ GB RAM, 18+ GB ఖాళీ స్టోరేజ్). సిఫార్సు: స్థానికం - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>స్థానిక మోడల్‌లకు తగినంత RAM లేదా ఖాళీ స్టోరేజ్ లేదు. సిఫార్సు: సొంత API మోడల్.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>సిఫార్సు చేయబడింది</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>స్థానికం - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>మెరుగైన నాణ్యత, ఎక్కువ RAM/VRAM. శక్తివంతమైన హార్డ్‌వేర్‌కు సిఫార్సు చేయబడింది.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>ఉత్తమ స్థానిక ఫలితాలు - టోకెన్ ఖర్చులు లేవు - గోప్యత</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB డిస్క్ - 32+ GB RAM - API కంటే నెమ్మది</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>ఎంచుకోండి</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>స్థానికం - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>వేగవంతం, తక్కువ మెమరీ. మధ్యశ్రేణి హార్డ్‌వేర్‌కు సిఫార్సు చేయబడింది.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>స్థానిక Qwen3 లాంటిదే - టోకెన్ ఖర్చులు లేవు - గోప్యత - చిన్నది, వేగవంతమైనది</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>కవర్ లెటర్‌లు అంత పరిపూర్ణంగా ఉండవు - 18 GB డిస్క్ - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>స్థానికం</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>మోడల్‌లు మీ PCలో రన్ అవుతాయి. పూర్తి గోప్యత. శక్తివంతమైన హార్డ్‌వేర్ అవసరం.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>మీ సొంత APIని ఉపయోగించండి</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-అనుకూల ఎండ్‌పాయింట్ (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>ఏ పరిమాణం గల మోడల్?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>రెండు ఎంపికలూ స్థానికంగా రన్ అవుతాయి. పెద్దదైతే నాణ్యత మెరుగ్గా ఉంటుంది, కానీ ఎక్కువ RAM/VRAM కావాలి.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>పెద్దది - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>మెరుగైన నాణ్యత. సుమారు 40 GB స్టోరేజ్, 32+ GB RAM అవసరం.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>చిన్నది - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>వేగవంతం, తక్కువ మెమరీ. సుమారు 18 GB స్టోరేజ్, 16+ GB RAM అవసరం.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-అనుకూల ఎండ్‌పాయింట్‌లు. కీ స్థానికంగా నిల్వ చేయబడుతుంది, ఈ ఎండ్‌పాయింట్‌కు మాత్రమే పంపబడుతుంది.</value>
-  </data>
-  <data name="Base URL">
-    <value>బేస్ URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>చివర / ఉండాలి. ఉదాహరణలు: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>స్థానిక ఎండ్‌పాయింట్‌లకు ఐచ్ఛికం.</value>
-  </data>
-  <data name="Model name">
-    <value>మోడల్ పేరు</value>
   </data>
   <data name="Privacy:">
     <value>గోప్యత:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>మోడల్‌ను బట్టి డౌన్‌లోడ్ 20-40 GB ఉండవచ్చు, అనేక నిమిషాలు పట్టవచ్చు. ఈలోపు మీరు యాప్‌ను ఉపయోగించడం కొనసాగించవచ్చు.</value>
   </data>
-  <data name="API configuration">
-    <value>API కాన్ఫిగరేషన్</value>
-  </data>
-  <data name="(not set)">
-    <value>(సెట్ చేయలేదు)</value>
-  </data>
   <data name="Model">
     <value>మోడల్</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>సెటప్ సమయంలో ఎండ్‌పాయింట్ పరీక్షించబడుతుంది. అది విఫలమైతే, మీరు వివరాలను సరిచేయవచ్చు.</value>
   </data>
   <data name="Setup in progress...">
     <value>సెటప్ జరుగుతోంది...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>డౌన్‌లోడ్ చేసి సెటప్ చేయండి</value>
   </data>
-  <data name="Test and save">
-    <value>పరీక్షించి సేవ్ చేయండి</value>
-  </data>
   <data name="Continue in background">
     <value>నేపథ్యంలో కొనసాగించండి</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>కోడర్ మోడల్ డౌన్‌లోడ్ అవుతోంది...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API ఎండ్‌పాయింట్‌ను పరీక్షిస్తోంది...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>ఎండ్‌పాయింట్‌ను చేరుకోలేకపోయాము. URL, కీ, మోడల్ పేరును తనిఖీ చేయండి.</value>
   </data>
   <data name="About">
     <value>పరిచయం</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>స్థానికమా, APIనా - మీరే నిర్ణయించండి</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>Qwen3 30B లేదా Qwen2.5 14B వంటి మోడల్‌లతో LetterLoom పూర్తిగా మీ సొంత కంప్యూటర్‌లోనే రన్ కాగలదు - దరఖాస్తు డేటా పరికరం దాటి వెళ్లదు. ప్రత్యామ్నాయంగా, మీరు ఏదైనా OpenAI-అనుకూల ఎండ్‌పాయింట్‌ను కనెక్ట్ చేయవచ్చు.</value>
   </data>
   <data name="Technology">
     <value>సాంకేతికత</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>సబ్‌స్క్రిప్షన్ లేదు, దాచిన ఖర్చులు లేవు</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM సరిపోతుంది</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>లేదా GPU లేకుండా కూడా</value>
   </data>
   <data name="Page navigation">
     <value>పేజీ నావిగేషన్</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>కొంత హార్డ్‌వేర్ అవసరం</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>కేవలం 8 GB VRAM, 16 GB RAMతో స్థానిక మోడల్‌లు సాఫీగా రన్ అవుతాయి - GPU లేకుండా కూడా పనిచేస్తాయి, కాస్త నెమ్మదిగా.</value>
-  </data>
   <data name="Slower">
     <value>నెమ్మది</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>స్థానిక AIకి కావలసింది కేవలం</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(GPU లేకుండా కూడా పనిచేస్తుంది, కాస్త నెమ్మదిగా) మరియు</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM, 20 GB ఖాళీ స్టోరేజ్ ఉన్నవారు పెద్దదైన Qwen3 30Bని ఉపయోగించి ఇంకా మెరుగైన కవర్ లెటర్‌లను పొందవచ్చు. సొంత హార్డ్‌వేర్ లేకుండా గరిష్ఠ వేగం కావాలంటే API ఎండ్‌పాయింట్ అనుకూలం (ఉదా. OpenAI, OpenRouter, Azure OpenAI లేదా స్థానిక Ollama). సెటప్ విజార్డ్ మీ హార్డ్‌వేర్‌ను ఆటోమేటిక్‌గా గుర్తించి సరైన ప్రీసెట్‌ను సూచిస్తుంది.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>నేరుగా ChatGPTనే ఎందుకు వాడకూడదు?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>ఇన్‌స్టాలేషన్ మరియు సెటప్</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>కొన్ని నిమిషాల్లో ఉపయోగించడానికి సిద్ధం. కేవలం 8 GB VRAMతో (లేదా GPU లేకుండా) రన్ అవుతుంది. హార్డ్‌వేర్ తనిఖీ, మోడల్ డౌన్‌లోడ్‌తో సహా కాన్ఫిగరేషన్‌లో సెటప్ విజార్డ్ మీకు దశలవారీగా దారి చూపుతుంది.</value>
-  </data>
   <data name="Download and start">
     <value>డౌన్‌లోడ్ చేసి ప్రారంభించండి</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>మొదలుపెట్టండి</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>శక్తివంతమైన PCలకు సిఫార్సు చేయబడింది</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>ఉత్తమ స్థానిక నాణ్యత. 8 GB VRAMతో కూడా రన్ అవుతుంది - నెమ్మదిగా, కానీ పూర్తి స్థాయిలో.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>మధ్యశ్రేణి హార్డ్‌వేర్ కోసం</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>వేగవంతం, తక్కువ వనరులు చాలు. చాలా దరఖాస్తులకు మంచి నాణ్యత.</value>
   </data>
   <data name="For weaker PCs">
     <value>తక్కువ సామర్థ్యం గల PCల కోసం</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU కోర్‌లు</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB ఖాళీ డిస్క్ స్థలం</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>ఇంటర్నెట్ (డౌన్‌లోడ్ మరియు API మోడ్ కోసం)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU కోర్‌లు</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB ఖాళీ డిస్క్ స్థలం (Qwen3 30B కోసం)</value>
   </data>
   <data name="Local storage">
     <value>స్థానిక నిల్వ</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>నాకు శక్తివంతమైన గ్రాఫిక్స్ కార్డ్ అవసరమా?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>లేదు. స్థానిక మోడల్‌లు సాఫీగా రన్ కావడానికి ఇది సరిపోతుంది:</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. ప్రత్యేక GPU అసలు లేకుండా కూడా పనిచేస్తుంది - అప్పుడు కవర్ లెటర్‌కు కాస్త ఎక్కువ సమయం పడుతుంది. గరిష్ఠ వేగం కావాలంటే, బదులుగా మీ సొంత APIని (OpenAI, OpenRouter, Ollama ...) కనెక్ట్ చేయవచ్చు, అప్పుడు స్థానిక కంప్యూటింగ్ సామర్థ్యం అసలు అవసరం లేదు.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>నా డేటా (CV, ఉద్యోగ ప్రకటన, కవర్ లెటర్) ఎక్కడికి వెళుతుంది?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>పోర్ట్ {0}ను ఇప్పటికే మరో ప్రోగ్రామ్ ఉపయోగిస్తోంది. దాన్ని మూసివేసి మళ్లీ ప్రయత్నించండి.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>ఎండ్‌పాయింట్ '{0}' మోడల్‌ను అందించడం లేదు. మోడల్ పేరును తనిఖీ చేయండి.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>డౌన్‌లోడ్ అసంపూర్ణంగా ఉంది ({1} బైట్‌లలో {0}). దయచేసి మళ్లీ ప్రయత్నించండి.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>మోడల్ డౌన్‌లోడ్ చేయబడింది.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB డిస్క్ - 32+ GB RAM - API కంటే నెమ్మది</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>కవర్ లెటర్‌లు అంత పరిపూర్ణంగా ఉండవు - 10 GB డిస్క్ - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>మెరుగైన నాణ్యత. సుమారు 20 GB స్టోరేజ్, 32+ GB RAM అవసరం.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>వేగవంతం, తక్కువ మెమరీ. సుమారు 10 GB స్టోరేజ్, 16+ GB RAM అవసరం.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>మోడల్‌ను బట్టి డౌన్‌లోడ్ 10-20 GB ఉండవచ్చు, అనేక నిమిషాలు పట్టవచ్చు. ఈలోపు మీరు యాప్‌ను ఉపయోగించడం కొనసాగించవచ్చు.</value>
   </data>
   <data name="Downloading model...">
     <value>మోడల్ డౌన్‌లోడ్ అవుతోంది...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>ఇంగ్లీష్, రష్యన్, అరబిక్, సాంప్రదాయ చైనీస్</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>నాలుగు సెటప్ ఎంపికలు</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>WPF మరియు Blazorతో C#లో రాసిన డెస్క్‌టాప్ యాప్‌లు, లైబ్రరీలు.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>ఉదా.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM, 44 GB ఖాళీ స్టోరేజ్ ఉన్నవారు పెద్దదైన Qwen3 30Bని ఉపయోగించి ఇంకా మెరుగైన కవర్ లెటర్‌లను పొందవచ్చు. సొంత హార్డ్‌వేర్ లేకుండా గరిష్ఠ వేగం కావాలంటే API ఎండ్‌పాయింట్ అనుకూలం (ఉదా. OpenAI, OpenRouter, Azure OpenAI లేదా స్థానిక Ollama). సెటప్ విజార్డ్ మీ హార్డ్‌వేర్‌ను ఆటోమేటిక్‌గా గుర్తించి సరైన ప్రీసెట్‌ను సూచిస్తుంది.</value>
-  </data>
   <data name="The three setup variants">
     <value>మూడు సెటప్ ఎంపికలు</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB ఖాళీ డిస్క్ స్థలం</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB ఖాళీ డిస్క్ స్థలం (Qwen3 30B కోసం)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, ఉద్యోగ ప్రకటనలు, కవర్ లెటర్‌లు మీ హార్డ్ డ్రైవ్‌లోని స్థానిక SQLite డేటాబేస్‌లో నిల్వ చేయబడతాయి. క్లౌడ్ కనెక్షన్ లేదు, రిజిస్ట్రేషన్ లేదు, టెలిమెట్రీ లేదు. మీరు స్వచ్ఛందంగా APIని కనెక్ట్ చేస్తేనే కంటెంట్ మీరు ఎంచుకున్న ఎండ్‌పాయింట్‌కు పంపబడుతుంది.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata ఇంజిన్ అవసరం. సుమారు 11 GB స్టోరేజ్, 12 GB VRAM సిఫార్సు చేయబడింది (RAMతో కలిపి 4 GB నుండి).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>ముందుగా Strata యాప్‌ను ఇన్‌స్టాల్ చేయండి; అది ఆటోమేటిక్‌గా గుర్తించబడుతుంది. లేకపోతే strata-desktop.exe ఎంచుకోండి. మొదటిసారి ప్రారంభించినప్పుడు Strata తన ఇంజిన్ ప్యాకేజీని డౌన్‌లోడ్ చేస్తుంది.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} అక్షరాలు)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV ఫైల్‌లు</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>పంపిణీదారు</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>మీ హార్డ్‌వేర్ Qwen3 30B అవసరాలను తీరుస్తుంది (32+ GB RAM, 20+ GB ఖాళీ స్టోరేజ్). సిఫార్సు: స్థానికం - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B చాలా పెద్దది, కానీ Qwen2.5 14B సరిపోతుంది (16+ GB RAM, 10+ GB ఖాళీ స్టోరేజ్). సిఫార్సు: స్థానికం - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>డౌన్‌లోడ్ రద్దు చేయబడింది.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>ఫైల్‌లో క్యాప్షన్ లేదా కీలకపదాలు లేవు. కేవలం ఫైల్ పేరుతో శోధన జరగదు.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} అక్షరాలు)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>తక్కువ మెమరీ వినియోగంతో మళ్లీ ప్రయత్నించడం కూడా విఫలమైంది: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>సెటప్ పూర్తయింది. మీరు ఇంకా మెరుగుపరచగలిగేవి:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>గుర్తింపులో ఖచ్చితత్వం కాస్త తక్కువ - 10 GB డిస్క్ - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>శోధన అభ్యర్థనలకు, చిత్రాలు మరియు వీడియోల గుర్తింపుకు ఒకే మోడల్ ఉపయోగించబడుతుంది.</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>పేర్లు, నక్షత్రాలు, ట్యాగ్‌లు యాప్ స్వంత లైబ్రరీలో ఉంచబడతాయి. మీరు గుర్తించి నిర్ధారించిన ఫైల్‌లను మాత్రమే యాప్ తొలగించి, వాటిని రీసైకిల్ బిన్‌కు తరలిస్తుంది. ఏదైనా డ్రైవ్‌లో రీసైకిల్ బిన్ లేకపోతే, ముందుగా మళ్లీ అడుగుతుంది.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>స్థానిక AI మోడల్‌కు కనీసం 16 GB మెమరీ, 10 GB ఖాళీ డిస్క్ స్థలం అవసరం. కొన్నింటికి తగిన గ్రాఫిక్స్ కార్డ్, ప్రత్యేక Strata యాప్ కూడా అవసరం. AI మరియు మోడల్‌లు పేజీ మీ PC ని తనిఖీ చేసి ఏది సరిపోతుందో చూపిస్తుంది.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>సుమారు 80 భాషలు</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>యాప్‌లో, క్లౌడ్ ద్వారా లేఖను సృష్టించడానికి ఉద్యోగ ప్రకటన పక్కన ఉన్న ఉచిత ట్రయల్ క్లిక్ చేయండి.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>స్థానిక మోడల్‌లు స్వయంచాలకంగా డౌన్‌లోడ్ అవుతాయి (10–20 GB); తర్వాత సైడ్‌బార్‌లో ఇంజిన్‌ను ప్రారంభిస్తారు. లేదా మీ స్వంత API ఎండ్‌పాయింట్‌ను నమోదు చేస్తారు.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>సంతకం కోసం మీ పేరు, ఇమెయిల్, నగరాన్ని సెట్టింగ్‌లు → వ్యక్తిగత డేటా లో నమోదు చేయండి. తర్వాత మీ CV, ఒక ఉద్యోగ ప్రకటనను జోడించి కవర్ లెటర్‌ను సృష్టించండి.</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>LinkedIn వంటి కొన్ని ఉద్యోగ సైట్‌లు స్వయంచాలక చదవడాన్ని అడ్డుకుంటాయి. అలా జరిగినప్పుడు LetterLoom మీకు తెలియజేస్తుంది. ప్రకటనను మీ బ్రౌజర్‌లో తెరిచి, వచనాన్ని కాపీ చేసి, ఉద్యోగ ప్రకటనను పేస్ట్ చేయండి ఉపయోగించండి.</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>ఈ PCలో కీని చదవలేము. దాన్ని మళ్లీ నమోదు చేయండి.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>API కీ ఏదీ సేవ్ చేయలేదు.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>ఉపయోగించండి</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>ఇంకా API మోడల్ ఏదీ సేవ్ చేయలేదు. టెంప్లేట్ నుండి ఒకటి జోడించండి.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>సొంత URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API మోడల్‌ను జోడించండి</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>ప్రొవైడర్</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>{0}లో కీని పొందండి</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>సేవ్ చేయబడింది - అలాగే ఉంచడానికి ఖాళీగా వదలండి</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>సేవ్ చేసిన కీని తీసివేయండి</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>పరీక్షించి మోడల్‌లను లోడ్ చేయండి</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>సేవ్ చేసి ఉపయోగించండి</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>చెల్లుబాటు అయ్యే URLను నమోదు చేయండి (http:// లేదా https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>URL మరియు మోడల్ పేరును నమోదు చేయండి.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>కనెక్షన్ పనిచేస్తోంది. {0} మోడల్‌లు కనుగొనబడ్డాయి.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>కనెక్షన్ పనిచేస్తోంది.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>సర్వర్ కీని తిరస్కరించింది. API కీని తనిఖీ చేయండి.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>సర్వర్ జాబితాలో {0} మోడల్ లేదు. జాబితా నుండి ఒకదాన్ని ఎంచుకోండి.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>సర్వర్‌ను చేరుకోలేకపోయాము. URL మరియు ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేయండి.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>స్థానికం - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-serverతో ప్రతి PCలో రన్ అవుతుంది: గ్రాఫిక్స్ కార్డ్ ఉంటే దానిపై, లేకపోతే ప్రాసెసర్‌పై.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>టోకెన్ ఖర్చులు లేవు - గోప్యత - చిన్న డౌన్‌లోడ్</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata లేదా API కంటే నెమ్మది, ముఖ్యంగా గ్రాఫిక్స్ కార్డ్ లేకపోతే</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>మీ గ్రాఫిక్స్ కార్డ్ Strata ఇంజిన్‌తో Inkling 2 Miniని రన్ చేయగలదు. సిఫార్సు: స్థానికం - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata ఈ PCకి సరిపోదు, కానీ Qwen3.5 4Bతో llama-server సరిపోతుంది. సిఫార్సు: స్థానికం - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} కోసం CUDA బిల్డ్.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} కోసం Vulkan బిల్డ్: CUDA డ్రైవర్ లేదు లేదా {1} కంటే పాతది.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} కోసం Vulkan బిల్డ్.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU బిల్డ్: తగిన గ్రాఫిక్స్ కార్డ్ కనుగొనబడలేదు.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU బిల్డ్: {0}లో {1} GB కంటే తక్కువ గ్రాఫిక్స్ మెమరీ ఉంది.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU బిల్డ్: {0} కోసం CUDA లేదా Vulkan డ్రైవర్ లేదు.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX లేదా AMD Radeon RX 7000/9000 గ్రాఫిక్స్ కార్డ్ అవసరం.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>కనీసం {0} GB గ్రాఫిక్స్ మెమరీ అవసరం ({1:0.#} GB కనుగొనబడింది).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>కనీసం {0} GB RAM అవసరం ({1} GB కనుగొనబడింది).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>కనీసం {0} GB ఖాళీ డిస్క్ స్థలం అవసరం ({1:0.#} GB కనుగొనబడింది).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>డౌన్‌లోడ్ సుమారు {0} GB ఉంటుంది, అనేక నిమిషాలు పట్టవచ్చు. ఈలోపు మీరు యాప్‌ను ఉపయోగించడం కొనసాగించవచ్చు.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>Inkling 2 Mini లేదా Qwen3.5 4Bతో LetterLoom పూర్తిగా మీ సొంత కంప్యూటర్‌లోనే రన్ కాగలదు - దరఖాస్తు డేటా పరికరం దాటి వెళ్లదు. ప్రత్యామ్నాయంగా, మీరు ఏదైనా OpenAI-అనుకూల ఎండ్‌పాయింట్‌ను కనెక్ట్ చేయవచ్చు.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM సరిపోతుంది</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>గ్రాఫిక్స్ కార్డ్ అవసరం లేదు</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>స్థానిక మోడల్ 8 GB RAM ఉన్న ఏ PCలోనైనా రన్ అవుతుంది - గ్రాఫిక్స్ కార్డ్ ఉంటే మరింత వేగంగా.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>గ్రాఫిక్స్ కార్డ్ ఉన్నా లేకపోయినా.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX లేదా AMD Radeon RX 7000/9000 కార్డ్ ఉంటే, LetterLoom Strata ఇంజిన్‌తో పెద్దదైన Inkling 2 Miniని ఉపయోగించి ఇంకా మెరుగైన కవర్ లెటర్‌లను రాస్తుంది. సొంత హార్డ్‌వేర్ లేకుండా గరిష్ఠ వేగం కావాలంటే API ఎండ్‌పాయింట్ అనుకూలం (ఉదా. OpenAI, OpenRouter, Mistral లేదా స్థానిక Ollama). సెటప్ విజార్డ్ మీ హార్డ్‌వేర్‌ను ఆటోమేటిక్‌గా గుర్తించి సరైన ప్రీసెట్‌ను సూచిస్తుంది.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>కొన్ని నిమిషాల్లో ఉపయోగించడానికి సిద్ధం. కేవలం 8 GB RAMతో రన్ అవుతుంది, గ్రాఫిక్స్ కార్డ్ ఉన్నా లేకపోయినా. హార్డ్‌వేర్ తనిఖీ, మోడల్ డౌన్‌లోడ్‌తో సహా కాన్ఫిగరేషన్‌లో సెటప్ విజార్డ్ మీకు దశలవారీగా దారి చూపుతుంది.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>స్థానిక మోడల్‌లు స్వయంచాలకంగా డౌన్‌లోడ్ అవుతాయి (3–11 GB); తర్వాత సైడ్‌బార్‌లో ఇంజిన్‌ను ప్రారంభిస్తారు. లేదా మీ స్వంత API ఎండ్‌పాయింట్‌ను నమోదు చేస్తారు.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>ప్రతి PC కోసం</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB ఖాళీ డిస్క్ స్థలం</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB ఖాళీ డిస్క్ స్థలం (Inkling 2 Mini కోసం)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>లేదు. స్థానిక మోడల్ Qwen3.5 4B ఏ PCలోనైనా రన్ అవుతుంది, ఇది సరిపోతుంది:</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. గ్రాఫిక్స్ కార్డ్ ఉంటే వేగం పెరుగుతుంది; NVIDIA RTX లేదా AMD Radeon RX 7000/9000 కార్డ్ ఉంటే LetterLoom పెద్దదైన Inkling 2 Miniని ఉపయోగిస్తుంది. గరిష్ఠ వేగం కావాలంటే, బదులుగా మీ సొంత APIని (OpenAI, OpenRouter, Ollama ...) కనెక్ట్ చేయవచ్చు, అప్పుడు స్థానిక కంప్యూటింగ్ సామర్థ్యం అసలు అవసరం లేదు.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>స్థానిక AI మోడల్‌కు కనీసం 8 GB మెమరీ, 5 GB ఖాళీ డిస్క్ స్థలం అవసరం. Inkling 2 Miniకి తగిన గ్రాఫిక్స్ కార్డ్, ప్రత్యేక Strata యాప్ కూడా అవసరం. AI మరియు మోడల్‌లు పేజీ మీ PC ని తనిఖీ చేసి ఏది సరిపోతుందో చూపిస్తుంది.</value>
+	</data>
 </root>

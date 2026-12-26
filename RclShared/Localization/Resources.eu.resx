@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Lan-eskaintza hutsik dago.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Ez da Windows ZIP fitxategirik aurkitu llama-server bertsioan.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Aukeratu aplikazioaren interfazerako erabilitako hizkuntza.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Ez da unitaterik detektatu.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Zure hardwareak Qwen3 30B eskakizunak betetzen ditu (32+ GB RAM, 40+ GB biltegiratze librea). Gomendioa: Tokikoa - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B handiegia da, baina Qwen2.5 14B sartzen da (16+ GB RAM, 18+ GB biltegiratze librea). Gomendioa: Tokikoa - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Tokiko ereduek RAM edo biltegiratze librea falta dute. Gomendioa: Propioa den API eredua.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Gomendatua</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Tokikoa - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Kalitate hobea, RAM/VRAM gehiago. Hardware indartsuarentzat gomendatua.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Emaitza lokal onenak - token kosturik ez - pribatutasuna</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB disko - 32+ GB RAM - API baino motelagoa</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Hautatu</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Tokikoa - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Azkarragoa, memoria gutxiago. Maila ertaineko hardwarearentzat gomendatua.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Qwen3 lokalaren antzera - token kosturik ez - pribatutasuna - txikiagoa eta azkarragoa</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Ez hain perfektuak diren aurkezpen-gutunak - 18 GB disko - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Tokikoa</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Ereduak zure PCan exekutatzen dira. Pribatutasun osoa. Hardware indartsua behar du.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Ekarrizu zeure APIa</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-rekin bateragarria den mutur-puntua (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Zein eredu tamaina?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Bi aldaerak lokalki exekatzen dira. Handiagoak kalitate hobea esan nahi du baina RAM/VRAM gehiago behar du.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Handia - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Kalitate hobea. 40 GB biltegiratze inguru behar du, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Txikia - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Azkarragoa, memoria gutxiago. 18 GB biltegiratze inguru behar du, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-rekin bateragarriak diren mutur-puntuak. Gakoa lokalki gordetzen da eta mutur-puntu honetara bakarrik bidaltzen da.</value>
-  </data>
-  <data name="Base URL">
-    <value>Oinarri URLa</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>/-rekin amaitu behar du. Adibideak: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Aukerazkoa tokiko mutur-puntuetarako.</value>
-  </data>
-  <data name="Model name">
-    <value>Ereduaren izena</value>
   </data>
   <data name="Privacy:">
     <value>Pribatutasuna:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Deskarga 20-40 GB izan daiteke ereduaren arabera eta minutu batzuk har ditzake. Bitartean aplikazioa erabiltzen jarrai dezakezu.</value>
   </data>
-  <data name="API configuration">
-    <value>API konfigurazioa</value>
-  </data>
-  <data name="(not set)">
-    <value>(ezarri gabe)</value>
-  </data>
   <data name="Model">
     <value>Eredura</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Konfigurazioan zehar mutur-puntua probatzen da. Huts egiten badu, xehetasunak zuzen ditzakezu.</value>
   </data>
   <data name="Setup in progress...">
     <value>Konfigurazioa abian...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Deskargatu eta konfiguratu</value>
   </data>
-  <data name="Test and save">
-    <value>Probatu eta gorde</value>
-  </data>
   <data name="Continue in background">
     <value>Jarraitu atzeko planoan</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Kodetzaile eredua deskargatzen...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API mutur-puntua probatzen...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Mutur-puntura ezin da iritsi. Egiaztatu URLa, gakoa eta ereduaren izena.</value>
   </data>
   <data name="About">
     <value>Honi buruz</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Tokikoa edo APIa - zuk erabakitzen duzu</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom erabat lokalki exekutatu daiteke Qwen3 30B edo Qwen2.5 14B bezalako ereduekin zure ordenadore propioan - aplikazioaren datuak gailutik irten gabe. Bestela, OpenAI-rekin bateragarria den mutur-puntu edozein konektatu dezakezu.</value>
   </data>
   <data name="Technology">
     <value>Teknologia</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>harpidetzarik ez, ezkutuko kosturik ez</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM nahikoa da</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>edo are GPU gabe ere</value>
   </data>
   <data name="Page navigation">
     <value>Orrialde nabigazioa</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Hardware pixka bat beharrezkoa</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Tokiko ereduak leunki exekatzen dira 8 GB VRAM eta 16 GB RAM besterik ez dutelako - GPU gabe ere funtzionatzen du, motelago bai ordea.</value>
-  </data>
   <data name="Slower">
     <value>Motelagoa</value>
   </data>
@@ -1488,9 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Tokiko AA honekin exekatzen da:</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM eta 20 GB biltegiratze libre dituztenek Qwen3 30B handiagoa erabili dezakete eta are hobeto diren aurkezpen-gutunak lortu. Zure hardware propioa gabe abiadura maximorako, API mutur-puntu egokia da (adib. OpenAI, OpenRouter, Azure OpenAI, edo tokiko Ollama). Konfigurazio morroiak automatikoki detektatzen du zure hardwarea eta aurrezarpen egokia iradokitzen du.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Zergatik ez ChatGPT besterik?</value>
@@ -1555,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Instalazioa eta konfigurazioa</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Minutu gutxitan erabiltzeko prest. 8 GB VRAM besterik ez du behar (edo GPU gabe). Konfigurazio morroiak pauso ka pauso gidatzen zaitu konfigurazioan zehar - hardware egiaztapena eta eredu deskarga barne.</value>
-  </data>
   <data name="Download and start">
     <value>Deskargatu eta hasi</value>
   </data>
@@ -1572,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Hasi</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>PC indartsuentzat gomendatua</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Kalitate lokal onena. 8 GB VRAM-rekin ere exekatzen da - motelago, baina erabat funtzionala.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Maila ertaineko hardwarearentzat</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Azkarragoa eta eskakizun gutxiago. Kalitate ona aplikazio gehienetarako.</value>
   </data>
   <data name="For weaker PCs">
     <value>PC ahulagoentzat</value>
@@ -1612,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 PUZ nukleo</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB disko espazio librea</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Interneta (deskarga eta API modurako)</value>
   </data>
@@ -1623,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ PUZ nukleo</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB disko espazio librea (Qwen3 30B-rako)</value>
   </data>
   <data name="Local storage">
     <value>Tokiko biltegiratzea</value>
@@ -1656,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Grafiko txartel indartsua behar dut?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Ez. Tokiko ereduak leunki exekatzen dira</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. GPU dedikatu gabe ere funtzionatzen du erabat - orduan aurkezpen-gutun batek denbora pixka bat gehiago hartzen du. Abiadura maximoa nahi baduzu, zure API propioa konektatu dezakezu (OpenAI, OpenRouter, Ollama ...) eta ez duzu tokiko konputazio-ahalmenik behar.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Nora joaten dira nire datuak (CV, lan-eskaintza, aurkezpen-gutuna)?</value>
@@ -1788,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>{0} portua beste programa batek darama erabiltzen. Itxi eta saiatu berriro.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Mutur-puntuak ez du '{0}' eredua eskaintzen. Egiaztatu ereduaren izena.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Deskarga osatu gabe ({0} / {1} byte). Mesedez, saiatu berriro.</value>
@@ -1947,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Eredura deskargatu da.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB disko - 32+ GB RAM - API baino motelagoa</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Ez hain perfektuak diren aurkezpen-gutunak - 10 GB disko - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Kalitate hobea. 20 GB biltegiratze inguru behar du, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Azkarragoa, memoria gutxiago. 10 GB biltegiratze inguru behar du, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Deskarga 10-20 GB izan daiteke ereduaren arabera eta minutu batzuk har ditzake. Bitartean aplikazioa erabiltzen jarrai dezakezu.</value>
   </data>
   <data name="Downloading model...">
     <value>Eredura deskargatzen...</value>
@@ -2638,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Ingelesa, Errusiera, Arabiera eta Txinera Tradizionala</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Konfigurazio lau aldaerak</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Mahaigaineko aplikazioak eta liburutegiak C#-n idatzita, WPF eta Blazor-rekin.</value>
 	</data>
@@ -2830,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>adb.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM eta 44 GB biltegiratze libre dituztenek Qwen3 30B handiagoa erabili dezakete eta are hobeto diren aurkezpen-gutunak lortu. Zure hardware propioa gabe abiadura maximorako, API mutur-puntu egokia da (adib. OpenAI, OpenRouter, Azure OpenAI, edo tokiko Ollama). Konfigurazio morroiak automatikoki detektatzen du zure hardwarea eta aurrezarpen egokia iradokitzen du.</value>
-  </data>
   <data name="The three setup variants">
     <value>Konfigurazio hiru aldaerak</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB disko espazio librea</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB disko espazio librea (Qwen3 30B-rako)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CVa, lan-eskaintzak eta aurkezpen-gutunak zure disko gogorreko tokiko SQLite datu-base batean gordetzen dira. Ez dago hodei konexiorik, ez erregistrorik, eta ez telemetriarik. Bakarrik API bat borondatez konektatzen baduzu bidaltzen dira edukiak zure aukeratutako mutur-puntura.</value>
@@ -3157,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata motorra behar du. 11 GB biltegiratze inguru, 12 GB VRAM gomendatua (4 GB-tik RAM-arekin).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Instalatu Strata aplikazioa lehenik; automatikoki detektatzen da. Bestela, hautatu strata-desktop.exe. Lehen hasieran Stratak bere motor paketea deskargatzen du.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} karaktere)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV fitxategiak</value>
@@ -3301,12 +3148,6 @@
   <data name="Distributor">
     <value>Banatzailea</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Zure hardwareak Qwen3 30B eskakizunak betetzen ditu (32+ GB RAM, 20+ GB biltegiratze librea). Gomendioa: Tokikoa - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B handiegia da, baina Qwen2.5 14B sartzen da (16+ GB RAM, 10+ GB biltegiratze librea). Gomendioa: Tokikoa - Qwen2.5 14B.</value>
-  </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Deskarga bertan behera utzi da.</value>
 	</data>
@@ -3366,9 +3207,6 @@
 	</data>
   <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 working days." xml:space="preserve">
 		<value>Galderak, iritzia edo arazo bat? Idatz iezaguzu - normalean 1-2 lan egunetan erantzuten dugu.</value>
-	</data>
-  <data name="(or even without a GPU, just slower) and" xml:space="preserve">
-		<value>(edo GPU gabe ere, motelago besterik ez) eta</value>
 	</data>
   <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
 		<value>Galderak, iritziak edo arazoren bat? Idatz iezaguzu - normalean 1-2 lanegunetan erantzuten dugu.</value>
@@ -4098,9 +3936,6 @@
 	</data>
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Ez dago epigraferik edo gako-hitzik fitxategian. Fitxategi-izena bakarrik ez da bilatzen.</value>
-	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} karaktere)</value>
 	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Memoria-erabilera murriztuarekin egindako saiakerak ere huts egin du: {0}</value>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Konfigurazioa osatuta dago. Oraindik hobetu dezakezu:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Ezagutza apur bat zehaztasun gutxiagokoa - 10 GB disko - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Eredu bakarra erabiltzen da bilaketa-eskaeretarako eta irudiak eta bideoak ezagutzeko.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Izenak, izarrak eta etiketak aplikazioaren liburutegian gordetzen dira. Aplikazioak markatu eta berretsi dituzun fitxategiak soilik ezabatzen ditu, eta zakarrontzira eramaten ditu. Unitate batek zakarrontzirik ez badu, lehenik berriro galdetzen du.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Tokiko AA eredu batek gutxienez 16 GB memoria eta 10 GB leku libre behar ditu diskoan. Batzuek txartel grafiko egoki bat eta Strata aplikazio bereizia ere behar dituzte. AA eta ereduak orriak zure PCa egiaztatzen du eta zer egokitzen den erakusten du.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>80 bat hizkuntza</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Aplikazioan, sakatu Proba doakoa lan-eskaintza baten ondoan, gutun bat hodeiaren bidez sortzeko.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Tokiko ereduak automatikoki deskargatzen dira (10–20 GB); ondoren, motorra abiarazten duzu alboko barran. Edo zure API amaiera-puntua sartzen duzu.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Sartu zure izena, posta elektronikoa eta herria Ezarpenak → Datu pertsonalak atalean sinadurarako. Ondoren, gehitu zure CVa eta lan-eskaintza bat eta sortu aurkezpen-gutuna.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Bilatu zure sarrera-ontzian guk bidalitako mezu bat zure lizentzia-gakoarekin.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Gakoa ezin da PC honetan irakurri. Idatzi berriro.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Ez dago API gakorik gordeta.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Erabili</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Oraindik ez dago API eredurik gordeta. Gehitu bat txantiloi batetik.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>URL propioa</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Gehitu API eredua</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Hornitzailea</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Lortu gako bat hemen: {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Gordeta - utzi hutsik mantentzeko</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Kendu gordetako gakoa</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Probatu eta kargatu ereduak</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Gorde eta erabili</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Idatzi URL baliozko bat (http:// edo https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Idatzi URLa eta ereduaren izena.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Konexioak funtzionatzen du. {0} eredu aurkitu dira.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Konexioak funtzionatzen du.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Zerbitzariak gakoa baztertu du. Egiaztatu API gakoa.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Zerbitzariak ez du {0} eredua zerrendatzen. Aukeratu bat zerrendatik.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Ezin da zerbitzarira iritsi. Egiaztatu URLa eta Interneteko konexioa.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Tokikoa - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-server duen edozein PCtan exekutatzen da: grafiko txartelean, badago, bestela prozesadorean.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Token kosturik ez - pribatutasuna - deskarga txikia</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata edo API bat baino motelagoa, batez ere grafiko txartelik gabe</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Zure grafiko txartelak Inkling 2 Mini exekutatzen du Strata motorrarekin. Gomendioa: Tokikoa - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata ez da PC honetarako egokia, baina llama-server Qwen3.5 4B ereduarekin bai. Gomendioa: Tokikoa - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} txartelerako CUDA bertsioa.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} txartelerako Vulkan bertsioa: CUDA kontrolatzailea falta da edo {1} baino zaharragoa da.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} txartelerako Vulkan bertsioa.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU bertsioa: ez da grafiko txartel egokirik aurkitu.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU bertsioa: {0} txartelak {1} GB baino grafiko-memoria gutxiago du.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU bertsioa: ez dago CUDA edo Vulkan kontrolatzailerik {0} txartelerako.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX edo AMD Radeon RX 7000/9000 grafiko txartel bat behar da.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Gutxienez {0} GB grafiko-memoria behar da ({1:0.#} GB aurkitu dira).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Gutxienez {0} GB RAM behar da ({1} GB aurkitu dira).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Gutxienez {0} GB disko espazio libre behar da ({1:0.#} GB aurkitu dira).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Deskargak {0} GB inguru ditu eta minutu batzuk iraun ditzake. Bitartean aplikazioa erabiltzen jarrai dezakezu.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom erabat lokalki exekutatu daiteke Inkling 2 Mini edo Qwen3.5 4B ereduekin zure ordenadore propioan - aplikazioaren datuak gailutik irten gabe. Bestela, OpenAI-rekin bateragarria den mutur-puntu edozein konektatu dezakezu.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM nahikoa da</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>ez da txartel grafikorik behar</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Tokiko ereduak 8 GB RAM dituen edozein PCtan funtzionatzen du - txartel grafikoarekin azkarragoa da.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>txartel grafikoarekin edo gabe.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX edo AMD Radeon RX 7000/9000 grafiko txartel batekin, LetterLoom-ek Inkling 2 Mini handiagoa erabiltzen du Strata motorrarekin eta are aurkezpen-gutun hobeak idazten ditu. Zure hardware propioa gabe abiadura maximorako, API mutur-puntu egokia da (adib. OpenAI, OpenRouter, Mistral, edo tokiko Ollama). Konfigurazio morroiak automatikoki detektatzen du zure hardwarea eta aurrezarpen egokia iradokitzen du.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Minutu gutxitan erabiltzeko prest. 8 GB RAM besterik ez du behar, txartel grafikoarekin edo gabe. Konfigurazio morroiak pauso ka pauso gidatzen zaitu konfigurazioan zehar - hardware egiaztapena eta eredu deskarga barne.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Tokiko ereduak automatikoki deskargatzen dira (3–11 GB); ondoren, motorra abiarazten duzu alboko barran. Edo zure API amaiera-puntua sartzen duzu.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>PC guztietarako</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB disko espazio librea</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB disko espazio librea (Inkling 2 Mini-rako)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Ez. Qwen3.5 4B tokiko ereduak edozein PCtan funtzionatzen du, baldin eta badu</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Txartel grafiko batek azkarrago egiten du; NVIDIA RTX edo AMD Radeon RX 7000/9000 grafiko txartel batekin, LetterLoom-ek Inkling 2 Mini handiagoa erabiltzen du. Abiadura maximoa nahi baduzu, zure API propioa konektatu dezakezu (OpenAI, OpenRouter, Ollama ...) eta ez duzu tokiko konputazio-ahalmenik behar.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Tokiko AA eredu batek gutxienez 8 GB memoria eta 5 GB leku libre behar ditu diskoan. Inkling 2 Mini-k txartel grafiko egoki bat eta Strata aplikazio bereizia ere behar ditu. AA eta ereduak orriak zure PCa egiaztatzen du eta zer egokitzen den erakusten du.</value>
 	</data>
 </root>

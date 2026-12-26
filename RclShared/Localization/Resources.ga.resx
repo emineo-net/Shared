@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Tá an fógra poist folamh.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Níor aimsíodh aon ZIP Windows in eisiúint llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Roghnaigh an teanga a úsáidtear do chomhéadan na haipe.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Níor braitheadh aon tiomántán.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Comhlíonann do chrua-earraí riachtanais Qwen3 30B (32+ GB RAM, 40+ GB stórais shaoir). Moladh: Áitiúil - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Tá Qwen3 30B rómhór, ach oireann Qwen2.5 14B (16+ GB RAM, 18+ GB stórais shaoir). Moladh: Áitiúil - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Níl go leor RAM nó stórais shaoir ann do shamhlacha áitiúla. Moladh: do shamhail API féin.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Molta</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Áitiúil - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Cáilíocht níos fearr, níos mó RAM/VRAM. Molta do chrua-earraí cumhachtacha.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Na torthaí áitiúla is fearr - gan chostais cheadchomharthaí - príobháideachas</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB diosca - 32+ GB RAM - níos moille ná API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Roghnaigh</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Áitiúil - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Níos tapúla, níos lú cuimhne. Molta do chrua-earraí meánraoin.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Cosúil le Qwen3 áitiúil - gan chostais cheadchomharthaí - príobháideachas - níos lú agus níos tapúla</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Litreacha cumhdaigh nach bhfuil chomh foirfe céanna - 18 GB diosca - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Áitiúil</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Ritheann na samhlacha ar do ríomhaire. Príobháideachas iomlán. Teastaíonn crua-earraí cumhachtacha.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Tabhair leat do API féin</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Críochphointe atá comhoiriúnach le OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Cén méid samhla?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Ritheann an dá leagan go háitiúil. Ciallaíonn níos mó cáilíocht níos fearr, ach teastaíonn níos mó RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Mór - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Cáilíocht níos fearr. Teastaíonn thart ar 40 GB stórais, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Beag - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Níos tapúla, níos lú cuimhne. Teastaíonn thart ar 18 GB stórais, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Críochphointí atá comhoiriúnach le OpenAI. Stóráiltear an eochair go háitiúil agus ní sheoltar í ach chuig an gcríochphointe seo.</value>
-  </data>
-  <data name="Base URL">
-    <value>URL bunaidh</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Ní mór / a bheith ag a dheireadh. Samplaí: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Roghnach do chríochphointí áitiúla.</value>
-  </data>
-  <data name="Model name">
-    <value>Ainm na samhla</value>
   </data>
   <data name="Privacy:">
     <value>Príobháideachas:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Is féidir leis an íoslódáil a bheith 20-40 GB ag brath ar an tsamhail agus d'fhéadfadh sé roinnt nóiméad a thógáil. Is féidir leat leanúint ar aghaidh ag úsáid na haipe idir an dá linn.</value>
   </data>
-  <data name="API configuration">
-    <value>Cumraíocht API</value>
-  </data>
-  <data name="(not set)">
-    <value>(gan socrú)</value>
-  </data>
   <data name="Model">
     <value>Samhail</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Déantar an críochphointe a thástáil le linn na cumraíochta. Má theipeann air, is féidir leat na sonraí a cheartú.</value>
   </data>
   <data name="Setup in progress...">
     <value>Cumraíocht ar siúl...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Íoslódáil agus socraigh</value>
   </data>
-  <data name="Test and save">
-    <value>Tástáil agus sábháil</value>
-  </data>
   <data name="Continue in background">
     <value>Lean ar aghaidh sa chúlra</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>An tsamhail chódóra á híoslódáil...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Críochphointe an API á thástáil...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Ní féidir an críochphointe a shroicheadh. Seiceáil an URL, an eochair agus ainm na samhla.</value>
   </data>
   <data name="About">
     <value>Maidir leis</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Áitiúil nó API - fútsa atá sé</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>Is féidir le LetterLoom rith go hiomlán áitiúil le samhlacha amhail Qwen3 30B nó Qwen2.5 14B ar do ríomhaire féin - gan sonraí iarratais ag fágáil an ghléis. Nó is féidir leat aon chríochphointe atá comhoiriúnach le OpenAI a cheangal.</value>
   </data>
   <data name="Technology">
     <value>Teicneolaíocht</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>gan síntiús, gan chostais fholaithe</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>Is leor 8 GB VRAM</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>nó gan GPU fiú</value>
   </data>
   <data name="Page navigation">
     <value>Nascleanúint leathanaigh</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Teastaíonn roinnt crua-earraí</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Ritheann na samhlacha áitiúla go réidh le 8 GB VRAM agus 16 GB RAM amháin - oibríonn sé gan GPU freisin, ach níos moille.</value>
-  </data>
   <data name="Slower">
     <value>Níos moille</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Ní theastaíonn ón AI áitiúil ach</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(nó gan GPU fiú, ach níos moille) agus</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Iad siúd a bhfuil 32 GB RAM agus 20 GB stórais shaoir acu, is féidir leo an Qwen3 30B níos mó a úsáid agus litreacha cumhdaigh níos fearr fós a fháil. Le haghaidh uasluais gan do chrua-earraí féin, tá críochphointe API oiriúnach (m.sh. OpenAI, OpenRouter, Azure OpenAI nó Ollama áitiúil). Braitheann an treoraí cumraíochta do chrua-earraí go huathoibríoch agus molann sé an réamhshocrú ceart.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Cén fáth nach ChatGPT amháin?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Suiteáil agus cumraíocht</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Réidh le húsáid i gceann cúpla nóiméad. Ritheann sé le 8 GB VRAM amháin (nó gan GPU). Treoraíonn an treoraí cumraíochta céim ar chéim tríd an gcumraíocht thú - lena n-áirítear seiceáil crua-earraí agus íoslódáil samhla.</value>
-  </data>
   <data name="Download and start">
     <value>Íoslódáil agus tosaigh</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Tosaigh ag obair</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Molta do ríomhairí cumhachtacha</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>An cháilíocht áitiúil is fearr. Ritheann sé le 8 GB VRAM freisin - níos moille, ach ag feidhmiú go hiomlán.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Do chrua-earraí meánraoin</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Níos tapúla agus níos éadroime. Cáilíocht mhaith d'fhormhór na n-iarratas.</value>
   </data>
   <data name="For weaker PCs">
     <value>Do ríomhairí níos laige</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 chroí LAP</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB spáis shaoir ar an diosca</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Idirlíon (don íoslódáil agus do mhód API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ croí LAP</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB spáis shaoir ar an diosca (do Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Stóras áitiúil</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>An dteastaíonn cárta grafaice cumhachtach uaim?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Ní theastaíonn. Ritheann na samhlacha áitiúla go réidh le</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Oibríonn sé freisin gan GPU tiomnaithe ar bith - ansin tógann litir chumhdaigh beagán níos faide. Más uasluas atá uait, is féidir leat do API féin (OpenAI, OpenRouter, Ollama ...) a cheangal ina ionad agus ní bheidh aon chumhacht ríomhaireachta áitiúil ag teastáil uait.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Cá dtéann mo shonraí (CV, fógra poist, litir chumhdaigh)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Tá port {0} in úsáid cheana ag clár eile. Dún é agus bain triail eile as.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Ní thairgeann an críochphointe an tsamhail '{0}'. Seiceáil ainm na samhla.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Íoslódáil neamhiomlán ({0} as {1} beart). Bain triail eile as, le do thoil.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Íoslódáladh an tsamhail.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB diosca - 32+ GB RAM - níos moille ná API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Litreacha cumhdaigh nach bhfuil chomh foirfe céanna - 10 GB diosca - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Cáilíocht níos fearr. Teastaíonn thart ar 20 GB stórais, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Níos tapúla, níos lú cuimhne. Teastaíonn thart ar 10 GB stórais, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Is féidir leis an íoslódáil a bheith 10-20 GB ag brath ar an tsamhail agus d'fhéadfadh sé roinnt nóiméad a thógáil. Is féidir leat leanúint ar aghaidh ag úsáid na haipe idir an dá linn.</value>
   </data>
   <data name="Downloading model...">
     <value>Samhail á híoslódáil...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Béarla, Rúisis, Araibis agus Sínis Thraidisiúnta</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Na ceithre leagan cumraíochta</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Aipeanna deisce agus leabharlanna scríofa in C#, le WPF agus Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>m.sh.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Iad siúd a bhfuil 32 GB RAM agus 44 GB stórais shaoir acu, is féidir leo an Qwen3 30B níos mó a úsáid agus litreacha cumhdaigh níos fearr fós a fháil. Le haghaidh uasluais gan do chrua-earraí féin, tá críochphointe API oiriúnach (m.sh. OpenAI, OpenRouter, Azure OpenAI nó Ollama áitiúil). Braitheann an treoraí cumraíochta do chrua-earraí go huathoibríoch agus molann sé an réamhshocrú ceart.</value>
-  </data>
   <data name="The three setup variants">
     <value>Na trí leagan cumraíochta</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB spáis shaoir ar an diosca</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB spáis shaoir ar an diosca (do Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Stóráiltear an CV, na fógraí poist agus na litreacha cumhdaigh i mbunachar sonraí áitiúil SQLite ar do dhiosca crua. Níl aon nasc néil, clárú ná teiliméadracht ann. Ní sheoltar an t-ábhar chuig an gcríochphointe de do rogha ach amháin má cheanglaíonn tú API de do dheoin féin.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Teastaíonn an t-inneall Strata. Thart ar 11 GB stórais, 12 GB VRAM molta (ó 4 GB le RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Suiteáil an aip Strata ar dtús; braitear go huathoibríoch í. Murach sin, roghnaigh strata-desktop.exe. Ag an gcéad tosú íoslódálann Strata a phacáiste innill.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} carachtar)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Comhaid CV</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Dáileoir</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Comhlíonann do chrua-earraí riachtanais Qwen3 30B (32+ GB RAM, 20+ GB stórais shaoir). Moladh: Áitiúil - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Tá Qwen3 30B rómhór, ach oireann Qwen2.5 14B (16+ GB RAM, 10+ GB stórais shaoir). Moladh: Áitiúil - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Cealaíodh an íoslódáil.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Níl ceannteideal ná eochairfhocail sa chomhad. Ní chuardaítear ainm an chomhaid leis féin.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} carachtar)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Theip ar an athiarracht le húsáid laghdaithe cuimhne freisin: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Tá an chumraíocht críochnaithe. Is féidir leat feabhas a chur ar na nithe seo fós:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Aithint beagán níos lú beachtais - 10 GB diosca - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Úsáidtear samhail amháin d'iarratais chuardaigh agus chun íomhánna agus físeáin a aithint.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Coinnítear ainmneacha, réaltaí agus clibeanna i leabharlann na haipe féin. Ní scriosann an aip ach comhaid a mharcáil agus a dheimhnigh tú, agus bogann sí go dtí an bosca athchúrsála iad. Mura bhfuil ceann ag tiomántán, fiafraíonn sí arís ar dtús.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Teastaíonn 16 GB cuimhne ar a laghad agus 10 GB spáis saor ar an diosca ó shamhail AI áitiúil. Teastaíonn cárta grafaice oiriúnach agus an aip ar leith Strata ó roinnt acu freisin. Seiceálann an leathanach AI agus samhlacha do ríomhaire agus taispeánann sé cad a oireann.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>thart ar 80 teanga</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>San aip, cliceáil Triail saor in aisce in aice le fógra poist chun litir a chruthú tríd an néal.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Íoslódáiltear samhlacha áitiúla go huathoibríoch (10–20 GB); ansin tosaíonn tú an t-inneall sa bharra taoibh. Nó cuireann tú isteach do chríochphointe API féin.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Cuir isteach d'ainm, do ríomhphost agus do bhaile faoi Socruithe → Sonraí pearsanta don síniú. Ansin cuir do CV agus fógra poist leis agus cruthaigh an litir chumhdaigh.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Seiceáil do bhosca isteach le haghaidh ríomhphost uainn le d'eochair cheadúnais.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Ní féidir an eochair a léamh ar an ríomhaire seo. Cuir isteach arís í.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Níl aon eochair API sábháilte.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Úsáid</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Níl aon samhail API sábháilte fós. Cuir ceann leis ó theimpléad.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Do URL féin</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Cuir samhail API leis</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Soláthraí</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Faigh eochair ag {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Sábháilte - fág folamh í chun í a choinneáil</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Bain an eochair shábháilte</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Tástáil agus lódáil samhlacha</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Sábháil agus úsáid</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Cuir isteach URL bailí (http:// nó https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Cuir isteach an URL agus ainm na samhla.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Oibríonn an nasc. Fuarthas {0} samhail.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Oibríonn an nasc.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Dhiúltaigh an freastalaí don eochair. Seiceáil an eochair API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Níl an tsamhail {0} ar liosta an fhreastalaí. Roghnaigh ceann ón liosta.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Ní féidir an freastalaí a shroicheadh. Seiceáil an URL agus an nasc idirlín.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Áitiúil - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Ritheann sé ar gach ríomhaire le llama-server: ar an gcárta grafaice má tá ceann ann, nó ar an bpróiseálaí murach sin.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Gan chostais cheadchomharthaí - príobháideachas - íoslódáil bheag</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Níos moille ná Strata nó API, go háirithe gan cárta grafaice</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Ritheann do chárta grafaice Inkling 2 Mini leis an inneall Strata. Moladh: Áitiúil - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Ní oireann Strata don ríomhaire seo, ach oireann llama-server le Qwen3.5 4B. Moladh: Áitiúil - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Leagan CUDA do {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Leagan Vulkan do {0}: tiománaí CUDA ar iarraidh nó níos sine ná {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Leagan Vulkan do {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Leagan CPU: níor aimsíodh cárta grafaice oiriúnach.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Leagan CPU: tá níos lú ná {1} GB de chuimhne grafaice ag {0}.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Leagan CPU: níl tiománaí CUDA ná Vulkan ann do {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Teastaíonn cárta grafaice NVIDIA RTX nó AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Teastaíonn {0} GB de chuimhne grafaice ar a laghad (aimsíodh {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Teastaíonn {0} GB RAM ar a laghad (aimsíodh {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Teastaíonn {0} GB de spás saor ar an diosca ar a laghad (aimsíodh {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Tá an íoslódáil thart ar {0} GB agus d'fhéadfadh sé roinnt nóiméad a thógáil. Is féidir leat leanúint ar aghaidh ag úsáid na haipe idir an dá linn.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>Is féidir le LetterLoom rith go hiomlán áitiúil le Inkling 2 Mini nó Qwen3.5 4B ar do ríomhaire féin - gan sonraí iarratais ag fágáil an ghléis. Nó is féidir leat aon chríochphointe atá comhoiriúnach le OpenAI a cheangal.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Is leor 8 GB RAM</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>níl cárta grafaice ag teastáil</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Ritheann an tsamhail áitiúil ar aon ríomhaire le 8 GB RAM - le cárta grafaice bíonn sí níos tapúla.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>le cárta grafaice nó gan é.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Le cárta grafaice NVIDIA RTX nó AMD Radeon RX 7000/9000, úsáideann LetterLoom an Inkling 2 Mini níos mó leis an inneall Strata agus scríobhann sé litreacha cumhdaigh níos fearr fós. Le haghaidh uasluais gan do chrua-earraí féin, tá críochphointe API oiriúnach (m.sh. OpenAI, OpenRouter, Mistral nó Ollama áitiúil). Braitheann an treoraí cumraíochta do chrua-earraí go huathoibríoch agus molann sé an réamhshocrú ceart.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Réidh le húsáid i gceann cúpla nóiméad. Ritheann sé le 8 GB RAM amháin, le cárta grafaice nó gan é. Treoraíonn an treoraí cumraíochta céim ar chéim tríd an gcumraíocht thú - lena n-áirítear seiceáil crua-earraí agus íoslódáil samhla.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Íoslódáiltear samhlacha áitiúla go huathoibríoch (3–11 GB); ansin tosaíonn tú an t-inneall sa bharra taoibh. Nó cuireann tú isteach do chríochphointe API féin.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Do gach ríomhaire</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB spáis shaoir ar an diosca</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB spáis shaoir ar an diosca (do Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Ní theastaíonn. Ritheann an tsamhail áitiúil Qwen3.5 4B ar aon ríomhaire le</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Déanann cárta grafaice níos tapúla í; le cárta grafaice NVIDIA RTX nó AMD Radeon RX 7000/9000, úsáideann LetterLoom an Inkling 2 Mini níos mó. Más uasluas atá uait, is féidir leat do API féin (OpenAI, OpenRouter, Ollama ...) a cheangal ina ionad agus ní bheidh aon chumhacht ríomhaireachta áitiúil ag teastáil uait.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Teastaíonn 8 GB cuimhne ar a laghad agus 5 GB spáis saor ar an diosca ó shamhail AI áitiúil. Teastaíonn cárta grafaice oiriúnach agus an aip ar leith Strata ó Inkling 2 Mini freisin. Seiceálann an leathanach AI agus samhlacha do ríomhaire agus taispeánann sé cad a oireann.</value>
 	</data>
 </root>

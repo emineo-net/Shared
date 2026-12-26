@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Starfsauglýsingin er auð.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Engin Windows ZIP-skrá fannst í útgáfu llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Veldu tungumálið fyrir viðmót forritsins.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Engin drif fundust.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Vélbúnaðurinn uppfyllir kröfur Qwen3 30B (32+ GB vinnsluminni, 40+ GB laust geymslupláss). Ráðlegging: Staðbundið - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B er of stórt en Qwen2.5 14B kemst fyrir (16+ GB vinnsluminni, 18+ GB laust geymslupláss). Ráðlegging: Staðbundið - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Ekki er nóg vinnsluminni eða laust geymslupláss fyrir staðbundin líkön. Ráðlegging: Eigið API-líkan.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Mælt með</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Staðbundið - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Meiri gæði, meira vinnsluminni og skjáminni. Mælt með fyrir öflugan vélbúnað.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Bestu staðbundnu niðurstöðurnar - enginn tókakostnaður - persónuvernd</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB diskpláss - 32+ GB vinnsluminni - hægara en API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Velja</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Staðbundið - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Hraðara, minna minni. Mælt með fyrir miðlungsöflugan vélbúnað.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Eins og Qwen3 staðbundið - enginn tókakostnaður - persónuvernd - minna og hraðara</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Ekki alveg jafn fullkomin kynningarbréf - 18 GB diskpláss - 16+ GB vinnsluminni</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Staðbundið</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Líkönin keyra á tölvunni þinni. Full persónuvernd. Krefst öflugs vélbúnaðar.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Notaðu eigið API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Endapunktur samhæfður OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Hvaða stærð af líkani?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Báðar útfærslurnar keyra staðbundið. Stærra þýðir meiri gæði en þarf meira vinnsluminni og skjáminni.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Stórt - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Meiri gæði. Þarf um 40 GB geymslupláss og 32+ GB vinnsluminni.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Lítið - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Hraðara, minna minni. Þarf um 18 GB geymslupláss og 16+ GB vinnsluminni.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Endapunktar samhæfðir OpenAI. Lykillinn er geymdur á tölvunni og aðeins sendur til þessa endapunkts.</value>
-  </data>
-  <data name="Base URL">
-    <value>Grunnslóð</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Verður að enda á /. Dæmi: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Valfrjálst fyrir staðbundna endapunkta.</value>
-  </data>
-  <data name="Model name">
-    <value>Heiti líkans</value>
   </data>
   <data name="Privacy:">
     <value>Persónuvernd:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Niðurhalið getur verið 20-40 GB eftir líkani og tekið nokkrar mínútur. Þú getur haldið áfram að nota forritið á meðan.</value>
   </data>
-  <data name="API configuration">
-    <value>API-stillingar</value>
-  </data>
-  <data name="(not set)">
-    <value>(ekki stillt)</value>
-  </data>
   <data name="Model">
     <value>Líkan</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Endapunkturinn er prófaður við uppsetningu. Ef það mistekst geturðu leiðrétt upplýsingarnar.</value>
   </data>
   <data name="Setup in progress...">
     <value>Uppsetning stendur yfir...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Sækja og setja upp</value>
   </data>
-  <data name="Test and save">
-    <value>Prófa og vista</value>
-  </data>
   <data name="Continue in background">
     <value>Halda áfram í bakgrunni</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Sæki kóðunarlíkanið...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Prófa API-endapunkt...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Ekki næst í endapunktinn. Athugaðu slóðina, lykilinn og heiti líkansins.</value>
   </data>
   <data name="About">
     <value>Um forritið</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Staðbundið eða API - þú ræður</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom getur keyrt alfarið staðbundið með líkönum eins og Qwen3 30B eða Qwen2.5 14B á þinni eigin tölvu - án þess að umsóknargögnin fari úr tækinu. Einnig geturðu tengt hvaða endapunkt sem er sem er samhæfður OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Tækni</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>engin áskrift, enginn falinn kostnaður</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB skjáminni nægir</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>eða jafnvel án skjákorts</value>
   </data>
   <data name="Page navigation">
     <value>Leiðarkerfi síðunnar</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Nokkur vélbúnaður nauðsynlegur</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Staðbundnu líkönin keyra vel með aðeins 8 GB skjáminni og 16 GB vinnsluminni - þau virka líka án skjákorts, bara hægar.</value>
-  </data>
   <data name="Slower">
     <value>Hægara</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Staðbundin gervigreind keyrir með aðeins</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(eða jafnvel án skjákorts, bara hægar) og</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Þau sem hafa 32 GB vinnsluminni og 20 GB laust geymslupláss geta notað stærra líkanið Qwen3 30B og fengið enn betri kynningarbréf. Fyrir hámarkshraða án eigin vélbúnaðar hentar API-endapunktur (t.d. OpenAI, OpenRouter, Azure OpenAI eða staðbundið Ollama). Uppsetningarhjálpin greinir vélbúnaðinn sjálfkrafa og stingur upp á réttri forstillingu.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Af hverju ekki bara ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Uppsetning</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Tilbúið til notkunar eftir nokkrar mínútur. Keyrir með aðeins 8 GB skjáminni (eða án skjákorts). Uppsetningarhjálpin leiðir þig skref fyrir skref í gegnum stillingarnar - þar á meðal vélbúnaðarathugun og niðurhal líkana.</value>
-  </data>
   <data name="Download and start">
     <value>Sækja og ræsa</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Byrjaðu</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Mælt með fyrir öflugar tölvur</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Bestu staðbundnu gæðin. Keyrir líka með 8 GB skjáminni - hægar en að fullu virkt.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Fyrir miðlungsöflugan vélbúnað</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Hraðara og ekki jafn kröfuhart. Góð gæði fyrir flestar umsóknir.</value>
   </data>
   <data name="For weaker PCs">
     <value>Fyrir veikari tölvur</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 örgjörvakjarnar</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB laust diskpláss</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Nettenging (fyrir niðurhal og API-ham)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ örgjörvakjarnar</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB laust diskpláss (fyrir Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Staðbundin geymsla</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Þarf ég öflugt skjákort?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Nei. Staðbundnu líkönin keyra vel með</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Þetta virkar líka alveg án sérstaks skjákorts - þá tekur eitt kynningarbréf aðeins lengri tíma. Ef þú vilt hámarkshraða geturðu í staðinn tengt eigið API (OpenAI, OpenRouter, Ollama ...) og þarft þá ekkert staðbundið reikniafl.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Hvert fara gögnin mín (ferilskrá, starfsauglýsing, kynningarbréf)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Annað forrit notar þegar gátt {0}. Lokaðu því og reyndu aftur.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Endapunkturinn býður ekki upp á líkanið '{0}'. Athugaðu heiti líkansins.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Niðurhali ólokið ({0} af {1} bætum). Reyndu aftur.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Líkanið var sótt.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB diskpláss - 32+ GB vinnsluminni - hægara en API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Ekki alveg jafn fullkomin kynningarbréf - 10 GB diskpláss - 16+ GB vinnsluminni</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Meiri gæði. Þarf um 20 GB geymslupláss og 32+ GB vinnsluminni.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Hraðara, minna minni. Þarf um 10 GB geymslupláss og 16+ GB vinnsluminni.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Niðurhalið getur verið 10-20 GB eftir líkani og tekið nokkrar mínútur. Þú getur haldið áfram að nota forritið á meðan.</value>
   </data>
   <data name="Downloading model...">
     <value>Sæki líkan...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>enska, rússneska, arabíska og hefðbundin kínverska</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Uppsetningarútfærslurnar fjórar</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Skjáborðsforrit og forritasöfn skrifuð í C#, með WPF og Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>t.d.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Þau sem hafa 32 GB vinnsluminni og 44 GB laust geymslupláss geta notað stærra líkanið Qwen3 30B og fengið enn betri kynningarbréf. Fyrir hámarkshraða án eigin vélbúnaðar hentar API-endapunktur (t.d. OpenAI, OpenRouter, Azure OpenAI eða staðbundið Ollama). Uppsetningarhjálpin greinir vélbúnaðinn sjálfkrafa og stingur upp á réttri forstillingu.</value>
-  </data>
   <data name="The three setup variants">
     <value>Uppsetningarútfærslurnar þrjár</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB laust diskpláss</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB laust diskpláss (fyrir Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Ferilskrá, starfsauglýsingar og kynningarbréf eru geymd í staðbundnum SQLite-gagnagrunni á harða diskinum. Engin skýjatenging, engin skráning og engin fjarmæling. Aðeins ef þú tengir sjálf(ur) API er efnið sent til þess endapunkts sem þú velur.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Krefst Strata-vélarinnar. Um 11 GB geymslupláss, 12 GB skjáminni ráðlögð (frá 4 GB með vinnsluminni).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Settu fyrst upp Strata-forritið; það finnst sjálfkrafa. Annars skaltu velja strata-desktop.exe. Við fyrstu ræsingu sækir Strata vélarpakkann sinn.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} stafir)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Ferilskrárskrár</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Dreifingaraðili</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Vélbúnaðurinn uppfyllir kröfur Qwen3 30B (32+ GB vinnsluminni, 20+ GB laust geymslupláss). Ráðlegging: Staðbundið - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B er of stórt en Qwen2.5 14B kemst fyrir (16+ GB vinnsluminni, 10+ GB laust geymslupláss). Ráðlegging: Staðbundið - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Hætt við niðurhal.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Enginn myndatexti eða lykilorð í skránni. Ekki er leitað eftir skráarheitinu einu.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} stafir)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Ný tilraun með minni minnisnotkun mistókst líka: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Uppsetningu er lokið. Enn má bæta:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Örlítið ónákvæmari greining - 10 GB diskpláss - 16+ GB vinnsluminni</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Sama líkanið er notað fyrir leitarbeiðnir og til að þekkja myndir og myndbönd.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Nöfn, stjörnur og merki eru geymd í eigin safni forritsins. Forritið eyðir aðeins skrám sem þú merktir og staðfestir og færir þær í ruslafötuna. Ef drif hefur enga spyr það fyrst aftur.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Staðbundið gervigreindarlíkan þarf að minnsta kosti 16 GB minni og 10 GB laust diskpláss. Sum þurfa líka hentugt skjákort og sérstaka forritið Strata. Síðan Gervigreind og líkön athugar tölvuna þína og sýnir hvað hentar.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>um 80 tungumál</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Smelltu í forritinu á Ókeypis prufa við hlið starfsauglýsingar til að búa til bréf í gegnum skýið.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Staðbundin líkön eru sótt sjálfkrafa (10–20 GB); síðan ræsirðu vélina í hliðarstikunni. Eða þú slærð inn þinn eigin API-endapunkt.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Sláðu inn nafn, netfang og bæ undir Stillingar → Persónuupplýsingar fyrir undirskriftina. Bættu síðan við ferilskránni og starfsauglýsingu og búðu til kynningarbréfið.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Leitaðu í pósthólfinu að tölvupósti frá okkur með leyfislyklinum.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Ekki er hægt að lesa lykilinn á þessari tölvu. Sláðu hann inn aftur.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Enginn API-lykill vistaður.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Nota</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Ekkert API-líkan vistað enn. Bættu einu við út frá sniðmáti.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Eigin URL-slóð</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Bæta við API-líkani</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Þjónustuveitandi</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Fáðu lykil á {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Vistað - skildu eftir autt til að halda honum</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Fjarlægja vistaðan lykil</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Prófa og hlaða inn líkönum</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Vista og nota</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Sláðu inn gilda URL-slóð (http:// eða https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Sláðu inn URL-slóðina og heiti líkansins.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Tengingin virkar. {0} líkön fundust.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Tengingin virkar.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Þjónninn hafnaði lyklinum. Athugaðu API-lykilinn.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Þjónninn býður ekki upp á líkanið {0}. Veldu eitt af listanum.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Ekki næst í þjóninn. Athugaðu URL-slóðina og nettenginguna.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Staðbundið - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Keyrir á öllum tölvum með llama-server: á skjákortinu ef það er til staðar, annars á örgjörvanum.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Enginn tókakostnaður - persónuvernd - lítið niðurhal</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Hægara en Strata eða API, sérstaklega án skjákorts</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Skjákortið þitt keyrir Inkling 2 Mini með Strata-vélinni. Ráðlegging: Staðbundið - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata hentar ekki þessari tölvu, en llama-server með Qwen3.5 4B gerir það. Ráðlegging: Staðbundið - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA-útgáfa fyrir {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan-útgáfa fyrir {0}: CUDA-rekil vantar eða hann er eldri en {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan-útgáfa fyrir {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU-útgáfa: ekkert hentugt skjákort fannst.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU-útgáfa: {0} hefur minna en {1} GB skjáminni.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU-útgáfa: enginn CUDA- eða Vulkan-rekill fyrir {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Þarf skjákort af gerðinni NVIDIA RTX eða AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Þarf að minnsta kosti {0} GB skjáminni ({1:0.#} GB fundust).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Þarf að minnsta kosti {0} GB RAM ({1} GB fundust).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Þarf að minnsta kosti {0} GB laust diskpláss ({1:0.#} GB fundust).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Niðurhalið er um {0} GB og getur tekið nokkrar mínútur. Þú getur haldið áfram að nota forritið á meðan.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom getur keyrt alfarið staðbundið með Inkling 2 Mini eða Qwen3.5 4B á þinni eigin tölvu - án þess að umsóknargögnin fari úr tækinu. Einnig geturðu tengt hvaða endapunkt sem er sem er samhæfður OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM nægir</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>ekkert skjákort þarf</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Staðbundna líkanið keyrir á hvaða tölvu sem er með 8 GB RAM - með skjákorti er það hraðvirkara.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>með eða án skjákorts.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Með skjákorti af gerðinni NVIDIA RTX eða AMD Radeon RX 7000/9000 notar LetterLoom stærra líkanið Inkling 2 Mini með Strata-vélinni og skrifar enn betri kynningarbréf. Fyrir hámarkshraða án eigin vélbúnaðar hentar API-endapunktur (t.d. OpenAI, OpenRouter, Mistral eða staðbundið Ollama). Uppsetningarhjálpin greinir vélbúnaðinn sjálfkrafa og stingur upp á réttri forstillingu.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Tilbúið til notkunar eftir nokkrar mínútur. Keyrir með aðeins 8 GB RAM, með eða án skjákorts. Uppsetningarhjálpin leiðir þig skref fyrir skref í gegnum stillingarnar - þar á meðal vélbúnaðarathugun og niðurhal líkana.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Staðbundin líkön eru sótt sjálfkrafa (3–11 GB); síðan ræsirðu vélina í hliðarstikunni. Eða þú slærð inn þinn eigin API-endapunkt.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Fyrir allar tölvur</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB laust diskpláss</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB laust diskpláss (fyrir Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Nei. Staðbundna líkanið Qwen3.5 4B keyrir á hvaða tölvu sem er með</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Skjákort gerir það hraðvirkara; með skjákorti af gerðinni NVIDIA RTX eða AMD Radeon RX 7000/9000 notar LetterLoom stærra líkanið Inkling 2 Mini. Ef þú vilt hámarkshraða geturðu í staðinn tengt eigið API (OpenAI, OpenRouter, Ollama ...) og þarft þá ekkert staðbundið reikniafl.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Staðbundið gervigreindarlíkan þarf að minnsta kosti 8 GB minni og 5 GB laust diskpláss. Inkling 2 Mini þarf líka hentugt skjákort og sérstaka forritið Strata. Síðan Gervigreind og líkön athugar tölvuna þína og sýnir hvað hentar.</value>
 	</data>
 </root>

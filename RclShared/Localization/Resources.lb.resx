@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>D'Stellenannonce ass eidel.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Kee Windows-ZIP an der llama-server-Versioun fonnt.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Wielt d'Sprooch vun der Benotzeruewerfläch vun der App.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Keng Laafwierker erkannt.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Är Hardware erfëllt d'Ufuerderunge vu Qwen3 30B (32+ GB RAM, 40+ GB fräie Späicher). Empfielung: Lokal - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ass ze grouss, mee Qwen2.5 14B passt (16+ GB RAM, 18+ GB fräie Späicher). Empfielung: Lokal - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Fir lokal Modeller feelt RAM oder fräie Späicher. Empfielung: Eegent API-Modell.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Recommandéiert</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Lokal - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Besser Qualitéit, méi RAM/VRAM. Recommandéiert fir staark Hardware.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Déi bescht lokal Resultater - keng Tokenkäschten - Dateschutz</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB Disk - 32+ GB RAM - méi lues wéi API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Wielen</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Lokal - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Méi séier, manner Späicher. Recommandéiert fir Hardware vun der Mëttelklass.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Wéi Qwen3 lokal - keng Tokenkäschten - Dateschutz - méi kleng a méi séier</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Net ganz esou perfekt Motivatiounsbréiwer - 18 GB Disk - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Lokal</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>D'Modeller lafen op Ärem PC. Vollen Dateschutz. Brauch staark Hardware.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Eegen API matbréngen</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-kompatibelen Endpunkt (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Wéi eng Modellgréisst?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Béid Variante lafe lokal. Méi grouss heescht besser Qualitéit, brauch awer méi RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Grouss - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Besser Qualitéit. Brauch ongeféier 40 GB Späicher, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Kleng - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Méi séier, manner Späicher. Brauch ongeféier 18 GB Späicher, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-kompatibel Endpunkten. De Schlëssel gëtt lokal gespäichert an just un dësen Endpunkt geschéckt.</value>
-  </data>
-  <data name="Base URL">
-    <value>Basis-URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Muss mat / ophalen. Beispiller: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Optional fir lokal Endpunkten.</value>
-  </data>
-  <data name="Model name">
-    <value>Modellnumm</value>
   </data>
   <data name="Privacy:">
     <value>Dateschutz:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Den Download kann jee no Modell 20-40 GB grouss sinn an e puer Minutten daueren. Dir kënnt d'App an der Tëschenzäit weider benotzen.</value>
   </data>
-  <data name="API configuration">
-    <value>API-Konfiguratioun</value>
-  </data>
-  <data name="(not set)">
-    <value>(net agestallt)</value>
-  </data>
   <data name="Model">
     <value>Modell</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Während der Ariichtung gëtt den Endpunkt getest. Wann dat feelschléit, kënnt Dir d'Angabe korrigéieren.</value>
   </data>
   <data name="Setup in progress...">
     <value>Ariichtung leeft...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Eroflueden an ariichten</value>
   </data>
-  <data name="Test and save">
-    <value>Testen a späicheren</value>
-  </data>
   <data name="Continue in background">
     <value>Am Hannergrond weidermaachen</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder-Modell gëtt erofgelueden...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API-Endpunkt gëtt getest...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Endpunkt net erreechbar. Iwwerpréift d'URL, de Schlëssel an de Modellnumm.</value>
   </data>
   <data name="About">
     <value>Iwwer</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Lokal oder API - Dir entscheet</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom kann komplett lokal mat Modeller wéi Qwen3 30B oder Qwen2.5 14B op Ärem eegene Computer lafen - ouni datt Bewerbungsdonnéeën den Apparat verloossen. Alternativ kënnt Dir all OpenAI-kompatibelen Endpunkt verbannen.</value>
   </data>
   <data name="Technology">
     <value>Technologie</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>keen Abonnement, keng verstoppte Käschten</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM ginn duer</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>oder souguer ouni GPU</value>
   </data>
   <data name="Page navigation">
     <value>Säitennavigatioun</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Bëssen Hardware néideg</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Déi lokal Modeller lafe flësseg mat just 8 GB VRAM a 16 GB RAM - et geet och ouni GPU, just méi lues.</value>
-  </data>
   <data name="Slower">
     <value>Méi lues</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Déi lokal KI leeft scho mat</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(oder souguer ouni GPU, just méi lues) an</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Wien 32 GB RAM an 20 GB fräie Späicher huet, kann dat méi grousst Qwen3 30B benotzen a kritt nach besser Motivatiounsbréiwer. Fir maximal Vitess ouni eegen Hardware ass en API-Endpunkt gëeegent (z. B. OpenAI, OpenRouter, Azure OpenAI oder e lokalen Ollama). Den Ariichtungsassistent erkennt Är Hardware automatesch a proposéiert déi richteg Virastellung.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Firwat net einfach ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Installatioun an Ariichtung</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>A wéinege Minutte prett. Leeft mat just 8 GB VRAM (oder ouni GPU). Den Ariichtungsassistent féiert Iech Schrëtt fir Schrëtt duerch d'Konfiguratioun - mat Hardware-Check a Modelldownload.</value>
-  </data>
   <data name="Download and start">
     <value>Eroflueden a starten</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Lassleeën</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Recommandéiert fir staark PCen</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Déi bescht lokal Qualitéit. Leeft och mat 8 GB VRAM - méi lues, mee voll funktionsfäeg.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Fir Hardware vun der Mëttelklass</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Méi séier a manner usprochsvoll. Gutt Qualitéit fir déi meescht Bewerbungen.</value>
   </data>
   <data name="For weaker PCs">
     <value>Fir méi schwaach PCen</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU-Kären</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB fräi Plaz op der Disk</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (fir Download an API-Modus)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU-Kären</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB fräi Plaz op der Disk (fir Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Lokal Späicherung</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Brauch ech eng staark Grafikkaart?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Nee. Déi lokal Modeller lafe flësseg mat</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Et geet och komplett ouni dedizéiert GPU - dann dauert e Motivatiounsbréif e bësse méi laang. Wann Dir maximal Vitess wëllt, kënnt Dir amplaz Är eegen API verbannen (OpenAI, OpenRouter, Ollama ...) a braucht guer keng lokal Rechenleeschtung.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Wou ginn meng Donnéeën hin (CV, Stellenannonce, Motivatiounsbréif)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>De Port {0} gëtt scho vun engem anere Programm benotzt. Maacht en zou a probéiert nach eng Kéier.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Den Endpunkt bitt de Modell '{0}' net un. Iwwerpréift de Modellnumm.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Download net komplett ({0} vun {1} Bytes). Probéiert w.e.g. nach eng Kéier.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Modell erofgelueden.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB Disk - 32+ GB RAM - méi lues wéi API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Net ganz esou perfekt Motivatiounsbréiwer - 10 GB Disk - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Besser Qualitéit. Brauch ongeféier 20 GB Späicher, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Méi séier, manner Späicher. Brauch ongeféier 10 GB Späicher, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Den Download kann jee no Modell 10-20 GB grouss sinn an e puer Minutten daueren. Dir kënnt d'App an der Tëschenzäit weider benotzen.</value>
   </data>
   <data name="Downloading model...">
     <value>Modell gëtt erofgelueden...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Englesch, Russesch, Arabesch an traditionellt Chineesesch</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Déi véier Ariichtungsvarianten</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Desktop-Appen a Bibliothéiken an C# geschriwwen, mat WPF a Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>z. B.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Wien 32 GB RAM an 44 GB fräie Späicher huet, kann dat méi grousst Qwen3 30B benotzen a kritt nach besser Motivatiounsbréiwer. Fir maximal Vitess ouni eegen Hardware ass en API-Endpunkt gëeegent (z. B. OpenAI, OpenRouter, Azure OpenAI oder e lokalen Ollama). Den Ariichtungsassistent erkennt Är Hardware automatesch a proposéiert déi richteg Virastellung.</value>
-  </data>
   <data name="The three setup variants">
     <value>Déi dräi Ariichtungsvarianten</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB fräi Plaz op der Disk</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB fräi Plaz op der Disk (fir Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, Stellenannoncen a Motivatiounsbréiwer ginn an enger lokaler SQLite-Datebank op Ärer Festplack gespäichert. Et gëtt keng Cloud-Verbindung, keng Registréierung a keng Telemetrie. Just wann Dir fräiwëlleg eng API verbannt, ginn d'Inhalter un den Endpunkt vun Ärer Wiel geschéckt.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Brauch d'Strata-Engine. Ongeféier 11 GB Späicher, 12 GB VRAM recommandéiert (vu 4 GB un mat RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Installéiert als éischt d'App Strata; si gëtt automatesch erkannt. Soss wielt strata-desktop.exe. Beim éischte Start luet Strata säin Engine-Package erof.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} Zeechen)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV-Fichieren</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Verdeeler</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Är Hardware erfëllt d'Ufuerderunge vu Qwen3 30B (32+ GB RAM, 20+ GB fräie Späicher). Empfielung: Lokal - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ass ze grouss, mee Qwen2.5 14B passt (16+ GB RAM, 10+ GB fräie Späicher). Empfielung: Lokal - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Download ofgebrach.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Keng Bildënnerschrëft a keng Schlësselwierder am Fichier. De Fichiersnumm eleng gëtt net gesicht.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} Zeechen)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Och den neie Versuch mat manner Späicherverbrauch ass feelgeschloen: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>D'Ariichtung ass komplett. Dir kënnt nach verbesseren:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>E bësse manner genee Erkennung - 10 GB Disk - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Ee Modell gëtt fir Sichufroen an d'Erkennung vu Biller a Videoe benotzt.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Nimm, Stären an Tags späichert d'App an hirer eegener Bibliothéik. Si läscht nëmme Fichieren, déi Dir markéiert a bestätegt hutt, a réckelt se an den Dreckskuerf. Huet e Lafwierk keen, freet si virdrun nach eng Kéier.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>E lokale KI-Modell brauch mindestens 16 GB Aarbechtsspäicher an 10 GB fräi Plaz op der Disk. E puer brauchen och eng passend Grafikkaart an déi separat App Strata. D'Säit KI a Modeller kontrolléiert Äre PC a weist, wat passt.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>ronn 80 Sproochen</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Klickt dofir an der App nieft enger Stellenannonce op Gratis testen, fir e Bréif iwwer d'Cloud ze erstellen.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Lokal Modeller ginn automatesch erofgelueden (10–20 GB), duerno start Dir d'Engine an der Säiteleescht. Oder Dir gitt Ären eegenen API-Endpunkt an.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Gitt ënner Astellungen → Perséinlech Donnéeën Ären Numm, Är E-Mail an Ären Uert fir d'Ënnerschrëft an. Dann setzt Dir Äre CV an eng Stellenannonce derbäi a erstellt de Motivatiounsbréif.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Kuckt an Ärer Mailbox no enger E-Mail vun eis mat Ärem Lizenzschlëssel.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>De Schlëssel kann op dësem PC net gelies ginn. Gitt en nach eng Kéier an.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Keen API-Schlëssel gespäichert.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Benotzen</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Nach keen API-Modell gespäichert. Setzt eent aus enger Virlag dobäi.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Eegen URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API-Modell dobäisetzen</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Ubidder</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>E Schlëssel kritt Dir op {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Gespäichert - eidel loossen, fir en ze behalen</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Gespäicherte Schlëssel ewechhuelen</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Testen a Modeller lueden</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Späicheren a benotzen</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Gitt eng gëlteg URL an (http:// oder https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Gitt d'URL an de Modellnumm an.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Verbindung funktionéiert. {0} Modeller fonnt.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Verbindung funktionéiert.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>De Server huet de Schlëssel refuséiert. Iwwerpréift den API-Schlëssel.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>De Server lëscht de Modell {0} net op. Wielt een aus der Lëscht.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>De Server ass net erreechbar. Iwwerpréift d'URL an d'Internetverbindung.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Lokal - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Leeft op all PC mat llama-server: op der Grafikkaart, wann et eng gëtt, soss um Prozessor.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Keng Tokenkäschten - Dateschutz - klengen Download</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Méi lues wéi Strata oder eng API, virun allem ouni Grafikkaart</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Är Grafikkaart bréngt Inkling 2 Mini mat der Strata-Engine zum Lafen. Empfielung: Lokal - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata passt net op dëse PC, mee llama-server mat Qwen3.5 4B schonn. Empfielung: Lokal - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA-Build fir {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan-Build fir {0}: CUDA-Treiber feelt oder ass méi al wéi {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan-Build fir {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU-Build: keng passend Grafikkaart fonnt.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU-Build: {0} huet manner wéi {1} GB Grafikspäicher.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU-Build: keen CUDA- oder Vulkan-Treiber fir {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Brauch eng Grafikkaart vum Typ NVIDIA RTX oder AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Brauch mindestens {0} GB Grafikspäicher ({1:0.#} GB fonnt).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Brauch mindestens {0} GB RAM ({1} GB fonnt).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Brauch mindestens {0} GB fräi Plaz op der Disk ({1:0.#} GB fonnt).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Den Download ass ongeféier {0} GB grouss a kann e puer Minutten daueren. Dir kënnt d'App an der Tëschenzäit weider benotzen.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom kann komplett lokal mat Inkling 2 Mini oder Qwen3.5 4B op Ärem eegene Computer lafen - ouni datt Bewerbungsdonnéeën den Apparat verloossen. Alternativ kënnt Dir all OpenAI-kompatibelen Endpunkt verbannen.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM ginn duer</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>keng Grafikkaart néideg</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Dat lokaalt Modell leeft op all PC mat 8 GB RAM - mat Grafikkaart ass et méi séier.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>mat oder ouni Grafikkaart.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Mat enger Grafikkaart vum Typ NVIDIA RTX oder AMD Radeon RX 7000/9000 benotzt LetterLoom dat méi grousst Inkling 2 Mini mat der Strata-Engine a schreift nach besser Motivatiounsbréiwer. Fir maximal Vitess ouni eegen Hardware ass en API-Endpunkt gëeegent (z. B. OpenAI, OpenRouter, Mistral oder e lokalen Ollama). Den Ariichtungsassistent erkennt Är Hardware automatesch a proposéiert déi richteg Virastellung.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>A wéinege Minutte prett. Leeft mat just 8 GB RAM, mat oder ouni Grafikkaart. Den Ariichtungsassistent féiert Iech Schrëtt fir Schrëtt duerch d'Konfiguratioun - mat Hardware-Check a Modelldownload.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Lokal Modeller ginn automatesch erofgelueden (3–11 GB), duerno start Dir d'Engine an der Säiteleescht. Oder Dir gitt Ären eegenen API-Endpunkt an.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Fir all PC</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB fräi Plaz op der Disk</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB fräi Plaz op der Disk (fir Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Nee. Dat lokaalt Modell Qwen3.5 4B leeft op all PC mat</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Eng Grafikkaart mécht et méi séier; mat enger Grafikkaart vum Typ NVIDIA RTX oder AMD Radeon RX 7000/9000 benotzt LetterLoom dat méi grousst Inkling 2 Mini. Wann Dir maximal Vitess wëllt, kënnt Dir amplaz Är eegen API verbannen (OpenAI, OpenRouter, Ollama ...) a braucht guer keng lokal Rechenleeschtung.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>E lokale KI-Modell brauch mindestens 8 GB Aarbechtsspäicher a 5 GB fräi Plaz op der Disk. Inkling 2 Mini brauch och eng passend Grafikkaart an déi separat App Strata. D'Säit KI a Modeller kontrolléiert Äre PC a weist, wat passt.</value>
 	</data>
 </root>

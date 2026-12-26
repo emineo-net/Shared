@@ -1,0 +1,13 @@
+{
+  "_comment": "Templates for own API entries (OpenAI-compatible chat completions). baseUrl in the form the apps store: '.../v1/' (the client removes a trailing /v1 and appends v1/chat/completions itself, so providers whose path does not end in /v1 do not fit). No model names here: the app loads them from GET v1/models. 'custom' must stay.",
+  "providers": [
+    { "id": "openai", "name": "OpenAI", "baseUrl": "https://api.openai.com/v1/", "needsKey": true, "keyUrl": "https://platform.openai.com/api-keys" },
+    { "id": "openrouter", "name": "OpenRouter", "baseUrl": "https://openrouter.ai/api/v1/", "needsKey": true, "keyUrl": "https://openrouter.ai/keys" },
+    { "id": "mistral", "name": "Mistral", "baseUrl": "https://api.mistral.ai/v1/", "needsKey": true, "keyUrl": "https://console.mistral.ai/api-keys" },
+    { "id": "groq", "name": "Groq", "baseUrl": "https://api.groq.com/openai/v1/", "needsKey": true, "keyUrl": "https://console.groq.com/keys" },
+    { "id": "deepseek", "name": "DeepSeek", "baseUrl": "https://api.deepseek.com/v1/", "needsKey": true, "keyUrl": "https://platform.deepseek.com/api_keys" },
+    { "id": "ollama", "name": "Ollama", "baseUrl": "http://localhost:11434/v1/", "needsKey": false, "keyUrl": null },
+    { "id": "lmstudio", "name": "LM Studio", "baseUrl": "http://localhost:1234/v1/", "needsKey": false, "keyUrl": null },
+    { "id": "custom", "name": "Custom", "baseUrl": "", "needsKey": false, "keyUrl": null }
+  ]
+}

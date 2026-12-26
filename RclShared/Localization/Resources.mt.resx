@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Ir-reklam tax-xogħol vojt.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Ma nstab l-ebda ZIP għal Windows fil-verżjoni ta' llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Agħżel il-lingwa użata għall-interface tal-app.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Ma nstabet l-ebda drive.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Il-ħardwer tiegħek jissodisfa r-rekwiżiti ta' Qwen3 30B (32+ GB RAM, 40+ GB spazju liberu). Rakkomandazzjoni: Lokali - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B kbir wisq, iżda Qwen2.5 14B joqgħod (16+ GB RAM, 18+ GB spazju liberu). Rakkomandazzjoni: Lokali - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Il-mudelli lokali m'għandhomx biżżejjed RAM jew spazju liberu. Rakkomandazzjoni: Mudell b'API proprja.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Rakkomandat</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Lokali - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Kwalità aħjar, aktar RAM/VRAM. Rakkomandat għal ħardwer qawwi.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>L-aħjar riżultati lokali - ebda spiża ta' tokens - privatezza</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB fuq id-diska - 32+ GB RAM - aktar bil-mod mill-API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Agħżel</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Lokali - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Aktar mgħaġġel, inqas memorja. Rakkomandat għal ħardwer ta' firxa medja.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Bħal Qwen3 lokali - ebda spiża ta' tokens - privatezza - iżgħar u aktar mgħaġġel</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Ittri ta' akkumpanjament mhux daqstant perfetti - 18 GB fuq id-diska - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Lokali</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Il-mudelli jaħdmu fuq il-PC tiegħek. Privatezza sħiħa. Jeħtieġ ħardwer qawwi.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Ġib l-API tiegħek</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Endpoint kompatibbli ma' OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Liema daqs ta' mudell?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Iż-żewġ varjanti jaħdmu lokalment. Akbar ifisser kwalità aħjar iżda jeħtieġ aktar RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Kbir - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Kwalità aħjar. Jeħtieġ madwar 40 GB ħażna, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Żgħir - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Aktar mgħaġġel, inqas memorja. Jeħtieġ madwar 18 GB ħażna, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Endpoints kompatibbli ma' OpenAI. Iċ-ċavetta tinħażen lokalment u tintbagħat biss lil dan l-endpoint.</value>
-  </data>
-  <data name="Base URL">
-    <value>URL bażi</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Irid jintemm b'/. Eżempji: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Mhux obbligatorja għal endpoints lokali.</value>
-  </data>
-  <data name="Model name">
-    <value>Isem il-mudell</value>
   </data>
   <data name="Privacy:">
     <value>Privatezza:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>It-tniżżil jista' jkun ta' 20-40 GB skont il-mudell u jista' jieħu diversi minuti. Sadanittant tista' tkompli tuża l-app.</value>
   </data>
-  <data name="API configuration">
-    <value>Konfigurazzjoni tal-API</value>
-  </data>
-  <data name="(not set)">
-    <value>(mhux issettjat)</value>
-  </data>
   <data name="Model">
     <value>Mudell</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Matul il-konfigurazzjoni jiġi ttestjat l-endpoint. Jekk ifalli, tista' tikkoreġi d-dettalji.</value>
   </data>
   <data name="Setup in progress...">
     <value>Il-konfigurazzjoni għaddejja...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Niżżel u kkonfigura</value>
   </data>
-  <data name="Test and save">
-    <value>Ittestja u ssejvja</value>
-  </data>
   <data name="Continue in background">
     <value>Kompli fl-isfond</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Qed jitniżżel il-mudell coder...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Qed jiġi ttestjat l-endpoint tal-API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>L-endpoint ma jistax jintlaħaq. Iċċekkja l-URL, iċ-ċavetta u l-isem tal-mudell.</value>
   </data>
   <data name="About">
     <value>Dwar</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Lokali jew API - tiddeċiedi int</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom jista' jaħdem kompletament lokalment b'mudelli bħal Qwen3 30B jew Qwen2.5 14B fuq il-kompjuter tiegħek - mingħajr ma d-data tal-applikazzjoni titlaq mill-apparat. Inkella tista' tqabbad kwalunkwe endpoint kompatibbli ma' OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Teknoloġija</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>mingħajr abbonament, mingħajr spejjeż moħbija</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM huma biżżejjed</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>jew saħansitra mingħajr GPU</value>
   </data>
   <data name="Page navigation">
     <value>Navigazzjoni tal-paġna</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Meħtieġ xi ħardwer</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Il-mudelli lokali jaħdmu bla xkiel b'8 GB VRAM u 16 GB RAM biss - jaħdem ukoll mingħajr GPU, sempliċiment aktar bil-mod.</value>
-  </data>
   <data name="Slower">
     <value>Aktar bil-mod</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>L-AI lokali taħdem bi</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(jew saħansitra mingħajr GPU, sempliċiment aktar bil-mod) u</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Min għandu 32 GB RAM u 20 GB spazju liberu jista' juża l-mudell akbar Qwen3 30B u jikseb ittri ta' akkumpanjament aħjar. Għall-ogħla veloċità mingħajr ħardwer tiegħek, endpoint tal-API huwa adattat (eż. OpenAI, OpenRouter, Azure OpenAI jew Ollama lokali). Il-gwida tal-konfigurazzjoni tagħraf il-ħardwer tiegħek awtomatikament u tissuġġerixxi l-preset it-tajjeb.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Għaliex mhux sempliċiment ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Installazzjoni u konfigurazzjoni</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Lest għall-użu fi ftit minuti. Jaħdem bi 8 GB VRAM biss (jew mingħajr GPU). Il-gwida tal-konfigurazzjoni tmexxik pass pass - inklużi l-kontroll tal-ħardwer u t-tniżżil tal-mudell.</value>
-  </data>
   <data name="Download and start">
     <value>Niżżel u ibda</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Ibda</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Rakkomandat għal PCs qawwija</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>L-aħjar kwalità lokali. Jaħdem ukoll bi 8 GB VRAM - aktar bil-mod, iżda jiffunzjona kompletament.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Għal ħardwer ta' firxa medja</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Aktar mgħaġġel u inqas esiġenti. Kwalità tajba għall-biċċa l-kbira tal-applikazzjonijiet.</value>
   </data>
   <data name="For weaker PCs">
     <value>Għal PCs aktar dgħajfa</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 cores tas-CPU</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB spazju liberu fuq id-diska</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (għat-tniżżil u l-modalità API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ cores tas-CPU</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB spazju liberu fuq id-diska (għal Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Ħażna lokali</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Għandi bżonn karta grafika qawwija?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Le. Il-mudelli lokali jaħdmu bla xkiel bi</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Jaħdem ukoll kompletament mingħajr GPU dedikata - imbagħad ittra tieħu ftit aktar. Jekk trid l-ogħla veloċità, tista' minflok tqabbad l-API tiegħek (OpenAI, OpenRouter, Ollama ...) u m'għandek bżonn l-ebda qawwa ta' komputazzjoni lokali.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Fejn tmur id-data tiegħi (CV, reklam tax-xogħol, ittra ta' akkumpanjament)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Il-port {0} diġà qed jintuża minn programm ieħor. Agħlqu u erġa' pprova.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>L-endpoint ma joffrix il-mudell '{0}'. Iċċekkja l-isem tal-mudell.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Tniżżil mhux komplut ({0} minn {1} bytes). Jekk jogħġbok erġa' pprova.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Il-mudell tniżżel.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB fuq id-diska - 32+ GB RAM - aktar bil-mod mill-API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Ittri ta' akkumpanjament mhux daqstant perfetti - 10 GB fuq id-diska - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Kwalità aħjar. Jeħtieġ madwar 20 GB ħażna, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Aktar mgħaġġel, inqas memorja. Jeħtieġ madwar 10 GB ħażna, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>It-tniżżil jista' jkun ta' 10-20 GB skont il-mudell u jista' jieħu diversi minuti. Sadanittant tista' tkompli tuża l-app.</value>
   </data>
   <data name="Downloading model...">
     <value>Qed jitniżżel il-mudell...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Ingliż, Russu, Għarbi u Ċiniż Tradizzjonali</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>L-erba' varjanti tal-konfigurazzjoni</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Apps tad-desktop u libreriji miktuba f'C#, b'WPF u Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>eż.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Min għandu 32 GB RAM u 44 GB spazju liberu jista' juża l-mudell akbar Qwen3 30B u jikseb ittri ta' akkumpanjament aħjar. Għall-ogħla veloċità mingħajr ħardwer tiegħek, endpoint tal-API huwa adattat (eż. OpenAI, OpenRouter, Azure OpenAI jew Ollama lokali). Il-gwida tal-konfigurazzjoni tagħraf il-ħardwer tiegħek awtomatikament u tissuġġerixxi l-preset it-tajjeb.</value>
-  </data>
   <data name="The three setup variants">
     <value>It-tliet varjanti tal-konfigurazzjoni</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB spazju liberu fuq id-diska</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB spazju liberu fuq id-diska (għal Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Is-CV, ir-reklami tax-xogħol u l-ittri ta' akkumpanjament jinħażnu f'database SQLite lokali fuq il-hard drive tiegħek. M'hemmx konnessjoni mal-cloud, m'hemmx reġistrazzjoni u m'hemmx telemetrija. Biss jekk volontarjament tqabbad API, il-kontenut jintbagħat lill-endpoint tal-għażla tiegħek.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Jeħtieġ il-magna Strata. Madwar 11 GB ħażna, rakkomandati 12 GB VRAM (minn 4 GB bir-RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>L-ewwel installa l-app Strata; tinstab awtomatikament. Inkella agħżel strata-desktop.exe. Mal-ewwel bidu Strata tniżżel il-pakkett tal-magna tagħha.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} karattri)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Fajls CV</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Distributur</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Il-ħardwer tiegħek jissodisfa r-rekwiżiti ta' Qwen3 30B (32+ GB RAM, 20+ GB spazju liberu). Rakkomandazzjoni: Lokali - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B kbir wisq, iżda Qwen2.5 14B joqgħod (16+ GB RAM, 10+ GB spazju liberu). Rakkomandazzjoni: Lokali - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>It-tniżżil ġie kkanċellat.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>M'hemm l-ebda didaskalija jew kliem ewlieni fil-fajl. L-isem tal-fajl waħdu ma jiġix imfittex.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} karattri)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>It-tentattiv mill-ġdid b'użu mnaqqas tal-memorja falla wkoll: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Il-konfigurazzjoni hija kompluta. Xorta tista' ttejjeb:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Għarfien ftit inqas preċiż - 10 GB fuq id-diska - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Mudell wieħed jintuża għat-talbiet ta' tiftix u għall-għarfien ta' immaġnijiet u vidjows.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>L-ismijiet, l-istilel u t-tags jinżammu fil-librerija tal-app stess. L-app tħassar biss fajls li immarkajt u kkonfermajt, u tmexxihom għall-recycle bin. Jekk drive m'għandux wieħed, l-ewwel tistaqsi mill-ġdid.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Mudell tal-AI lokali jeħtieġ mill-inqas 16 GB ta' memorja u 10 GB ta' spazju liberu fuq id-diska. Xi wħud jeħtieġu wkoll karta grafika adattata u l-app separata Strata. Il-paġna AI u mudelli tiċċekkja l-PC tiegħek u turi x'jaqbel.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>madwar 80 lingwa</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Fl-app, ikklikkja Prova b'xejn ħdejn reklam tax-xogħol biex toħloq ittra permezz tal-cloud.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Il-mudelli lokali jitniżżlu awtomatikament (10–20 GB); imbagħad tibda l-magna fil-sidebar. Jew iddaħħal l-endpoint tal-API tiegħek.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Daħħal ismek, l-email u l-belt tiegħek taħt Issettjar → Data personali għall-firma. Imbagħad żid is-CV tiegħek u reklam tax-xogħol u oħloq l-ittra ta' akkumpanjament.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Iċċekkja l-inbox tiegħek għal email mingħandna biċ-ċavetta tal-liċenzja.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Iċ-ċavetta ma tistax tinqara fuq dan il-PC. Daħħalha mill-ġdid.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>L-ebda ċavetta API ma hija ssejvjata.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Uża</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Għad m'hemm l-ebda mudell API ssejvjat. Żid wieħed minn template.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>URL proprju</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Żid mudell API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Fornitur</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Ikseb ċavetta minn {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Issejvjata - ħalliha vojta biex iżżommha</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Neħħi ċ-ċavetta ssejvjata</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Ittestja u għabbi l-mudelli</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Issejvja u uża</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Daħħal URL validu (http:// jew https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Daħħal l-URL u l-isem tal-mudell.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Il-konnessjoni taħdem. Instabu {0} mudelli.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Il-konnessjoni taħdem.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Is-server irrifjuta ċ-ċavetta. Iċċekkja ċ-ċavetta API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Is-server ma jelenkax il-mudell {0}. Agħżel wieħed mil-lista.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Is-server ma jistax jintlaħaq. Iċċekkja l-URL u l-konnessjoni tal-internet.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Lokali - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Jaħdem fuq kull PC li għandu llama-server: fuq il-karta grafika jekk ikun hemm, inkella fuq il-proċessur.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Ebda spiża ta' tokens - privatezza - download żgħir</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Aktar bil-mod minn Strata jew API, speċjalment mingħajr karta grafika</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Il-karta grafika tiegħek tħaddem Inkling 2 Mini bil-magna Strata. Rakkomandazzjoni: Lokali - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata ma jaqbilx ma' dan il-PC, iżda llama-server ma' Qwen3.5 4B jaqbel. Rakkomandazzjoni: Lokali - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Verżjoni CUDA għal {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Verżjoni Vulkan għal {0}: id-driver CUDA nieqes jew eqdem minn {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Verżjoni Vulkan għal {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Verżjoni CPU: ma nstabet l-ebda karta grafika adattata.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Verżjoni CPU: {0} għandha inqas minn {1} GB memorja grafika.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Verżjoni CPU: l-ebda driver CUDA jew Vulkan għal {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Teħtieġ karta grafika NVIDIA RTX jew AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Teħtieġ mill-inqas {0} GB memorja grafika (instabu {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Teħtieġ mill-inqas {0} GB RAM (instabu {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Teħtieġ mill-inqas {0} GB spazju liberu fuq id-diska (instabu {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>It-tniżżil huwa ta' madwar {0} GB u jista' jieħu diversi minuti. Sadanittant tista' tkompli tuża l-app.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom jista' jaħdem kompletament lokalment b'Inkling 2 Mini jew Qwen3.5 4B fuq il-kompjuter tiegħek - mingħajr ma d-data tal-applikazzjoni titlaq mill-apparat. Inkella tista' tqabbad kwalunkwe endpoint kompatibbli ma' OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM huma biżżejjed</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>m'hemmx bżonn karta grafika</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Il-mudell lokali jaħdem fuq kwalunkwe PC bi 8 GB RAM - b'karta grafika jkun aktar mgħaġġel.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>b'karta grafika jew mingħajrha.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>B'karta grafika NVIDIA RTX jew AMD Radeon RX 7000/9000, LetterLoom juża l-mudell akbar Inkling 2 Mini bil-magna Strata u jikteb ittri ta' akkumpanjament saħansitra aħjar. Għall-ogħla veloċità mingħajr ħardwer tiegħek, endpoint tal-API huwa adattat (eż. OpenAI, OpenRouter, Mistral jew Ollama lokali). Il-gwida tal-konfigurazzjoni tagħraf il-ħardwer tiegħek awtomatikament u tissuġġerixxi l-preset it-tajjeb.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Lest għall-użu fi ftit minuti. Jaħdem bi 8 GB RAM biss, b'karta grafika jew mingħajrha. Il-gwida tal-konfigurazzjoni tmexxik pass pass - inklużi l-kontroll tal-ħardwer u t-tniżżil tal-mudell.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Il-mudelli lokali jitniżżlu awtomatikament (3–11 GB); imbagħad tibda l-magna fil-sidebar. Jew iddaħħal l-endpoint tal-API tiegħek.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Għal kull PC</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB spazju liberu fuq id-diska</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB spazju liberu fuq id-diska (għal Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Le. Il-mudell lokali Qwen3.5 4B jaħdem fuq kwalunkwe PC bi</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Karta grafika tagħmlu aktar mgħaġġel; b'karta grafika NVIDIA RTX jew AMD Radeon RX 7000/9000, LetterLoom juża l-mudell akbar Inkling 2 Mini. Jekk trid l-ogħla veloċità, tista' minflok tqabbad l-API tiegħek (OpenAI, OpenRouter, Ollama ...) u m'għandek bżonn l-ebda qawwa ta' komputazzjoni lokali.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Mudell tal-AI lokali jeħtieġ mill-inqas 8 GB ta' memorja u 5 GB ta' spazju liberu fuq id-diska. Inkling 2 Mini jeħtieġ ukoll karta grafika adattata u l-app separata Strata. Il-paġna AI u mudelli tiċċekkja l-PC tiegħek u turi x'jaqbel.</value>
 	</data>
 </root>

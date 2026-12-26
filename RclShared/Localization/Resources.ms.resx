@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Iklan kerja kosong.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Tiada ZIP Windows ditemui dalam keluaran llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Pilih bahasa yang digunakan untuk antara muka aplikasi.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Tiada pemacu dikesan.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Perkakasan anda memenuhi keperluan Qwen3 30B (RAM 32+ GB, storan bebas 40+ GB). Cadangan: Setempat - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B terlalu besar, tetapi Qwen2.5 14B muat (RAM 16+ GB, storan bebas 18+ GB). Cadangan: Setempat - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Model setempat kekurangan RAM atau storan bebas. Cadangan: Model API sendiri.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Disyorkan</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Setempat - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Kualiti lebih baik, lebih banyak RAM/VRAM. Disyorkan untuk perkakasan yang berkuasa.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Hasil setempat terbaik - tiada kos token - privasi</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>Cakera 40 GB - RAM 32+ GB - lebih perlahan daripada API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Pilih</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Setempat - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Lebih pantas, kurang memori. Disyorkan untuk perkakasan pertengahan.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Seperti Qwen3 setempat - tiada kos token - privasi - lebih kecil dan pantas</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Surat iringan tidak sesempurna - cakera 18 GB - RAM 16+ GB</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Setempat</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Model berjalan pada PC anda. Privasi penuh. Memerlukan perkakasan yang berkuasa.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Bawa API sendiri</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Titik akhir yang serasi dengan OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Saiz model yang mana?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Kedua-dua varian berjalan secara setempat. Lebih besar bermaksud kualiti lebih baik tetapi memerlukan lebih banyak RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Besar - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Kualiti lebih baik. Memerlukan kira-kira 40 GB storan, RAM 32+ GB.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Kecil - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Lebih pantas, kurang memori. Memerlukan kira-kira 18 GB storan, RAM 16+ GB.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Titik akhir yang serasi dengan OpenAI. Kunci disimpan secara setempat dan hanya dihantar kepada titik akhir ini.</value>
-  </data>
-  <data name="Base URL">
-    <value>URL asas</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Mesti berakhir dengan /. Contoh: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Pilihan untuk titik akhir setempat.</value>
-  </data>
-  <data name="Model name">
-    <value>Nama model</value>
   </data>
   <data name="Privacy:">
     <value>Privasi:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Muat turun boleh mencecah 20-40 GB bergantung pada model dan mungkin mengambil beberapa minit. Anda boleh terus menggunakan aplikasi sementara itu.</value>
   </data>
-  <data name="API configuration">
-    <value>Konfigurasi API</value>
-  </data>
-  <data name="(not set)">
-    <value>(belum ditetapkan)</value>
-  </data>
   <data name="Model">
     <value>Model</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Semasa persediaan, titik akhir diuji. Jika gagal, anda boleh membetulkan butirannya.</value>
   </data>
   <data name="Setup in progress...">
     <value>Persediaan sedang dijalankan...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Muat turun dan sediakan</value>
   </data>
-  <data name="Test and save">
-    <value>Uji dan simpan</value>
-  </data>
   <data name="Continue in background">
     <value>Teruskan di latar belakang</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Memuat turun model pengekodan...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Menguji titik akhir API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Titik akhir tidak dapat dicapai. Semak URL, kunci dan nama model.</value>
   </data>
   <data name="About">
     <value>Perihal</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Setempat atau API - anda tentukan</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom boleh berjalan sepenuhnya secara setempat dengan model seperti Qwen3 30B atau Qwen2.5 14B pada komputer anda sendiri - tanpa data permohonan meninggalkan peranti. Sebagai alternatif, anda boleh menyambungkan mana-mana titik akhir yang serasi dengan OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Teknologi</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>tanpa langganan, tanpa kos tersembunyi</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>VRAM 8 GB sudah memadai</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>atau tanpa GPU sekalipun</value>
   </data>
   <data name="Page navigation">
     <value>Navigasi halaman</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Sedikit perkakasan diperlukan</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Model setempat berjalan lancar dengan hanya VRAM 8 GB dan RAM 16 GB - ia juga berfungsi tanpa GPU, cuma lebih perlahan.</value>
-  </data>
   <data name="Slower">
     <value>Lebih perlahan</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>AI setempat berjalan dengan hanya</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(atau tanpa GPU sekalipun, cuma lebih perlahan) dan</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Mereka yang mempunyai RAM 32 GB dan storan bebas 20 GB boleh menggunakan Qwen3 30B yang lebih besar dan mendapat surat iringan yang lebih baik. Untuk kelajuan maksimum tanpa perkakasan sendiri, titik akhir API adalah sesuai (cth. OpenAI, OpenRouter, Azure OpenAI atau Ollama setempat). Wizard persediaan mengesan perkakasan anda secara automatik dan mencadangkan pratetap yang sesuai.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Mengapa tidak ChatGPT sahaja?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Pemasangan dan persediaan</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Sedia digunakan dalam beberapa minit. Berjalan dengan hanya VRAM 8 GB (atau tanpa GPU). Wizard persediaan memandu anda langkah demi langkah melalui konfigurasi - termasuk semakan perkakasan dan muat turun model.</value>
-  </data>
   <data name="Download and start">
     <value>Muat turun dan mulakan</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Bermula</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Disyorkan untuk PC berkuasa</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Kualiti setempat terbaik. Juga berjalan dengan VRAM 8 GB - lebih perlahan, tetapi berfungsi sepenuhnya.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Untuk perkakasan pertengahan</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Lebih pantas dan kurang membebankan. Kualiti yang baik untuk kebanyakan permohonan.</value>
   </data>
   <data name="For weaker PCs">
     <value>Untuk PC yang lebih lemah</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 teras CPU</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB ruang cakera bebas</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (untuk muat turun dan mod API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ teras CPU</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB ruang cakera bebas (untuk Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Storan setempat</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Adakah saya memerlukan kad grafik yang berkuasa?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Tidak. Model setempat berjalan lancar dengan</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Ia juga berfungsi sepenuhnya tanpa GPU khusus - cuma sepucuk surat iringan mengambil masa sedikit lebih lama. Jika anda mahukan kelajuan maksimum, anda boleh menyambungkan API sendiri (OpenAI, OpenRouter, Ollama ...) sebagai ganti dan langsung tidak memerlukan kuasa pengkomputeran setempat.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Ke manakah data saya pergi (CV, iklan kerja, surat iringan)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Port {0} sudah digunakan oleh program lain. Tutup program itu dan cuba lagi.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Titik akhir tidak menawarkan model '{0}'. Semak nama model.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Muat turun tidak lengkap ({0} daripada {1} bait). Sila cuba lagi.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Model dimuat turun.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>Cakera 20 GB - RAM 32+ GB - lebih perlahan daripada API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Surat iringan tidak sesempurna - cakera 10 GB - RAM 16+ GB</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Kualiti lebih baik. Memerlukan kira-kira 20 GB storan, RAM 32+ GB.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Lebih pantas, kurang memori. Memerlukan kira-kira 10 GB storan, RAM 16+ GB.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Muat turun boleh mencecah 10-20 GB bergantung pada model dan mungkin mengambil beberapa minit. Anda boleh terus menggunakan aplikasi sementara itu.</value>
   </data>
   <data name="Downloading model...">
     <value>Memuat turun model...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Inggeris, Rusia, Arab dan Cina Tradisional</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Empat varian persediaan</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Aplikasi desktop dan pustaka yang ditulis dalam C#, dengan WPF dan Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>cth.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Mereka yang mempunyai RAM 32 GB dan storan bebas 44 GB boleh menggunakan Qwen3 30B yang lebih besar dan mendapat surat iringan yang lebih baik. Untuk kelajuan maksimum tanpa perkakasan sendiri, titik akhir API adalah sesuai (cth. OpenAI, OpenRouter, Azure OpenAI atau Ollama setempat). Wizard persediaan mengesan perkakasan anda secara automatik dan mencadangkan pratetap yang sesuai.</value>
-  </data>
   <data name="The three setup variants">
     <value>Tiga varian persediaan</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB ruang cakera bebas</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB ruang cakera bebas (untuk Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, iklan kerja dan surat iringan disimpan dalam pangkalan data SQLite setempat pada cakera keras anda. Tiada sambungan awan, tiada pendaftaran dan tiada telemetri. Hanya jika anda menyambungkan API secara sukarela, kandungan dihantar ke titik akhir pilihan anda.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Memerlukan enjin Strata. Kira-kira 11 GB storan, VRAM 12 GB disyorkan (dari 4 GB bersama RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Pasang aplikasi Strata dahulu; ia dikesan secara automatik. Jika tidak, pilih strata-desktop.exe. Pada permulaan pertama, Strata memuat turun pakej enjinnya.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} aksara)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Fail CV</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Pengedar</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Perkakasan anda memenuhi keperluan Qwen3 30B (RAM 32+ GB, storan bebas 20+ GB). Cadangan: Setempat - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B terlalu besar, tetapi Qwen2.5 14B muat (RAM 16+ GB, storan bebas 10+ GB). Cadangan: Setempat - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Muat turun dibatalkan.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Tiada kapsyen atau kata kunci dalam fail. Nama fail sahaja tidak dicari.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} aksara)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Percubaan semula dengan penggunaan memori yang dikurangkan juga gagal: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Persediaan sudah lengkap. Anda masih boleh menambah baik:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Pengecaman sedikit kurang tepat - cakera 10 GB - RAM 16+ GB</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Satu model digunakan untuk permintaan carian serta pengecaman imej dan video.</value>
@@ -6658,9 +6490,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Nama, bintang dan tag disimpan dalam pustaka aplikasi sendiri. Aplikasi hanya memadam fail yang anda tandakan dan sahkan, dan mengalihkannya ke Tong Kitar Semula. Jika pemacu tiada Tong Kitar Semula, aplikasi bertanya sekali lagi dahulu.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Model AI setempat memerlukan sekurang-kurangnya 16 GB memori dan 10 GB ruang cakera kosong. Sesetengahnya juga memerlukan kad grafik yang sesuai dan aplikasi Strata yang berasingan. Halaman AI dan model menyemak PC anda dan menunjukkan yang sesuai.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>kira-kira 80 bahasa</value>
   </data>
@@ -6784,9 +6613,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Dalam aplikasi, klik Percubaan percuma di sebelah iklan kerja untuk mencipta surat melalui awan.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Model setempat dimuat turun secara automatik (10–20 GB); kemudian anda memulakan enjin di bar sisi. Atau anda memasukkan titik akhir API anda sendiri.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Masukkan nama, e-mel dan bandar anda di bawah Tetapan → Data peribadi untuk tandatangan. Kemudian tambah CV dan iklan kerja, dan cipta surat iringan.</value>
   </data>
@@ -6799,4 +6625,154 @@
   <data name="Some job sites, for example LinkedIn, block automatic reading. LetterLoom tells you when that happens. Open the ad in your browser, copy the text and use Paste job ad." xml:space="preserve">
     <value>Sesetengah laman kerja, contohnya LinkedIn, menyekat pembacaan automatik. LetterLoom memberitahu anda apabila ini berlaku. Buka iklan dalam pelayar anda, salin teks dan gunakan Tampal iklan kerja.</value>
   </data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Kunci tidak dapat dibaca pada PC ini. Masukkan semula.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Tiada kunci API disimpan.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Guna</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Belum ada model API disimpan. Tambah satu daripada templat.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>URL sendiri</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Tambah model API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Penyedia</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Dapatkan kunci di {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Disimpan - biarkan kosong untuk mengekalkannya</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Alih keluar kunci yang disimpan</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Uji dan muatkan model</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Simpan dan guna</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Masukkan URL yang sah (http:// atau https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Masukkan URL dan nama model.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Sambungan berfungsi. {0} model ditemui.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Sambungan berfungsi.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Pelayan menolak kunci. Semak kunci API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Pelayan tidak menyenaraikan model {0}. Pilih satu daripada senarai.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Pelayan tidak dapat dicapai. Semak URL dan sambungan internet.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Setempat - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Berjalan pada setiap PC dengan llama-server: pada kad grafik jika ada, jika tidak pada pemproses.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Tiada kos token - privasi - muat turun kecil</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Lebih perlahan daripada Strata atau API, terutamanya tanpa kad grafik</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Kad grafik anda boleh menjalankan Inkling 2 Mini dengan enjin Strata. Cadangan: Setempat - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata tidak sesuai untuk PC ini, tetapi llama-server dengan Qwen3.5 4B sesuai. Cadangan: Setempat - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Binaan CUDA untuk {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Binaan Vulkan untuk {0}: pemacu CUDA tiada atau lebih lama daripada {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Binaan Vulkan untuk {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Binaan CPU: tiada kad grafik yang sesuai ditemui.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Binaan CPU: {0} mempunyai memori grafik kurang daripada {1} GB.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Binaan CPU: tiada pemacu CUDA atau Vulkan untuk {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Memerlukan kad grafik NVIDIA RTX atau AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Memerlukan sekurang-kurangnya {0} GB memori grafik (ditemui {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Memerlukan sekurang-kurangnya {0} GB RAM (ditemui {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Memerlukan sekurang-kurangnya {0} GB ruang cakera bebas (ditemui {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Muat turun ini kira-kira {0} GB dan mungkin mengambil beberapa minit. Anda boleh terus menggunakan aplikasi sementara itu.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom boleh berjalan sepenuhnya secara setempat dengan Inkling 2 Mini atau Qwen3.5 4B pada komputer anda sendiri - tanpa data permohonan meninggalkan peranti. Sebagai alternatif, anda boleh menyambungkan mana-mana titik akhir yang serasi dengan OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>RAM 8 GB sudah memadai</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>tidak perlu kad grafik</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Model setempat berjalan pada mana-mana PC dengan RAM 8 GB - dengan kad grafik ia lebih pantas.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>dengan atau tanpa kad grafik.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Dengan kad NVIDIA RTX atau AMD Radeon RX 7000/9000, LetterLoom menggunakan Inkling 2 Mini yang lebih besar dengan enjin Strata dan menulis surat iringan yang lebih baik. Untuk kelajuan maksimum tanpa perkakasan sendiri, titik akhir API adalah sesuai (cth. OpenAI, OpenRouter, Mistral atau Ollama setempat). Wizard persediaan mengesan perkakasan anda secara automatik dan mencadangkan pratetap yang sesuai.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Sedia digunakan dalam beberapa minit. Berjalan dengan hanya RAM 8 GB, dengan atau tanpa kad grafik. Wizard persediaan memandu anda langkah demi langkah melalui konfigurasi - termasuk semakan perkakasan dan muat turun model.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Model setempat dimuat turun secara automatik (3–11 GB); kemudian anda memulakan enjin di bar sisi. Atau anda memasukkan titik akhir API anda sendiri.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Untuk setiap PC</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB ruang cakera bebas</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB ruang cakera bebas (untuk Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Tidak. Model setempat Qwen3.5 4B berjalan pada mana-mana PC dengan</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Kad grafik menjadikannya lebih pantas; dengan kad NVIDIA RTX atau AMD Radeon RX 7000/9000, LetterLoom menggunakan Inkling 2 Mini yang lebih besar. Jika anda mahukan kelajuan maksimum, anda boleh menyambungkan API sendiri (OpenAI, OpenRouter, Ollama ...) sebagai ganti dan langsung tidak memerlukan kuasa pengkomputeran setempat.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Model AI setempat memerlukan sekurang-kurangnya 8 GB memori dan 5 GB ruang cakera kosong. Inkling 2 Mini juga memerlukan kad grafik yang sesuai dan aplikasi Strata yang berasingan. Halaman AI dan model menyemak PC anda dan menunjukkan yang sesuai.</value>
+	</data>
 </root>

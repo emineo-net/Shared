@@ -1,0 +1,408 @@
+@namespace NetAi.LlmUi
+
+@* Own API models (bring your own): saved entries with provider template, URL, model and encrypted key; one is active.
+   The page stores the list (OnChanged) and switches the model to an entry (OnActivate). *@
+<div class="llm-api-list">
+    @if (_listMessage is not null)
+    {
+        <div class="alert @(_listOk ? "alert-success" : "alert-danger") py-2 small">@_listMessage</div>
+    }
+    @if (Endpoints.Count > 0)
+    {
+        <ul class="list-group mb-3">
+            @foreach (var e in Endpoints)
+            {
+                var isActive = e.Id == ActiveId;
+                var keyMissing = e.Provider.NeedsKey && e.GetKey() is null;
+                <li class="list-group-item d-flex align-items-center gap-2 flex-wrap @(isActive ? "list-group-item-primary" : "")">
+                    <i class="bi bi-cloud"></i>
+                    <div class="flex-grow-1 text-truncate">
+                        <strong>@(string.IsNullOrWhiteSpace(e.Name) ? e.Provider.Name : e.Name)</strong>
+                        <span class="text-muted small ms-1">@e.Model</span>
+                        <div class="small text-muted text-truncate">@e.BaseUrl</div>
+                        @if (keyMissing)
+                        {
+                            <div class="small text-danger">
+                                <i class="bi bi-key"></i>
+                                @(e.HasKey ? Loc["The key cannot be read on this PC. Enter it again."] : Loc["No API key saved."])
+                            </div>
+                        }
+                    </div>
+                    @if (isActive)
+                    {
+                        <span class="badge text-bg-primary">@Loc["Active"]</span>
+                    }
+                    else
+                    {
+                        <button class="btn btn-sm btn-outline-primary" disabled="@(!e.IsComplete || _probing)" @onclick="() => ActivateAsync(e)">
+                            @if (_probing && _probingId == e.Id)
+                            {
+                                <span class="spinner-border spinner-border-sm"></span>
+                            }
+                            @Loc["Use"]
+                        </button>
+                    }
+                    <button class="btn btn-sm btn-outline-secondary" title="@Loc["Edit"]" @onclick="() => Edit(e)">
+                        <i class="bi bi-pencil"></i>
+                    </button>
+                    <button class="btn btn-sm btn-outline-danger" title="@Loc["Delete"]" disabled="@isActive" @onclick="() => DeleteAsync(e)">
+                        <i class="bi bi-trash"></i>
+                    </button>
+                </li>
+            }
+        </ul>
+    }
+    else if (_draft is null)
+    {
+        <p class="text-secondary small">@Loc["No API model saved yet. Add one from a template."]</p>
+    }
+
+    @if (_draft is null)
+    {
+        <div class="d-flex gap-2 align-items-center flex-wrap">
+            <select class="form-select form-select-sm w-auto" @bind="_newProviderId">
+                @foreach (var p in ApiProviderCatalog.All)
+                {
+                    <option value="@p.Id">@(p.IsCustom ? Loc["Own URL"] : p.Name)</option>
+                }
+            </select>
+            <button class="btn btn-sm btn-primary btn-icon" @onclick="AddNew">
+                <i class="bi bi-plus-lg"></i>
+                <span>@Loc["Add API model"]</span>
+            </button>
+        </div>
+    }
+    else
+    {
+        var provider = _draft.Provider;
+        <div class="border rounded p-3">
+            <div class="row g-2">
+                <div class="col-md-5">
+                    <label class="form-label small">@Loc["Provider"]</label>
+                    <select class="form-select" value="@_draft.ProviderId" @onchange="e => ChangeProvider(e.Value?.ToString())">
+                        @foreach (var p in ApiProviderCatalog.All)
+                        {
+                            <option value="@p.Id">@(p.IsCustom ? Loc["Own URL"] : p.Name)</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-7">
+                    <label class="form-label small">@Loc["Name"]</label>
+                    <input class="form-control" value="@_draft.Name" @onchange="e => _draft.Name = e.Value?.ToString()?.Trim() ?? string.Empty"/>
+                </div>
+                <div class="col-12">
+                    <label class="form-label small">@Loc["API base URL"]</label>
+                    <input class="form-control" placeholder="https://api.example.com/v1/" value="@_draft.BaseUrl"
+                           @onchange="e => { _draft.BaseUrl = e.Value?.ToString()?.Trim() ?? string.Empty; _models = []; _status = null; }"/>
+                </div>
+                <div class="col-12">
+                    <label class="form-label small">@(provider.NeedsKey ? Loc["API key"] : Loc["API key (optional)"])</label>
+                    @if (provider.KeyUrl is { } keyUrl)
+                    {
+                        <a class="small ms-2" href="@keyUrl" target="_blank" rel="noopener">
+                            <i class="bi bi-box-arrow-up-right"></i> @Loc["Get a key at {0}", provider.Name]
+                        </a>
+                    }
+                    <input class="form-control" type="password" autocomplete="off"
+                           placeholder="@(_draft.HasKey && _draft.GetKey() is not null ? Loc["Saved - leave empty to keep it"] : "sk-...")"
+                           value="@_newKey" @onchange="e => { _newKey = e.Value?.ToString() ?? string.Empty; _status = null; }"/>
+                    @if (_draft.HasKey)
+                    {
+                        <button type="button" class="btn btn-link btn-sm p-0 text-danger" @onclick="() => { _draft.ProtectedKey = null; _newKey = string.Empty; }">
+                            @Loc["Remove saved key"]
+                        </button>
+                    }
+                    @if (!provider.NeedsKey)
+                    {
+                        <div class="form-text">@Loc["A local API (e.g. llama-server, Ollama or LM Studio on this PC) usually needs no API key."]</div>
+                    }
+                </div>
+                <div class="col-12">
+                    <label class="form-label small">@Loc["API model name"]</label>
+                    <div class="input-group">
+                        <input class="form-control" list="@_listId" placeholder="gpt-4o-mini" value="@_draft.Model"
+                               @onchange="e => { _draft.Model = e.Value?.ToString()?.Trim() ?? string.Empty; _status = null; }"/>
+                        <button class="btn btn-outline-secondary btn-icon" disabled="@_probing" @onclick="ProbeAsync">
+                            @if (_probing)
+                            {
+                                <span class="spinner-border spinner-border-sm"></span>
+                            }
+                            else
+                            {
+                                <i class="bi bi-plug"></i>
+                            }
+                            <span>@Loc["Test and load models"]</span>
+                        </button>
+                    </div>
+                    <datalist id="@_listId">
+                        @foreach (var m in _models)
+                        {
+                            <option value="@m"></option>
+                        }
+                    </datalist>
+                </div>
+            </div>
+
+            @if (_status is { } status)
+            {
+                <div class="alert @StatusClass(status) py-2 small mt-3 mb-0">@StatusText(status)</div>
+            }
+            @if (_error is not null)
+            {
+                <div class="alert alert-warning py-2 small mt-3 mb-0">@_error</div>
+            }
+
+            <div class="d-flex gap-2 justify-content-end mt-3 flex-wrap">
+                <button class="btn btn-outline-secondary" @onclick="Cancel">@Loc["Cancel"]</button>
+                <button class="btn btn-outline-primary" @onclick="() => SaveAsync(false)">@Loc["Save"]</button>
+                <button class="btn btn-primary" disabled="@_probing" @onclick="() => SaveAsync(true)">@Loc["Save and use"]</button>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private readonly string _listId = "llm-models-" + Guid.NewGuid().ToString("N");
+
+    /// <summary>The saved entries; the component changes this list and then raises <see cref="OnChanged" />.</summary>
+    [Parameter, EditorRequired] public List<ApiEndpoint> Endpoints { get; set; } = [];
+
+    [Parameter] public string? ActiveId { get; set; }
+
+    /// <summary>The list changed: the page saves its settings.</summary>
+    [Parameter] public EventCallback OnChanged { get; set; }
+
+    /// <summary>Switch the model to this (complete) entry; the page saves its settings.</summary>
+    [Parameter] public EventCallback<ApiEndpoint> OnActivate { get; set; }
+
+    /// <summary>Open the editor for a new entry right away when the list is empty (setup wizard).</summary>
+    [Parameter] public bool StartWithNewWhenEmpty { get; set; }
+
+    private string _newProviderId = ApiProviderCatalog.All[0].Id;
+    private ApiEndpoint? _draft;
+    private bool _isNew;
+    private string _newKey = string.Empty;
+    private List<string> _models = [];
+    private ApiProbeStatus? _status;
+    private string? _error;
+    private bool _probing;
+    private string? _probingId;
+    private string? _listMessage;
+    private bool _listOk;
+
+    protected override void OnInitialized()
+    {
+        if (StartWithNewWhenEmpty && Endpoints.Count == 0)
+        {
+            AddNew();
+        }
+    }
+
+    private void AddNew()
+    {
+        _listMessage = null;
+        var provider = ApiProviderCatalog.Find(_newProviderId) ?? ApiProviderCatalog.Custom;
+        _draft = ApiEndpoint.FromProvider(provider);
+        _isNew = true;
+        ResetEditor();
+    }
+
+    private void Edit(ApiEndpoint endpoint)
+    {
+        _listMessage = null;
+        _draft = endpoint.Clone();
+        _isNew = false;
+        ResetEditor();
+    }
+
+    private void ResetEditor()
+    {
+        _newKey = string.Empty;
+        _models = [];
+        _status = null;
+        _error = null;
+    }
+
+    private void Cancel()
+    {
+        _draft = null;
+        ResetEditor();
+    }
+
+    private void ChangeProvider(string? id)
+    {
+        if (_draft is null)
+        {
+            return;
+        }
+
+        var oldProvider = _draft.Provider;
+        var provider = ApiProviderCatalog.Find(id) ?? ApiProviderCatalog.Custom;
+        _draft.ProviderId = provider.Id;
+        if (!provider.IsCustom)
+        {
+            _draft.BaseUrl = provider.BaseUrl;
+        }
+
+        // Keep a name the user typed; a name that came from the old template follows the new one
+        if (string.IsNullOrWhiteSpace(_draft.Name) || _draft.Name == oldProvider.Name)
+        {
+            _draft.Name = provider.IsCustom ? string.Empty : provider.Name;
+        }
+
+        _models = [];
+        _status = null;
+    }
+
+    private string? KeyForRequest()
+    {
+        return string.IsNullOrWhiteSpace(_newKey) ? _draft?.GetKey() : _newKey.Trim();
+    }
+
+    private async Task ProbeAsync()
+    {
+        if (_draft is null)
+        {
+            return;
+        }
+
+        _error = null;
+        if (!ApiUrl.IsValid(_draft.BaseUrl))
+        {
+            _error = Loc["Enter a valid URL (http:// or https://)."];
+            return;
+        }
+
+        _probing = true;
+        try
+        {
+            var result = await ApiProbe.ProbeAsync(_draft.BaseUrl, KeyForRequest(), _draft.Model);
+            _models = result.Models.ToList();
+            _status = result.Status;
+            if (string.IsNullOrWhiteSpace(_draft.Model) && _models.Count == 1)
+            {
+                _draft.Model = _models[0];
+            }
+        }
+        finally
+        {
+            _probing = false;
+        }
+    }
+
+    private async Task SaveAsync(bool activate)
+    {
+        if (_draft is null)
+        {
+            return;
+        }
+
+        _error = null;
+        if (!ApiUrl.IsValid(_draft.BaseUrl) || string.IsNullOrWhiteSpace(_draft.Model))
+        {
+            _error = Loc["Enter the URL and the model name."];
+            return;
+        }
+
+        _draft.BaseUrl = ApiUrl.ToCanonical(_draft.BaseUrl);
+        if (string.IsNullOrWhiteSpace(_draft.Name))
+        {
+            _draft.Name = _draft.Provider.IsCustom && Uri.TryCreate(_draft.BaseUrl, UriKind.Absolute, out var uri) ? uri.Host : _draft.Provider.Name;
+        }
+
+        // Only a working entry becomes active: otherwise the editor stays open with the reason
+        if (activate)
+        {
+            await ProbeAsync();
+            if (_draft is null || _status is not ApiProbeStatus.Ok)
+            {
+                return;
+            }
+        }
+
+        if (!string.IsNullOrWhiteSpace(_newKey))
+        {
+            _draft.SetKey(_newKey);
+        }
+
+        var saved = _draft;
+        var index = Endpoints.FindIndex(e => e.Id == saved.Id);
+        if (_isNew || index < 0)
+        {
+            Endpoints.Add(saved);
+        }
+        else
+        {
+            Endpoints[index] = saved;
+        }
+
+        _draft = null;
+        ResetEditor();
+        await OnChanged.InvokeAsync();
+
+        // An edited active entry must reach the model as well
+        if (activate || saved.Id == ActiveId)
+        {
+            await OnActivate.InvokeAsync(saved);
+        }
+    }
+
+    private async Task ActivateAsync(ApiEndpoint endpoint)
+    {
+        _listMessage = null;
+        _probing = true;
+        _probingId = endpoint.Id;
+        ApiProbeResult result;
+        try
+        {
+            result = await ApiProbe.ProbeAsync(endpoint.BaseUrl, endpoint.GetKey(), endpoint.Model);
+        }
+        finally
+        {
+            _probing = false;
+            _probingId = null;
+        }
+
+        if (result.Status != ApiProbeStatus.Ok)
+        {
+            _listOk = false;
+            _listMessage = $"{endpoint.Name}: {StatusText(result.Status, endpoint.Model, result.Models.Count)}";
+            return;
+        }
+
+        await OnActivate.InvokeAsync(endpoint);
+    }
+
+    private async Task DeleteAsync(ApiEndpoint endpoint)
+    {
+        if (endpoint.Id == ActiveId)
+        {
+            return;
+        }
+
+        Endpoints.Remove(endpoint);
+        await OnChanged.InvokeAsync();
+    }
+
+    private static string StatusClass(ApiProbeStatus status) => status switch
+    {
+        ApiProbeStatus.Ok => "alert-success",
+        ApiProbeStatus.ModelNotFound => "alert-warning",
+        _ => "alert-danger"
+    };
+
+    private string StatusText(ApiProbeStatus status)
+    {
+        return StatusText(status, _draft?.Model ?? string.Empty, _models.Count);
+    }
+
+    private string StatusText(ApiProbeStatus status, string model, int modelCount) => status switch
+    {
+        ApiProbeStatus.Ok => modelCount > 0
+            ? Loc["Connection works. {0} models found.", modelCount]
+            : Loc["Connection works."],
+        ApiProbeStatus.Unauthorized => Loc["The server refused the key. Check the API key."],
+        ApiProbeStatus.ModelNotFound => Loc["The server does not list the model {0}. Pick one from the list.", model],
+        _ => Loc["The server is not reachable. Check the URL and the internet connection."]
+    };
+}

@@ -1,0 +1,13 @@
+.llm-tier-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.llm-tier-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.llm-tier-missing {
+    padding-left: 1.1rem;
+    margin-bottom: .5rem;
+}

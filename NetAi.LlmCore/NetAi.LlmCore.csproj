@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Gemeinsame LLM-Bausteine für LetterLoom und SmartMediaOrganizer: Hardware-Erkennung, Wahl der Stufe
+    (Strata / llama-server / eigene API), Wahl des llama.cpp-Builds, gepinnte Downloads, API-Einträge mit
+    verschlüsseltem Key, Strata-Kommandozeile. Ohne WPF und ohne Blazor.
+    Darf nicht von RclShared referenziert werden: die Website (Blazor WebAssembly) bindet RclShared ein.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <RootNamespace>NetAi.LlmCore</RootNamespace>
+    <AssemblyName>NetAi.LlmCore</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="llm-downloads.json" LogicalName="NetAi.LlmCore.llm-downloads.json" />
+    <EmbeddedResource Include="llm-providers.json" LogicalName="NetAi.LlmCore.llm-providers.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="NetAi.LlmCore.Tests" />
+  </ItemGroup>
+
+</Project>

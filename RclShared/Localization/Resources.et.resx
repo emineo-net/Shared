@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Töökuulutus on tühi.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-serveri väljalaskest ei leitud Windowsi ZIP-faili.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Valige rakenduse kasutajaliidese keel.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Kettaid ei tuvastatud.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Teie riistvara vastab Qwen3 30B nõuetele (32+ GB RAM-i, 40+ GB vaba salvestusruumi). Soovitus: Kohalik - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B on liiga suur, kuid Qwen2.5 14B sobib (16+ GB RAM-i, 18+ GB vaba salvestusruumi). Soovitus: Kohalik - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Kohalike mudelite jaoks napib RAM-i või vaba salvestusruumi. Soovitus: Oma API-mudel.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Soovitatav</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Kohalik - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Parem kvaliteet, rohkem RAM-i/VRAM-i. Soovitatav võimsa riistvara korral.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Parimad kohalikud tulemused - tokenikuludeta - privaatne</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB kettaruumi - 32+ GB RAM-i - aeglasem kui API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Vali</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Kohalik - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Kiirem, vähem mälu. Soovitatav keskklassi riistvara korral.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Nagu kohalik Qwen3 - tokenikuludeta - privaatne - väiksem ja kiirem</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Kaaskirjad pole päris sama head - 18 GB kettaruumi - 16+ GB RAM-i</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Kohalik</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Mudelid töötavad teie arvutis. Täielik privaatsus. Vajab võimsat riistvara.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Oma API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-ga ühilduv lõpp-punkt (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Kui suur mudel?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Mõlemad variandid töötavad kohalikult. Suurem mudel on kvaliteetsem, kuid vajab rohkem RAM-i/VRAM-i.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Suur - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Parem kvaliteet. Vajab umbes 40 GB salvestusruumi, 32+ GB RAM-i.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Väike - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Kiirem, vähem mälu. Vajab umbes 18 GB salvestusruumi, 16+ GB RAM-i.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-ga ühilduvad lõpp-punktid. Võti salvestatakse kohalikult ja saadetakse ainult sellesse lõpp-punkti.</value>
-  </data>
-  <data name="Base URL">
-    <value>Baas-URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Lõpus peab olema /. Näited: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Kohalike lõpp-punktide puhul valikuline.</value>
-  </data>
-  <data name="Model name">
-    <value>Mudeli nimi</value>
   </data>
   <data name="Privacy:">
     <value>Privaatsus:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Allalaaditav maht võib olenevalt mudelist olla 20-40 GB ja allalaadimine võib võtta mitu minutit. Rakendust saate samal ajal edasi kasutada.</value>
   </data>
-  <data name="API configuration">
-    <value>API konfiguratsioon</value>
-  </data>
-  <data name="(not set)">
-    <value>(määramata)</value>
-  </data>
   <data name="Model">
     <value>Mudel</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Seadistamise käigus testitakse lõpp-punkti. Kui test ebaõnnestub, saate andmeid parandada.</value>
   </data>
   <data name="Setup in progress...">
     <value>Seadistamine on pooleli...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Laadi alla ja seadista</value>
   </data>
-  <data name="Test and save">
-    <value>Testi ja salvesta</value>
-  </data>
   <data name="Continue in background">
     <value>Jätka taustal</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder-mudeli allalaadimine...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API lõpp-punkti testimine...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Lõpp-punkt pole kättesaadav. Kontrollige URL-i, võtit ja mudeli nime.</value>
   </data>
   <data name="About">
     <value>Teave</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Kohalik või API - teie otsustate</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom saab teie enda arvutis töötada täiesti kohalikult, kasutades näiteks mudelit Qwen3 30B või Qwen2.5 14B - kandideerimisandmed ei lahku seadmest. Soovi korral saate ühendada ka mis tahes OpenAI-ga ühilduva lõpp-punkti.</value>
   </data>
   <data name="Technology">
     <value>Tehnoloogia</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>tellimuse ja varjatud kuludeta</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>Piisab 8 GB VRAM-ist</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>või isegi ilma GPU-ta</value>
   </data>
   <data name="Page navigation">
     <value>Lehel navigeerimine</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Vajab veidi riistvara</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Kohalikud mudelid töötavad sujuvalt juba 8 GB VRAM-i ja 16 GB RAM-iga - need töötavad ka ilma GPU-ta, lihtsalt aeglasemalt.</value>
-  </data>
   <data name="Slower">
     <value>Aeglasem</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Kohaliku AI jaoks on vaja ainult</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(või saab ka ilma GPU-ta, lihtsalt aeglasemalt) ja</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kellel on 32 GB RAM-i ja 20 GB vaba salvestusruumi, saab kasutada suuremat mudelit Qwen3 30B ja saada veelgi paremaid kaaskirju. Kui soovite maksimaalset kiirust ilma oma riistvarata, sobib API lõpp-punkt (nt OpenAI, OpenRouter, Azure OpenAI või kohalik Ollama). Seadistusviisard tuvastab teie riistvara automaatselt ja soovitab õiget eelseadistust.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Miks mitte lihtsalt ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Paigaldamine ja seadistamine</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Mõne minutiga kasutusvalmis. Piisab 8 GB VRAM-ist (või saab ka ilma GPU-ta). Seadistusviisard juhendab teid samm-sammult - sealhulgas riistvara kontrollimisel ja mudeli allalaadimisel.</value>
-  </data>
   <data name="Download and start">
     <value>Allalaadimine ja käivitamine</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Alustamine</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Soovitatav võimsatele arvutitele</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Parim kohalik kvaliteet. Töötab ka 8 GB VRAM-iga - aeglasemalt, kuid täisfunktsionaalselt.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Keskklassi riistvarale</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Kiirem ja vähem nõudlik. Hea kvaliteet enamikuks kandideerimisteks.</value>
   </data>
   <data name="For weaker PCs">
     <value>Nõrgematele arvutitele</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU tuuma</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB vaba kettaruumi</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (allalaadimiseks ja API-režiimi jaoks)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU tuuma</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB vaba kettaruumi (Qwen3 30B jaoks)</value>
   </data>
   <data name="Local storage">
     <value>Kohalik salvestamine</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Kas mul on vaja võimsat graafikakaarti?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Ei. Kohalike mudelite sujuvaks tööks on vaja ainult</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Need töötavad ka täiesti ilma eraldi GPU-ta - siis võtab kaaskirja koostamine veidi kauem. Kui soovite maksimaalset kiirust, saate selle asemel ühendada oma API (OpenAI, OpenRouter, Ollama ...) ega vaja üldse kohalikku arvutusvõimsust.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Kuhu minu andmed lähevad (CV, töökuulutus, kaaskiri)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Porti {0} kasutab juba mõni teine programm. Sulgege see ja proovige uuesti.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Lõpp-punktis pole mudelit '{0}'. Kontrollige mudeli nime.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Allalaadimine on poolik ({0} baiti {1} baidist). Proovige uuesti.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Mudel on alla laaditud.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB kettaruumi - 32+ GB RAM-i - aeglasem kui API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Kaaskirjad pole päris sama head - 10 GB kettaruumi - 16+ GB RAM-i</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Parem kvaliteet. Vajab umbes 20 GB salvestusruumi, 32+ GB RAM-i.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Kiirem, vähem mälu. Vajab umbes 10 GB salvestusruumi, 16+ GB RAM-i.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Allalaaditav maht võib olenevalt mudelist olla 10-20 GB ja allalaadimine võib võtta mitu minutit. Rakendust saate samal ajal edasi kasutada.</value>
   </data>
   <data name="Downloading model...">
     <value>Mudeli allalaadimine...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>inglise, vene, araabia ja traditsiooniline hiina</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Neli seadistusvarianti</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>C#-is kirjutatud töölauarakendused ja teegid, WPF-i ja Blazoriga.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>nt</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kellel on 32 GB RAM-i ja 44 GB vaba salvestusruumi, saab kasutada suuremat mudelit Qwen3 30B ja saada veelgi paremaid kaaskirju. Kui soovite maksimaalset kiirust ilma oma riistvarata, sobib API lõpp-punkt (nt OpenAI, OpenRouter, Azure OpenAI või kohalik Ollama). Seadistusviisard tuvastab teie riistvara automaatselt ja soovitab õiget eelseadistust.</value>
-  </data>
   <data name="The three setup variants">
     <value>Kolm seadistusvarianti</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB vaba kettaruumi</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB vaba kettaruumi (Qwen3 30B jaoks)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, töökuulutused ja kaaskirjad salvestatakse teie kõvakettal kohalikku SQLite'i andmebaasi. Pilveühendust, registreerimist ega telemeetriat pole. Ainult siis, kui ühendate vabatahtlikult API, saadetakse sisu teie valitud lõpp-punkti.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Vajab Strata mootorit. Umbes 11 GB salvestusruumi, soovitatavalt 12 GB VRAM-i (alates 4 GB koos RAM-iga).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Paigaldage kõigepealt Strata rakendus; see tuvastatakse automaatselt. Muul juhul valige strata-desktop.exe. Esimesel käivitamisel laadib Strata alla oma mootoripaketi.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} märki)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV-failid</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Levitaja</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Teie riistvara vastab Qwen3 30B nõuetele (32+ GB RAM-i, 20+ GB vaba salvestusruumi). Soovitus: Kohalik - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B on liiga suur, kuid Qwen2.5 14B sobib (16+ GB RAM-i, 10+ GB vaba salvestusruumi). Soovitus: Kohalik - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Allalaadimine katkestati.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Failis pole pealdist ega märksõnu. Ainult failinime järgi ei otsita.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} märki)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Ka vähendatud mälukasutusega korduskatse ebaõnnestus: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Seadistus on lõpetatud. Soovi korral saate veel täiustada:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Veidi ebatäpsem tuvastamine - 10 GB kettaruumi - 16+ GB RAM-i</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Nii otsingupäringute kui ka piltide ja videote tuvastamise jaoks kasutatakse ühte mudelit.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Nimed, tärnid ja sildid hoitakse rakenduse enda teegis. Rakendus kustutab ainult failid, mille olete märkinud ja kinnitanud, ning viib need prügikasti. Kui kettal prügikasti pole, küsib see enne uuesti.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Kohalik AI mudel vajab vähemalt 16 GB mälu ja 10 GB vaba kettaruumi. Mõned vajavad ka sobivat graafikakaarti ja eraldi rakendust Strata. Leht AI ja mudelid kontrollib teie arvutit ja näitab, mis sobib.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>umbes 80 keelt</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Klõpsake rakenduses töökuulutuse kõrval Tasuta proov, et luua kiri pilve kaudu.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Kohalikud mudelid laaditakse alla automaatselt (10–20 GB); seejärel käivitate külgribal mootori. Või sisestate oma API lõpp-punkti.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Sisestage allkirja jaoks oma nimi, e-post ja linn jaotises Sätted → Isikuandmed. Seejärel lisage CV ja töökuulutus ning koostage kaaskiri.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Otsige oma postkastist meie e-kirja litsentsivõtmega.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Võtit ei saa selles arvutis lugeda. Sisestage see uuesti.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>API-võtit pole salvestatud.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Kasuta</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>API-mudelit pole veel salvestatud. Lisage üks mallist.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Oma URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Lisa API-mudel</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Pakkuja</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Võtme saate aadressilt {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Salvestatud - jätke tühjaks, et see alles jätta</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Eemalda salvestatud võti</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Testi ja laadi mudelid</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Salvesta ja kasuta</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Sisestage kehtiv URL (http:// või https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Sisestage URL ja mudeli nimi.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Ühendus töötab. Leitud mudeleid: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Ühendus töötab.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Server lükkas võtme tagasi. Kontrollige API-võtit.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Server ei loetle mudelit {0}. Valige üks loendist.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Server pole kättesaadav. Kontrollige URL-i ja internetiühendust.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Kohalik - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Töötab igas arvutis, kus on llama-server: graafikakaardil, kui see on olemas, muidu protsessoril.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Tokenikuludeta - privaatne - väike allalaadimine</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Aeglasem kui Strata või API, eriti ilma graafikakaardita</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Teie graafikakaart käitab Inkling 2 Mini mudelit Strata mootoriga. Soovitus: Kohalik - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata ei sobi sellele arvutile, kuid llama-server mudeliga Qwen3.5 4B sobib. Soovitus: Kohalik - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA-versioon {0} jaoks.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan-versioon {0} jaoks: CUDA-draiver puudub või on vanem kui {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan-versioon {0} jaoks.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU-versioon: sobivat graafikakaarti ei leitud.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU-versioon: kaardil {0} on vähem kui {1} GB graafikamälu.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU-versioon: {0} jaoks pole CUDA- ega Vulkan-draiverit.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Vajab graafikakaarti NVIDIA RTX või AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Vajab vähemalt {0} GB graafikamälu (leitud {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Vajab vähemalt {0} GB RAM-i (leitud {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Vajab vähemalt {0} GB vaba kettaruumi (leitud {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Allalaadimise maht on umbes {0} GB ja see võib võtta mitu minutit. Rakendust saate samal ajal edasi kasutada.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom saab teie enda arvutis töötada täiesti kohalikult mudeliga Inkling 2 Mini või Qwen3.5 4B - kandideerimisandmed ei lahku seadmest. Soovi korral saate ühendada ka mis tahes OpenAI-ga ühilduva lõpp-punkti.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Piisab 8 GB RAM-ist</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>graafikakaarti pole vaja</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Kohalik mudel töötab igas arvutis, kus on 8 GB RAM-i - graafikakaardiga on see kiirem.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>graafikakaardiga või ilma.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX või AMD Radeon RX 7000/9000 graafikakaardiga kasutab LetterLoom suuremat mudelit Inkling 2 Mini koos Strata mootoriga ja kirjutab veelgi paremaid kaaskirju. Kui soovite maksimaalset kiirust ilma oma riistvarata, sobib API lõpp-punkt (nt OpenAI, OpenRouter, Mistral või kohalik Ollama). Seadistusviisard tuvastab teie riistvara automaatselt ja soovitab õiget eelseadistust.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Mõne minutiga kasutusvalmis. Piisab 8 GB RAM-ist, graafikakaardiga või ilma. Seadistusviisard juhendab teid samm-sammult - sealhulgas riistvara kontrollimisel ja mudeli allalaadimisel.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Kohalikud mudelid laaditakse alla automaatselt (3–11 GB); seejärel käivitate külgribal mootori. Või sisestate oma API lõpp-punkti.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Igale arvutile</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB vaba kettaruumi</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB vaba kettaruumi (Inkling 2 Mini jaoks)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Ei. Kohalik mudel Qwen3.5 4B töötab igas arvutis, kus on</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Graafikakaart teeb selle kiiremaks; NVIDIA RTX või AMD Radeon RX 7000/9000 graafikakaardiga kasutab LetterLoom suuremat mudelit Inkling 2 Mini. Kui soovite maksimaalset kiirust, saate selle asemel ühendada oma API (OpenAI, OpenRouter, Ollama ...) ega vaja üldse kohalikku arvutusvõimsust.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Kohalik AI mudel vajab vähemalt 8 GB mälu ja 5 GB vaba kettaruumi. Inkling 2 Mini vajab ka sobivat graafikakaarti ja eraldi rakendust Strata. Leht AI ja mudelid kontrollib teie arvutit ja näitab, mis sobib.</value>
 	</data>
 </root>

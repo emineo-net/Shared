@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>İş ilanı boş.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server sürümünde Windows ZIP dosyası bulunamadı.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Uygulama arayüzünde kullanılacak dili seçin.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Sürücü algılanmadı.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Donanımınız Qwen3 30B gereksinimlerini karşılıyor (32+ GB RAM, 40+ GB boş depolama alanı). Öneri: Yerel - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B çok büyük, ancak Qwen2.5 14B uygun (16+ GB RAM, 18+ GB boş depolama alanı). Öneri: Yerel - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Yerel modeller için RAM veya boş depolama alanı yetersiz. Öneri: Kendi API modeliniz.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Önerilen</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Yerel - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Daha iyi kalite, daha fazla RAM/VRAM. Güçlü donanımlar için önerilir.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>En iyi yerel sonuçlar - token maliyeti yok - gizlilik</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB disk - 32+ GB RAM - API'den daha yavaş</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Seç</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Yerel - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Daha hızlı, daha az bellek. Orta seviye donanımlar için önerilir.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Yerel Qwen3 gibi - token maliyeti yok - gizlilik - daha küçük ve daha hızlı</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Ön yazılar o kadar kusursuz değil - 18 GB disk - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Yerel</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Modeller bilgisayarınızda çalışır. Tam gizlilik. Güçlü donanım gerektirir.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Kendi API'nizi kullanın</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI uyumlu uç nokta (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Hangi model boyutu?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Her iki seçenek de yerel olarak çalışır. Daha büyük olan daha iyi kalite sunar ancak daha fazla RAM/VRAM gerektirir.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Büyük - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Daha iyi kalite. Yaklaşık 40 GB depolama alanı ve 32+ GB RAM gerektirir.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Küçük - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Daha hızlı, daha az bellek. Yaklaşık 18 GB depolama alanı ve 16+ GB RAM gerektirir.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI uyumlu uç noktalar. Anahtar yerel olarak saklanır ve yalnızca bu uç noktaya gönderilir.</value>
-  </data>
-  <data name="Base URL">
-    <value>Temel URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>/ ile bitmelidir. Örnekler: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Yerel uç noktalar için isteğe bağlıdır.</value>
-  </data>
-  <data name="Model name">
-    <value>Model adı</value>
   </data>
   <data name="Privacy:">
     <value>Gizlilik:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>İndirme boyutu modele göre 20-40 GB olabilir ve işlem birkaç dakika sürebilir. Bu sırada uygulamayı kullanmaya devam edebilirsiniz.</value>
   </data>
-  <data name="API configuration">
-    <value>API yapılandırması</value>
-  </data>
-  <data name="(not set)">
-    <value>(ayarlanmadı)</value>
-  </data>
   <data name="Model">
     <value>Model</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Kurulum sırasında uç nokta test edilir. Test başarısız olursa bilgileri düzeltebilirsiniz.</value>
   </data>
   <data name="Setup in progress...">
     <value>Kurulum sürüyor...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>İndir ve kur</value>
   </data>
-  <data name="Test and save">
-    <value>Test et ve kaydet</value>
-  </data>
   <data name="Continue in background">
     <value>Arka planda devam et</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder modeli indiriliyor...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API uç noktası test ediliyor...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Uç noktaya ulaşılamıyor. URL'yi, anahtarı ve model adını kontrol edin.</value>
   </data>
   <data name="About">
     <value>Hakkında</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Yerel veya API - karar sizin</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom, Qwen3 30B veya Qwen2.5 14B gibi modellerle tamamen kendi bilgisayarınızda, yerel olarak çalışabilir - başvuru verileri cihazınızdan çıkmaz. Alternatif olarak OpenAI uyumlu herhangi bir uç noktayı bağlayabilirsiniz.</value>
   </data>
   <data name="Technology">
     <value>Teknoloji</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>abonelik yok, gizli maliyet yok</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM yeterli</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>hatta GPU olmadan da olur</value>
   </data>
   <data name="Page navigation">
     <value>Sayfa gezintisi</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Belirli bir donanım gerekli</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Yerel modeller yalnızca 8 GB VRAM ve 16 GB RAM ile akıcı çalışır - GPU olmadan da çalışır, yalnızca daha yavaştır.</value>
-  </data>
   <data name="Slower">
     <value>Daha yavaş</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Yerel yapay zekâ için şu kadarı yeterlidir:</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(GPU olmadan da çalışır, yalnızca daha yavaş) ve</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM ve 20 GB boş depolama alanı olanlar daha büyük olan Qwen3 30B modelini kullanıp daha da iyi ön yazılar alabilir. Kendi donanımınız olmadan en yüksek hız için bir API uç noktası uygundur (ör. OpenAI, OpenRouter, Azure OpenAI veya yerel bir Ollama). Kurulum sihirbazı donanımınızı otomatik olarak algılar ve doğru ön ayarı önerir.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Neden sadece ChatGPT değil?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Yükleme ve kurulum</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Birkaç dakikada kullanıma hazır. Yalnızca 8 GB VRAM ile (veya GPU olmadan) çalışır. Kurulum sihirbazı, donanım denetimi ve model indirme dahil olmak üzere yapılandırmada size adım adım yol gösterir.</value>
-  </data>
   <data name="Download and start">
     <value>İndirin ve başlatın</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Başlayın</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Güçlü bilgisayarlar için önerilir</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>En iyi yerel kalite. 8 GB VRAM ile de çalışır - daha yavaş, ancak tüm işlevleriyle.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Orta seviye donanımlar için</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Daha hızlı ve daha az kaynak kullanır. Çoğu başvuru için iyi kalite.</value>
   </data>
   <data name="For weaker PCs">
     <value>Daha zayıf bilgisayarlar için</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU çekirdeği</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB boş disk alanı</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>İnternet (indirme ve API modu için)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU çekirdeği</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB boş disk alanı (Qwen3 30B için)</value>
   </data>
   <data name="Local storage">
     <value>Yerel depolama</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Güçlü bir ekran kartına ihtiyacım var mı?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Hayır. Yerel modellerin akıcı çalışması için şu kadarı yeterlidir:</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Ayrı bir GPU olmadan da çalışır - bu durumda bir ön yazı biraz daha uzun sürer. En yüksek hızı istiyorsanız bunun yerine kendi API'nizi (OpenAI, OpenRouter, Ollama ...) bağlayabilirsiniz; o zaman yerel işlem gücüne hiç ihtiyacınız olmaz.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Verilerim (CV, iş ilanı, ön yazı) nereye gidiyor?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>{0} numaralı bağlantı noktası başka bir program tarafından kullanılıyor. O programı kapatıp yeniden deneyin.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Uç nokta '{0}' modelini sunmuyor. Model adını kontrol edin.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>İndirme tamamlanmadı ({0}/{1} bayt). Lütfen yeniden deneyin.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Model indirildi.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB disk - 32+ GB RAM - API'den daha yavaş</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Ön yazılar o kadar kusursuz değil - 10 GB disk - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Daha iyi kalite. Yaklaşık 20 GB depolama alanı ve 32+ GB RAM gerektirir.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Daha hızlı, daha az bellek. Yaklaşık 10 GB depolama alanı ve 16+ GB RAM gerektirir.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>İndirme boyutu modele göre 10-20 GB olabilir ve işlem birkaç dakika sürebilir. Bu sırada uygulamayı kullanmaya devam edebilirsiniz.</value>
   </data>
   <data name="Downloading model...">
     <value>Model indiriliyor...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>İngilizce, Rusça, Arapça ve Geleneksel Çince</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Dört kurulum seçeneği</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>C# ile yazılmış, WPF ve Blazor kullanan masaüstü uygulamaları ve kitaplıklar.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>ör.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>32 GB RAM ve 44 GB boş depolama alanı olanlar daha büyük olan Qwen3 30B modelini kullanıp daha da iyi ön yazılar alabilir. Kendi donanımınız olmadan en yüksek hız için bir API uç noktası uygundur (ör. OpenAI, OpenRouter, Azure OpenAI veya yerel bir Ollama). Kurulum sihirbazı donanımınızı otomatik olarak algılar ve doğru ön ayarı önerir.</value>
-  </data>
   <data name="The three setup variants">
     <value>Üç kurulum seçeneği</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB boş disk alanı</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB boş disk alanı (Qwen3 30B için)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, iş ilanları ve ön yazılar sabit diskinizdeki yerel bir SQLite veritabanında saklanır. Bulut bağlantısı, kayıt ve telemetri yoktur. İçerikler yalnızca kendi isteğinizle bir API bağlarsanız seçtiğiniz uç noktaya gönderilir.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Strata motoru gerektirir. Yaklaşık 11 GB depolama alanı, 12 GB VRAM önerilir (RAM desteğiyle 4 GB'tan itibaren).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Önce Strata uygulamasını yükleyin; otomatik olarak algılanır. Aksi takdirde strata-desktop.exe dosyasını seçin. Strata ilk başlatmada motor paketini indirir.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} karakter)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV dosyaları</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Dağıtımcı</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Donanımınız Qwen3 30B gereksinimlerini karşılıyor (32+ GB RAM, 20+ GB boş depolama alanı). Öneri: Yerel - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B çok büyük, ancak Qwen2.5 14B uygun (16+ GB RAM, 10+ GB boş depolama alanı). Öneri: Yerel - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>İndirme iptal edildi.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Dosyada resim yazısı veya anahtar sözcük yok. Yalnızca dosya adıyla arama yapılmaz.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} karakter)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Azaltılmış bellek kullanımıyla yapılan yeni deneme de başarısız oldu: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Kurulum tamamlandı. Şunları da iyileştirebilirsiniz:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Biraz daha az hassas tanıma - 10 GB disk - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Arama istekleri ile resim ve video tanıma için tek bir model kullanılır.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Adlar, yıldızlar ve etiketler uygulamanın kendi kitaplığında tutulur. Uygulama yalnızca işaretleyip onayladığınız dosyaları siler ve bunları Geri Dönüşüm Kutusu'na taşır. Bir sürücüde Geri Dönüşüm Kutusu yoksa önce yeniden sorar.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Yerel bir yapay zekâ modeli en az 16 GB bellek ve 10 GB boş disk alanı gerektirir. Bazıları ayrıca uygun bir ekran kartı ve ayrı Strata uygulamasını gerektirir. Yapay zekâ ve modeller sayfası bilgisayarınızı denetler ve neyin uygun olduğunu gösterir.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>yaklaşık 80 dil</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Uygulamada, bulut üzerinden mektup oluşturmak için bir iş ilanının yanındaki Ücretsiz deneme'ye tıklayın.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Yerel modeller otomatik olarak indirilir (10–20 GB); ardından kenar çubuğunda motoru başlatırsınız. Ya da kendi API uç noktanızı girersiniz.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>İmza için adınızı, e-postanızı ve şehrinizi Ayarlar → Kişisel veriler altında girin. Ardından CV'nizi ve bir iş ilanını ekleyip ön yazıyı oluşturun.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Bizden gelen, lisans anahtarınızı içeren e-posta için gelen kutunuzu kontrol edin.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Anahtar bu bilgisayarda okunamıyor. Lütfen yeniden girin.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Kayıtlı API anahtarı yok.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Kullan</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Henüz kayıtlı API modeli yok. Bir şablondan ekleyin.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Özel URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API modeli ekle</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Sağlayıcı</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Anahtarı şuradan alın: {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Kayıtlı - korumak için boş bırakın</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Kayıtlı anahtarı kaldır</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Test et ve modelleri yükle</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Kaydet ve kullan</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Geçerli bir URL girin (http:// veya https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>URL'yi ve model adını girin.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Bağlantı çalışıyor. {0} model bulundu.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Bağlantı çalışıyor.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Sunucu anahtarı reddetti. API anahtarını kontrol edin.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Sunucu {0} modelini listelemiyor. Listeden bir model seçin.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Sunucuya ulaşılamıyor. URL'yi ve internet bağlantısını kontrol edin.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Yerel - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>llama-server ile her bilgisayarda çalışır: varsa ekran kartında, yoksa işlemcide.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Token maliyeti yok - gizlilik - küçük indirme</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Strata'dan veya bir API'den daha yavaş, özellikle ekran kartı olmadan</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Ekran kartınız Inkling 2 Mini'yi Strata motoruyla çalıştırabilir. Öneri: Yerel - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata bu bilgisayara uygun değil, ancak Qwen3.5 4B ile llama-server uygun. Öneri: Yerel - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>{0} için CUDA derlemesi.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>{0} için Vulkan derlemesi: CUDA sürücüsü yok veya {1} sürümünden eski.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>{0} için Vulkan derlemesi.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU derlemesi: uygun ekran kartı bulunamadı.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU derlemesi: {0} için ekran kartı belleği yetersiz (en az {1} GB gerekir).</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU derlemesi: {0} için CUDA veya Vulkan sürücüsü yok.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX veya AMD Radeon RX 7000/9000 ekran kartı gerekir.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>En az {0} GB ekran kartı belleği gerekir (bulunan: {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>En az {0} GB RAM gerekir (bulunan: {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>En az {0} GB boş disk alanı gerekir (bulunan: {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>İndirme boyutu yaklaşık {0} GB ve birkaç dakika sürebilir. Bu sırada uygulamayı kullanmaya devam edebilirsiniz.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom, Inkling 2 Mini veya Qwen3.5 4B ile tamamen kendi bilgisayarınızda, yerel olarak çalışabilir - başvuru verileri cihazınızdan çıkmaz. Alternatif olarak OpenAI uyumlu herhangi bir uç noktayı bağlayabilirsiniz.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM yeterli</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>ekran kartı gerekmez</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Yerel model 8 GB RAM'e sahip her bilgisayarda çalışır - ekran kartıyla daha hızlıdır.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>ekran kartıyla ya da ekran kartı olmadan.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX veya AMD Radeon RX 7000/9000 kartla LetterLoom, Strata motoruyla daha büyük olan Inkling 2 Mini modelini kullanır ve daha da iyi ön yazılar yazar. Kendi donanımınız olmadan en yüksek hız için bir API uç noktası uygundur (ör. OpenAI, OpenRouter, Mistral veya yerel bir Ollama). Kurulum sihirbazı donanımınızı otomatik olarak algılar ve doğru ön ayarı önerir.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Birkaç dakikada kullanıma hazır. Ekran kartıyla ya da ekran kartı olmadan, yalnızca 8 GB RAM ile çalışır. Kurulum sihirbazı, donanım denetimi ve model indirme dahil olmak üzere yapılandırmada size adım adım yol gösterir.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Yerel modeller otomatik olarak indirilir (3–11 GB); ardından kenar çubuğunda motoru başlatırsınız. Ya da kendi API uç noktanızı girersiniz.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Her bilgisayar için</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB boş disk alanı</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB boş disk alanı (Inkling 2 Mini için)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Hayır. Yerel model Qwen3.5 4B her bilgisayarda çalışır; gereken tek şey:</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Ekran kartı onu hızlandırır; NVIDIA RTX veya AMD Radeon RX 7000/9000 kartla LetterLoom daha büyük olan Inkling 2 Mini'yi kullanır. En yüksek hızı istiyorsanız bunun yerine kendi API'nizi (OpenAI, OpenRouter, Ollama ...) bağlayabilirsiniz; o zaman yerel işlem gücüne hiç ihtiyacınız olmaz.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Yerel bir yapay zekâ modeli en az 8 GB bellek ve 5 GB boş disk alanı gerektirir. Inkling 2 Mini ayrıca uygun bir ekran kartı ve ayrı Strata uygulamasını gerektirir. Yapay zekâ ve modeller sayfası bilgisayarınızı denetler ve neyin uygun olduğunu gösterir.</value>
 	</data>
 </root>

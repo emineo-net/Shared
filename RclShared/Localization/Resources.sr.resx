@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Оглас је празан.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>У издању llama-server није пронађен Windows ZIP.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Изаберите језик интерфејса апликације.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Није откривен ниједан диск.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Ваш хардвер испуњава захтеве за Qwen3 30B (32+ GB RAM, 40+ GB слободног простора). Препорука: локално - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B је превелик, али Qwen2.5 14B одговара (16+ GB RAM, 18+ GB слободног простора). Препорука: локално - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>За локалне моделе нема довољно RAM меморије или слободног простора. Препорука: сопствени API модел.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Препоручено</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Локално - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Бољи квалитет, више RAM/VRAM меморије. Препоручено за јак хардвер.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Најбољи локални резултати - без трошкова токена - приватност</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB на диску - 32+ GB RAM - спорије од API-ја</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Изабери</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Локално - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Брже, мање меморије. Препоручено за хардвер средње класе.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Као локални Qwen3 - без трошкова токена - приватност - мањи и бржи</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Пропратна писма нису баш тако савршена - 18 GB на диску - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Локално</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Модели раде на вашем рачунару. Потпуна приватност. Потребан је јак хардвер.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Сопствени API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Приступна тачка компатибилна са OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Која величина модела?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Обе варијанте раде локално. Већи модел значи бољи квалитет, али захтева више RAM/VRAM меморије.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Велики - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Бољи квалитет. Потребно око 40 GB простора, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Мали - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Брже, мање меморије. Потребно око 18 GB простора, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Приступне тачке компатибилне са OpenAI. Кључ се чува локално и шаље само на ту приступну тачку.</value>
-  </data>
-  <data name="Base URL">
-    <value>Основна URL адреса</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Мора да се завршава са /. Примери: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Опционо за локалне приступне тачке.</value>
-  </data>
-  <data name="Model name">
-    <value>Назив модела</value>
   </data>
   <data name="Privacy:">
     <value>Приватност:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Преузимање може бити 20-40 GB, зависно од модела, и трајати неколико минута. У међувремену можете наставити да користите апликацију.</value>
   </data>
-  <data name="API configuration">
-    <value>Конфигурација API-ја</value>
-  </data>
-  <data name="(not set)">
-    <value>(није постављено)</value>
-  </data>
   <data name="Model">
     <value>Модел</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Током подешавања приступна тачка се тестира. Ако тест не успе, можете исправити податке.</value>
   </data>
   <data name="Setup in progress...">
     <value>Подешавање је у току...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Преузми и подеси</value>
   </data>
-  <data name="Test and save">
-    <value>Тестирај и сачувај</value>
-  </data>
   <data name="Continue in background">
     <value>Настави у позадини</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Преузимање coder модела...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Тестирање API приступне тачке...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Приступна тачка није доступна. Проверите URL, кључ и назив модела.</value>
   </data>
   <data name="About">
     <value>О апликацији</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Локално или API - ви одлучујете</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom може да ради потпуно локално са моделима као што су Qwen3 30B или Qwen2.5 14B на вашем рачунару - а да подаци из пријаве не напусте уређај. Можете и повезати било коју приступну тачку компатибилну са OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Технологија</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>без претплате, без скривених трошкова</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM је довољно</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>или чак без GPU-а</value>
   </data>
   <data name="Page navigation">
     <value>Навигација по страници</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Потребан је одређени хардвер</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Локални модели раде без проблема са само 8 GB VRAM и 16 GB RAM - раде и без GPU-а, само спорије.</value>
-  </data>
   <data name="Slower">
     <value>Спорије</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Локални AI ради са само</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(или чак без GPU-а, само спорије) и</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Они са 32 GB RAM и 20 GB слободног простора могу користити већи Qwen3 30B и добити још боља пропратна писма. За максималну брзину без сопственог хардвера погодна је API приступна тачка (нпр. OpenAI, OpenRouter, Azure OpenAI или локални Ollama). Чаробњак за подешавање аутоматски открива ваш хардвер и предлаже одговарајуће поставке.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Зашто не једноставно ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Инсталација и подешавање</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Спремно за коришћење за неколико минута. Ради са само 8 GB VRAM (или без GPU-а). Чаробњак за подешавање води вас корак по корак кроз конфигурацију - укључујући проверу хардвера и преузимање модела.</value>
-  </data>
   <data name="Download and start">
     <value>Преузмите и покрените</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Почните</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Препоручено за јаке рачунаре</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Најбољи локални квалитет. Ради и са 8 GB VRAM - спорије, али потпуно функционално.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>За хардвер средње класе</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Брже и мање захтевно. Добар квалитет за већину пријава.</value>
   </data>
   <data name="For weaker PCs">
     <value>За слабије рачунаре</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU језгра</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB слободног простора на диску</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Интернет (за преузимање и API режим)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU језгара</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB слободног простора на диску (за Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Локално складиштење</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Да ли ми треба јака графичка картица?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Не. Локални модели раде без проблема са</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Раде и сасвим без посебне графичке картице - тада прављење пропратног писма траје нешто дуже. Ако желите максималну брзину, уместо тога можете повезати свој API (OpenAI, OpenRouter, Ollama ...) и уопште вам не треба локална рачунарска снага.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Где иду моји подаци (CV, оглас, пропратно писмо)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Порт {0} већ користи други програм. Затворите га и покушајте поново.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Приступна тачка не нуди модел '{0}'. Проверите назив модела.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Преузимање није потпуно ({0} од {1} бајтова). Покушајте поново.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Модел је преузет.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB на диску - 32+ GB RAM - спорије од API-ја</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Пропратна писма нису баш тако савршена - 10 GB на диску - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Бољи квалитет. Потребно око 20 GB простора, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Брже, мање меморије. Потребно око 10 GB простора, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Преузимање може бити 10-20 GB, зависно од модела, и трајати неколико минута. У међувремену можете наставити да користите апликацију.</value>
   </data>
   <data name="Downloading model...">
     <value>Преузимање модела...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>енглески, руски, арапски и традиционални кинески</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Четири варијанте подешавања</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Апликације за рачунар и библиотеке написане у C#, уз WPF и Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>нпр.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Они са 32 GB RAM и 44 GB слободног простора могу користити већи Qwen3 30B и добити још боља пропратна писма. За максималну брзину без сопственог хардвера погодна је API приступна тачка (нпр. OpenAI, OpenRouter, Azure OpenAI или локални Ollama). Чаробњак за подешавање аутоматски открива ваш хардвер и предлаже одговарајуће поставке.</value>
-  </data>
   <data name="The three setup variants">
     <value>Три варијанте подешавања</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB слободног простора на диску</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB слободног простора на диску (за Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, огласи и пропратна писма чувају се у локалној SQLite бази на вашем чврстом диску. Нема везе са облаком, регистрације ни телеметрије. Само ако добровољно повежете API, садржај се шаље на приступну тачку по вашем избору.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Захтева Strata механизам. Око 11 GB простора, препоручено 12 GB VRAM (од 4 GB уз RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Прво инсталирајте апликацију Strata; она се аутоматски открива. У супротном изаберите strata-desktop.exe. При првом покретању Strata преузима свој пакет механизма.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>(знакова: {0})</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV датотеке</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Дистрибутер</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Ваш хардвер испуњава захтеве за Qwen3 30B (32+ GB RAM, 20+ GB слободног простора). Препорука: локално - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B је превелик, али Qwen2.5 14B одговара (16+ GB RAM, 10+ GB слободног простора). Препорука: локално - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Преузимање је отказано.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>У датотеци нема натписа ни кључних речи. Сам назив датотеке се не претражује.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>(знакова: {0})</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Поновни покушај са мањом потрошњом меморије такође није успео: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Подешавање је довршено. Још можете побољшати:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Нешто мање прецизно препознавање - 10 GB на диску - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Један модел се користи за захтеве за претрагу и за препознавање слика и видео снимака.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Имена, звездице и ознаке чувају се у сопственој библиотеци апликације. Она брише само датотеке које сте означили и потврдили и премешта их у канту за отпатке. Ако диск нема канту, прво поново пита.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Локалном AI моделу потребно је најмање 16 GB меморије и 10 GB слободног простора на диску. Неким моделима потребна је и одговарајућа графичка картица и засебна апликација Strata. Страница AI и модели проверава ваш рачунар и приказује шта одговара.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>око 80 језика</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>У апликацији кликните Бесплатна проба поред огласа да бисте направили писмо преко облака.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Локални модели се преузимају аутоматски (10–20 GB); затим покрећете мотор у бочној траци. Или уносите сопствену API крајњу тачку.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Унесите име, е-пошту и град у Поставке → Лични подаци за потпис. Затим додајте CV и оглас и направите пропратно писмо.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Потражите у пријемном сандучету имејл од нас са својим лиценцним кључем.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Кључ не може да се прочита на овом рачунару. Унесите га поново.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Није сачуван ниједан API кључ.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Користи</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Још није сачуван ниједан API модел. Додајте га из шаблона.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Сопствени URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Додај API модел</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Добављач</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Кључ можете добити на {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Сачуван - оставите празно да бисте га задржали</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Уклони сачувани кључ</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Тестирај и учитај моделе</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Сачувај и користи</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Унесите важећи URL (http:// или https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Унесите URL и назив модела.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Веза ради. Пронађени модели: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Веза ради.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Сервер је одбио кључ. Проверите API кључ.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Сервер не наводи модел {0}. Изаберите један са листе.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Сервер није доступан. Проверите URL и интернет везу.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Локално - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Ради на сваком рачунару уз llama-server: на графичкој картици ако постоји, иначе на процесору.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Без трошкова токена - приватност - мало преузимање</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Спорији од Strata или API-ја, нарочито без графичке картице</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Ваша графичка картица покреће Inkling 2 Mini уз Strata механизам. Препорука: Локално - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata не одговара овом рачунару, али llama-server са Qwen3.5 4B одговара. Препорука: Локално - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA верзија за {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan верзија за {0}: CUDA драјвер недостаје или је старији од {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan верзија за {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU верзија: није пронађена одговарајућа графичка картица.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU верзија: {0} има мање од {1} GB графичке меморије.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU верзија: нема CUDA или Vulkan драјвера за {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Потребна је графичка картица NVIDIA RTX или AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Потребно је најмање {0} GB графичке меморије (пронађено {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Потребно је најмање {0} GB RAM меморије (пронађено {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Потребно је најмање {0} GB слободног простора на диску (пронађено {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Преузимање има око {0} GB и може трајати неколико минута. У међувремену можете наставити да користите апликацију.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom може да ради потпуно локално са Inkling 2 Mini или Qwen3.5 4B на вашем рачунару - а да подаци из пријаве не напусте уређај. Можете и повезати било коју приступну тачку компатибилну са OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Довољно је 8 GB RAM-а</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>графичка картица није потребна</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Локални модел ради на сваком рачунару са 8 GB RAM-а - са графичком картицом је бржи.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>са графичком картицом или без ње.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Са картицом NVIDIA RTX или AMD Radeon RX 7000/9000, LetterLoom користи већи Inkling 2 Mini са Strata мотором и пише још боља пропратна писма. За максималну брзину без сопственог хардвера погодна је API приступна тачка (нпр. OpenAI, OpenRouter, Mistral или локални Ollama). Чаробњак за подешавање аутоматски открива ваш хардвер и предлаже одговарајуће поставке.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Спремно за коришћење за неколико минута. Ради са само 8 GB RAM-а, са графичком картицом или без ње. Чаробњак за подешавање води вас корак по корак кроз конфигурацију - укључујући проверу хардвера и преузимање модела.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Локални модели се преузимају аутоматски (3–11 GB); затим покрећете мотор у бочној траци. Или уносите сопствену API крајњу тачку.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>За сваки рачунар</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB слободног простора на диску</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB слободног простора на диску (за Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Не. Локални модел Qwen3.5 4B ради на сваком рачунару са</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Графичка картица га убрзава; са картицом NVIDIA RTX или AMD Radeon RX 7000/9000, LetterLoom користи већи Inkling 2 Mini. Ако желите максималну брзину, уместо тога можете повезати сопствени API (OpenAI, OpenRouter, Ollama ...) и уопште вам није потребна локална рачунарска снага.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Локалном AI моделу потребно је најмање 8 GB меморије и 5 GB слободног простора на диску. За Inkling 2 Mini потребна је и одговарајућа графичка картица и засебна апликација Strata. Страница AI и модели проверава ваш рачунар и приказује шта одговара.</value>
 	</data>
 </root>

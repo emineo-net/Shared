@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Η αγγελία είναι κενή.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Δεν βρέθηκε ZIP για Windows στην έκδοση του llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Επιλέξτε τη γλώσσα του περιβάλλοντος της εφαρμογής.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Δεν εντοπίστηκαν μονάδες δίσκου.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Ο υπολογιστής σας πληροί τις απαιτήσεις του Qwen3 30B (32+ GB RAM, 40+ GB ελεύθερος χώρος). Σύσταση: Τοπικό - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Το Qwen3 30B είναι πολύ μεγάλο, αλλά το Qwen2.5 14B χωράει (16+ GB RAM, 18+ GB ελεύθερος χώρος). Σύσταση: Τοπικό - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Δεν υπάρχει αρκετή RAM ή ελεύθερος χώρος για τοπικά μοντέλα. Σύσταση: Δικό σας μοντέλο API.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Συνιστάται</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Τοπικό - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Καλύτερη ποιότητα, περισσότερη RAM/VRAM. Συνιστάται για ισχυρούς υπολογιστές.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Τα καλύτερα τοπικά αποτελέσματα - χωρίς κόστος token - απόρρητο</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB στον δίσκο - 32+ GB RAM - πιο αργό από API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Επιλογή</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Τοπικό - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Πιο γρήγορο, λιγότερη μνήμη. Συνιστάται για υπολογιστές μεσαίας κατηγορίας.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Όπως το τοπικό Qwen3 - χωρίς κόστος token - απόρρητο - μικρότερο και πιο γρήγορο</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Ελαφρώς λιγότερο άρτιες συνοδευτικές επιστολές - 18 GB στον δίσκο - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Τοπικό</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Τα μοντέλα εκτελούνται στον υπολογιστή σας. Πλήρες απόρρητο. Απαιτείται ισχυρό υλικό.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Δικό σας API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Τελικό σημείο συμβατό με OpenAI (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Τι μέγεθος μοντέλου;</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Και οι δύο παραλλαγές εκτελούνται τοπικά. Μεγαλύτερο μοντέλο σημαίνει καλύτερη ποιότητα, αλλά περισσότερη RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Μεγάλο - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Καλύτερη ποιότητα. Απαιτεί περίπου 40 GB χώρου και 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Μικρό - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Πιο γρήγορο, λιγότερη μνήμη. Απαιτεί περίπου 18 GB χώρου και 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Τελικά σημεία συμβατά με OpenAI. Το κλειδί αποθηκεύεται τοπικά και αποστέλλεται μόνο σε αυτό το τελικό σημείο.</value>
-  </data>
-  <data name="Base URL">
-    <value>Βασικό URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Πρέπει να τελειώνει με /. Παραδείγματα: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Προαιρετικό για τοπικά τελικά σημεία.</value>
-  </data>
-  <data name="Model name">
-    <value>Όνομα μοντέλου</value>
   </data>
   <data name="Privacy:">
     <value>Απόρρητο:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Η λήψη μπορεί να είναι 20-40 GB ανάλογα με το μοντέλο και να διαρκέσει αρκετά λεπτά. Στο μεταξύ μπορείτε να συνεχίσετε να χρησιμοποιείτε την εφαρμογή.</value>
   </data>
-  <data name="API configuration">
-    <value>Διαμόρφωση API</value>
-  </data>
-  <data name="(not set)">
-    <value>(δεν έχει οριστεί)</value>
-  </data>
   <data name="Model">
     <value>Μοντέλο</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Κατά τη διαμόρφωση γίνεται δοκιμή του τελικού σημείου. Αν αποτύχει, μπορείτε να διορθώσετε τα στοιχεία.</value>
   </data>
   <data name="Setup in progress...">
     <value>Η διαμόρφωση βρίσκεται σε εξέλιξη...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Λήψη και διαμόρφωση</value>
   </data>
-  <data name="Test and save">
-    <value>Δοκιμή και αποθήκευση</value>
-  </data>
   <data name="Continue in background">
     <value>Συνέχεια στο παρασκήνιο</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Λήψη μοντέλου Coder...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Δοκιμή τελικού σημείου API...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Το τελικό σημείο δεν είναι προσβάσιμο. Ελέγξτε το URL, το κλειδί και το όνομα μοντέλου.</value>
   </data>
   <data name="About">
     <value>Σχετικά</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Τοπικά ή με API - εσείς αποφασίζετε</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>Το LetterLoom μπορεί να λειτουργεί εξ ολοκλήρου τοπικά, με μοντέλα όπως το Qwen3 30B ή το Qwen2.5 14B στον δικό σας υπολογιστή - χωρίς τα στοιχεία της αίτησής σας να φεύγουν από τη συσκευή. Εναλλακτικά, μπορείτε να συνδέσετε οποιοδήποτε τελικό σημείο συμβατό με OpenAI.</value>
   </data>
   <data name="Technology">
     <value>Τεχνολογία</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>χωρίς συνδρομή, χωρίς κρυφές χρεώσεις</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>Αρκούν 8 GB VRAM</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>ή ακόμη και χωρίς GPU</value>
   </data>
   <data name="Page navigation">
     <value>Πλοήγηση σελίδας</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Απαιτείται κάποιο υλικό</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Τα τοπικά μοντέλα λειτουργούν ομαλά με μόλις 8 GB VRAM και 16 GB RAM - λειτουργούν και χωρίς GPU, απλώς πιο αργά.</value>
-  </data>
   <data name="Slower">
     <value>Πιο αργό</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Η τοπική AI λειτουργεί με μόλις</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(ή ακόμη και χωρίς GPU, απλώς πιο αργά) και</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Όσοι διαθέτουν 32 GB RAM και 20 GB ελεύθερο χώρο μπορούν να χρησιμοποιήσουν το μεγαλύτερο Qwen3 30B και να έχουν ακόμη καλύτερες συνοδευτικές επιστολές. Για μέγιστη ταχύτητα χωρίς δικό σας υλικό, ενδείκνυται ένα τελικό σημείο API (π.χ. OpenAI, OpenRouter, Azure OpenAI ή ένα τοπικό Ollama). Ο οδηγός διαμόρφωσης εντοπίζει αυτόματα το υλικό σας και προτείνει την κατάλληλη προρύθμιση.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Γιατί όχι απλώς ChatGPT;</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Εγκατάσταση και διαμόρφωση</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Έτοιμο για χρήση σε λίγα λεπτά. Λειτουργεί με μόλις 8 GB VRAM (ή χωρίς GPU). Ο οδηγός διαμόρφωσης σάς καθοδηγεί βήμα προς βήμα - μαζί με έλεγχο υλικού και λήψη μοντέλου.</value>
-  </data>
   <data name="Download and start">
     <value>Λήψη και εκκίνηση</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Ξεκινήστε</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Συνιστάται για ισχυρούς υπολογιστές</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Η καλύτερη τοπική ποιότητα. Λειτουργεί και με 8 GB VRAM - πιο αργά, αλλά πλήρως.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Για υπολογιστές μεσαίας κατηγορίας</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Πιο γρήγορο και με λιγότερες απαιτήσεις. Καλή ποιότητα για τις περισσότερες αιτήσεις.</value>
   </data>
   <data name="For weaker PCs">
     <value>Για λιγότερο ισχυρούς υπολογιστές</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 πυρήνες CPU</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB ελεύθερος χώρος στον δίσκο</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Διαδίκτυο (για λήψη και λειτουργία API)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ πυρήνες CPU</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB ελεύθερος χώρος στον δίσκο (για Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Τοπική αποθήκευση</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Χρειάζομαι ισχυρή κάρτα γραφικών;</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Όχι. Τα τοπικά μοντέλα λειτουργούν ομαλά με</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Λειτουργούν και εντελώς χωρίς ξεχωριστή GPU - τότε μια συνοδευτική επιστολή χρειάζεται λίγο περισσότερο χρόνο. Αν θέλετε μέγιστη ταχύτητα, μπορείτε να συνδέσετε το δικό σας API (OpenAI, OpenRouter, Ollama ...) και δεν χρειάζεστε καθόλου τοπική υπολογιστική ισχύ.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Πού πηγαίνουν τα δεδομένα μου (βιογραφικό, αγγελία, συνοδευτική επιστολή);</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Η θύρα {0} χρησιμοποιείται ήδη από άλλο πρόγραμμα. Κλείστε το και δοκιμάστε ξανά.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Το τελικό σημείο δεν προσφέρει το μοντέλο «{0}». Ελέγξτε το όνομα του μοντέλου.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Η λήψη δεν ολοκληρώθηκε ({0} από {1} byte). Δοκιμάστε ξανά.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Έγινε λήψη του μοντέλου.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB στον δίσκο - 32+ GB RAM - πιο αργό από API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Ελαφρώς λιγότερο άρτιες συνοδευτικές επιστολές - 10 GB στον δίσκο - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Καλύτερη ποιότητα. Απαιτεί περίπου 20 GB χώρου και 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Πιο γρήγορο, λιγότερη μνήμη. Απαιτεί περίπου 10 GB χώρου και 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Η λήψη μπορεί να είναι 10-20 GB ανάλογα με το μοντέλο και να διαρκέσει αρκετά λεπτά. Στο μεταξύ μπορείτε να συνεχίσετε να χρησιμοποιείτε την εφαρμογή.</value>
   </data>
   <data name="Downloading model...">
     <value>Λήψη μοντέλου...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Αγγλικά, Ρωσικά, Αραβικά και Παραδοσιακά Κινεζικά</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Οι τέσσερις παραλλαγές διαμόρφωσης</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Εφαρμογές υπολογιστή και βιβλιοθήκες γραμμένες σε C#, με WPF και Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>π.χ.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Όσοι διαθέτουν 32 GB RAM και 44 GB ελεύθερο χώρο μπορούν να χρησιμοποιήσουν το μεγαλύτερο Qwen3 30B και να έχουν ακόμη καλύτερες συνοδευτικές επιστολές. Για μέγιστη ταχύτητα χωρίς δικό σας υλικό, ενδείκνυται ένα τελικό σημείο API (π.χ. OpenAI, OpenRouter, Azure OpenAI ή ένα τοπικό Ollama). Ο οδηγός διαμόρφωσης εντοπίζει αυτόματα το υλικό σας και προτείνει την κατάλληλη προρύθμιση.</value>
-  </data>
   <data name="The three setup variants">
     <value>Οι τρεις παραλλαγές διαμόρφωσης</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB ελεύθερος χώρος στον δίσκο</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB ελεύθερος χώρος στον δίσκο (για Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Το βιογραφικό, οι αγγελίες και οι συνοδευτικές επιστολές αποθηκεύονται σε τοπική βάση δεδομένων SQLite στον σκληρό σας δίσκο. Δεν υπάρχει σύνδεση με cloud, εγγραφή ούτε τηλεμετρία. Μόνο αν συνδέσετε οικειοθελώς ένα API, τα περιεχόμενα αποστέλλονται στο τελικό σημείο της επιλογής σας.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Απαιτεί τη μηχανή Strata. Περίπου 11 GB χώρου, συνιστώνται 12 GB VRAM (από 4 GB με RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Εγκαταστήστε πρώτα την εφαρμογή Strata, εντοπίζεται αυτόματα. Διαφορετικά, επιλέξτε το strata-desktop.exe. Στην πρώτη εκκίνηση, το Strata κατεβάζει το πακέτο της μηχανής του.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} χαρακτήρες)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Αρχεία βιογραφικού</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Διανομέας</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Ο υπολογιστής σας πληροί τις απαιτήσεις του Qwen3 30B (32+ GB RAM, 20+ GB ελεύθερος χώρος). Σύσταση: Τοπικό - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Το Qwen3 30B είναι πολύ μεγάλο, αλλά το Qwen2.5 14B χωράει (16+ GB RAM, 10+ GB ελεύθερος χώρος). Σύσταση: Τοπικό - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Η λήψη ακυρώθηκε.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Δεν υπάρχει λεζάντα ή λέξεις-κλειδιά στο αρχείο. Δεν γίνεται αναζήτηση μόνο με το όνομα αρχείου.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} χαρακτήρες)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Απέτυχε και η νέα προσπάθεια με μειωμένη χρήση μνήμης: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Η διαμόρφωση ολοκληρώθηκε. Μπορείτε ακόμη να βελτιώσετε:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Ελαφρώς λιγότερο ακριβής αναγνώριση - 10 GB στον δίσκο - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Χρησιμοποιείται ένα μοντέλο για τα αιτήματα αναζήτησης και για την αναγνώριση εικόνων και βίντεο.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Τα ονόματα, τα αστέρια και οι ετικέτες αποθηκεύονται στη δική της βιβλιοθήκη της εφαρμογής. Η εφαρμογή διαγράφει μόνο αρχεία που επισημάνατε και επιβεβαιώσατε, και τα μετακινεί στον κάδο ανακύκλωσης. Αν μια μονάδα δεν έχει κάδο, ρωτά πρώτα ξανά.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Ένα τοπικό μοντέλο AI χρειάζεται τουλάχιστον 16 GB μνήμης και 10 GB ελεύθερου χώρου στον δίσκο. Ορισμένα χρειάζονται επίσης κατάλληλη κάρτα γραφικών και την ξεχωριστή εφαρμογή Strata. Η σελίδα AI και μοντέλα ελέγχει τον υπολογιστή σας και δείχνει τι ταιριάζει.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>περίπου 80 γλώσσες</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Στην εφαρμογή, κάντε κλικ στη Δωρεάν δοκιμή δίπλα σε μια αγγελία για να δημιουργήσετε μια επιστολή μέσω του cloud.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Τα τοπικά μοντέλα κατεβαίνουν αυτόματα (10–20 GB)· έπειτα ξεκινάτε τη μηχανή στην πλαϊνή στήλη. Ή εισάγετε το δικό σας endpoint API.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Εισαγάγετε το όνομα, το email και την πόλη σας στις Ρυθμίσεις → Προσωπικά στοιχεία για την υπογραφή. Έπειτα προσθέστε το βιογραφικό σας και μια αγγελία και δημιουργήστε τη συνοδευτική επιστολή.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Ελέγξτε τα εισερχόμενά σας για ένα email από εμάς με το κλειδί άδειας.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Το κλειδί δεν μπορεί να διαβαστεί σε αυτόν τον υπολογιστή. Εισαγάγετέ το ξανά.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Δεν έχει αποθηκευτεί κλειδί API.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Χρήση</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Δεν έχει αποθηκευτεί ακόμη μοντέλο API. Προσθέστε ένα από πρότυπο.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Δικό σας URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Προσθήκη μοντέλου API</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Πάροχος</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Αποκτήστε κλειδί στο {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Αποθηκευμένο - αφήστε κενό για να διατηρηθεί</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Αφαίρεση αποθηκευμένου κλειδιού</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Δοκιμή και φόρτωση μοντέλων</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Αποθήκευση και χρήση</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Εισαγάγετε ένα έγκυρο URL (http:// ή https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Εισαγάγετε το URL και το όνομα του μοντέλου.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Η σύνδεση λειτουργεί. Βρέθηκαν {0} μοντέλα.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Η σύνδεση λειτουργεί.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Ο διακομιστής απέρριψε το κλειδί. Ελέγξτε το κλειδί API.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Ο διακομιστής δεν περιλαμβάνει το μοντέλο {0}. Επιλέξτε ένα από τη λίστα.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Ο διακομιστής δεν είναι προσβάσιμος. Ελέγξτε το URL και τη σύνδεση στο διαδίκτυο.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Τοπικό - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Λειτουργεί σε κάθε υπολογιστή με llama-server: στην κάρτα γραφικών αν υπάρχει, αλλιώς στον επεξεργαστή.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Χωρίς κόστος token - απόρρητο - μικρή λήψη</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Πιο αργό από το Strata ή ένα API, ειδικά χωρίς κάρτα γραφικών</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Η κάρτα γραφικών σας εκτελεί το Inkling 2 Mini με τη μηχανή Strata. Σύσταση: Τοπικό - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Το Strata δεν ταιριάζει σε αυτόν τον υπολογιστή, αλλά το llama-server με το Qwen3.5 4B ταιριάζει. Σύσταση: Τοπικό - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>Έκδοση CUDA για {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Έκδοση Vulkan για {0}: το πρόγραμμα οδήγησης CUDA λείπει ή είναι παλαιότερο από {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Έκδοση Vulkan για {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>Έκδοση CPU: δεν βρέθηκε κατάλληλη κάρτα γραφικών.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>Έκδοση CPU: η κάρτα {0} έχει λιγότερα από {1} GB μνήμης γραφικών.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>Έκδοση CPU: δεν υπάρχει πρόγραμμα οδήγησης CUDA ή Vulkan για {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Απαιτείται κάρτα γραφικών NVIDIA RTX ή AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Απαιτούνται τουλάχιστον {0} GB μνήμης γραφικών (βρέθηκαν {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Απαιτούνται τουλάχιστον {0} GB RAM (βρέθηκαν {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Απαιτούνται τουλάχιστον {0} GB ελεύθερου χώρου στον δίσκο (βρέθηκαν {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Η λήψη είναι περίπου {0} GB και μπορεί να διαρκέσει αρκετά λεπτά. Στο μεταξύ μπορείτε να συνεχίσετε να χρησιμοποιείτε την εφαρμογή.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>Το LetterLoom μπορεί να λειτουργεί εξ ολοκλήρου τοπικά, με το Inkling 2 Mini ή το Qwen3.5 4B στον δικό σας υπολογιστή - χωρίς τα στοιχεία της αίτησής σας να φεύγουν από τη συσκευή. Εναλλακτικά, μπορείτε να συνδέσετε οποιοδήποτε τελικό σημείο συμβατό με OpenAI.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Αρκούν 8 GB RAM</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>χωρίς ανάγκη για κάρτα γραφικών</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Το τοπικό μοντέλο λειτουργεί σε κάθε υπολογιστή με 8 GB RAM - με κάρτα γραφικών είναι πιο γρήγορο.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>με ή χωρίς κάρτα γραφικών.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Με κάρτα γραφικών NVIDIA RTX ή AMD Radeon RX 7000/9000, το LetterLoom χρησιμοποιεί το μεγαλύτερο Inkling 2 Mini με τη μηχανή Strata και γράφει ακόμη καλύτερες συνοδευτικές επιστολές. Για μέγιστη ταχύτητα χωρίς δικό σας υλικό, ενδείκνυται ένα τελικό σημείο API (π.χ. OpenAI, OpenRouter, Mistral ή ένα τοπικό Ollama). Ο οδηγός διαμόρφωσης εντοπίζει αυτόματα το υλικό σας και προτείνει την κατάλληλη προρύθμιση.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Έτοιμο για χρήση σε λίγα λεπτά. Λειτουργεί με μόλις 8 GB RAM, με ή χωρίς κάρτα γραφικών. Ο οδηγός διαμόρφωσης σάς καθοδηγεί βήμα προς βήμα - μαζί με έλεγχο υλικού και λήψη μοντέλου.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Τα τοπικά μοντέλα κατεβαίνουν αυτόματα (3–11 GB)· έπειτα ξεκινάτε τη μηχανή στην πλαϊνή στήλη. Ή εισάγετε το δικό σας endpoint API.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Για κάθε υπολογιστή</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB ελεύθερος χώρος στον δίσκο</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB ελεύθερος χώρος στον δίσκο (για Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Όχι. Το τοπικό μοντέλο Qwen3.5 4B λειτουργεί σε κάθε υπολογιστή με</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Μια κάρτα γραφικών το κάνει πιο γρήγορο· με κάρτα γραφικών NVIDIA RTX ή AMD Radeon RX 7000/9000, το LetterLoom χρησιμοποιεί το μεγαλύτερο Inkling 2 Mini. Αν θέλετε μέγιστη ταχύτητα, μπορείτε να συνδέσετε το δικό σας API (OpenAI, OpenRouter, Ollama ...) και δεν χρειάζεστε καθόλου τοπική υπολογιστική ισχύ.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Ένα τοπικό μοντέλο AI χρειάζεται τουλάχιστον 8 GB μνήμης και 5 GB ελεύθερου χώρου στον δίσκο. Το Inkling 2 Mini χρειάζεται επίσης κατάλληλη κάρτα γραφικών και την ξεχωριστή εφαρμογή Strata. Η σελίδα AI και μοντέλα ελέγχει τον υπολογιστή σας και δείχνει τι ταιριάζει.</value>
 	</data>
 </root>

@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Обявата за работа е празна.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>Не е намерен Windows ZIP архив в изданието на llama-server.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Изберете езика, използван за интерфейса на приложението.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Няма открити дискове.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Вашият хардуер отговаря на изискванията за Qwen3 30B (32+ GB RAM, 40+ GB свободно място). Препоръка: Локален - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B е твърде голям, но Qwen2.5 14B става (16+ GB RAM, 18+ GB свободно място). Препоръка: Локален - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Локалните модели нямат достатъчно RAM или свободно място. Препоръка: Собствен API модел.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Препоръчително</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Локален - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>По-добро качество, повече RAM/VRAM. Препоръчително за мощен хардуер.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Най-добри локални резултати - без разходи за токени - поверителност</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB диск - 32+ GB RAM - по-бавно от API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Избери</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Локален - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>По-бързо, по-малко памет. Препоръчително за среден клас хардуер.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Като Qwen3 локален - без разходи за токени - поверителност - по-малък и по-бърз</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Не съвсем перфектни мотивационни писма - 18 GB диск - 16+ GB RAM</value>
@@ -1012,26 +985,8 @@
   <data name="Local">
     <value>Локален</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Моделите работят на вашия компютър. Пълна поверителност. Изисква мощен хардуер.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Донесете свой собствен API</value>
-  </data>
-  <data name="Which model size?">
-    <value>Какъв размер на модела?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>И двата варианта работят локално. По-големият означава по-добро качество, но изисква повече RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Голям - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>По-добро качество. Изисква около 40 GB място за съхранение, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Малък - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>По-бързо, по-малко памет. Изисква около 18 GB място за съхранение, 16+ GB RAM.</value>
@@ -1041,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-съвместими крайни точки. Ключът се съхранява локално и се изпраща само до тази крайна точка.</value>
-  </data>
-  <data name="Base URL">
-    <value>Основен URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Трябва да завършва с /. Примери: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>По желание за локални крайни точки.</value>
-  </data>
-  <data name="Model name">
-    <value>Име на модела</value>
   </data>
   <data name="Privacy:">
     <value>Поверителност:</value>
@@ -1081,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Изтеглянето може да бъде 20-40 GB в зависимост от модела и може да отнеме няколко минути. Можете да продължите да използвате приложението междувременно.</value>
   </data>
-  <data name="API configuration">
-    <value>API конфигурация</value>
-  </data>
-  <data name="(not set)">
-    <value>(не е зададено)</value>
-  </data>
   <data name="Model">
     <value>Модел</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>По време на настройката крайната точка се тества. Ако се провали, можете да коригирате детайлите.</value>
   </data>
   <data name="Setup in progress...">
     <value>Настройките са в ход...</value>
@@ -1117,9 +1051,6 @@
   <data name="Download and set up">
     <value>Изтегли и настрой</value>
   </data>
-  <data name="Test and save">
-    <value>Тествай и запази</value>
-  </data>
   <data name="Continue in background">
     <value>Продължи във фонов режим</value>
   </data>
@@ -1140,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Изтегляне на модела за програмисти...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Тестване на API крайната точка...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Крайната точка не е достъпна. Проверете URL, ключа и името на модела.</value>
   </data>
   <data name="About">
     <value>Относно</value>
@@ -1185,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Локално или API - вие решавате</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom може да работи изцяло локално с модели като Qwen3 30B или Qwen2.5 14B на вашия собствен компютър - без данните от приложението да напускат устройството. Алтернативно, можете да свържете всяка OpenAI-съвместима крайна точка.</value>
   </data>
   <data name="Technology">
     <value>Технология</value>
@@ -1257,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>без абонамент, без скрити разходи</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM са достатъчни</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>или дори без графична карта</value>
   </data>
   <data name="Page navigation">
     <value>Навигация на страницата</value>
@@ -1429,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Изисква се известен хардуер</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Локалните модели работят гладко с едва 8 GB VRAM и 16 GB RAM - работи и без графична карта, просто по-бавно.</value>
-  </data>
   <data name="Slower">
     <value>По-бавно</value>
   </data>
@@ -1485,9 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Локалният AI работи с едва</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Тези с 32 GB RAM и 20 GB свободно място могат да използват по-големия Qwen3 30B и да получат още по-добри мотивационни писма. За максимална скорост без собствен хардуер, API крайна точка е подходяща (напр. OpenAI, OpenRouter, Azure OpenAI или локален Ollama). Съветникът за настройки автоматично открива вашия хардуер и предлага правилната предварителна настройка.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Защо не просто ChatGPT?</value>
@@ -1552,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Инсталация и настройки</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Готово за използване за няколко минути. Работи с едва 8 GB VRAM (или без графична карта). Съветникът за настройки ви води стъпка по стъпка през конфигурацията - включително проверка на хардуера и изтегляне на модел.</value>
-  </data>
   <data name="Download and start">
     <value>Изтегли и стартирай</value>
   </data>
@@ -1569,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Започнете</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Препоръчително за мощни компютри</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Най-добро локално качество. Работи и с 8 GB VRAM - по-бавно, но напълно функционално.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>За хардуер от среден клас</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>По-бързо и по-малко взискателно. Добро качество за повечето приложения.</value>
   </data>
   <data name="For weaker PCs">
     <value>За по-слаби компютри</value>
@@ -1609,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 процесорни ядра</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB свободно дисково пространство</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Интернет (за изтегляне и API режим)</value>
   </data>
@@ -1620,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ процесорни ядра</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB свободно дисково пространство (за Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Локално съхранение</value>
@@ -1653,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Нуждая ли се от мощна графична карта?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Не. Локалните модели работят гладко с</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Работи и изцяло без специализирана графична карта - тогава мотивационното писмо отнема малко повече време. Ако искате максимална скорост, можете да свържете свой собствен API (OpenAI, OpenRouter, Ollama ...) вместо това и изобщо не се нуждаете от локална изчислителна мощност.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Къде отиват моите данни (CV, обява за работа, мотивационно писмо)?</value>
@@ -1785,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Порт {0} вече се използва от друга програма. Затворете я и опитайте отново.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Крайната точка не предлага модела '{0}'. Проверете името на модела.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Изтеглянето е непълно ({0} от {1} байта). Моля, опитайте отново.</value>
@@ -1944,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Моделът е изтеглен.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB диск - 32+ GB RAM - по-бавно от API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Не съвсем перфектни мотивационни писма - 10 GB диск - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>По-добро качество. Изисква около 20 GB място за съхранение, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>По-бързо, по-малко памет. Изисква около 10 GB място за съхранение, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Изтеглянето може да бъде 10-20 GB в зависимост от модела и може да отнеме няколко минути. Можете да продължите да използвате приложението междувременно.</value>
   </data>
   <data name="Downloading model...">
     <value>Изтегляне на модел...</value>
@@ -2635,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>Английски, руски, арабски и традиционен китайски</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Четирите варианта за настройки</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Десктоп приложения и библиотеки, написани на C#, с WPF и Blazor.</value>
 	</data>
@@ -2827,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>напр.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Тези с 32 GB RAM и 44 GB свободно място могат да използват по-големия Qwen3 30B и да получат още по-добри мотивационни писма. За максимална скорост без собствен хардуер, API крайна точка е подходяща (напр. OpenAI, OpenRouter, Azure OpenAI или локален Ollama). Съветникът за настройки автоматично открива вашия хардуер и предлага правилната предварителна настройка.</value>
-  </data>
   <data name="The three setup variants">
     <value>Трите варианта за настройки</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB свободно дисково пространство</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB свободно дисково пространство (за Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, обявите за работа и мотивационните писма се съхраняват в локална SQLite база данни на вашия твърд диск. Няма облачна връзка, няма регистрация и няма телеметрия. Само ако доброволно свържете API, съдържанието се изпраща до избраната от вас крайна точка.</value>
@@ -3154,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Изисква двигателя Strata. Около 11 GB място за съхранение, препоръчително 12 GB VRAM (от 4 GB с RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Инсталирайте приложението Strata първо; то се открива автоматично. В противен случай изберете strata-desktop.exe. При първото стартиране Strata изтегля своя пакет с двигател.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} знака)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV файлове</value>
@@ -3297,12 +3147,6 @@
 	</data>
   <data name="Distributor">
     <value>Дистрибутор</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Вашият хардуер отговаря на изискванията за Qwen3 30B (32+ GB RAM, 20+ GB свободно място). Препоръка: Локален - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B е твърде голям, но Qwen2.5 14B става (16+ GB RAM, 10+ GB свободно място). Препоръка: Локален - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Изтеглянето е отменено.</value>
@@ -4087,9 +3931,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Няма надпис или ключови думи във файла. Само името на файла не се търси.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} символа)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Опитът с намалена употреба на памет също се провали: {0}</value>
 	</data>
@@ -4840,9 +4681,6 @@
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Настройките са завършени. Все още можете да подобрите:</value>
 	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Леко по-малко прецизно разпознаване - 10 GB диск - 16+ GB RAM</value>
-	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Един модел се използва за заявки за търсене и за разпознаване на изображения и видеоклипове.</value>
 	</data>
@@ -5367,12 +5205,6 @@
   </data>
   <data name="Choose from queue" xml:space="preserve">
     <value>Избери от опашката</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-съвместима крайна точка (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(или дори без GPU, само че по-бавно) и</value>
   </data>
   <data name="Questions, feedback or a problem? Write to us - we usually reply within 1-2 business days." xml:space="preserve">
 		<value>Въпроси, обратна връзка или проблем? Пишете ни - обикновено отговаряме в рамките на 1-2 работни дни.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Имената, звездите и етикетите се пазят в собствената библиотека на приложението. То изтрива само файлове, които сте маркирали и потвърдили, и ги премества в кошчето. Ако даден диск няма кошче, първо пита отново.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Локалният AI модел изисква поне 16 GB памет и 10 GB свободно място на диска. Някои изискват и подходяща видеокарта и отделното приложение Strata. Страницата AI и модели проверява компютъра ви и показва какво е подходящо.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>около 80 езика</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>В приложението натиснете Безплатен пробен период до дадена обява, за да създадете писмо чрез облака.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Локалните модели се изтеглят автоматично (10–20 GB); след това стартирате двигателя в страничната лента. Или въвеждате собствена API крайна точка.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Въведете името, имейла и града си в Настройки → Лични данни за подписа. След това добавете CV и обява и създайте мотивационното писмо.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Проверете входящата си поща за имейл от нас с вашия лицензен ключ.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Ключът не може да бъде прочетен на този компютър. Въведете го отново.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Няма запазен API ключ.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Използвай</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Все още няма запазен API модел. Добавете един от шаблон.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Собствен URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Добави API модел</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Доставчик</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Вземете ключ от {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Запазен - оставете празно, за да остане</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Премахни запазения ключ</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Тествай и зареди моделите</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Запази и използвай</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Въведете валиден URL (http:// или https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Въведете URL и името на модела.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Връзката работи. Намерени модели: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Връзката работи.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Сървърът отказа ключа. Проверете API ключа.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Моделът {0} не е в списъка на сървъра. Изберете модел от списъка.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Сървърът не е достъпен. Проверете URL адреса и интернет връзката.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Локален - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Работи на всеки компютър с llama-server: на графичната карта, ако има такава, иначе на процесора.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Без разходи за токени - поверителност - малко изтегляне</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>По-бавно от Strata или API, особено без графична карта</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Вашата графична карта изпълнява Inkling 2 Mini с двигателя Strata. Препоръка: Локален - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata не е подходящ за този компютър, но llama-server с Qwen3.5 4B е. Препоръка: Локален - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA версия за {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan версия за {0}: драйверът за CUDA липсва или е по-стар от {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan версия за {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU версия: не е намерена подходяща графична карта.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU версия: {0} има по-малко от {1} GB графична памет.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU версия: няма драйвер за CUDA или Vulkan за {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Нужна е графична карта NVIDIA RTX или AMD Radeon RX 7000/9000.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Нужни са поне {0} GB графична памет (намерени {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Нужни са поне {0} GB RAM (намерени {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Нужно е поне {0} GB свободно дисково пространство (намерени {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Изтеглянето е около {0} GB и може да отнеме няколко минути. Междувременно можете да продължите да използвате приложението.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom може да работи изцяло локално с Inkling 2 Mini или Qwen3.5 4B на вашия собствен компютър - без данните от приложението да напускат устройството. Алтернативно, можете да свържете всяка OpenAI-съвместима крайна точка.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM са достатъчни</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>не е нужна графична карта</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Локалният модел работи на всеки компютър с 8 GB RAM - с графична карта е по-бърз.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>със или без графична карта.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>С графична карта NVIDIA RTX или AMD Radeon RX 7000/9000 LetterLoom използва по-големия Inkling 2 Mini с двигателя Strata и пише още по-добри мотивационни писма. За максимална скорост без собствен хардуер, API крайна точка е подходяща (напр. OpenAI, OpenRouter, Mistral или локален Ollama). Съветникът за настройки автоматично открива вашия хардуер и предлага правилната предварителна настройка.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Готово за използване за няколко минути. Работи с едва 8 GB RAM, със или без графична карта. Съветникът за настройки ви води стъпка по стъпка през конфигурацията - включително проверка на хардуера и изтегляне на модел.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Локалните модели се изтеглят автоматично (3–11 GB); след това стартирате двигателя в страничната лента. Или въвеждате собствена API крайна точка.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>За всеки компютър</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB свободно дисково пространство</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB свободно дисково пространство (за Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Не. Локалният модел Qwen3.5 4B работи на всеки компютър с</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Графичната карта го прави по-бърз; с графична карта NVIDIA RTX или AMD Radeon RX 7000/9000 LetterLoom използва по-големия Inkling 2 Mini. Ако искате максимална скорост, можете да свържете свой собствен API (OpenAI, OpenRouter, Ollama ...) вместо това и изобщо не се нуждаете от локална изчислителна мощност.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Локалният AI модел изисква поне 8 GB памет и 5 GB свободно място на диска. Inkling 2 Mini изисква и подходяща видеокарта и отделното приложение Strata. Страницата AI и модели проверява компютъра ви и показва какво е подходящо.</value>
 	</data>
 </root>

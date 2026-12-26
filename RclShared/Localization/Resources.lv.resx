@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Darba sludinājums ir tukšs.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>llama-server laidienā nav atrasts Windows ZIP.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Izvēlieties lietotnes saskarnes valodu.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Diski nav atrasti.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Jūsu aparatūra atbilst Qwen3 30B prasībām (32+ GB RAM, 40+ GB brīvas vietas). Ieteikums: lokāli - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ir pārāk liels, bet Qwen2.5 14B der (16+ GB RAM, 18+ GB brīvas vietas). Ieteikums: lokāli - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>Lokālajiem modeļiem nepietiek RAM vai brīvas vietas. Ieteikums: savs API modelis.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Ieteicams</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Lokāli - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Labāka kvalitāte, vairāk RAM/VRAM. Ieteicams jaudīgai aparatūrai.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>Labākie lokālie rezultāti - nav tokenu izmaksu - privātums</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB diska - 32+ GB RAM - lēnāks nekā API</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Izvēlēties</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Lokāli - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Ātrāks, mazāk atmiņas. Ieteicams vidējas klases aparatūrai.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Kā lokālais Qwen3 - nav tokenu izmaksu - privātums - mazāks un ātrāks</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Motivācijas vēstules nav tik nevainojamas - 18 GB diska - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Lokāli</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>Modeļi darbojas jūsu datorā. Pilnīgs privātums. Nepieciešama jaudīga aparatūra.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Izmantot savu API</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>Ar OpenAI saderīgs galapunkts (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Kāds modeļa izmērs?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Abi varianti darbojas lokāli. Lielāks nozīmē labāku kvalitāti, bet prasa vairāk RAM/VRAM.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Lielais - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Labāka kvalitāte. Nepieciešami aptuveni 40 GB vietas, 32+ GB RAM.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Mazais - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Ātrāks, mazāk atmiņas. Nepieciešami aptuveni 18 GB vietas, 16+ GB RAM.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>Ar OpenAI saderīgi galapunkti. Atslēga tiek glabāta lokāli un sūtīta tikai uz šo galapunktu.</value>
-  </data>
-  <data name="Base URL">
-    <value>Bāzes URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>Jābeidzas ar /. Piemēri: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Lokāliem galapunktiem neobligāti.</value>
-  </data>
-  <data name="Model name">
-    <value>Modeļa nosaukums</value>
   </data>
   <data name="Privacy:">
     <value>Privātums:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>Atkarībā no modeļa lejupielāde var būt 20-40 GB un aizņemt vairākas minūtes. Tikmēr varat turpināt lietot lietotni.</value>
   </data>
-  <data name="API configuration">
-    <value>API konfigurācija</value>
-  </data>
-  <data name="(not set)">
-    <value>(nav iestatīts)</value>
-  </data>
   <data name="Model">
     <value>Modelis</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>Iestatīšanas laikā galapunkts tiek pārbaudīts. Ja tas neizdodas, varat izlabot datus.</value>
   </data>
   <data name="Setup in progress...">
     <value>Notiek iestatīšana...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Lejupielādēt un iestatīt</value>
   </data>
-  <data name="Test and save">
-    <value>Pārbaudīt un saglabāt</value>
-  </data>
   <data name="Continue in background">
     <value>Turpināt fonā</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Tiek lejupielādēts kodētāja modelis...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>Tiek pārbaudīts API galapunkts...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>Galapunkts nav sasniedzams. Pārbaudiet URL, atslēgu un modeļa nosaukumu.</value>
   </data>
   <data name="About">
     <value>Par</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Lokāli vai API - izlemjat jūs</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>LetterLoom var darboties pilnībā lokāli jūsu datorā ar tādiem modeļiem kā Qwen3 30B vai Qwen2.5 14B - pieteikuma dati neatstāj ierīci. Varat arī pieslēgt jebkuru ar OpenAI saderīgu galapunktu.</value>
   </data>
   <data name="Technology">
     <value>Tehnoloģijas</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>bez abonementa, bez slēptām izmaksām</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>Pietiek ar 8 GB VRAM</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>vai pat bez GPU</value>
   </data>
   <data name="Page navigation">
     <value>Lapas navigācija</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Nepieciešama zināma aparatūra</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>Lokālie modeļi darbojas raiti jau ar 8 GB VRAM un 16 GB RAM - tie strādā arī bez GPU, tikai lēnāk.</value>
-  </data>
   <data name="Slower">
     <value>Lēnāk</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>Lokālajam MI pietiek ar</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(vai pat bez GPU, tikai lēnāk) un</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kam ir 32 GB RAM un 20 GB brīvas vietas, var izmantot lielāko Qwen3 30B un iegūt vēl labākas motivācijas vēstules. Maksimālam ātrumam bez savas aparatūras der API galapunkts (piemēram, OpenAI, OpenRouter, Azure OpenAI vai lokāls Ollama). Iestatīšanas vednis automātiski nosaka jūsu aparatūru un iesaka piemēroto priekšiestatījumu.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Kāpēc ne vienkārši ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Instalēšana un iestatīšana</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Gatavs lietošanai dažās minūtēs. Pietiek ar 8 GB VRAM (vai darbojas bez GPU). Iestatīšanas vednis soli pa solim palīdz veikt konfigurāciju - arī aparatūras pārbaudi un modeļa lejupielādi.</value>
-  </data>
   <data name="Download and start">
     <value>Lejupielādējiet un palaidiet</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Sāciet darbu</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Ieteicams jaudīgiem datoriem</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>Labākā lokālā kvalitāte. Darbojas arī ar 8 GB VRAM - lēnāk, bet pilnvērtīgi.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Vidējas klases aparatūrai</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Ātrāks un mazāk prasīgs. Laba kvalitāte vairumam pieteikumu.</value>
   </data>
   <data name="For weaker PCs">
     <value>Vājākiem datoriem</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU kodoli</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB brīvas vietas diskā</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internets (lejupielādei un API režīmam)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU kodoli</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB brīvas vietas diskā (Qwen3 30B)</value>
   </data>
   <data name="Local storage">
     <value>Lokāla glabāšana</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Vai man vajag jaudīgu grafikas karti?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Nē. Lokālie modeļi darbojas raiti ar</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Tie strādā arī pilnīgi bez atsevišķa GPU - tad motivācijas vēstule aizņem nedaudz ilgāk. Ja vēlaties maksimālu ātrumu, varat pieslēgt savu API (OpenAI, OpenRouter, Ollama ...), un lokāla skaitļošanas jauda nav vajadzīga vispār.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Kur nonāk mani dati (CV, darba sludinājums, motivācijas vēstule)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>Portu {0} jau izmanto cita programma. Aizveriet to un mēģiniet vēlreiz.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>Galapunkts nepiedāvā modeli '{0}'. Pārbaudiet modeļa nosaukumu.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>Lejupielāde nav pilnīga (baiti: {0} no {1}). Lūdzu, mēģiniet vēlreiz.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>Modelis lejupielādēts.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB diska - 32+ GB RAM - lēnāks nekā API</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Motivācijas vēstules nav tik nevainojamas - 10 GB diska - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Labāka kvalitāte. Nepieciešami aptuveni 20 GB vietas, 32+ GB RAM.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Ātrāks, mazāk atmiņas. Nepieciešami aptuveni 10 GB vietas, 16+ GB RAM.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>Atkarībā no modeļa lejupielāde var būt 10-20 GB un aizņemt vairākas minūtes. Tikmēr varat turpināt lietot lietotni.</value>
   </data>
   <data name="Downloading model...">
     <value>Tiek lejupielādēts modelis...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>angļu, krievu, arābu un tradicionālā ķīniešu</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>Četri iestatīšanas varianti</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>Darbvirsmas lietotnes un bibliotēkas, rakstītas C#, ar WPF un Blazor.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>piem.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Kam ir 32 GB RAM un 44 GB brīvas vietas, var izmantot lielāko Qwen3 30B un iegūt vēl labākas motivācijas vēstules. Maksimālam ātrumam bez savas aparatūras der API galapunkts (piemēram, OpenAI, OpenRouter, Azure OpenAI vai lokāls Ollama). Iestatīšanas vednis automātiski nosaka jūsu aparatūru un iesaka piemēroto priekšiestatījumu.</value>
-  </data>
   <data name="The three setup variants">
     <value>Trīs iestatīšanas varianti</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB brīvas vietas diskā</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB brīvas vietas diskā (Qwen3 30B)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. CV, darba sludinājumi un motivācijas vēstules tiek glabātas lokālā SQLite datubāzē jūsu cietajā diskā. Nav mākoņa savienojuma, reģistrēšanās un telemetrijas. Tikai tad, ja brīvprātīgi pieslēdzat API, saturs tiek nosūtīts uz jūsu izvēlēto galapunktu.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>Nepieciešams Strata dzinis. Aptuveni 11 GB vietas, ieteicams 12 GB VRAM (no 4 GB kopā ar RAM).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Vispirms instalējiet Strata lietotni; tā tiek noteikta automātiski. Citādi izvēlieties strata-desktop.exe. Pirmajā palaišanas reizē Strata lejupielādē dziņa pakotni.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>(rakstzīmes: {0})</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>CV faili</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Izplatītājs</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Jūsu aparatūra atbilst Qwen3 30B prasībām (32+ GB RAM, 20+ GB brīvas vietas). Ieteikums: lokāli - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>Qwen3 30B ir pārāk liels, bet Qwen2.5 14B der (16+ GB RAM, 10+ GB brīvas vietas). Ieteikums: lokāli - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>Lejupielāde atcelta.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>Failā nav paraksta vai atslēgvārdu. Tikai faila nosaukumu nemeklē.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>(rakstzīmes: {0})</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Arī atkārtots mēģinājums ar mazāku atmiņas patēriņu neizdevās: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>Iestatīšana ir pabeigta. Vēl var uzlabot:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Nedaudz mazāk precīza atpazīšana - 10 GB diska - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>Meklēšanas pieprasījumiem un attēlu un video atpazīšanai izmanto vienu modeli.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>Vārdi, zvaigznītes un birkas tiek glabātas pašas lietotnes bibliotēkā. Lietotne dzēš tikai failus, kurus esat atzīmējis un apstiprinājis, un pārvieto tos uz atkritni. Ja diskā atkritnes nav, tā vispirms vēlreiz pajautā.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Lokālam MI modelim nepieciešami vismaz 16 GB atmiņas un 10 GB brīvas vietas diskā. Dažiem vajag arī piemērotu grafisko karti un atsevišķu lietotni Strata. Lapa MI un modeļi pārbauda jūsu datoru un parāda, kas der.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>aptuveni 80 valodas</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Lietotnē noklikšķiniet uz Bezmaksas izmēģinājums blakus darba sludinājumam, lai izveidotu vēstuli mākonī.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>Lokālie modeļi tiek lejupielādēti automātiski (10–20 GB); pēc tam sānjoslā palaižat dzinēju. Vai arī ievadāt savu API galapunktu.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Parakstam ievadiet savu vārdu, e-pastu un pilsētu sadaļā Iestatījumi → Personas dati. Pēc tam pievienojiet CV un darba sludinājumu un izveidojiet motivācijas vēstuli.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Pārbaudiet, vai e-pastā ir mūsu ziņojums ar jūsu licences atslēgu.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>Šajā datorā atslēgu nevar nolasīt. Ievadiet to vēlreiz.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Nav saglabāta neviena API atslēga.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Izmantot</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Vēl nav saglabāts neviens API modelis. Pievienojiet to no veidnes.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Savs URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>Pievienot API modeli</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Pakalpojumu sniedzējs</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Atslēgu var iegūt vietnē {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Saglabāta - atstājiet tukšu, lai to paturētu</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Noņemt saglabāto atslēgu</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Pārbaudīt un ielādēt modeļus</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Saglabāt un izmantot</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Ievadiet derīgu URL (http:// vai https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Ievadiet URL un modeļa nosaukumu.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>Savienojums darbojas. Atrasti modeļi: {0}.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>Savienojums darbojas.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>Serveris noraidīja atslēgu. Pārbaudiet API atslēgu.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>Serveris nepiedāvā modeli {0}. Izvēlieties kādu no saraksta.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>Serveris nav sasniedzams. Pārbaudiet URL un interneta savienojumu.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Lokāli - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Darbojas jebkurā datorā ar llama-server: uz grafikas kartes, ja tāda ir, citādi uz procesora.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Nav tokenu izmaksu - privātums - neliela lejupielāde</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Lēnāk nekā Strata vai API, īpaši bez grafikas kartes</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Jūsu grafikas karte var darbināt Inkling 2 Mini ar Strata dzini. Ieteikums: Lokāli - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>Strata šim datoram neder, bet llama-server ar Qwen3.5 4B der. Ieteikums: Lokāli - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA versija kartei {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan versija kartei {0}: CUDA draivera nav vai tas ir vecāks par {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan versija kartei {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU versija: piemērota grafikas karte nav atrasta.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU versija: kartei {0} ir mazāk nekā {1} GB grafikas atmiņas.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU versija: kartei {0} nav CUDA vai Vulkan draivera.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>Nepieciešama NVIDIA RTX vai AMD Radeon RX 7000/9000 grafikas karte.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Nepieciešami vismaz {0} GB grafikas atmiņas (atrasti {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Nepieciešami vismaz {0} GB RAM (atrasti {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Nepieciešami vismaz {0} GB brīvas vietas diskā (atrasti {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>Lejupielāde ir aptuveni {0} GB un var aizņemt vairākas minūtes. Tikmēr varat turpināt lietot lietotni.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>LetterLoom var darboties pilnībā lokāli jūsu datorā ar Inkling 2 Mini vai Qwen3.5 4B - pieteikuma dati neatstāj ierīci. Varat arī pieslēgt jebkuru ar OpenAI saderīgu galapunktu.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>Pietiek ar 8 GB RAM</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>grafikas karte nav vajadzīga</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>Lokālais modelis darbojas jebkurā datorā ar 8 GB RAM - ar grafikas karti tas ir ātrāks.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>ar grafikas karti vai bez tās.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>Ar NVIDIA RTX vai AMD Radeon RX 7000/9000 grafikas karti LetterLoom izmanto lielāko Inkling 2 Mini ar Strata dzinēju un raksta vēl labākas motivācijas vēstules. Maksimālam ātrumam bez savas aparatūras der API galapunkts (piemēram, OpenAI, OpenRouter, Mistral vai lokāls Ollama). Iestatīšanas vednis automātiski nosaka jūsu aparatūru un iesaka piemēroto priekšiestatījumu.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Gatavs lietošanai dažās minūtēs. Pietiek ar 8 GB RAM, ar grafikas karti vai bez tās. Iestatīšanas vednis soli pa solim palīdz veikt konfigurāciju - arī aparatūras pārbaudi un modeļa lejupielādi.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>Lokālie modeļi tiek lejupielādēti automātiski (3–11 GB); pēc tam sānjoslā palaižat dzinēju. Vai arī ievadāt savu API galapunktu.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Jebkuram datoram</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB brīvas vietas diskā</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB brīvas vietas diskā (Inkling 2 Mini)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Nē. Lokālais modelis Qwen3.5 4B darbojas jebkurā datorā ar</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Grafikas karte to paātrina; ar NVIDIA RTX vai AMD Radeon RX 7000/9000 grafikas karti LetterLoom izmanto lielāko Inkling 2 Mini. Ja vēlaties maksimālu ātrumu, varat pieslēgt savu API (OpenAI, OpenRouter, Ollama ...), un lokāla skaitļošanas jauda nav vajadzīga vispār.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Lokālam MI modelim nepieciešami vismaz 8 GB atmiņas un 5 GB brīvas vietas diskā. Inkling 2 Mini vajag arī piemērotu grafikas karti un atsevišķu lietotni Strata. Lapa MI un modeļi pārbauda jūsu datoru un parāda, kas der.</value>
 	</data>
 </root>

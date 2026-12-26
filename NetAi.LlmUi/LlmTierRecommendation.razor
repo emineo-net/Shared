@@ -1,0 +1,41 @@
+@namespace NetAi.LlmUi
+
+@* One line under the hardware overview: which tier fits this PC and why. *@
+<div class="alert @AlertClass py-2 small mb-0 d-flex align-items-start gap-2 @Class">
+    <i class="bi bi-lightbulb"></i>
+    <div>
+        @switch (Assessment.Recommended)
+        {
+            case LlmTier.Strata:
+                <span>@Loc["Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)."]</span>
+                break;
+            case LlmTier.Local:
+                <span>@Loc["Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B."]</span>
+                @if (Assessment.Strata.Missing.Count > 0)
+                {
+                    <span class="text-muted"> @Loc.T(Assessment.Strata.Missing[0])</span>
+                }
+                break;
+            default:
+                <span>@Loc["Local models lack RAM or free storage. Recommendation: Own API model."]</span>
+                @if (Assessment.Local.Missing.Count > 0)
+                {
+                    <span class="text-muted"> @Loc.T(Assessment.Local.Missing[0])</span>
+                }
+                break;
+        }
+    </div>
+</div>
+
+@code {
+    [Parameter, EditorRequired] public LlmTierAssessment Assessment { get; set; } = default!;
+
+    [Parameter] public string? Class { get; set; }
+
+    private string AlertClass => Assessment.Recommended switch
+    {
+        LlmTier.Strata => "alert-success",
+        LlmTier.Local => "alert-info",
+        _ => "alert-warning"
+    };
+}

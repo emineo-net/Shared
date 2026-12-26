@@ -346,9 +346,6 @@
   <data name="Job ad is empty.">
     <value>Az álláshirdetés üres.</value>
   </data>
-  <data name="No Windows ZIP found in llama-server release.">
-    <value>A llama-server kiadásában nem található Windows ZIP-fájl.</value>
-  </data>
   <data name="Choose the language used for the app interface.">
     <value>Válassza ki az alkalmazás felületének nyelvét.</value>
   </data>
@@ -919,12 +916,6 @@
   <data name="No drives detected.">
     <value>Nem észlelhető meghajtó.</value>
   </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 40+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Hardvere megfelel a Qwen3 30B követelményeinek (32+ GB RAM, 40+ GB szabad tárhely). Javaslat: Helyi - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 18+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>A Qwen3 30B túl nagy, de a Qwen2.5 14B elfér (16+ GB RAM, 18+ GB szabad tárhely). Javaslat: Helyi - Qwen2.5 14B.</value>
-  </data>
   <data name="Local models lack RAM or free storage. Recommendation: Own API model.">
     <value>A helyi modellekhez nincs elég RAM vagy szabad tárhely. Javaslat: Saját API-modell.</value>
   </data>
@@ -940,15 +931,6 @@
   <data name="Recommended">
     <value>Ajánlott</value>
   </data>
-  <data name="Local - Qwen3 30B">
-    <value>Helyi - Qwen3 30B</value>
-  </data>
-  <data name="Better quality, more RAM/VRAM. Recommended for strong hardware.">
-    <value>Jobb minőség, több RAM/VRAM. Erős hardverhez ajánlott.</value>
-  </data>
-  <data name="Best local results - no token costs - privacy">
-    <value>A legjobb helyi eredmények - nincs tokenköltség - adatvédelem</value>
-  </data>
   <data name="40 GB disk - 32+ GB RAM - slower than API">
     <value>40 GB lemezterület - 32+ GB RAM - lassabb az API-nál</value>
   </data>
@@ -963,15 +945,6 @@
   </data>
   <data name="Select">
     <value>Kiválasztás</value>
-  </data>
-  <data name="Local - Qwen2.5 14B">
-    <value>Helyi - Qwen2.5 14B</value>
-  </data>
-  <data name="Faster, less memory. Recommended for mid-range hardware.">
-    <value>Gyorsabb, kevesebb memória. Középkategóriás hardverhez ajánlott.</value>
-  </data>
-  <data name="Like Qwen3 local - no token costs - privacy - smaller and faster">
-    <value>Mint a helyi Qwen3 - nincs tokenköltség - adatvédelem - kisebb és gyorsabb</value>
   </data>
   <data name="Not quite as perfect cover letters - 18 GB disk - 16+ GB RAM">
     <value>Nem egészen olyan tökéletes motivációs levelek - 18 GB lemezterület - 16+ GB RAM</value>
@@ -1012,29 +985,8 @@
   <data name="Local">
     <value>Helyi</value>
   </data>
-  <data name="Models run on your PC. Full privacy. Requires strong hardware.">
-    <value>A modellek az Ön számítógépén futnak. Teljes adatvédelem. Erős hardver szükséges.</value>
-  </data>
-  <data name="Bring your own API">
-    <value>Saját API használata</value>
-  </data>
-  <data name="OpenAI-compatible endpoint (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).">
-    <value>OpenAI-kompatibilis végpont (OpenAI, Azure, OpenRouter, Ollama, vLLM ...).</value>
-  </data>
-  <data name="Which model size?">
-    <value>Melyik modellméret?</value>
-  </data>
-  <data name="Both variants run locally. Larger means better quality but needs more RAM/VRAM.">
-    <value>Mindkét változat helyben fut. A nagyobb jobb minőséget ad, de több RAM/VRAM kell hozzá.</value>
-  </data>
-  <data name="Large - Qwen3 30B">
-    <value>Nagy - Qwen3 30B</value>
-  </data>
   <data name="Better quality. Requires about 40 GB storage, 32+ GB RAM.">
     <value>Jobb minőség. Kb. 40 GB tárhely és 32+ GB RAM szükséges.</value>
-  </data>
-  <data name="Small - Qwen2.5 14B">
-    <value>Kicsi - Qwen2.5 14B</value>
   </data>
   <data name="Faster, less memory. Requires about 18 GB storage, 16+ GB RAM.">
     <value>Gyorsabb, kevesebb memória. Kb. 18 GB tárhely és 16+ GB RAM szükséges.</value>
@@ -1044,18 +996,6 @@
   </data>
   <data name="OpenAI-compatible endpoints. The key is stored locally and only sent to this endpoint.">
     <value>OpenAI-kompatibilis végpontok. A kulcsot az alkalmazás helyben tárolja, és csak ennek a végpontnak küldi el.</value>
-  </data>
-  <data name="Base URL">
-    <value>Alap-URL</value>
-  </data>
-  <data name="Must end with /. Examples: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/">
-    <value>A végén / jelnek kell állnia. Példák: api.openai.com/v1/, openrouter.ai/api/v1/, localhost:11434/v1/</value>
-  </data>
-  <data name="Optional for local endpoints.">
-    <value>Helyi végpontoknál nem kötelező.</value>
-  </data>
-  <data name="Model name">
-    <value>Modell neve</value>
   </data>
   <data name="Privacy:">
     <value>Adatvédelem:</value>
@@ -1084,17 +1024,8 @@
   <data name="The download can be 20-40 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
     <value>A letöltés modelltől függően 20-40 GB lehet, és több percig is eltarthat. Közben tovább használhatja az alkalmazást.</value>
   </data>
-  <data name="API configuration">
-    <value>API-konfiguráció</value>
-  </data>
-  <data name="(not set)">
-    <value>(nincs megadva)</value>
-  </data>
   <data name="Model">
     <value>Modell</value>
-  </data>
-  <data name="During setup the endpoint is tested. If it fails, you can correct the details.">
-    <value>A beállítás során a varázsló ellenőrzi a végpontot. Ha ez nem sikerül, javíthatja az adatokat.</value>
   </data>
   <data name="Setup in progress...">
     <value>Beállítás folyamatban...</value>
@@ -1120,9 +1051,6 @@
   <data name="Download and set up">
     <value>Letöltés és beállítás</value>
   </data>
-  <data name="Test and save">
-    <value>Ellenőrzés és mentés</value>
-  </data>
   <data name="Continue in background">
     <value>Folytatás a háttérben</value>
   </data>
@@ -1143,12 +1071,6 @@
   </data>
   <data name="Downloading coder model...">
     <value>Coder modell letöltése...</value>
-  </data>
-  <data name="Testing API endpoint...">
-    <value>API-végpont ellenőrzése...</value>
-  </data>
-  <data name="Endpoint not reachable. Check URL, key, and model name.">
-    <value>A végpont nem érhető el. Ellenőrizze az URL-t, a kulcsot és a modell nevét.</value>
   </data>
   <data name="About">
     <value>Névjegy</value>
@@ -1188,9 +1110,6 @@
   </data>
   <data name="Local or API - you decide">
     <value>Helyi vagy API - Ön dönt</value>
-  </data>
-  <data name="LetterLoom can run entirely locally with models such as Qwen3 30B or Qwen2.5 14B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint.">
-    <value>A LetterLoom teljesen helyben, a saját számítógépén is futtatható olyan modellekkel, mint a Qwen3 30B vagy a Qwen2.5 14B - a pályázati adatok nem hagyják el az eszközt. Másik lehetőségként bármely OpenAI-kompatibilis végpont csatlakoztatható.</value>
   </data>
   <data name="Technology">
     <value>Technológia</value>
@@ -1260,12 +1179,6 @@
   </data>
   <data name="no subscription, no hidden costs">
     <value>nincs előfizetés, nincsenek rejtett költségek</value>
-  </data>
-  <data name="8 GB VRAM is enough">
-    <value>8 GB VRAM elegendő</value>
-  </data>
-  <data name="or even without a GPU">
-    <value>vagy akár GPU nélkül is</value>
   </data>
   <data name="Page navigation">
     <value>Oldalnavigáció</value>
@@ -1432,9 +1345,6 @@
   <data name="Some hardware required">
     <value>Némi hardver szükséges</value>
   </data>
-  <data name="The local models run smoothly with just 8 GB VRAM and 16 GB RAM - it also works without a GPU, just slower.">
-    <value>A helyi modellek már 8 GB VRAM és 16 GB RAM mellett is gördülékenyen futnak - GPU nélkül is működik, csak lassabban.</value>
-  </data>
   <data name="Slower">
     <value>Lassabb</value>
   </data>
@@ -1488,12 +1398,6 @@
   </data>
   <data name="Local AI runs with just">
     <value>A helyi AI futtatásához ennyi is elég:</value>
-  </data>
-  <data name="(or even without a GPU, just slower) and">
-    <value>(vagy akár GPU nélkül is, csak lassabban) és</value>
-  </data>
-  <data name="Those with 32 GB RAM and 20 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Akinek 32 GB RAM és 20 GB szabad tárhely áll rendelkezésére, a nagyobb Qwen3 30B modellt is használhatja, és még jobb motivációs leveleket kap. Ha saját hardver nélkül szeretne maximális sebességet, egy API-végpont a megfelelő választás (pl. OpenAI, OpenRouter, Azure OpenAI vagy helyi Ollama). A beállítási varázsló automatikusan felismeri a hardvert, és javasolja a megfelelő változatot.</value>
   </data>
   <data name="Why not just ChatGPT?">
     <value>Miért nem elég a ChatGPT?</value>
@@ -1558,9 +1462,6 @@
   <data name="Installation and setup">
     <value>Telepítés és beállítás</value>
   </data>
-  <data name="Ready to use in a few minutes. Runs with just 8 GB VRAM (or without GPU). The setup wizard guides you step by step through the configuration - including hardware check and model download.">
-    <value>Néhány perc alatt használatra kész. Már 8 GB VRAM mellett (vagy GPU nélkül) is fut. A beállítási varázsló lépésről lépésre végigvezeti a konfiguráción - a hardverellenőrzést és a modell letöltését is beleértve.</value>
-  </data>
   <data name="Download and start">
     <value>Letöltés és indítás</value>
   </data>
@@ -1575,18 +1476,6 @@
   </data>
   <data name="Get started">
     <value>Kezdés</value>
-  </data>
-  <data name="Recommended for strong PCs">
-    <value>Erős számítógépekhez ajánlott</value>
-  </data>
-  <data name="Best local quality. Also runs with 8 GB VRAM - slower, but fully functional.">
-    <value>A legjobb helyi minőség. 8 GB VRAM mellett is fut - lassabban, de teljes értékűen.</value>
-  </data>
-  <data name="For mid-range hardware">
-    <value>Középkategóriás hardverhez</value>
-  </data>
-  <data name="Faster and less demanding. Good quality for most applications.">
-    <value>Gyorsabb és kisebb igényű. A legtöbb pályázathoz jó minőség.</value>
   </data>
   <data name="For weaker PCs">
     <value>Gyengébb számítógépekhez</value>
@@ -1615,9 +1504,6 @@
   <data name="4 CPU cores">
     <value>4 CPU-mag</value>
   </data>
-  <data name="10 GB free disk space">
-    <value>10 GB szabad lemezterület</value>
-  </data>
   <data name="Internet (for download and API mode)">
     <value>Internet (a letöltéshez és az API-módhoz)</value>
   </data>
@@ -1626,9 +1512,6 @@
   </data>
   <data name="8+ CPU cores">
     <value>8+ CPU-mag</value>
-  </data>
-  <data name="20 GB free disk space (for Qwen3 30B)">
-    <value>20 GB szabad lemezterület (a Qwen3 30B modellhez)</value>
   </data>
   <data name="Local storage">
     <value>Helyi tárolás</value>
@@ -1659,12 +1542,6 @@
   </data>
   <data name="Do I need a strong graphics card?">
     <value>Szükségem van erős videokártyára?</value>
-  </data>
-  <data name="No. The local models run smoothly with">
-    <value>Nem. A helyi modellek gördülékeny futásához ennyi elég:</value>
-  </data>
-  <data name=". It also works entirely without a dedicated GPU - then a cover letter takes a bit longer. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all.">
-    <value>. Dedikált GPU nélkül is működik - ilyenkor egy motivációs levél kicsit tovább tart. Ha maximális sebességet szeretne, helyette csatlakoztathatja saját API-ját (OpenAI, OpenRouter, Ollama ...), és egyáltalán nincs szüksége helyi számítási teljesítményre.</value>
   </data>
   <data name="Where does my data go (CV, job ad, cover letter)?">
     <value>Hová kerülnek az adataim (önéletrajz, álláshirdetés, motivációs levél)?</value>
@@ -1791,9 +1668,6 @@
   </data>
   <data name="Port {0} is already in use by another program. Close it and try again.">
     <value>A(z) {0} portot már egy másik program használja. Zárja be, és próbálja újra.</value>
-  </data>
-  <data name="The endpoint does not offer the model '{0}'. Check the model name.">
-    <value>A végpont nem kínálja a(z) '{0}' modellt. Ellenőrizze a modell nevét.</value>
   </data>
   <data name="Download incomplete ({0} of {1} bytes). Please try again.">
     <value>A letöltés hiányos ({0} / {1} bájt). Próbálja újra.</value>
@@ -1950,21 +1824,6 @@
   </data>
   <data name="Model downloaded.">
     <value>A modell letöltve.</value>
-  </data>
-  <data name="20 GB disk - 32+ GB RAM - slower than API">
-    <value>20 GB lemezterület - 32+ GB RAM - lassabb az API-nál</value>
-  </data>
-  <data name="Not quite as perfect cover letters - 10 GB disk - 16+ GB RAM">
-    <value>Nem egészen olyan tökéletes motivációs levelek - 10 GB lemezterület - 16+ GB RAM</value>
-  </data>
-  <data name="Better quality. Requires about 20 GB storage, 32+ GB RAM.">
-    <value>Jobb minőség. Kb. 20 GB tárhely és 32+ GB RAM szükséges.</value>
-  </data>
-  <data name="Faster, less memory. Requires about 10 GB storage, 16+ GB RAM.">
-    <value>Gyorsabb, kevesebb memória. Kb. 10 GB tárhely és 16+ GB RAM szükséges.</value>
-  </data>
-  <data name="The download can be 10-20 GB depending on the model and may take several minutes. You can continue using the app meanwhile.">
-    <value>A letöltés modelltől függően 10-20 GB lehet, és több percig is eltarthat. Közben tovább használhatja az alkalmazást.</value>
   </data>
   <data name="Downloading model...">
     <value>Modell letöltése...</value>
@@ -2641,9 +2500,6 @@
   <data name="English, Russian, Arabic, and Traditional Chinese" xml:space="preserve">
 		<value>angol, orosz, arab és hagyományos kínai</value>
 	</data>
-  <data name="The four setup variants" xml:space="preserve">
-		<value>A négy beállítási változat</value>
-	</data>
   <data name="Desktop apps and libraries written in C#, with WPF and Blazor." xml:space="preserve">
 		<value>C# nyelven, WPF és Blazor használatával írt asztali alkalmazások és kódtárak.</value>
 	</data>
@@ -2833,17 +2689,11 @@
   <data name="e.g." xml:space="preserve">
 		<value>pl.</value>
 	</data>
-  <data name="Those with 32 GB RAM and 44 GB free storage can use the larger Qwen3 30B and get even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Azure OpenAI, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset.">
-    <value>Akinek 32 GB RAM és 44 GB szabad tárhely áll rendelkezésére, a nagyobb Qwen3 30B modellt is használhatja, és még jobb motivációs leveleket kap. Ha saját hardver nélkül szeretne maximális sebességet, egy API-végpont a megfelelő választás (pl. OpenAI, OpenRouter, Azure OpenAI vagy helyi Ollama). A beállítási varázsló automatikusan felismeri a hardvert, és javasolja a megfelelő változatot.</value>
-  </data>
   <data name="The three setup variants">
     <value>A három beállítási változat</value>
   </data>
   <data name="18 GB free disk space">
     <value>18 GB szabad lemezterület</value>
-  </data>
-  <data name="44 GB free disk space (for Qwen3 30B)">
-    <value>44 GB szabad lemezterület (a Qwen3 30B modellhez)</value>
   </data>
   <data name=". CV, job ads, and cover letters are stored in a local SQLite database on your hard drive. There is no cloud connection, no registration, and no telemetry. Only if you voluntarily connect an API are the contents sent to the endpoint of your choice.">
     <value>. Az önéletrajz, az álláshirdetések és a motivációs levelek egy helyi SQLite-adatbázisban tárolódnak a merevlemezén. Nincs felhőkapcsolat, nincs regisztráció és nincs telemetria. A tartalmakat az alkalmazás csak akkor küldi el az Ön által választott végpontnak, ha önként csatlakoztat egy API-t.</value>
@@ -3160,17 +3010,11 @@
   <data name="Inkling 2 Mini (Strata)" xml:space="preserve">
 		<value>Inkling 2 Mini (Strata)</value>
 	</data>
-  <data name="Requires the Strata engine. About 11 GB storage, 12 GB VRAM recommended (from 4 GB with RAM)." xml:space="preserve">
-		<value>A Strata motor szükséges hozzá. Kb. 11 GB tárhely, 12 GB VRAM ajánlott (RAM-mal kiegészítve 4 GB-tól).</value>
-	</data>
   <data name="Install the Strata app first; it is detected automatically. Otherwise select strata-desktop.exe. On the first start Strata downloads its engine package." xml:space="preserve">
 		<value>Előbb telepítse a Strata alkalmazást; a program automatikusan felismeri. Ellenkező esetben válassza ki a strata-desktop.exe fájlt. Az első indításkor a Strata letölti a motorcsomagját.</value>
 	</data>
   <data name="llama-server" xml:space="preserve">
 		<value>llama-server</value>
-	</data>
-  <data name="({0} chars)" xml:space="preserve">
-		<value>({0} karakter)</value>
 	</data>
   <data name="CV files" xml:space="preserve">
 		<value>Önéletrajzfájlok</value>
@@ -3306,12 +3150,6 @@
 	</data>
   <data name="Distributor">
     <value>Forgalmazó</value>
-  </data>
-  <data name="Your hardware meets Qwen3 30B requirements (32+ GB RAM, 20+ GB free storage). Recommendation: Local - Qwen3 30B.">
-    <value>Hardvere megfelel a Qwen3 30B követelményeinek (32+ GB RAM, 20+ GB szabad tárhely). Javaslat: Helyi - Qwen3 30B.</value>
-  </data>
-  <data name="Qwen3 30B is too large, but Qwen2.5 14B fits (16+ GB RAM, 10+ GB free storage). Recommendation: Local - Qwen2.5 14B.">
-    <value>A Qwen3 30B túl nagy, de a Qwen2.5 14B elfér (16+ GB RAM, 10+ GB szabad tárhely). Javaslat: Helyi - Qwen2.5 14B.</value>
   </data>
   <data name="Download cancelled." xml:space="preserve">
 		<value>A letöltés megszakítva.</value>
@@ -4096,9 +3934,6 @@
   <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
 		<value>A fájlban nincs képaláírás vagy kulcsszó. A fájlnévre önmagában nem indul keresés.</value>
 	</data>
-  <data name="({0} characters)" xml:space="preserve">
-		<value>({0} karakter)</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>A csökkentett memóriahasználattal végzett újabb próbálkozás sem sikerült: {0}</value>
 	</data>
@@ -4848,9 +4683,6 @@
 	</data>
   <data name="Setup is complete. You can still improve:" xml:space="preserve">
 		<value>A konfiguráció teljes. Tovább javíthatja:</value>
-	</data>
-  <data name="Slightly less precise recognition - 10 GB disk - 16+ GB RAM" xml:space="preserve">
-		<value>Valamivel kevésbé pontos felismerés - 10 GB lemezterület - 16+ GB RAM</value>
 	</data>
   <data name="One model is used for search requests and for recognizing images and videos." xml:space="preserve">
 		<value>A keresési kérésekhez, valamint a képek és videók felismeréséhez ugyanaz a modell használatos.</value>
@@ -6652,9 +6484,6 @@
   <data name="Names, stars and tags are kept in the app's own library. The app deletes only files that you marked and confirmed, and moves them to the recycle bin. If a drive has none, it asks again first." xml:space="preserve">
     <value>A neveket, csillagokat és címkéket az alkalmazás a saját médiatárában tárolja. Csak azokat a fájlokat törli, amelyeket Ön megjelölt és megerősített, és a Lomtárba helyezi őket. Ha egy meghajtón nincs Lomtár, előbb újra rákérdez.</value>
   </data>
-  <data name="A local AI model needs at least 16 GB of memory and 10 GB of free disk space. Some also need a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
-    <value>Egy helyi AI-modellnek legalább 16 GB memória és 10 GB szabad lemezterület kell. Némelyikhez megfelelő videokártya és a különálló Strata alkalmazás is szükséges. Az AI és modellek oldal ellenőrzi a számítógépét, és megmutatja, mi illik hozzá.</value>
-  </data>
   <data name="around 80 languages" xml:space="preserve">
     <value>mintegy 80 nyelv</value>
   </data>
@@ -6778,9 +6607,6 @@
   <data name="In the app, click Free trial next to a job ad to create a letter through the cloud." xml:space="preserve">
     <value>Az alkalmazásban kattintson az álláshirdetés melletti Ingyenes próba gombra, hogy a felhőn keresztül hozzon létre levelet.</value>
   </data>
-  <data name="Local models are downloaded automatically (10-20 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
-    <value>A helyi modellek automatikusan letöltődnek (10–20 GB); ezután az oldalsávon elindítja a motort. Vagy megadja a saját API-végpontját.</value>
-  </data>
   <data name="Enter your name, email and city under Settings → Personal data for the signature. Then add your CV and a job ad and create the cover letter." xml:space="preserve">
     <value>Az aláíráshoz adja meg nevét, e-mail-címét és városát a Beállítások → Személyes adatok helyen. Ezután adja hozzá az önéletrajzát és egy álláshirdetést, és hozza létre a motivációs levelet.</value>
   </data>
@@ -6798,5 +6624,155 @@
 	</data>
   <data name="Check your inbox for an email from us with your license key." xml:space="preserve">
 		<value>Keresse meg a beérkező levelek között az e-mailünket a licenckulccsal.</value>
+	</data>
+  <data name="The key cannot be read on this PC. Enter it again." xml:space="preserve">
+		<value>A kulcs nem olvasható ezen a számítógépen. Adja meg újra.</value>
+	</data>
+  <data name="No API key saved." xml:space="preserve">
+		<value>Nincs mentett API-kulcs.</value>
+	</data>
+  <data name="Use" xml:space="preserve">
+		<value>Használat</value>
+	</data>
+  <data name="No API model saved yet. Add one from a template." xml:space="preserve">
+		<value>Még nincs mentett API-modell. Adjon hozzá egyet egy sablonból.</value>
+	</data>
+  <data name="Own URL" xml:space="preserve">
+		<value>Saját URL</value>
+	</data>
+  <data name="Add API model" xml:space="preserve">
+		<value>API-modell hozzáadása</value>
+	</data>
+  <data name="Provider" xml:space="preserve">
+		<value>Szolgáltató</value>
+	</data>
+  <data name="Get a key at {0}" xml:space="preserve">
+		<value>Kulcsot itt kaphat: {0}</value>
+	</data>
+  <data name="Saved - leave empty to keep it" xml:space="preserve">
+		<value>Mentve - hagyja üresen a megtartásához</value>
+	</data>
+  <data name="Remove saved key" xml:space="preserve">
+		<value>Mentett kulcs eltávolítása</value>
+	</data>
+  <data name="Test and load models" xml:space="preserve">
+		<value>Ellenőrzés és modellek betöltése</value>
+	</data>
+  <data name="Save and use" xml:space="preserve">
+		<value>Mentés és használat</value>
+	</data>
+  <data name="Enter a valid URL (http:// or https://)." xml:space="preserve">
+		<value>Adjon meg egy érvényes URL-t (http:// vagy https://).</value>
+	</data>
+  <data name="Enter the URL and the model name." xml:space="preserve">
+		<value>Adja meg az URL-t és a modell nevét.</value>
+	</data>
+  <data name="Connection works. {0} models found." xml:space="preserve">
+		<value>A kapcsolat működik. {0} modell található.</value>
+	</data>
+  <data name="Connection works." xml:space="preserve">
+		<value>A kapcsolat működik.</value>
+	</data>
+  <data name="The server refused the key. Check the API key." xml:space="preserve">
+		<value>A szerver elutasította a kulcsot. Ellenőrizze az API-kulcsot.</value>
+	</data>
+  <data name="The server does not list the model {0}. Pick one from the list." xml:space="preserve">
+		<value>A szerver nem kínálja a(z) {0} modellt. Válasszon egyet a listából.</value>
+	</data>
+  <data name="The server is not reachable. Check the URL and the internet connection." xml:space="preserve">
+		<value>A szerver nem érhető el. Ellenőrizze az URL-t és az internetkapcsolatot.</value>
+	</data>
+  <data name="Local - Qwen3.5 4B" xml:space="preserve">
+		<value>Helyi - Qwen3.5 4B</value>
+	</data>
+  <data name="Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor." xml:space="preserve">
+		<value>Minden számítógépen fut, amelyen van llama-server: a videokártyán, ha van, egyébként a processzoron.</value>
+	</data>
+  <data name="No token costs - privacy - small download" xml:space="preserve">
+		<value>Nincs tokenköltség - adatvédelem - kis letöltés</value>
+	</data>
+  <data name="Slower than Strata or an API, especially without a graphics card" xml:space="preserve">
+		<value>Lassabb, mint a Strata vagy egy API, főleg videokártya nélkül</value>
+	</data>
+  <data name="Your graphics card runs Inkling 2 Mini with the Strata engine. Recommendation: Local - Inkling 2 Mini (Strata)." xml:space="preserve">
+		<value>Videokártyája a Strata motorral futtatja az Inkling 2 Mini modellt. Javaslat: Helyi - Inkling 2 Mini (Strata).</value>
+	</data>
+  <data name="Strata does not fit this PC, but llama-server with Qwen3.5 4B does. Recommendation: Local - Qwen3.5 4B." xml:space="preserve">
+		<value>A Strata nem illik ehhez a számítógéphez, de a llama-server a Qwen3.5 4B modellel igen. Javaslat: Helyi - Qwen3.5 4B.</value>
+	</data>
+  <data name="CUDA build for {0}." xml:space="preserve">
+		<value>CUDA-változat ehhez: {0}.</value>
+	</data>
+  <data name="Vulkan build for {0}: CUDA driver missing or older than {1}." xml:space="preserve">
+		<value>Vulkan-változat ehhez: {0}; a CUDA-illesztőprogram hiányzik vagy régebbi, mint {1}.</value>
+	</data>
+  <data name="Vulkan build for {0}." xml:space="preserve">
+		<value>Vulkan-változat ehhez: {0}.</value>
+	</data>
+  <data name="CPU build: no suitable graphics card found." xml:space="preserve">
+		<value>CPU-változat: nem található megfelelő videokártya.</value>
+	</data>
+  <data name="CPU build: {0} has less than {1} GB graphics memory." xml:space="preserve">
+		<value>CPU-változat: a(z) {0} grafikus memóriája kevesebb, mint {1} GB.</value>
+	</data>
+  <data name="CPU build: no CUDA or Vulkan driver for {0}." xml:space="preserve">
+		<value>CPU-változat: nincs CUDA- vagy Vulkan-illesztőprogram ehhez: {0}.</value>
+	</data>
+  <data name="Needs an NVIDIA RTX or AMD Radeon RX 7000/9000 graphics card." xml:space="preserve">
+		<value>NVIDIA RTX vagy AMD Radeon RX 7000/9000 videokártya szükséges.</value>
+	</data>
+  <data name="Needs at least {0} GB graphics memory (found {1:0.#} GB)." xml:space="preserve">
+		<value>Legalább {0} GB grafikus memória szükséges (észlelve: {1:0.#} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB RAM (found {1} GB)." xml:space="preserve">
+		<value>Legalább {0} GB RAM szükséges (észlelve: {1} GB).</value>
+	</data>
+  <data name="Needs at least {0} GB free disk space (found {1:0.#} GB)." xml:space="preserve">
+		<value>Legalább {0} GB szabad lemezterület szükséges (észlelve: {1:0.#} GB).</value>
+	</data>
+  <data name="The download is about {0} GB and may take several minutes. You can continue using the app meanwhile." xml:space="preserve">
+		<value>A letöltés körülbelül {0} GB, és több percig is eltarthat. Közben tovább használhatja az alkalmazást.</value>
+	</data>
+  <data name="LetterLoom can run entirely locally with Inkling 2 Mini or Qwen3.5 4B on your own computer - without application data leaving the device. Alternatively, you can connect any OpenAI-compatible endpoint." xml:space="preserve">
+		<value>A LetterLoom teljesen helyben, a saját számítógépén is futtatható az Inkling 2 Mini vagy a Qwen3.5 4B modellel - a pályázati adatok nem hagyják el az eszközt. Másik lehetőségként bármely OpenAI-kompatibilis végpont csatlakoztatható.</value>
+	</data>
+  <data name="8 GB RAM is enough" xml:space="preserve">
+		<value>8 GB RAM elegendő</value>
+	</data>
+  <data name="no graphics card needed" xml:space="preserve">
+		<value>videokártya nem szükséges</value>
+	</data>
+  <data name="The local model runs on any PC with 8 GB RAM - with a graphics card it is faster." xml:space="preserve">
+		<value>A helyi modell minden 8 GB RAM-mal rendelkező PC-n fut - videokártyával gyorsabb.</value>
+	</data>
+  <data name="with or without a graphics card." xml:space="preserve">
+		<value>videokártyával vagy anélkül.</value>
+	</data>
+  <data name="With an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini with the Strata engine and writes even better cover letters. For maximum speed without your own hardware, an API endpoint is suitable (e.g. OpenAI, OpenRouter, Mistral, or a local Ollama). The setup wizard automatically detects your hardware and suggests the right preset." xml:space="preserve">
+		<value>NVIDIA RTX vagy AMD Radeon RX 7000/9000 videokártyával a LetterLoom a nagyobb Inkling 2 Mini modellt használja a Strata motorral, és még jobb motivációs leveleket ír. Ha saját hardver nélkül szeretne maximális sebességet, egy API-végpont a megfelelő választás (pl. OpenAI, OpenRouter, Mistral vagy helyi Ollama). A beállítási varázsló automatikusan felismeri a hardvert, és javasolja a megfelelő változatot.</value>
+	</data>
+  <data name="Ready to use in a few minutes. Runs with just 8 GB RAM, with or without a graphics card. The setup wizard guides you step by step through the configuration - including hardware check and model download." xml:space="preserve">
+		<value>Néhány perc alatt használatra kész. Már 8 GB RAM mellett is fut, videokártyával vagy anélkül. A beállítási varázsló lépésről lépésre végigvezeti a konfiguráción - a hardverellenőrzést és a modell letöltését is beleértve.</value>
+	</data>
+  <data name="Local models are downloaded automatically (3-11 GB); then you start the engine in the sidebar. Or you enter your own API endpoint." xml:space="preserve">
+		<value>A helyi modellek automatikusan letöltődnek (3–11 GB); ezután az oldalsávon elindítja a motort. Vagy megadja a saját API-végpontját.</value>
+	</data>
+  <data name="For every PC" xml:space="preserve">
+		<value>Minden PC-re</value>
+	</data>
+  <data name="5 GB free disk space" xml:space="preserve">
+		<value>5 GB szabad lemezterület</value>
+	</data>
+  <data name="12 GB free disk space (for Inkling 2 Mini)" xml:space="preserve">
+		<value>12 GB szabad lemezterület (az Inkling 2 Mini modellhez)</value>
+	</data>
+  <data name="No. The local model Qwen3.5 4B runs on any PC with" xml:space="preserve">
+		<value>Nem. A helyi Qwen3.5 4B modell minden olyan PC-n fut, amelyben van</value>
+	</data>
+  <data name=". A graphics card makes it faster; with an NVIDIA RTX or AMD Radeon RX 7000/9000 card, LetterLoom uses the larger Inkling 2 Mini. If you want maximum speed, you can connect your own API (OpenAI, OpenRouter, Ollama ...) instead and don't need any local computing power at all." xml:space="preserve">
+		<value>. Egy videokártya gyorsabbá teszi; NVIDIA RTX vagy AMD Radeon RX 7000/9000 videokártyával a LetterLoom a nagyobb Inkling 2 Mini modellt használja. Ha maximális sebességet szeretne, helyette csatlakoztathatja saját API-ját (OpenAI, OpenRouter, Ollama ...), és egyáltalán nincs szüksége helyi számítási teljesítményre.</value>
+	</data>
+  <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
+		<value>Egy helyi AI-modellnek legalább 8 GB memória és 5 GB szabad lemezterület kell. Az Inkling 2 Mini modellhez megfelelő videokártya és a különálló Strata alkalmazás is szükséges. Az AI és modellek oldal ellenőrzi a számítógépét, és megmutatja, mi illik hozzá.</value>
 	</data>
 </root>

@@ -1,0 +1,78 @@
+{
+  "_comment": "LLM downloads of LetterLoom and SmartMediaOrganizer, pinned to one version with size and SHA-256 (embedded in NetAi.LlmCore, read by LlmDownloads). Same entry format as download-manifest.json of SmartMediaOrganizer; that file carries the same entries for its offline package (a test there checks they match). New version: change the URLs here, take size and SHA-256 from the GitHub release (asset digest) or the Hugging Face API (lfs.oid), then copy the entries into SmartMediaOrganizer/download-manifest.json. The llama.cpp build must know every flag the apps pass to llama-server.",
+  "version": 1,
+  "llamaBuild": "b13683",
+  "llamaCudaVersion": "12.4",
+  "entries": [
+    {
+      "key": "llama-cpu",
+      "title": "llama.cpp b13683 (CPU, x64)",
+      "fileName": "llama-b13683-bin-win-cpu-x64.zip",
+      "target": "llama-server",
+      "size": 27768909,
+      "sha256": "ccda6033fdd95d62093ff3239e4ffc5edaf4eb08691e7457c2bc840f85c8e545",
+      "license": "MIT",
+      "urls": [ "https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-win-cpu-x64.zip" ]
+    },
+    {
+      "key": "llama-vulkan",
+      "title": "llama.cpp b13683 (Vulkan, x64)",
+      "fileName": "llama-b13683-bin-win-vulkan-x64.zip",
+      "target": "llama-server",
+      "size": 31161518,
+      "sha256": "1ead5466700663b7229ec90b5634e68352a88eb206726462352778610ce95f3a",
+      "license": "MIT",
+      "urls": [ "https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-win-vulkan-x64.zip" ]
+    },
+    {
+      "key": "llama-cuda",
+      "title": "llama.cpp b13683 (CUDA 12.4, x64)",
+      "fileName": "llama-b13683-bin-win-cuda-12.4-x64.zip",
+      "target": "llama-server",
+      "size": 392397595,
+      "sha256": "cf8523590bd9cb51484c53a0714bdc5668eb5eac8e7a8efaee29373991a11237",
+      "license": "MIT",
+      "urls": [ "https://github.com/ggml-org/llama.cpp/releases/download/b13683/llama-b13683-bin-win-cuda-12.4-x64.zip" ]
+    },
+    {
+      "key": "llama-cudart",
+      "title": "CUDA 12.4 runtime for llama.cpp (x64)",
+      "fileName": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "target": "llama-server",
+      "size": 391443627,
+      "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+      "license": "NVIDIA CUDA EULA (redistributable runtime)",
+      "urls": [ "https://github.com/ggml-org/llama.cpp/releases/download/b13683/cudart-llama-bin-win-cuda-12.4-x64.zip" ]
+    },
+    {
+      "key": "qwen35-4b",
+      "title": "Qwen3.5-4B Q4_K_M (GGUF)",
+      "fileName": "Qwen3.5-4B-Q4_K_M.gguf",
+      "target": "models",
+      "size": 3032091584,
+      "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+      "license": "Apache-2.0",
+      "urls": [ "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf" ]
+    },
+    {
+      "key": "qwen35-4b-mmproj",
+      "title": "Qwen3.5-4B image projector Q8_0 (GGUF)",
+      "fileName": "mmproj-Qwen3.5-4B-Q8_0.gguf",
+      "target": "models",
+      "size": 366894560,
+      "sha256": "5a5ba634d46f9888599963bfc52194eadf099e1efdbee46d71957d911cf62654",
+      "license": "Apache-2.0",
+      "urls": [ "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/mmproj-Qwen3.5-4B-Q8_0.gguf" ]
+    },
+    {
+      "key": "inkling-2-mini",
+      "title": "Inkling 2 Mini SQ-10 (Strata)",
+      "fileName": "Inkling-2-Mini-SQ-10.strata",
+      "target": "models",
+      "size": 10471526400,
+      "sha256": "ac4d452ad03e4930abd9d46f9c5eec22b2f75a1da45a1e49bd24ccd58b065934",
+      "license": "Apache-2.0 (Hugging Face model card)",
+      "urls": [ "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata/resolve/5623ceb47d7a01db827460ce1c23e7818a75661b/Inkling-2-Mini-SQ-10.strata" ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+@namespace NetAi.LlmUi
+@using NetAi.LlmCore.Downloads
+
+@* The three ways to run the LLM, the same in LetterLoom and SmartMediaOrganizer. The page decides what "Select" does. *@
+<div class="preset-grid llm-tier-grid">
+    @foreach (var tier in Tiers)
+    {
+        var fit = Assessment.For(tier);
+        var isActive = Active == tier;
+        var isRecommended = Assessment.Recommended == tier;
+        <div class="preset-card llm-tier-card @(isActive ? "active" : "") @(isRecommended ? "recommended" : "")">
+            @if (isActive)
+            {
+                <span class="preset-card-badge active">@Loc["Active"]</span>
+            }
+            @if (isRecommended)
+            {
+                <span class="preset-card-badge recommended">@Loc["Recommended"]</span>
+            }
+            <div class="preset-card-icon">
+                <i class="bi @Icon(tier)"></i>
+            </div>
+            <div class="preset-card-title">@Title(tier)</div>
+            <div class="preset-card-desc">@Description(tier)</div>
+            <div class="preset-card-models">@Models(tier)</div>
+
+            <div class="preset-hints">
+                <div class="hint-pro">
+                    <i class="bi bi-check-circle-fill"></i>
+                    @Pro(tier)
+                </div>
+                <div class="hint-con">
+                    <i class="bi bi-exclamation-triangle-fill"></i>
+                    @Con(tier)
+                </div>
+            </div>
+
+            @if (tier == LlmTier.Api)
+            {
+                <div class="status-pill mb-2">
+                    <i class="bi bi-cloud"></i>
+                    @Loc["Always available"]
+                </div>
+            }
+            else
+            {
+                <div class="status-pill @(fit.Fits ? "ok" : "miss") mb-2">
+                    <i class="bi @(fit.Fits ? "bi-check-lg" : "bi-x-lg")"></i>
+                    @(fit.Fits ? Loc["Hardware suitable"] : Loc["Hardware too weak"])
+                </div>
+                @if (!fit.Fits)
+                {
+                    <ul class="llm-tier-missing small text-muted">
+                        @foreach (var reason in fit.Missing)
+                        {
+                            <li>@Loc.T(reason)</li>
+                        }
+                    </ul>
+                }
+                else if (tier == LlmTier.Local)
+                {
+                    <div class="small text-muted mb-2">@Loc.T(Assessment.LlamaBuild.Reason)</div>
+                }
+            }
+
+            <button class="btn btn-sm btn-outline-primary btn-icon w-100 mt-auto" @onclick="() => OnSelect.InvokeAsync(tier)">
+                <i class="bi bi-arrow-right-circle"></i>
+                <span>@(isActive ? (tier == LlmTier.Api ? Loc["Reconfigure"] : Loc["Check again"]) : Loc["Select"])</span>
+            </button>
+        </div>
+    }
+</div>
+
+@code {
+    private static readonly LlmTier[] Tiers = [LlmTier.Strata, LlmTier.Local, LlmTier.Api];
+
+    [Parameter, EditorRequired] public LlmTierAssessment Assessment { get; set; } = default!;
+
+    /// <summary>The tier that is set up and ready, or null.</summary>
+    [Parameter] public LlmTier? Active { get; set; }
+
+    [Parameter] public EventCallback<LlmTier> OnSelect { get; set; }
+
+    private static string Icon(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => "bi-layers-fill",
+        LlmTier.Local => "bi-cpu-fill",
+        _ => "bi-cloud-fill"
+    };
+
+    private string Title(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => Loc["Local - Inkling 2 Mini (Strata)"],
+        LlmTier.Local => Loc["Local - Qwen3.5 4B"],
+        _ => Loc["Own API model"]
+    };
+
+    private string Description(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => Loc["Runs with the Strata engine. Uses the graphics card, the rest runs from RAM."],
+        LlmTier.Local => Loc["Runs on every PC with llama-server: on the graphics card if it has one, otherwise on the processor."],
+        _ => Loc["Bring your own: OpenAI-compatible endpoint."]
+    };
+
+    private string Models(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => LlmDownloads.StrataModel.FileName,
+        LlmTier.Local => LlmDownloads.LocalModel.FileName,
+        _ => Loc["No download - key + URL required"]
+    };
+
+    private string Pro(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => Loc["No token costs - privacy - fast on 12 GB graphics cards"],
+        LlmTier.Local => Loc["No token costs - privacy - small download"],
+        _ => Loc["Fastest responses - no download - no local hardware required"]
+    };
+
+    private string Con(LlmTier tier) => tier switch
+    {
+        LlmTier.Strata => Loc["Strata must be installed - 11 GB disk - NVIDIA RTX or recent AMD card"],
+        LlmTier.Local => Loc["Slower than Strata or an API, especially without a graphics card"],
+        _ => Loc["No privacy - costs money - internet/API key required"]
+    };
+}
