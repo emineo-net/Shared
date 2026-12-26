@@ -1,11 +1,11 @@
 # RclShared (Razor Class Library)
 
-Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Website in Blazor WebAssembly genutzt
+Wird von zwei WPF-Hybrid-Apps (LetterLoom, MediaLoom) **und** der Website in Blazor WebAssembly genutzt
 (`SupportedPlatform browser`). Jede Änderung wirkt sofort in allen drei Lösungen.
 
 ## Regeln
 
-- **Plattformneutral bleiben:** keine Referenz auf `NetAi.LetterLoom*` oder `SmartMediaOrganizer*`, WPF/Windows-APIs, EF Core,
+- **Plattformneutral bleiben:** keine Referenz auf `LetterLoom*` oder `MediaLoom*`, WPF/Windows-APIs, EF Core,
   Dateisystem- oder Prozesszugriffe. Erlaubt sind nur `LocalizationCatalog` und
   `Microsoft.AspNetCore.Components.Web` / `Microsoft.Extensions.Localization*`.
 - **Hostspezifisches Verhalten** über Interfaces in `Services/` abbilden, die jeder Host selbst implementiert
@@ -32,7 +32,7 @@ Wird von zwei WPF-Hybrid-Apps (LetterLoom, SmartMediaOrganizer) **und** der Webs
   Host-Projekt und nicht per CDN. Die Hosts binden sie über `_content/RclShared/lib/...` ein. Ausnahme: `paddle.js` der
   Website, das Paddle nur vom eigenen Server erlaubt.
 - **Keine Rechtstexte hier:** Impressum, Datenschutz, AGB und Widerruf liegen nur in der Website
-  (`NetAi.LetterLoom.Web/Components/Pages/Legal`). Die Apps verlinken über `LegalLinks` dorthin.
+  (`LetterLoom.Web/Components/Pages/Legal`). Die Apps verlinken über `LegalLinks` dorthin.
 - **Sprachen** sind in allen Anwendungen gleich (`AppLocales.SupportedLanguages`).
 - **Formulare** nutzen `LocalizedDataAnnotationsValidator`; die `ErrorMessage` der Attribute ist der englische Loc-Key.
 - **Neue Sprache:** resx-Datei anlegen, `AppLocales.SupportedLanguages` erweitern, `EmbeddedResource`-Zeile in

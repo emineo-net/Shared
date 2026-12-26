@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>Sasniegts bezmaksas versijas limits: nepievienotie faili: {0}.</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Sakārtoti faili: {0}, cilvēki: {1}. Vai SmartMediaOrganizer jums patīk?</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Sakārtoti faili: {0}, cilvēki: {1}. Vai MediaLoom jums patīk?</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>Pilnajai versijai nav ierobežojumu, un tā atbalsta turpmāko izstrādi.</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Saskarne angļu, vācu, krievu, arābu un ķīniešu (tradicionālajā) valodā</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Sakārtoti faili: {0}. Vai SmartMediaOrganizer jums patīk?</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Sakārtoti faili: {0}. Vai MediaLoom jums patīk?</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>Meklēt fotoattēlos un video</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>Sīkāk kļūdu žurnālā:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer jāaizver kļūdas dēļ: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>MediaLoom jāaizver kļūdas dēļ: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>SmartMediaOrganizer iepriekšējā reizē netika pareizi aizvērts (palaists {0}). Vai atvērt kļūdas pārskatu?</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>MediaLoom iepriekšējā reizē netika pareizi aizvērts (palaists {0}). Vai atvērt kļūdas pārskatu?</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>SmartMediaOrganizer attēlošana pārstāja darboties. Lūdzu, restartējiet lietotni.</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>MediaLoom attēlošana pārstāja darboties. Lūdzu, restartējiet lietotni.</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>Vai visi video ir pieaugušajiem?</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>Bibliotēka</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>Aktivizējiet SmartMediaOrganizer pilno versiju.</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>Aktivizējiet MediaLoom pilno versiju.</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>Saprasts:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Sadaļā Subscriptions izvēlieties plānu. Ir pieejams bezmaksas plāns; Brave var prasīt kredītkarti konta verificēšanai.</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>Atveriet API Keys un noklikšķiniet uz Add API key. Ievadiet jebkādu nosaukumu, piem., SmartMediaOrganizer.</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>Atveriet API Keys un noklikšķiniet uz Add API key. Ievadiet jebkādu nosaukumu, piem., MediaLoom.</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>Nokopējiet atslēgu.</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>Analīze turpinās fonā. Veiciet dubultklikšķi uz ikonas, lai atvērtu logu.</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - ātrā analīze: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - ātrā analīze: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - padziļinātā analīze: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - padziļinātā analīze: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>Padziļinātā analīze pabeigta</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Licences atslēgu nosūtīsim uz e-pasta adresi, ko ievadījāt norēķinoties.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>Lejupielādēt SmartMediaOrganizer</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>Lejupielādēt MediaLoom</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>Aktivizēt SmartMediaOrganizer</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>Aktivizēt MediaLoom</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>Pēc iegādes atslēgu nosūtām pa e-pastu. Tā ir viena gara rinda, kas sākas šādi:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>Atveriet licences lapu</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>Palaidiet SmartMediaOrganizer un sānjoslā izvēlieties Licence.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Palaidiet MediaLoom un sānjoslā izvēlieties Licence.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Atslēga netiek pieņemta? Nokopējiet to pilnībā, no 'llv1' līdz pēdējai rakstzīmei.</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>Palielināt</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>SmartMediaOrganizer 20 sekundēs</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>MediaLoom 20 sekundēs</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Mēģināt neizdevušos failus vēlreiz</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>Izvēlēties no rindas</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>Izmēģināt SmartMediaOrganizer</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>Izmēģināt MediaLoom</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Analīze jūsu datorā - bez mākoņa konta, bez abonementa</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Cenas - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Cenas - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>Atbloķējiet SmartMediaOrganizer uz visiem laikiem - ieskaitot visus versijas 1.x atjauninājumus.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Atbloķējiet MediaLoom uz visiem laikiem - ieskaitot visus versijas 1.x atjauninājumus.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Vēl neesat pārliecināts? Izmēģiniet SmartMediaOrganizer bez maksas ar ne vairāk kā 2 kolekcijām un 500 fotoattēliem un video. Sasniedzot limitu, viss, kas jau ir bibliotēkā, paliek pieejams.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Vēl neesat pārliecināts? Izmēģiniet MediaLoom bez maksas ar ne vairāk kā 2 kolekcijām un 500 fotoattēliem un video. Sasniedzot limitu, viss, kas jau ir bibliotēkā, paliek pieejams.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>drošs</value>

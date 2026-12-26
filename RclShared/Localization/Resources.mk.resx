@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>Достигнато е ограничувањето на бесплатната верзија: {0} датотеки не се додадени.</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Средени се {0} датотеки и {1} луѓе. Ви се допаѓа SmartMediaOrganizer?</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Средени се {0} датотеки и {1} луѓе. Ви се допаѓа MediaLoom?</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>Целосната верзија нема ограничувања и го поддржува понатамошниот развој.</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Интерфејс на англиски, германски, руски, арапски и кинески (традиционален)</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Средени се {0} датотеки. Ви се допаѓа SmartMediaOrganizer?</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Средени се {0} датотеки. Ви се допаѓа MediaLoom?</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>Пребарувај фотографии и видеа</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>Деталите се во дневникот на грешки:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer мора да се затвори поради грешка: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>MediaLoom мора да се затвори поради грешка: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>Минатиот пат SmartMediaOrganizer не се затвори правилно (стартуван {0}). Да се отвори извештајот за грешка?</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>Минатиот пат MediaLoom не се затвори правилно (стартуван {0}). Да се отвори извештајот за грешка?</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>Приказот на SmartMediaOrganizer престана да работи. Рестартирајте ја апликацијата.</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>Приказот на MediaLoom престана да работи. Рестартирајте ја апликацијата.</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>Дали сите видеа се за возрасни?</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>Библиотека</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>Активирајте ја целосната верзија на SmartMediaOrganizer.</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>Активирајте ја целосната верзија на MediaLoom.</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>Разбрано:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Под Subscriptions изберете план. Достапен е бесплатен план; Brave може да побара кредитна картичка за потврда на сметката.</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>Отворете API Keys и кликнете Add API key. Внесете кое било име, на пр. SmartMediaOrganizer.</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>Отворете API Keys и кликнете Add API key. Внесете кое било име, на пр. MediaLoom.</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>Копирајте го клучот.</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>Анализата продолжува во позадина. Двоен клик на иконата за да го отворите прозорецот.</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - брза анализа: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - брза анализа: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - длабинска анализа: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - длабинска анализа: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>Длабинската анализа заврши</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Ќе го испратиме лиценцниот клуч на адресата на е-пошта што ја внесовте при плаќањето.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>Преземете го SmartMediaOrganizer</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>Преземете го MediaLoom</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>Активирајте го SmartMediaOrganizer</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>Активирајте го MediaLoom</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>По купувањето го испраќаме клучот по е-пошта. Тоа е еден долг ред што започнува вака:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>Отворете ја страницата за лиценца</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>Стартувајте го SmartMediaOrganizer и изберете Лиценца во страничната лента.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Стартувајте го MediaLoom и изберете Лиценца во страничната лента.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Клучот не се прифаќа? Копирајте го целосно, од „llv1“ до последниот знак.</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>Зголеми</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>SmartMediaOrganizer за 20 секунди</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>MediaLoom за 20 секунди</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Обиди се повторно со неуспешните датотеки</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>Изберете од редот</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>Испробајте го SmartMediaOrganizer</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>Испробајте го MediaLoom</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Анализа на вашиот компјутер - без сметка во облак, без претплата</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Цени - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Цени - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>Отклучете го SmartMediaOrganizer засекогаш - вклучувајќи ги сите ажурирања во верзијата 1.x.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Отклучете го MediaLoom засекогаш - вклучувајќи ги сите ажурирања во верзијата 1.x.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Сè уште не сте сигурни? Испробајте го SmartMediaOrganizer бесплатно со до 2 колекции и 500 фотографии и видеа. Кога ќе го достигнете ограничувањето, сè што веќе е во вашата библиотека останува достапно.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Сè уште не сте сигурни? Испробајте го MediaLoom бесплатно со до 2 колекции и 500 фотографии и видеа. Кога ќе го достигнете ограничувањето, сè што веќе е во вашата библиотека останува достапно.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>сигурно</value>

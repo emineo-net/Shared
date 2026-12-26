@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>Bepul versiya chegarasiga yetildi: {0} ta fayl qoʻshilmadi.</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0} ta fayl va {1} ta odam tartibga solindi. SmartMediaOrganizer sizga yoqyaptimi?</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0} ta fayl va {1} ta odam tartibga solindi. MediaLoom sizga yoqyaptimi?</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>Toʻliq versiyada cheklovlar yoʻq va u ilovaning rivojlanishini qoʻllab-quvvatlaydi.</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Ingliz, nemis, rus, arab va xitoy (anʼanaviy) tilidagi interfeys</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0} ta fayl tartibga solindi. SmartMediaOrganizer sizga yoqyaptimi?</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0} ta fayl tartibga solindi. MediaLoom sizga yoqyaptimi?</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>Foto va videolarni qidirish</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>Tafsilotlar xatolar jurnalida:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer xatolik tufayli yopilishi kerak: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>MediaLoom xatolik tufayli yopilishi kerak: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>SmartMediaOrganizer oxirgi marta toʻgʻri yopilmagan (ishga tushirilgan vaqti: {0}). Xato hisoboti ochilsinmi?</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>MediaLoom oxirgi marta toʻgʻri yopilmagan (ishga tushirilgan vaqti: {0}). Xato hisoboti ochilsinmi?</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>SmartMediaOrganizer oynasi ishlamay qoldi. Ilovani qayta ishga tushiring.</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>MediaLoom oynasi ishlamay qoldi. Ilovani qayta ishga tushiring.</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>Barcha videolar kattalar uchunmi?</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>Kutubxona</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>SmartMediaOrganizerning toʻliq versiyasini faollashtiring.</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>MediaLoomning toʻliq versiyasini faollashtiring.</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>Tushunildi:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Subscriptions boʻlimida tarifni tanlang. Bepul tarif mavjud; Brave hisobingizni tekshirish uchun kredit karta soʻrashi mumkin.</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>API Keys boʻlimini oching va Add API key tugmasini bosing. Istalgan nomni kiriting, masalan, SmartMediaOrganizer.</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>API Keys boʻlimini oching va Add API key tugmasini bosing. Istalgan nomni kiriting, masalan, MediaLoom.</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>Kalitni nusxalang.</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>Tahlil fonda davom etmoqda. Oynani ochish uchun belgini ikki marta bosing.</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - tezkor tahlil: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - tezkor tahlil: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - chuqur tahlil: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - chuqur tahlil: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>Chuqur tahlil yakunlandi</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Litsenziya kalitingizni toʻlov vaqtida kiritgan email manzilingizga yuboramiz.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizerni yuklab olish</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>MediaLoomni yuklab olish</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizerni faollashtirish</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>MediaLoomni faollashtirish</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>Xariddan keyin kalitni email orqali yuboramiz. U quyidagicha boshlanadigan bitta uzun qatordir:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>Litsenziya sahifasini oching</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>SmartMediaOrganizerni ishga tushiring va yon panelda Litsenziya bandini tanlang.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>MediaLoomni ishga tushiring va yon panelda Litsenziya bandini tanlang.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Kalit qabul qilinmadimi? Uni 'llv1' dan oxirgi belgigacha toʻliq nusxalang.</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>Kattalashtirish</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>SmartMediaOrganizer 20 soniyada</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>MediaLoom 20 soniyada</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Muvaffaqiyatsiz fayllarni qayta sinash</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>Navbatdan tanlash</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>SmartMediaOrganizerni sinab koʻring</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>MediaLoomni sinab koʻring</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Kompyuteringizda tahlil qilinadi - bulut hisobisiz, obunasiz</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Narxlar - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Narxlar - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>SmartMediaOrganizerni umrbod oching - 1.x versiyasi doirasidagi barcha yangilanishlar bilan.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>MediaLoomni umrbod oching - 1.x versiyasi doirasidagi barcha yangilanishlar bilan.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Hali ikkilanyapsizmi? SmartMediaOrganizerni 2 tagacha toʻplam va 500 ta foto va video bilan bepul sinab koʻring. Chegaraga yetganingizda, kutubxonangizda bor hamma narsa mavjud boʻlib qoladi.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Hali ikkilanyapsizmi? MediaLoomni 2 tagacha toʻplam va 500 ta foto va video bilan bepul sinab koʻring. Chegaraga yetganingizda, kutubxonangizda bor hamma narsa mavjud boʻlib qoladi.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>aniq</value>

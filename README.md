@@ -1,6 +1,6 @@
 # Shared
 
-Gemeinsame Bibliotheken (.NET 11) für LetterLoom (`NetAi.Vacancy`), `SmartMediaOrganizer` und die Website
+Gemeinsame Bibliotheken (.NET 11) für LetterLoom (`NetAi.Vacancy`), `MediaLoom` und die Website
 (`emineo-net.github.io`).
 
 | Projekt | Rolle |
@@ -14,7 +14,7 @@ Gemeinsame Bibliotheken (.NET 11) für LetterLoom (`NetAi.Vacancy`), `SmartMedia
 Abhängigkeiten: `NetAi.LlmUi` → `NetAi.LlmCore` und `RclShared`. `RclShared` darf **nicht** auf `NetAi.LlmCore` oder
 `NetAi.LlmUi` verweisen, weil die WebAssembly-Website `RclShared` einbindet.
 
-Die drei Stufen (gleich in LetterLoom und SmartMediaOrganizer):
+Die drei Stufen (gleich in LetterLoom und MediaLoom):
 
 1. **Strata + Inkling 2 Mini** auf NVIDIA RTX oder AMD Radeon RX 7000/9000 mit mindestens 4 GB VRAM.
 2. **llama-server + Qwen3.5 4B** (Q4_K_M, mit `mmproj` für Bilder) auf jedem anderen PC. Der Build (CUDA, Vulkan, CPU)
@@ -24,7 +24,7 @@ Die drei Stufen (gleich in LetterLoom und SmartMediaOrganizer):
 
 Schwellwerte stehen als Konstanten in `LlmTierAdvisor`, die Texte der Gründe als `LlmText` (englischer Key, Argumente
 getrennt); die Apps übersetzen sie über `Resources.resx`. Neue Download-Versionen nur in `llm-downloads.json` eintragen
-(Größe und SHA-256, URL mit Release-Tag oder Commit, nie `latest`/`main`). SmartMediaOrganizer hält eine Kopie dieser
+(Größe und SHA-256, URL mit Release-Tag oder Commit, nie `latest`/`main`). MediaLoom hält eine Kopie dieser
 Einträge in seinem `download-manifest.json` (Offline-Paket, Mobile-App), ein Test dort vergleicht beide.
 
 Dieses Repo muss als Ordner `Shared` **neben** den drei anderen Repos liegen. Sie binden die Projekte über

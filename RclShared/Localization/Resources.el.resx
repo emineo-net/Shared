@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>Φτάσατε στο όριο της δωρεάν έκδοσης: {0} αρχεία δεν προστέθηκαν.</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Οργανώθηκαν {0} αρχεία και {1} άτομα. Σας αρέσει το SmartMediaOrganizer;</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Οργανώθηκαν {0} αρχεία και {1} άτομα. Σας αρέσει το MediaLoom;</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>Η πλήρης έκδοση δεν έχει όρια και στηρίζει την περαιτέρω ανάπτυξη.</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Περιβάλλον στα Αγγλικά, Γερμανικά, Ρωσικά, Αραβικά και Κινεζικά (Παραδοσιακά)</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Οργανώθηκαν {0} αρχεία. Σας αρέσει το SmartMediaOrganizer;</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Οργανώθηκαν {0} αρχεία. Σας αρέσει το MediaLoom;</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>Αναζήτηση φωτογραφιών και βίντεο</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>Λεπτομέρειες υπάρχουν στο αρχείο καταγραφής σφαλμάτων:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>Το SmartMediaOrganizer πρέπει να κλείσει λόγω σφάλματος: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>Το MediaLoom πρέπει να κλείσει λόγω σφάλματος: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>Το SmartMediaOrganizer δεν έκλεισε σωστά την τελευταία φορά (εκκίνηση {0}). Να ανοίξει η αναφορά σφάλματος;</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>Το MediaLoom δεν έκλεισε σωστά την τελευταία φορά (εκκίνηση {0}). Να ανοίξει η αναφορά σφάλματος;</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>Η προβολή του SmartMediaOrganizer σταμάτησε να λειτουργεί. Επανεκκινήστε την εφαρμογή.</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>Η προβολή του MediaLoom σταμάτησε να λειτουργεί. Επανεκκινήστε την εφαρμογή.</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>Είναι όλα τα βίντεο για ενηλίκους;</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>Βιβλιοθήκη</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>Ενεργοποιήστε την πλήρη έκδοση του SmartMediaOrganizer.</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>Ενεργοποιήστε την πλήρη έκδοση του MediaLoom.</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>Κατανοήθηκε:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Στο Subscriptions, επιλέξτε ένα πρόγραμμα. Διατίθεται δωρεάν πρόγραμμα. Το Brave μπορεί να ζητήσει πιστωτική κάρτα για την επαλήθευση του λογαριασμού σας.</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>Ανοίξτε το API Keys και κάντε κλικ στο Add API key. Δώστε οποιοδήποτε όνομα, π.χ. SmartMediaOrganizer.</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>Ανοίξτε το API Keys και κάντε κλικ στο Add API key. Δώστε οποιοδήποτε όνομα, π.χ. MediaLoom.</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>Αντιγράψτε το κλειδί.</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>Η ανάλυση συνεχίζεται στο παρασκήνιο. Κάντε διπλό κλικ στο εικονίδιο για να ανοίξετε το παράθυρο.</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - γρήγορη ανάλυση: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - γρήγορη ανάλυση: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - ανάλυση σε βάθος: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - ανάλυση σε βάθος: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>Η ανάλυση σε βάθος ολοκληρώθηκε</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Θα στείλουμε το κλειδί άδειας στη διεύθυνση email που δώσατε κατά την ολοκλήρωση της αγοράς.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>Λήψη του SmartMediaOrganizer</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>Λήψη του MediaLoom</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>Ενεργοποίηση του SmartMediaOrganizer</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>Ενεργοποίηση του MediaLoom</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>Μετά την αγορά σας, στέλνουμε το κλειδί με email. Είναι μία μεγάλη γραμμή που αρχίζει έτσι:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>Ανοίξτε τη σελίδα άδειας</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>Ξεκινήστε το SmartMediaOrganizer και επιλέξτε «Άδεια» στην πλαϊνή γραμμή.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Ξεκινήστε το MediaLoom και επιλέξτε «Άδεια» στην πλαϊνή γραμμή.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Το κλειδί δεν γίνεται δεκτό; Αντιγράψτε το ολόκληρο, από το «llv1» έως τον τελευταίο χαρακτήρα.</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>Μεγέθυνση</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>Το SmartMediaOrganizer σε 20 δευτερόλεπτα</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>Το MediaLoom σε 20 δευτερόλεπτα</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Νέα προσπάθεια για αποτυχημένα αρχεία</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>Επιλογή από την ουρά</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>Δοκιμάστε το SmartMediaOrganizer</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>Δοκιμάστε το MediaLoom</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Ανάλυση στον υπολογιστή σας - χωρίς λογαριασμό cloud, χωρίς συνδρομή</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Τιμές - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Τιμές - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>Ξεκλειδώστε το SmartMediaOrganizer για πάντα - μαζί με όλες τις ενημερώσεις εντός της έκδοσης 1.x.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Ξεκλειδώστε το MediaLoom για πάντα - μαζί με όλες τις ενημερώσεις εντός της έκδοσης 1.x.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Δεν είστε ακόμη σίγουροι; Δοκιμάστε δωρεάν το SmartMediaOrganizer με έως 2 συλλογές και 500 φωτογραφίες και βίντεο. Όταν φτάσετε στο όριο, όλα όσα υπάρχουν ήδη στη βιβλιοθήκη σας παραμένουν διαθέσιμα.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Δεν είστε ακόμη σίγουροι; Δοκιμάστε δωρεάν το MediaLoom με έως 2 συλλογές και 500 φωτογραφίες και βίντεο. Όταν φτάσετε στο όριο, όλα όσα υπάρχουν ήδη στη βιβλιοθήκη σας παραμένουν διαθέσιμα.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>βέβαιο</value>

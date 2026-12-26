@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>Đã đạt giới hạn của bản miễn phí: {0} tệp chưa được thêm.</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Đã sắp xếp {0} tệp và {1} người. Bạn có hài lòng với SmartMediaOrganizer?</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Đã sắp xếp {0} tệp và {1} người. Bạn có hài lòng với MediaLoom?</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>Bản đầy đủ không có giới hạn và hỗ trợ việc phát triển tiếp theo.</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>Giao diện tiếng Anh, tiếng Đức, tiếng Nga, tiếng Ả Rập và tiếng Trung (phồn thể)</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>Đã sắp xếp {0} tệp. Bạn có hài lòng với SmartMediaOrganizer?</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>Đã sắp xếp {0} tệp. Bạn có hài lòng với MediaLoom?</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>Tìm ảnh và video</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>Chi tiết có trong nhật ký lỗi:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer phải đóng vì gặp lỗi: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>MediaLoom phải đóng vì gặp lỗi: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>Lần trước SmartMediaOrganizer không đóng đúng cách (khởi động lúc {0}). Mở báo cáo lỗi?</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>Lần trước MediaLoom không đóng đúng cách (khởi động lúc {0}). Mở báo cáo lỗi?</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>Phần hiển thị của SmartMediaOrganizer đã ngừng hoạt động. Vui lòng khởi động lại ứng dụng.</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>Phần hiển thị của MediaLoom đã ngừng hoạt động. Vui lòng khởi động lại ứng dụng.</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>Tất cả video đều là người lớn?</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>Thư viện</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>Kích hoạt bản đầy đủ của SmartMediaOrganizer.</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>Kích hoạt bản đầy đủ của MediaLoom.</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>Đã hiểu:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Trong Subscriptions, chọn một gói. Có gói miễn phí; Brave có thể yêu cầu thẻ tín dụng để xác minh tài khoản của bạn.</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>Mở API Keys và nhấp Add API key. Nhập tên bất kỳ, ví dụ SmartMediaOrganizer.</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>Mở API Keys và nhấp Add API key. Nhập tên bất kỳ, ví dụ MediaLoom.</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>Sao chép khóa.</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>Phân tích vẫn tiếp tục chạy trong nền. Nhấp đúp vào biểu tượng để mở cửa sổ.</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - phân tích nhanh: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - phân tích nhanh: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - phân tích sâu: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - phân tích sâu: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>Đã xong phân tích sâu</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Chúng tôi sẽ gửi khóa giấy phép đến địa chỉ email bạn đã nhập khi thanh toán.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>Tải SmartMediaOrganizer</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>Tải MediaLoom</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>Kích hoạt SmartMediaOrganizer</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>Kích hoạt MediaLoom</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>Sau khi bạn mua, chúng tôi gửi khóa qua email. Đó là một dòng dài bắt đầu như sau:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>Mở trang giấy phép</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>Khởi động SmartMediaOrganizer và chọn Giấy phép ở thanh bên.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Khởi động MediaLoom và chọn Giấy phép ở thanh bên.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Khóa không được chấp nhận? Hãy sao chép toàn bộ, từ 'llv1' đến ký tự cuối cùng.</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>Phóng to</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>SmartMediaOrganizer trong 20 giây</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>MediaLoom trong 20 giây</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Thử lại các tệp lỗi</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>Chọn từ hàng đợi</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>Dùng thử SmartMediaOrganizer</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>Dùng thử MediaLoom</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Phân tích trên PC của bạn - không tài khoản đám mây, không thuê bao</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Bảng giá - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Bảng giá - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>Mở khóa SmartMediaOrganizer vĩnh viễn - bao gồm mọi bản cập nhật trong phiên bản 1.x.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Mở khóa MediaLoom vĩnh viễn - bao gồm mọi bản cập nhật trong phiên bản 1.x.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Chưa chắc chắn? Hãy dùng thử SmartMediaOrganizer miễn phí với tối đa 2 bộ sưu tập và 500 ảnh và video. Khi bạn đạt giới hạn, mọi thứ đã có trong thư viện vẫn khả dụng.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Chưa chắc chắn? Hãy dùng thử MediaLoom miễn phí với tối đa 2 bộ sưu tập và 500 ảnh và video. Khi bạn đạt giới hạn, mọi thứ đã có trong thư viện vẫn khả dụng.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>chắc chắn</value>

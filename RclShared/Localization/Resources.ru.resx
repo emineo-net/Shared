@@ -3302,8 +3302,8 @@ value   : The object must be serialized into a byte array
 <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 <value>Достигнут лимит бесплатной версии: {0} файлов не было добавлено.</value>
 </data>
-<data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-<value>Организовано {0} файлов и {1} человек. Нравится SmartMediaOrganizer?</value>
+<data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+<value>Организовано {0} файлов и {1} человек. Нравится MediaLoom?</value>
 </data>
 <data name="The full version has no limits and supports further development." xml:space="preserve">
 <value>Полная версия не имеет ограничений и поддерживает дальнейшую разработку.</value>
@@ -3317,8 +3317,8 @@ value   : The object must be serialized into a byte array
 <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 <value>Интерфейс на английском, немецком, русском, арабском и китайском (традиционном)</value>
 </data>
-<data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-<value>Организовано {0} файлов. Нравится SmartMediaOrganizer?</value>
+<data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+<value>Организовано {0} файлов. Нравится MediaLoom?</value>
 </data>
 <data name="Search photos and videos" xml:space="preserve">
 <value>Искать фото и видео</value>
@@ -3788,14 +3788,14 @@ value   : The object must be serialized into a byte array
 <data name="Details are in the error log:" xml:space="preserve">
 <value>Подробности в журнале ошибок:</value>
 </data>
-<data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-<value>SmartMediaOrganizer должен закрыться из-за ошибки: {0}</value>
+<data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+<value>MediaLoom должен закрыться из-за ошибки: {0}</value>
 </data>
-<data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-<value>SmartMediaOrganizer не закрылся правильно в последний раз (запущен {0}). Открыть отчет об ошибке?</value>
+<data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+<value>MediaLoom не закрылся правильно в последний раз (запущен {0}). Открыть отчет об ошибке?</value>
 </data>
-<data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-<value>Отображение SmartMediaOrganizer перестало работать. Пожалуйста, перезапустите приложение.</value>
+<data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+<value>Отображение MediaLoom перестало работать. Пожалуйста, перезапустите приложение.</value>
 </data>
 <data name="Are all videos adult?" xml:space="preserve">
 <value>Все видео для взрослых?</value>
@@ -4637,8 +4637,8 @@ value   : The object must be serialized into a byte array
 <data name="Library" xml:space="preserve">
 <value>Библиотека</value>
 </data>
-<data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-<value>Активировать полную версию SmartMediaOrganizer.</value>
+<data name="Activate the full version of MediaLoom." xml:space="preserve">
+<value>Активировать полную версию MediaLoom.</value>
 </data>
 <data name="Understood:" xml:space="preserve">
 <value>Понято:</value>
@@ -4745,8 +4745,8 @@ value   : The object must be serialized into a byte array
 <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 <value>В разделе «Подписки» выберите план. Доступен бесплатный план; Brave может попросить кредитную карту для подтверждения вашего аккаунта.</value>
 </data>
-<data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-<value>Откройте «Ключи API» и нажмите «Добавить ключ API». Введите любое имя, например, SmartMediaOrganizer.</value>
+<data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+<value>Откройте «Ключи API» и нажмите «Добавить ключ API». Введите любое имя, например, MediaLoom.</value>
 </data>
 <data name="Copy the key." xml:space="preserve">
 <value>Скопируйте ключ.</value>
@@ -4880,11 +4880,11 @@ value   : The object must be serialized into a byte array
 <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 <value>Анализ продолжает выполняться в фоновом режиме. Дважды щелкните значок, чтобы открыть окно.</value>
 </data>
-<data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-<value>SmartMediaOrganizer - быстрый анализ: {0}</value>
+<data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+<value>MediaLoom - быстрый анализ: {0}</value>
 </data>
-<data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-<value>SmartMediaOrganizer - глубокий анализ: {0}</value>
+<data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+<value>MediaLoom - глубокий анализ: {0}</value>
 </data>
 <data name="Deep analysis finished" xml:space="preserve">
 <value>Глубокий анализ завершен</value>
@@ -4925,11 +4925,11 @@ value   : The object must be serialized into a byte array
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>Мы отправим лицензионный ключ на адрес электронной почты, указанный при оформлении заказа.</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>Скачать SmartMediaOrganizer</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>Скачать MediaLoom</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>Активация SmartMediaOrganizer</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>Активация MediaLoom</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>После покупки мы отправляем ключ по электронной почте. Это одна длинная строка, которая начинается так:</value>
@@ -4937,8 +4937,8 @@ value   : The object must be serialized into a byte array
   <data name="Open the license page" xml:space="preserve">
 		<value>Откройте страницу лицензии</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>Запустите SmartMediaOrganizer и выберите на боковой панели пункт лицензии.</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>Запустите MediaLoom и выберите на боковой панели пункт лицензии.</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>Ключ не принимается? Скопируйте его полностью, от 'llv1' до последнего символа.</value>
@@ -5066,8 +5066,8 @@ value   : The object must be serialized into a byte array
   <data name="Enlarge" xml:space="preserve">
     <value>Увеличить</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>SmartMediaOrganizer за 20 секунд</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>MediaLoom за 20 секунд</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>Повторить для файлов с ошибками</value>
@@ -5198,20 +5198,20 @@ value   : The object must be serialized into a byte array
   <data name="Choose from queue" xml:space="preserve">
     <value>Выбрать из очереди</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>Попробовать SmartMediaOrganizer</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>Попробовать MediaLoom</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>Анализ на вашем ПК - без облачной учётной записи, без подписки</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>Цены - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>Цены - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>Разблокируйте SmartMediaOrganizer навсегда - включая все обновления в версии 1.x.</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>Разблокируйте MediaLoom навсегда - включая все обновления в версии 1.x.</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>Ещё не уверены? Попробуйте SmartMediaOrganizer бесплатно: до 2 коллекций и 500 фото и видео. Когда лимит будет достигнут, всё, что уже есть в вашей библиотеке, останется доступным.</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>Ещё не уверены? Попробуйте MediaLoom бесплатно: до 2 коллекций и 500 фото и видео. Когда лимит будет достигнут, всё, что уже есть в вашей библиотеке, останется доступным.</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>уверенно</value>

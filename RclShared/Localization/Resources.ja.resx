@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>無料版の上限に達しました: {0} 件のファイルは追加されませんでした。</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0} 件のファイルと {1} 人を整理しました。SmartMediaOrganizer は役立っていますか？</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0} 件のファイルと {1} 人を整理しました。MediaLoom は役立っていますか？</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>完全版には制限がなく、今後の開発の支援にもなります。</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>英語、ドイツ語、ロシア語、アラビア語、中国語 (繁体字) の画面</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0} 件のファイルを整理しました。SmartMediaOrganizer は役立っていますか？</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0} 件のファイルを整理しました。MediaLoom は役立っていますか？</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>写真や動画を検索</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>詳細はエラーログを確認してください:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>エラーのため SmartMediaOrganizer を終了する必要があります: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>エラーのため MediaLoom を終了する必要があります: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>SmartMediaOrganizer は前回正常に終了しませんでした ({0} に起動)。エラーレポートを開きますか？</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>MediaLoom は前回正常に終了しませんでした ({0} に起動)。エラーレポートを開きますか？</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>SmartMediaOrganizer の画面表示が停止しました。アプリを再起動してください。</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>MediaLoom の画面表示が停止しました。アプリを再起動してください。</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>すべての動画が成人向けですか？</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>ライブラリ</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>SmartMediaOrganizer の完全版を有効化します。</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>MediaLoom の完全版を有効化します。</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>理解した内容:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Subscriptions でプランを選択します。無料プランもありますが、Brave がアカウント確認のためにクレジットカードを求める場合があります。</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>API Keys を開き、Add API key をクリックします。任意の名前 (例: SmartMediaOrganizer) を入力します。</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>API Keys を開き、Add API key をクリックします。任意の名前 (例: MediaLoom) を入力します。</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>キーをコピーします。</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>分析はバックグラウンドで続行されます。ウィンドウを開くにはアイコンをダブルクリックしてください。</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - クイック分析: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - クイック分析: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - 詳細分析: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - 詳細分析: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>詳細分析が完了しました</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>決済時に入力されたメールアドレスにライセンスキーをお送りします。</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizer をダウンロード</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>MediaLoom をダウンロード</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizer を有効化</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>MediaLoom を有効化</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>ご購入後、キーをメールでお送りします。キーは次のように始まる長い 1 行の文字列です:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>ライセンス画面を開く</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>SmartMediaOrganizer を起動し、サイドバーの「ライセンス」を選択します。</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>MediaLoom を起動し、サイドバーの「ライセンス」を選択します。</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>キーが受け付けられませんか？'llv1' から最後の文字まで、全体をコピーしてください。</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
     <value>拡大</value>
   </data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-    <value>20 秒でわかる SmartMediaOrganizer</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+    <value>20 秒でわかる MediaLoom</value>
   </data>
   <data name="Try failed files again" xml:space="preserve">
     <value>失敗したファイルを再試行</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>キューから選択</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>SmartMediaOrganizer を試す</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>MediaLoom を試す</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>PC 上で分析 - クラウドアカウントもサブスクリプションも不要</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>料金 - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>料金 - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>SmartMediaOrganizer を永久にご利用いただけます - バージョン 1.x 内のすべてのアップデートが含まれます。</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>MediaLoom を永久にご利用いただけます - バージョン 1.x 内のすべてのアップデートが含まれます。</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>まだ迷っていますか？コレクション 2 個、写真と動画 500 件まで、SmartMediaOrganizer を無料で試せます。上限に達しても、ライブラリにすでにあるものは引き続き利用できます。</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>まだ迷っていますか？コレクション 2 個、写真と動画 500 件まで、MediaLoom を無料で試せます。上限に達しても、ライブラリにすでにあるものは引き続き利用できます。</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>確実</value>

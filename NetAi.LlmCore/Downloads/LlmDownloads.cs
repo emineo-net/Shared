@@ -3,7 +3,7 @@ using NetAi.LlmCore.Llama;
 
 namespace NetAi.LlmCore.Downloads;
 
-/// <summary>One pinned download (same fields as an entry of SmartMediaOrganizer's <c>download-manifest.json</c>).</summary>
+/// <summary>One pinned download (same fields as an entry of MediaLoom's <c>download-manifest.json</c>).</summary>
 public sealed record LlmDownload
 {
     public string Key { get; init; } = "";

@@ -40,7 +40,7 @@ public sealed record LlmTierAssessment(TierFit Strata, TierFit Local, LlmTier Re
 }
 
 /// <summary>
-///     Decides which tiers run on this PC. The same rules in LetterLoom and SmartMediaOrganizer; the limits are public so
+///     Decides which tiers run on this PC. The same rules in LetterLoom and MediaLoom; the limits are public so
 ///     the UI can name them.
 /// </summary>
 public static class LlmTierAdvisor

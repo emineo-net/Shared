@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <!--
-    Gemeinsame Oberfläche für die LLM-Auswahl in LetterLoom und SmartMediaOrganizer: Karten der drei Stufen
+    Gemeinsame Oberfläche für die LLM-Auswahl in LetterLoom und MediaLoom: Karten der drei Stufen
     (Strata / llama-server / eigene API) und die Liste der eigenen API-Einträge. Texte aus RclShared (Resources.resx).
     Nur für die Desktop-Apps (Windows); die Website bindet dieses Projekt nicht ein.
   -->

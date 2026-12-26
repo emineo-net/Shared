@@ -3313,8 +3313,8 @@
   <data name="Free version limit reached: {0} files were not added." xml:space="preserve">
 		<value>বিনামূল্যের সংস্করণের সীমায় পৌঁছেছেন: {0}টি ফাইল যোগ করা হয়নি।</value>
 	</data>
-  <data name="{0} files and {1} people organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0}টি ফাইল এবং {1} জন মানুষ সংগঠিত। SmartMediaOrganizer উপভোগ করছেন?</value>
+  <data name="{0} files and {1} people organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0}টি ফাইল এবং {1} জন মানুষ সংগঠিত। MediaLoom উপভোগ করছেন?</value>
 	</data>
   <data name="The full version has no limits and supports further development." xml:space="preserve">
 		<value>পূর্ণ সংস্করণের কোনো সীমা নেই এবং আরও উন্নয়নকে সমর্থন করে।</value>
@@ -3328,8 +3328,8 @@
   <data name="English, German, Russian, Arabic and Chinese (Traditional) UI" xml:space="preserve">
 		<value>জার্মান, ইংরেজি, রুশ, আরবি এবং চীনা (ঐতিহ্যবাহী) UI</value>
 	</data>
-  <data name="{0} files organized. Enjoying SmartMediaOrganizer?" xml:space="preserve">
-		<value>{0}টি ফাইল সংগঠিত। SmartMediaOrganizer উপভোগ করছেন?</value>
+  <data name="{0} files organized. Enjoying MediaLoom?" xml:space="preserve">
+		<value>{0}টি ফাইল সংগঠিত। MediaLoom উপভোগ করছেন?</value>
 	</data>
   <data name="Search photos and videos" xml:space="preserve">
 		<value>ছবি ও ভিডিও অনুসন্ধান করুন</value>
@@ -3799,14 +3799,14 @@
   <data name="Details are in the error log:" xml:space="preserve">
 		<value>বিস্তারিত ত্রুটি লগে রয়েছে:</value>
 	</data>
-  <data name="SmartMediaOrganizer must close because of an error: {0}" xml:space="preserve">
-		<value>একটি ত্রুটির কারণে SmartMediaOrganizer বন্ধ হতে হবে: {0}</value>
+  <data name="MediaLoom must close because of an error: {0}" xml:space="preserve">
+		<value>একটি ত্রুটির কারণে MediaLoom বন্ধ হতে হবে: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
-		<value>SmartMediaOrganizer গতবার সঠিকভাবে বন্ধ হয়নি ({0}-এ শুরু হয়েছিল)। ত্রুটি রিপোর্ট খুলবেন?</value>
+  <data name="MediaLoom did not close properly last time (started {0}). Open the error report?" xml:space="preserve">
+		<value>MediaLoom গতবার সঠিকভাবে বন্ধ হয়নি ({0}-এ শুরু হয়েছিল)। ত্রুটি রিপোর্ট খুলবেন?</value>
 	</data>
-  <data name="The display of SmartMediaOrganizer stopped working. Please restart the app." xml:space="preserve">
-		<value>SmartMediaOrganizer-এর প্রদর্শন কাজ করা বন্ধ করেছে। অনুগ্রহ করে অ্যাপটি পুনরায় চালু করুন।</value>
+  <data name="The display of MediaLoom stopped working. Please restart the app." xml:space="preserve">
+		<value>MediaLoom-এর প্রদর্শন কাজ করা বন্ধ করেছে। অনুগ্রহ করে অ্যাপটি পুনরায় চালু করুন।</value>
 	</data>
   <data name="Are all videos adult?" xml:space="preserve">
 		<value>সব ভিডিও কি প্রাপ্তবয়স্কদের?</value>
@@ -4648,8 +4648,8 @@
   <data name="Library" xml:space="preserve">
 		<value>লাইব্রেরি</value>
 	</data>
-  <data name="Activate the full version of SmartMediaOrganizer." xml:space="preserve">
-		<value>SmartMediaOrganizer-এর পূর্ণ সংস্করণ সক্রিয় করুন।</value>
+  <data name="Activate the full version of MediaLoom." xml:space="preserve">
+		<value>MediaLoom-এর পূর্ণ সংস্করণ সক্রিয় করুন।</value>
 	</data>
   <data name="Understood:" xml:space="preserve">
 		<value>বোঝা গেছে:</value>
@@ -4756,8 +4756,8 @@
   <data name="Under Subscriptions, choose a plan. A free plan is available; Brave may ask for a credit card to verify your account." xml:space="preserve">
 		<value>Subscriptions-এর অধীনে একটি প্ল্যান বেছে নিন। একটি বিনামূল্যের প্ল্যান উপলব্ধ; আপনার অ্যাকাউন্ট যাচাই করতে Brave ক্রেডিট কার্ড চাইতে পারে।</value>
 	</data>
-  <data name="Open API Keys and click Add API key. Enter any name, e.g. SmartMediaOrganizer." xml:space="preserve">
-		<value>API Keys খুলুন এবং Add API key ক্লিক করুন। যেকোনো নাম দিন, যেমন SmartMediaOrganizer।</value>
+  <data name="Open API Keys and click Add API key. Enter any name, e.g. MediaLoom." xml:space="preserve">
+		<value>API Keys খুলুন এবং Add API key ক্লিক করুন। যেকোনো নাম দিন, যেমন MediaLoom।</value>
 	</data>
   <data name="Copy the key." xml:space="preserve">
 		<value>কী কপি করুন।</value>
@@ -4891,11 +4891,11 @@
   <data name="The analysis keeps running in the background. Double-click the icon to open the window." xml:space="preserve">
 		<value>বিশ্লেষণ পটভূমিতে চলতে থাকে। উইন্ডো খুলতে আইকনে ডাবল-ক্লিক করুন।</value>
 	</data>
-  <data name="SmartMediaOrganizer - quick analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - দ্রুত বিশ্লেষণ: {0}</value>
+  <data name="MediaLoom - quick analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - দ্রুত বিশ্লেষণ: {0}</value>
 	</data>
-  <data name="SmartMediaOrganizer - deep analysis: {0}" xml:space="preserve">
-		<value>SmartMediaOrganizer - গভীর বিশ্লেষণ: {0}</value>
+  <data name="MediaLoom - deep analysis: {0}" xml:space="preserve">
+		<value>MediaLoom - গভীর বিশ্লেষণ: {0}</value>
 	</data>
   <data name="Deep analysis finished" xml:space="preserve">
 		<value>গভীর বিশ্লেষণ সম্পন্ন</value>
@@ -4936,11 +4936,11 @@
   <data name="We will send your license key to the email address you entered at checkout." xml:space="preserve">
 		<value>চেকআউটের সময় আপনি যে ইমেইল ঠিকানা দিয়েছিলেন সেখানে আমরা আপনার লাইসেন্স কী পাঠাব।</value>
 	</data>
-  <data name="Download SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizer ডাউনলোড করুন</value>
+  <data name="Download MediaLoom" xml:space="preserve">
+		<value>MediaLoom ডাউনলোড করুন</value>
 	</data>
-  <data name="Activate SmartMediaOrganizer" xml:space="preserve">
-		<value>SmartMediaOrganizer সক্রিয় করুন</value>
+  <data name="Activate MediaLoom" xml:space="preserve">
+		<value>MediaLoom সক্রিয় করুন</value>
 	</data>
   <data name="After your purchase, we send the key by email. It is one long line that starts like this:" xml:space="preserve">
 		<value>আপনার কেনাকাটার পরে আমরা ইমেইলে কী পাঠাই। এটি একটি দীর্ঘ লাইন যা এভাবে শুরু হয়:</value>
@@ -4948,8 +4948,8 @@
   <data name="Open the license page" xml:space="preserve">
 		<value>লাইসেন্স পৃষ্ঠা খুলুন</value>
 	</data>
-  <data name="Start SmartMediaOrganizer and choose License in the sidebar." xml:space="preserve">
-		<value>SmartMediaOrganizer চালু করুন এবং সাইডবারে License বেছে নিন।</value>
+  <data name="Start MediaLoom and choose License in the sidebar." xml:space="preserve">
+		<value>MediaLoom চালু করুন এবং সাইডবারে License বেছে নিন।</value>
 	</data>
   <data name="Key not accepted? Copy it completely, from 'llv1' to the last character." xml:space="preserve">
 		<value>কী গৃহীত হয়নি? এটি সম্পূর্ণ কপি করুন, 'llv1' থেকে শেষ অক্ষর পর্যন্ত।</value>
@@ -5077,8 +5077,8 @@
   <data name="Enlarge" xml:space="preserve">
 		<value>বড় করুন</value>
 	</data>
-  <data name="SmartMediaOrganizer in 20 seconds" xml:space="preserve">
-		<value>20 সেকেন্ডে SmartMediaOrganizer</value>
+  <data name="MediaLoom in 20 seconds" xml:space="preserve">
+		<value>20 সেকেন্ডে MediaLoom</value>
 	</data>
   <data name="Try failed files again" xml:space="preserve">
 		<value>ব্যর্থ ফাইলগুলো আবার চেষ্টা করুন</value>
@@ -5209,20 +5209,20 @@
   <data name="Choose from queue" xml:space="preserve">
     <value>সারি থেকে বেছে নিন</value>
   </data>
-  <data name="Try SmartMediaOrganizer" xml:space="preserve">
-    <value>SmartMediaOrganizer চেষ্টা করুন</value>
+  <data name="Try MediaLoom" xml:space="preserve">
+    <value>MediaLoom চেষ্টা করুন</value>
   </data>
   <data name="Analyzed on your PC - no cloud account, no subscription" xml:space="preserve">
     <value>আপনার PC-তে বিশ্লেষণ করা হয় - কোনো ক্লাউড অ্যাকাউন্ট নেই, কোনো সাবস্ক্রিপশন নেই</value>
   </data>
-  <data name="Pricing - SmartMediaOrganizer" xml:space="preserve">
-    <value>মূল্য - SmartMediaOrganizer</value>
+  <data name="Pricing - MediaLoom" xml:space="preserve">
+    <value>মূল্য - MediaLoom</value>
   </data>
-  <data name="Unlock SmartMediaOrganizer forever - including all updates within version 1.x." xml:space="preserve">
-    <value>SmartMediaOrganizer চিরতরে আনলক করুন - সংস্করণ 1.x-এর মধ্যে সব আপডেটসহ।</value>
+  <data name="Unlock MediaLoom forever - including all updates within version 1.x." xml:space="preserve">
+    <value>MediaLoom চিরতরে আনলক করুন - সংস্করণ 1.x-এর মধ্যে সব আপডেটসহ।</value>
   </data>
-  <data name="Not sure yet? Try SmartMediaOrganizer for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
-    <value>এখনও নিশ্চিত নন? সর্বোচ্চ ২টি কালেকশন এবং ৫০০টি ফটো ও ভিডিও দিয়ে SmartMediaOrganizer বিনামূল্যে চেষ্টা করুন। সীমায় পৌঁছালেও আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
+  <data name="Not sure yet? Try MediaLoom for free with up to 2 collections and 500 photos and videos. When you reach the limit, everything already in your library stays available." xml:space="preserve">
+    <value>এখনও নিশ্চিত নন? সর্বোচ্চ ২টি কালেকশন এবং ৫০০টি ফটো ও ভিডিও দিয়ে MediaLoom বিনামূল্যে চেষ্টা করুন। সীমায় পৌঁছালেও আপনার লাইব্রেরিতে ইতিমধ্যে থাকা সবকিছু উপলব্ধ থাকবে।</value>
   </data>
   <data name="Sure" xml:space="preserve">
     <value>নিশ্চিত</value>

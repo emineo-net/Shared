@@ -416,7 +416,7 @@ using System.Windows;
 using Microsoft.Extensions.DependencyInjection;
 using RclShared.Localization;
 
-namespace NetAi.LetterLoom;
+namespace LetterLoom;
 
 public partial class App : Application
 {

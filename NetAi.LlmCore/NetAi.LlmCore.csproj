@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    Gemeinsame LLM-Bausteine für LetterLoom und SmartMediaOrganizer: Hardware-Erkennung, Wahl der Stufe
+    Gemeinsame LLM-Bausteine für LetterLoom und MediaLoom: Hardware-Erkennung, Wahl der Stufe
     (Strata / llama-server / eigene API), Wahl des llama.cpp-Builds, gepinnte Downloads, API-Einträge mit
     verschlüsseltem Key, Strata-Kommandozeile. Ohne WPF und ohne Blazor.
     Darf nicht von RclShared referenziert werden: die Website (Blazor WebAssembly) bindet RclShared ein.

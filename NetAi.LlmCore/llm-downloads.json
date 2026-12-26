@@ -1,5 +1,5 @@
 {
-  "_comment": "LLM downloads of LetterLoom and SmartMediaOrganizer, pinned to one version with size and SHA-256 (embedded in NetAi.LlmCore, read by LlmDownloads). Same entry format as download-manifest.json of SmartMediaOrganizer; that file carries the same entries for its offline package (a test there checks they match). New version: change the URLs here, take size and SHA-256 from the GitHub release (asset digest) or the Hugging Face API (lfs.oid), then copy the entries into SmartMediaOrganizer/download-manifest.json. The llama.cpp build must know every flag the apps pass to llama-server.",
+  "_comment": "LLM downloads of LetterLoom and MediaLoom, pinned to one version with size and SHA-256 (embedded in NetAi.LlmCore, read by LlmDownloads). Same entry format as download-manifest.json of MediaLoom; that file carries the same entries for its offline package (a test there checks they match). New version: change the URLs here, take size and SHA-256 from the GitHub release (asset digest) or the Hugging Face API (lfs.oid), then copy the entries into MediaLoom/download-manifest.json. The llama.cpp build must know every flag the apps pass to llama-server.",
   "version": 1,
   "llamaBuild": "b13683",
   "llamaCudaVersion": "12.4",
