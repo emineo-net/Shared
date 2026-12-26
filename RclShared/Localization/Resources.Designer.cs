@@ -3121,11 +3121,11 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to How NetAi builds software.
+        ///   Looks up a localized string similar to How Emineo builds software.
         /// </summary>
-        public static string How_NetAi_builds_software {
+        public static string How_Emineo_builds_software {
             get {
-                return ResourceManager.GetString("How NetAi builds software", resourceCulture);
+                return ResourceManager.GetString("How Emineo builds software", resourceCulture);
             }
         }
         
@@ -4732,11 +4732,11 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Open source - NetAi.
+        ///   Looks up a localized string similar to Open source - Emineo.
         /// </summary>
-        public static string Open_source___NetAi {
+        public static string Open_source___Emineo {
             get {
-                return ResourceManager.GetString("Open source - NetAi", resourceCulture);
+                return ResourceManager.GetString("Open source - Emineo", resourceCulture);
             }
         }
         
@@ -4894,11 +4894,11 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Page not found - NetAi.
+        ///   Looks up a localized string similar to Page not found - Emineo.
         /// </summary>
-        public static string Page_not_found___NetAi {
+        public static string Page_not_found___Emineo {
             get {
-                return ResourceManager.GetString("Page not found - NetAi", resourceCulture);
+                return ResourceManager.GetString("Page not found - Emineo", resourceCulture);
             }
         }
         
@@ -5308,11 +5308,11 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Pricing - NetAi.
+        ///   Looks up a localized string similar to Pricing - Emineo.
         /// </summary>
-        public static string Pricing___NetAi {
+        public static string Pricing___Emineo {
             get {
-                return ResourceManager.GetString("Pricing - NetAi", resourceCulture);
+                return ResourceManager.GetString("Pricing - Emineo", resourceCulture);
             }
         }
         
