@@ -6940,4 +6940,28 @@
   <data name="Description by the AI model" xml:space="preserve">
     <value>Beschreibung durch das KI-Modell</value>
   </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Dieses Modell ist schon auf diesem PC. Es kann dort genutzt werden, wo es liegt, ohne neuen Download.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Vorhandenes Modell nutzen</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>von {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Eigene Kopie herunterladen ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Diese portable Kopie nutzt dann eine Datei außerhalb ihres Ordners. Auf einem anderen PC fehlt das Modell; wählen Sie eine eigene Kopie, wenn Sie die App mitnehmen.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Vorhandenes Modell wird geprüft...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Das vorhandene Modell stimmt nicht mit der erwarteten Datei überein. Es wird stattdessen heruntergeladen.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Von {0} genutzt – nicht löschen</value>
+  </data>
 </root>

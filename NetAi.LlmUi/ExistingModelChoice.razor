@@ -1,0 +1,69 @@
+@namespace NetAi.LlmUi
+@using NetAi.LlmCore.Downloads
+
+@* Setup wizard, before a model download: the same model is already on this PC (other app, portable copy).
+   Offers to use that file where it is or to download an own copy. Renders nothing when there is none. *@
+@if (Existing.Count > 0)
+{
+    <div class="alert alert-success small mb-3">
+        <div class="d-flex align-items-start gap-2 mb-2">
+            <i class="bi bi-hdd-stack"></i>
+            <strong>@Loc["This model is already on this PC. It can be used where it is, without a new download."]</strong>
+        </div>
+
+        @foreach (var model in Existing)
+        {
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="existing-model" id="@IdOf(model)"
+                       checked="@(Selected == model.Path)" @onchange="() => SelectAsync(model.Path)"/>
+                <label class="form-check-label" for="@IdOf(model)">
+                    @Loc["Use the existing model"]
+                    @if (!string.IsNullOrEmpty(model.AppName))
+                    {
+                        <span class="text-muted">(@Loc["from {0}", model.AppName])</span>
+                    }
+                    <code class="d-block small text-break">@model.Path</code>
+                </label>
+            </div>
+        }
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="existing-model" id="existing-model-download"
+                   checked="@(Selected is null)" @onchange="() => SelectAsync(null)"/>
+            <label class="form-check-label" for="existing-model-download">
+                @Loc["Download an own copy ({0} GB)", DownloadGb]
+            </label>
+        </div>
+
+        @if (Portable && Selected is not null)
+        {
+            <div class="mt-2 d-flex align-items-start gap-2">
+                <i class="bi bi-usb-drive"></i>
+                <div>@Loc["This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you."]</div>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<SharedModel> Existing { get; set; } = [];
+
+    /// <summary>Path of the chosen file; null downloads an own copy.</summary>
+    [Parameter] public string? Selected { get; set; }
+
+    [Parameter] public EventCallback<string?> SelectedChanged { get; set; }
+
+    /// <summary>Size of the own copy, already formatted ("10.5").</summary>
+    [Parameter] public string DownloadGb { get; set; } = "";
+
+    /// <summary>The app runs portable: using a file outside its folder ties it to this PC.</summary>
+    [Parameter] public bool Portable { get; set; }
+
+    private string IdOf(SharedModel model) => "existing-model-" + (uint)StringComparer.OrdinalIgnoreCase.GetHashCode(model.Path);
+
+    private async Task SelectAsync(string? path)
+    {
+        Selected = path;
+        await SelectedChanged.InvokeAsync(path);
+    }
+}

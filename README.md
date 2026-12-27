@@ -27,6 +27,13 @@ getrennt); die Apps übersetzen sie über `Resources.resx`. Neue Download-Versio
 (Größe und SHA-256, URL mit Release-Tag oder Commit, nie `latest`/`main`). MediaLoom hält eine Kopie dieser
 Einträge in seinem `download-manifest.json` (Offline-Paket, Mobile-App), ein Test dort vergleicht beide.
 
+Ein Modell lädt jeder PC nur einmal: `SharedModelLocator` (`Downloads/`) findet ein gepinntes Modell, das eine andere App
+oder eine portable Kopie schon hat (Datenordner der installierten Apps mit `Models\` und `settings.json`, portable
+Nachbarordner, `VerifiedModelStore`). Es zählt nur mit der gepinnten Größe, der SHA-256 wird einmal geprüft und gemerkt
+(`%LocalAppData%\NetAi.LlmCore\verified-models.json`, portabel in der eigenen Datei). Die Apps zeigen das Angebot mit
+`ExistingModelChoice` aus `NetAi.LlmUi` und verweisen auf die Datei, statt sie zu kopieren. `UsersOf` sagt, welche andere
+App eine Datei benutzt: so eine Datei nie löschen.
+
 Dieses Repo muss als Ordner `Shared` **neben** den drei anderen Repos liegen. Sie binden die Projekte über
 `..\..\Shared\...` ein, eine Änderung hier wirkt also sofort in allen drei Lösungen.
 
