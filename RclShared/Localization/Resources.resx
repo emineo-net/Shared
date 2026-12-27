@@ -6893,4 +6893,127 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits.</value>
 	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Accept all likely ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Accept the suggested names of {0} persons?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>All look right</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Assign sure persons right away</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Assigned by the AI model</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Assigning performers</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Group again</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Group faces into persons</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Group faces with the AI model</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Group the faces of a video into persons and name them with its performers</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Grouped by the AI model, which looked at the faces.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Grouped by woman/man only: please check.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Grouping faces...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Grouping the faces failed: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Is this one person?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Looks right</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Man</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Names accepted in {0} videos.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>No open faces to group.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Nothing to check.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Persons in this video</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Persons in videos to check</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Takes the suggested names of all persons marked sure or likely.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>The AI model cannot be reached: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>The names were taken away. The video is analyzed again in the background and then only gets suggestions.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>The performers have changed.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>To check</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Woman</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Woman or man unclear</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} pictures</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} pictures without a face were hidden (under 'Ignored faces').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Group the faces of {0} videos</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>The AI model looks at the faces on this PC.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Without an AI model that reads images, the faces are only grouped by woman/man (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Also send 3 still frames with the recognition</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Only with an AI model on this PC that reads images; frames never go to an online API.</value>
+	</data>
 </root>
