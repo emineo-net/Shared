@@ -6907,4 +6907,37 @@
   <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
     <value>Nichts aus dieser Suche lässt sich als Regel eines Albums speichern.</value>
   </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Fotos beschreiben</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Braucht ein KI-Modell auf diesem PC, das Bilder liest (etwa Inkling 2 Mini). Fotos gehen nie an ein Online-Modell.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Jedes Foto einmal im Hintergrund dem KI-Modell zeigen</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Eine Anfrage pro Foto, die neuesten zuerst: eine kurze Beschreibung mit Stichwörtern für die Suche, die Art des Fotos, wo die festen Regeln nicht entscheiden, und Gesichter, die keine sind (Plakate, Statuen, Bildschirme), werden ausgeblendet. Wartet, solange die Analyse neuer Dateien läuft.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} von {1} Fotos beschrieben</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>etwa {0} s pro Foto</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Alle Fotos neu beschreiben</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Alle Fotos neu beschreiben? Das dauert so lange wie beim ersten Mal. Bisher ausgeblendete Gesichter bleiben ausgeblendet.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Neu beschreiben</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Das KI-Modell beschreibt Fotos (klicken für die Einstellungen)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Beschreibung durch das KI-Modell</value>
+  </data>
 </root>
