@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>本機 AI 模型至少需要 8 GB 記憶體和 5 GB 可用磁碟空間。Inkling 2 Mini 還需要合適的顯示卡和獨立的 Strata 應用程式。AI 與模型 頁面會檢查您的電腦並顯示適合的選項。</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>授權給</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>此授權已因退款或退單而撤銷。如果你認為這是錯誤，請與我們聯絡。</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>不進行網路搜尋：檔案的中繼資料中沒有描述或關鍵字。不會僅依檔名搜尋。</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>接受所有可能的 ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>要接受 {0} 人的建議名稱嗎？</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>全部正確</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>立即指派確定的人物</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>由 AI 模型指派</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>正在指派演員</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>重新分組</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>將人臉依人物分組</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>使用 AI 模型將人臉分組</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>將影片中的人臉依人物分組，並以該影片的演員為其命名</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>由檢視過人臉的 AI 模型分組。</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>僅依女性/男性分組：請檢查。</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>正在將人臉分組...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>人臉分組失敗：{0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>這是同一個人嗎？</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>深度分析的最後一步。在這台電腦上，CLIP 會區分女性與男性；這台電腦上能讀取影像的 AI 模型也會檢視人臉圖片。人臉圖片絕不會傳送到線上模型。請在'演員'頁面檢查結果。</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>正確</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>男性</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>已在 {0} 部影片中接受名稱。</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>沒有待分組的人臉。</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>沒有需要檢查的項目。</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>僅限 AI 模型檢視過人臉、CLIP 意見一致且名稱不會混淆時（例如一名女性和一名男性）。可依影片復原；該影片之後只會取得建議。</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>此影片中的人物</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>待檢查影片中的人物</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>再次移除名稱並重新分析影片中的人臉。之後該影片只會取得建議。</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>套用所有標示為確定或可能的人物的建議名稱。</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>無法連線至 AI 模型：{0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>深度分析會將有演員的影片中的人臉分組。你也可以在影片的詳細資料檢視中進行。</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>每部影片的人臉已依人物分組並以其演員命名。請檢查 AI 模型指派的內容，並為其餘人物命名。</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>名稱已移除。影片會在背景重新分析，之後只會取得建議。</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>演員已變更。</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>待檢查</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>女性</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>無法確定是女性還是男性</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} 張圖片</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>已隱藏 {0} 張沒有人臉的圖片（位於'已忽略的人臉'中）。</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>將 {0} 部影片的人臉分組</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI 模型在這台電腦上檢視人臉。</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>沒有能讀取影像的 AI 模型時，人臉僅依女性/男性分組 (CLIP)。</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>辨識時一併傳送 3 張靜態影格</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>僅限這台電腦上能讀取影像的 AI 模型；影格絕不會傳送到線上 API。</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>尚無此名稱的人物：已在演員、描述和檔名中搜尋</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>相簿無法包含搜尋的這些部分，已將其略過：{0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>此搜尋中的任何內容都無法作為相簿規則。</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>描述相片</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>需要這台電腦上能讀取影像的 AI 模型（例如 Inkling 2 Mini）。相片絕不會傳送到線上模型。</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>在背景將每張相片向 AI 模型顯示一次</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>每張相片一次要求，最新的優先：一段含關鍵字的簡短描述供搜尋使用；在固定規則無法判斷時提供相片類型；並隱藏並非真實人臉的人臉（海報、雕像、螢幕）。分析新檔案期間會等待。</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>已描述 {0}/{1} 張相片</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>每張相片約 {0} 秒</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>重新描述所有相片</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>要重新描述所有相片嗎？所需時間與第一次相同。目前已隱藏的人臉會維持隱藏。</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>重新描述</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>正在使用 AI 模型描述相片（按一下開啟設定）</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI 模型的描述</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>此模型已在這台電腦上。無需重新下載，可直接在原位置使用。</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>使用現有模型</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>來自 {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>下載個別複本 ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>如此一來，此便攜版會使用其資料夾以外的檔案。在其他電腦上會缺少此模型；如果你要隨身攜帶此 App，請選擇個別複本。</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>正在檢查現有模型...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>現有模型與預期檔案不符，將改為下載。</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} 正在使用 - 請勿刪除</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>建議名稱</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>依據地點、日期和相片內容建議名稱。在你選擇之前，你的名稱會保留。</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>沒有建議：檔案既沒有日期也沒有地點。</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>使用此名稱</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>（地點和月份，不使用 AI 模型）</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>建議的事件</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>時間和地點相近的相片，依地點、日期和相片內容命名。</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI 模型正在擬定名稱...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>其他名稱：</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>電視劇</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR 影片</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>依分析選擇：劇集、電影、圖片、...</value>
+  </data>
 </root>

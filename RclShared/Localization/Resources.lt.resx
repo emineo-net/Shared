@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Vietiniam DI modeliui reikia bent 8 GB atminties ir 5 GB laisvos vietos diske. Inkling 2 Mini taip pat reikia tinkamos vaizdo plokštės ir atskiros programos Strata. Puslapis DI ir modeliai patikrina jūsų kompiuterį ir parodo, kas tinka.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licencija išduota</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Ši licencija atšaukta po pinigų grąžinimo arba mokėjimo užginčijimo. Jei manote, kad tai klaida, susisiekite su mumis.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Be paieškos internete: failo metaduomenyse nėra antraštės ar raktažodžių. Vien pagal failo pavadinimą neieškoma.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Priimti visus tikėtinus ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Priimti siūlomus {0} asmenų vardus?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Viskas atrodo teisinga</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Iš karto priskirti tikrus asmenis</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Priskyrė DI modelis</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Priskiriami atlikėjai</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Grupuoti iš naujo</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Grupuoti veidus į asmenis</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Grupuoti veidus DI modeliu</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Sugrupuokite vaizdo įrašo veidus į asmenis ir pavadinkite juos įrašo atlikėjų vardais</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Sugrupavo DI modelis, peržiūrėjęs veidus.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Sugrupuota tik pagal moteris/vyras: patikrinkite.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Grupuojami veidai...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Nepavyko sugrupuoti veidų: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Ar tai vienas asmuo?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Paskutinis išsamios analizės žingsnis. Šiame kompiuteryje CLIP skiria moteris ir vyrus; šiame kompiuteryje esantis DI modelis, skaitantis vaizdus, taip pat peržiūri veidų nuotraukas. Veidų nuotraukos niekada nesiunčiamos internetiniam modeliui. Rezultatus patikrinkite puslapyje 'Atlikėjai'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Teisinga</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Vyras</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Vardai priimti {0} vaizdo įrašuose.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Nėra atvirų veidų grupuoti.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Nėra ką tikrinti.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Tik kai DI modelis peržiūrėjo veidus, CLIP sutinka ir vardo neįmanoma supainioti (pavyzdžiui, viena moteris ir vienas vyras). Galima atšaukti kiekvienam vaizdo įrašui; tada tas įrašas gauna tik pasiūlymus.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Asmenys šiame vaizdo įraše</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Asmenys tikrintinuose vaizdo įrašuose</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Vėl pašalina vardus ir iš naujo analizuoja vaizdo įrašo veidus. Po to įrašas gauna tik pasiūlymus.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Pritaiko siūlomus visų asmenų, pažymėtų kaip tikri ar tikėtini, vardus.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>DI modelis nepasiekiamas: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Išsami analizė grupuoja vaizdo įrašų su atlikėjais veidus. Tai galite padaryti ir vaizdo įrašo išsamiame rodinyje.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Kiekvieno vaizdo įrašo veidai, sugrupuoti į asmenis ir pavadinti įrašo atlikėjų vardais. Patikrinkite, ką priskyrė DI modelis, ir pavadinkite likusius.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Vardai pašalinti. Vaizdo įrašas vėl analizuojamas fone ir tada gauna tik pasiūlymus.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Atlikėjai pasikeitė.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Tikrintina</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Moteris</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Neaišku, moteris ar vyras</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Nuotraukų: {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Paslėpta nuotraukų be veido: {0} (skiltyje 'Nepaisomi veidai').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Grupuoti {0} vaizdo įrašų veidus</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>DI modelis peržiūri veidus šiame kompiuteryje.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Be vaizdus skaitančio DI modelio veidai grupuojami tik pagal moteris/vyras (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Su atpažinimu siųsti ir 3 stop kadrus</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Tik su šiame kompiuteryje esančiu vaizdus skaitančiu DI modeliu; kadrai niekada nesiunčiami į internetinę API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Asmens šiuo vardu dar nėra: ieškota tarp atlikėjų, antraščių ir failų pavadinimų</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumuose negali būti šių paieškos dalių, jos praleidžiamos: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Niekas šioje paieškoje negali būti albumo taisyklė.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Aprašyti nuotraukas</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Reikia šiame kompiuteryje esančio DI modelio, skaitančio vaizdus (pvz., Inkling 2 Mini). Nuotraukos niekada nesiunčiamos internetiniam modeliui.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Fone kiekvieną nuotrauką vieną kartą parodyti DI modeliui</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Viena užklausa vienai nuotraukai, naujausios pirmiau: trumpas aprašymas su raktažodžiais paieškai, nuotraukos rūšis, kai fiksuotos taisyklės nenusprendžia, o veidai, kurie nėra veidai (plakatai, statulos, ekranai), paslepiami. Laukia, kol vyksta naujų failų analizė.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Aprašyta {0} iš {1} nuotraukų</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>apie {0} s vienai nuotraukai</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Aprašyti visas nuotraukas iš naujo</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Aprašyti visas nuotraukas iš naujo? Tai užtruks tiek pat, kiek pirmą kartą. Iki šiol paslėpti veidai liks paslėpti.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Aprašyti iš naujo</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Nuotraukos aprašomos DI modeliu (spustelėkite, kad atvertumėte nustatymus)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>DI modelio aprašymas</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Šis modelis jau yra šiame kompiuteryje. Jį galima naudoti ten, kur jis yra, be naujo atsisiuntimo.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Naudoti esamą modelį</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>iš {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Atsisiųsti nuosavą kopiją ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Tada ši nešiojamoji versija naudoja failą už savo aplanko ribų. Kitame kompiuteryje modelio nebus; pasirinkite nuosavą kopiją, jei programą imate su savimi.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Tikrinamas esamas modelis...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Esamas modelis neatitinka laukiamo failo. Vietoj jo atsisiunčiamas naujas.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Naudoja {0} - netrinti</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Pasiūlyti pavadinimą</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Siūlo pavadinimus pagal vietas, datas ir tai, kas matyti nuotraukose. Jūsų pavadinimas lieka, kol kurį nors pasirinksite.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Pasiūlymo nėra: failai neturi nei datos, nei vietos.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Naudoti šį pavadinimą</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(vieta ir mėnuo, be DI modelio)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Siūlomi įvykiai</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Nuotraukos, padarytos netoli laiko ir vietos atžvilgiu, pavadintos pagal vietas, datas ir tai, kas jose matyti.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>DI modelis rašo pavadinimą...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Kiti pavadinimai:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV serialai</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR vaizdo įrašai</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Parinkta pagal analizę: serialai, filmai, vaizdai, ...</value>
+  </data>
 </root>

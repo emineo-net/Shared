@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>يحتاج نموذج الذكاء الاصطناعي المحلي إلى 8 غيغابايت من الذاكرة على الأقل و5 غيغابايت من المساحة الحرة على القرص. ويحتاج Inkling 2 Mini أيضاً إلى بطاقة رسومات مناسبة وتطبيق Strata المنفصل. تفحص صفحة الذكاء الاصطناعي والنماذج حاسوبك وتعرض ما يناسبه.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>مرخّص لـ</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>أُلغي هذا الترخيص بعد استرداد المبلغ أو الاعتراض على الدفعة. إذا كنت تعتقد أن هذا خطأ، فتواصل معنا من فضلك.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>لا يوجد بحث على الويب: لا تحتوي بيانات الملف الوصفية على تسمية توضيحية أو كلمات رئيسية. لا يتم البحث باسم الملف وحده.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>قبول كل المحتملين ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>هل تريد قبول الأسماء المقترحة لـ {0} أشخاص؟</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>الكل يبدو صحيحًا</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>تعيين الأشخاص المؤكدين فورًا</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>عيّنه نموذج الذكاء الاصطناعي</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>جارٍ تعيين المؤدين</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>تجميع من جديد</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>تجميع الوجوه في أشخاص</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>تجميع الوجوه باستخدام نموذج الذكاء الاصطناعي</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>جمّع وجوه الفيديو في أشخاص وسمّهم بأسماء المؤدين في الفيديو</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>جمّعه نموذج الذكاء الاصطناعي الذي فحص الوجوه.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>مجمّع حسب امرأة/رجل فقط: يرجى التحقق.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>جارٍ تجميع الوجوه...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>تعذّر تجميع الوجوه: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>هل هذا شخص واحد؟</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>الخطوة الأخيرة من التحليل العميق. على هذا الكمبيوتر يميّز CLIP بين النساء والرجال؛ ويفحص نموذج ذكاء اصطناعي على هذا الكمبيوتر يقرأ الصور صور الوجوه أيضًا. لا تُرسل صور الوجوه أبدًا إلى نموذج عبر الإنترنت. تحقق من النتائج في صفحة 'المؤدين'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>صحيح</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>رجل</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>تم قبول الأسماء في {0} مقاطع فيديو.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>لا توجد وجوه مفتوحة للتجميع.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>لا شيء للتحقق منه.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>فقط عندما يكون نموذج الذكاء الاصطناعي قد فحص الوجوه، ويوافق CLIP، ولا يمكن الخلط في الاسم (مثل امرأة واحدة ورجل واحد). يمكن التراجع عنه لكل فيديو؛ وعندها يتلقى ذلك الفيديو اقتراحات فقط.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>الأشخاص في هذا الفيديو</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>الأشخاص في مقاطع فيديو بحاجة إلى تحقق</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>يزيل الأسماء مرة أخرى ويحلل وجوه الفيديو من جديد. بعد ذلك يتلقى الفيديو اقتراحات فقط.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>يعتمد الأسماء المقترحة لكل الأشخاص المعلَّمين كمؤكدين أو محتملين.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>تعذّر الوصول إلى نموذج الذكاء الاصطناعي: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>يجمّع التحليل العميق وجوه مقاطع الفيديو التي فيها مؤدون. يمكنك فعل ذلك أيضًا في عرض تفاصيل الفيديو.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>وجوه كل فيديو مجمّعة في أشخاص ومسمّاة بأسماء المؤدين فيه. تحقق مما عيّنه نموذج الذكاء الاصطناعي وسمِّ الباقين.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>أُزيلت الأسماء. يُحلَّل الفيديو من جديد في الخلفية ثم يتلقى اقتراحات فقط.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>تغيّر المؤدون.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>بحاجة إلى تحقق</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>امرأة</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>غير واضح إن كانت امرأة أم رجلًا</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} صور</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>أُخفيت {0} صور بلا وجه (ضمن 'وجوه تم تجاهلها').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>تجميع وجوه {0} مقاطع فيديو</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>يفحص نموذج الذكاء الاصطناعي الوجوه على هذا الكمبيوتر.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>بدون نموذج ذكاء اصطناعي يقرأ الصور، تُجمَّع الوجوه حسب امرأة/رجل فقط (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>إرسال 3 لقطات ثابتة أيضًا مع التعرّف</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>فقط مع نموذج ذكاء اصطناعي على هذا الكمبيوتر يقرأ الصور؛ لا تُرسل اللقطات أبدًا إلى واجهة API عبر الإنترنت.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>لا يوجد شخص بهذا الاسم بعد: تم البحث في المؤدين والتسميات التوضيحية وأسماء الملفات</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>لا يمكن للألبومات أن تتضمن أجزاء البحث هذه، لذا تم حذفها: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>لا شيء في هذا البحث يمكن أن يكون قاعدة لألبوم.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>وصف الصور</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>يتطلب نموذج ذكاء اصطناعي على هذا الكمبيوتر يقرأ الصور (مثل Inkling 2 Mini). لا تُرسل الصور أبدًا إلى نموذج عبر الإنترنت.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>عرض كل صورة مرة واحدة على نموذج الذكاء الاصطناعي في الخلفية</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>طلب واحد لكل صورة، الأحدث أولًا: وصف قصير بكلمات رئيسية للبحث، ونوع الصورة حين لا تحسم القواعد الثابتة ذلك، وتُخفى الوجوه التي ليست وجوهًا (ملصقات، تماثيل، شاشات). ينتظر أثناء تشغيل تحليل الملفات الجديدة.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>تم وصف {0} من {1} صورة</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>حوالي {0} ث لكل صورة</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>وصف كل الصور من جديد</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>هل تريد وصف كل الصور من جديد؟ يستغرق ذلك الوقت نفسه كالمرة الأولى. تبقى الوجوه المخفية حتى الآن مخفية.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>وصف من جديد</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>جارٍ وصف الصور بنموذج الذكاء الاصطناعي (انقر لفتح الإعدادات)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>وصف من نموذج الذكاء الاصطناعي</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>هذا النموذج موجود بالفعل على هذا الكمبيوتر. يمكن استخدامه حيث هو، دون تنزيل جديد.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>استخدام النموذج الموجود</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>من {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>تنزيل نسخة خاصة ({0} غيغابايت)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>عندها تستخدم هذه النسخة المحمولة ملفًا خارج مجلدها. على كمبيوتر آخر سيكون النموذج مفقودًا؛ اختر نسخة خاصة إذا كنت تأخذ التطبيق معك.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>جارٍ التحقق من النموذج الموجود...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>النموذج الموجود لا يطابق الملف المتوقع. سيتم تنزيله بدلًا من ذلك.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>يستخدمه {0} - لا تحذفه</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>اقتراح اسم</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>يقترح أسماء من الأماكن والتواريخ وما تُظهره الصور. يبقى اسمك إلى أن تختار واحدًا.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>لا يوجد اقتراح: لا تحتوي الملفات على تاريخ ولا مكان.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>استخدام هذا الاسم</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(المكان والشهر، بدون نموذج الذكاء الاصطناعي)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>أحداث مقترحة</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>صور التُقطت متقاربة في الزمان والمكان، مسمّاة حسب الأماكن والتواريخ وما تُظهره.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>نموذج الذكاء الاصطناعي يكتب اسمًا...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>أسماء أخرى:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>مسلسلات تلفزيونية</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>فيديوهات VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>مختار بناءً على التحليل: مسلسلات، أفلام، صور، ...</value>
+  </data>
 </root>

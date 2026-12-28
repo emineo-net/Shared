@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>ဒေသတွင်း AI မော်ဒယ်တစ်ခုအတွက် အနည်းဆုံး 8 GB မမ်မိုရီနှင့် လွတ်နေသော ဒစ်ခ်နေရာ 5 GB လိုအပ်သည်။ Inkling 2 Mini အတွက် သင့်တော်သော ဂရပ်ဖစ်ကတ်နှင့် သီးခြား Strata အက်ပ်လည်း လိုအပ်သည်။ AI နှင့် မော်ဒယ်များ စာမျက်နှာက သင့် PC ကို စစ်ဆေးပြီး ကိုက်ညီသည်ကို ပြသည်။</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>လိုင်စင်ပိုင်ရှင်</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>ငွေပြန်အမ်းခြင်း သို့မဟုတ် ငွေပေးချေမှု ပြန်ရုပ်သိမ်းခြင်းအပြီး ဤလိုင်စင်ကို ပယ်ဖျက်လိုက်ပါပြီ။ ၎င်းသည် အမှားဟု ထင်ပါက ကျွန်ုပ်တို့ထံ ဆက်သွယ်ပါ။</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>ဝဘ်ရှာဖွေမှု မရှိပါ- ဖိုင်၏ မက်တာဒေတာတွင် ပုံစာ သို့မဟုတ် သော့ချက်စကားလုံး မရှိပါ။ ဖိုင်အမည်တစ်ခုတည်းဖြင့် မရှာဖွေပါ။</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>ဖြစ်နိုင်သမျှ အားလုံးကို လက်ခံရန် ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>လူ {0} ဦး၏ အကြံပြုထားသော အမည်များကို လက်ခံမလား။</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>အားလုံး မှန်ပုံရသည်</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>သေချာသော လူများကို ချက်ချင်း သတ်မှတ်ရန်</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>AI မော်ဒယ်က သတ်မှတ်ထားသည်</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>သရုပ်ဆောင်များကို သတ်မှတ်နေသည်</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>ထပ်မံ အုပ်စုဖွဲ့ရန်</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>မျက်နှာများကို လူအလိုက် အုပ်စုဖွဲ့ရန်</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>AI မော်ဒယ်ဖြင့် မျက်နှာများကို အုပ်စုဖွဲ့ရန်</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>ဗီဒီယိုတစ်ခု၏ မျက်နှာများကို လူအလိုက် အုပ်စုဖွဲ့ပြီး ထိုဗီဒီယို၏ သရုပ်ဆောင်များ အမည်ဖြင့် အမည်ပေးပါ</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>မျက်နှာများကို ကြည့်ခဲ့သော AI မော်ဒယ်က အုပ်စုဖွဲ့ထားသည်။</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>အမျိုးသမီး/အမျိုးသားအလိုက်သာ အုပ်စုဖွဲ့ထားသည်- စစ်ဆေးပါ။</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>မျက်နှာများကို အုပ်စုဖွဲ့နေသည်...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>မျက်နှာများကို အုပ်စုဖွဲ့၍ မရပါ- {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>ဤသူသည် လူတစ်ဦးတည်းလား။</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှု၏ နောက်ဆုံးအဆင့်။ ဤ PC ပေါ်တွင် CLIP က အမျိုးသမီးနှင့် အမျိုးသားကို ခွဲခြားပြီး ပုံများကို ဖတ်နိုင်သော ဤ PC ပေါ်ရှိ AI မော်ဒယ်ကလည်း မျက်နှာပုံများကို ကြည့်ပါသည်။ မျက်နှာပုံများကို အွန်လိုင်းမော်ဒယ်ထံ ဘယ်တော့မှ မပို့ပါ။ ရလဒ်များကို 'သရုပ်ဆောင်များ' စာမျက်နှာတွင် စစ်ဆေးပါ။</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>မှန်သည်</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>အမျိုးသား</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>ဗီဒီယို {0} ခုတွင် အမည်များကို လက်ခံပြီးပါပြီ။</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>အုပ်စုဖွဲ့ရန် ဖွင့်ထားသော မျက်နှာ မရှိပါ။</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>စစ်ဆေးရန် မရှိပါ။</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>AI မော်ဒယ်က မျက်နှာများကို ကြည့်ပြီး၊ CLIP က သဘောတူပြီး၊ အမည် ရောထွေးနိုင်ခြင်း မရှိမှသာ (ဥပမာ အမျိုးသမီးတစ်ဦးနှင့် အမျိုးသားတစ်ဦး)။ ဗီဒီယိုတစ်ခုချင်းစီအလိုက် ပြန်ဖျက်နိုင်ပြီး ထိုဗီဒီယိုသည် အကြံပြုချက်များကိုသာ ရပါမည်။</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>ဤဗီဒီယိုရှိ လူများ</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>စစ်ဆေးရန် ဗီဒီယိုများရှိ လူများ</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>အမည်များကို ထပ်မံဖယ်ရှားပြီး ဗီဒီယို၏ မျက်နှာများကို ပြန်လည် ခွဲခြမ်းစိတ်ဖြာပါသည်။ ထို့နောက် ဗီဒီယိုသည် အကြံပြုချက်များကိုသာ ရပါမည်။</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>သေချာ သို့မဟုတ် ဖြစ်နိုင်ဟု အမှတ်အသားပြုထားသော လူအားလုံး၏ အကြံပြုထားသော အမည်များကို အသုံးပြုပါသည်။</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>AI မော်ဒယ်ကို ဆက်သွယ်၍ မရပါ- {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှုသည် သရုပ်ဆောင်များပါသော ဗီဒီယိုများ၏ မျက်နှာများကို အုပ်စုဖွဲ့ပါသည်။ ဗီဒီယို၏ အသေးစိတ်မြင်ကွင်းတွင်လည်း ပြုလုပ်နိုင်ပါသည်။</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>ဗီဒီယိုတစ်ခုစီ၏ မျက်နှာများကို လူအလိုက် အုပ်စုဖွဲ့ပြီး ၎င်း၏ သရုပ်ဆောင်များ အမည်ဖြင့် အမည်ပေးထားသည်။ AI မော်ဒယ် သတ်မှတ်ထားသည်ကို စစ်ဆေးပြီး ကျန်သူများကို အမည်ပေးပါ။</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>အမည်များကို ဖယ်ရှားပြီးပါပြီ။ ဗီဒီယိုကို နောက်ခံတွင် ပြန်လည် ခွဲခြမ်းစိတ်ဖြာပြီး ထို့နောက် အကြံပြုချက်များကိုသာ ရပါမည်။</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>သရုပ်ဆောင်များ ပြောင်းလဲသွားပါပြီ။</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>စစ်ဆေးရန်</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>အမျိုးသမီး</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>အမျိုးသမီး သို့မဟုတ် အမျိုးသား မရှင်းလင်းပါ</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>ပုံ {0} ပုံ</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>မျက်နှာမပါသော ပုံ {0} ပုံကို ဝှက်ထားပါသည် ('လျစ်လျူရှုထားသော မျက်နှာများ' အောက်တွင်)။</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>ဗီဒီယို {0} ခု၏ မျက်နှာများကို အုပ်စုဖွဲ့ရန်</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI မော်ဒယ်သည် ဤ PC ပေါ်တွင် မျက်နှာများကို ကြည့်ပါသည်။</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>ပုံများကို ဖတ်နိုင်သော AI မော်ဒယ် မရှိလျှင် မျက်နှာများကို အမျိုးသမီး/အမျိုးသားအလိုက်သာ အုပ်စုဖွဲ့ပါသည် (CLIP)။</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>မှတ်သားသိရှိမှုနှင့်အတူ ငြိမ်နေသော ဖရိမ် 3 ခုကိုလည်း ပို့ရန်</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>ပုံများကို ဖတ်နိုင်သော ဤ PC ပေါ်ရှိ AI မော်ဒယ်ဖြင့်သာ၊ ဖရိမ်များကို အွန်လိုင်း API ထံ ဘယ်တော့မှ မပို့ပါ။</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>ဤအမည်ဖြင့် လူ မရှိသေးပါ- သရုပ်ဆောင်များ၊ ပုံစာများနှင့် ဖိုင်အမည်များတွင် ရှာဖွေခဲ့သည်</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>အယ်လ်ဘမ်များသည် ရှာဖွေမှု၏ ဤအပိုင်းများကို မထည့်နိုင်သဖြင့် ချန်လှပ်ထားသည်- {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>ဤရှာဖွေမှုရှိ မည်သည့်အရာမျှ အယ်လ်ဘမ်၏ စည်းမျဉ်း မဖြစ်နိုင်ပါ။</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>ဓာတ်ပုံများကို ဖော်ပြရန်</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>ပုံများကို ဖတ်နိုင်သော AI မော်ဒယ် ဤ PC ပေါ်တွင် လိုအပ်ပါသည် (ဥပမာ Inkling 2 Mini)။ ဓာတ်ပုံများကို အွန်လိုင်းမော်ဒယ်ထံ ဘယ်တော့မှ မပို့ပါ။</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>ဓာတ်ပုံတစ်ပုံစီကို နောက်ခံတွင် AI မော်ဒယ်အား တစ်ကြိမ် ပြရန်</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>ဓာတ်ပုံတစ်ပုံလျှင် တောင်းဆိုမှုတစ်ခု၊ အသစ်ဆုံးကို ဦးစွာ- ရှာဖွေမှုအတွက် သော့ချက်စကားလုံးများပါသော တိုတောင်းသည့် ဖော်ပြချက်၊ ပုံသေစည်းမျဉ်းများက မဆုံးဖြတ်နိုင်သည့်နေရာတွင် ဓာတ်ပုံအမျိုးအစား၊ အမှန်တကယ် မျက်နှာမဟုတ်သော မျက်နှာများ (ပိုစတာ၊ ရုပ်တု၊ မျက်နှာပြင်) ကို ဝှက်ထားပါသည်။ ဖိုင်အသစ်များ ခွဲခြမ်းစိတ်ဖြာနေစဉ် စောင့်ပါသည်။</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>ဓာတ်ပုံ {1} ပုံအနက် {0} ပုံ ဖော်ပြပြီး</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>ဓာတ်ပုံတစ်ပုံလျှင် {0} စက္ကန့်ခန့်</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>ဓာတ်ပုံအားလုံးကို ပြန်လည် ဖော်ပြရန်</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>ဓာတ်ပုံအားလုံးကို ပြန်လည် ဖော်ပြမလား။ ပထမအကြိမ်ကဲ့သို့ပင် အချိန်ကြာပါမည်။ ယခုထိ ဝှက်ထားသော မျက်နှာများ ဝှက်ထားဆဲ ဖြစ်ပါမည်။</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>ပြန်လည် ဖော်ပြရန်</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>AI မော်ဒယ်ဖြင့် ဓာတ်ပုံများကို ဖော်ပြနေသည် (ဆက်တင်များအတွက် နှိပ်ပါ)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI မော်ဒယ်၏ ဖော်ပြချက်</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>ဤမော်ဒယ်သည် ဤ PC ပေါ်တွင် ရှိပြီးသား ဖြစ်ပါသည်။ ဒေါင်းလုဒ်အသစ် မလိုဘဲ ရှိနေသည့်နေရာတွင်ပင် အသုံးပြုနိုင်ပါသည်။</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>ရှိပြီးသား မော်ဒယ်ကို အသုံးပြုရန်</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0} မှ</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>ကိုယ်ပိုင်မိတ္တူကို ဒေါင်းလုဒ်လုပ်ရန် ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>ထိုအခါ ဤ Portable ဗားရှင်းသည် ၎င်း၏ ဖိုင်တွဲပြင်ပရှိ ဖိုင်ကို အသုံးပြုပါမည်။ အခြား PC တွင် မော်ဒယ် မရှိပါ၊ အက်ပ်ကို ယူသွားမည်ဆိုလျှင် ကိုယ်ပိုင်မိတ္တူကို ရွေးပါ။</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>ရှိပြီးသား မော်ဒယ်ကို စစ်ဆေးနေသည်...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>ရှိပြီးသား မော်ဒယ်သည် မျှော်လင့်ထားသော ဖိုင်နှင့် မကိုက်ညီပါ။ ယင်းအစား ဒေါင်းလုဒ်လုပ်ပါမည်။</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} က အသုံးပြုနေသည် - မဖျက်ပါနှင့်</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>အမည် အကြံပြုရန်</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>နေရာများ၊ ရက်စွဲများနှင့် ဓာတ်ပုံများတွင် ပြသသည့်အရာများမှ အမည်များကို အကြံပြုပါသည်။ တစ်ခုကို ရွေးချယ်သည်အထိ သင့်အမည် ဆက်ရှိနေပါမည်။</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>အကြံပြုချက် မရှိပါ- ဖိုင်များတွင် ရက်စွဲလည်း မရှိ၊ နေရာလည်း မရှိပါ။</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>ဤအမည်ကို အသုံးပြုရန်</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(နေရာနှင့် လ၊ AI မော်ဒယ် မပါဘဲ)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>အကြံပြုထားသော ပွဲများ</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>အချိန်နှင့် နေရာ နီးကပ်စွာ ရိုက်ထားသော ဓာတ်ပုံများ၊ နေရာများ၊ ရက်စွဲများနှင့် ၎င်းတို့ ပြသသည့်အရာများအတိုင်း အမည်ပေးထားသည်။</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI မော်ဒယ်က အမည် ရေးနေသည်...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>အခြားအမည်များ-</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV စီးရီးများ</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR ဗီဒီယိုများ</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>ခွဲခြမ်းစိတ်ဖြာမှုမှ ရွေးချယ်ထားသည်- စီးရီးများ၊ ရုပ်ရှင်များ၊ ပုံများ၊ ...</value>
+  </data>
 </root>

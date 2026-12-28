@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Ang lokal na AI model ay nangangailangan ng hindi bababa sa 8 GB na memory at 5 GB na bakanteng disk space. Ang Inkling 2 Mini ay nangangailangan din ng angkop na graphics card at ng hiwalay na Strata app. Sinusuri ng pahinang AI at mga modelo ang iyong PC at ipinapakita kung ano ang angkop.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Lisensyado kay</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Binawi ang lisensyang ito matapos ang refund o chargeback. Kung sa tingin mo ay pagkakamali ito, makipag-ugnayan sa amin.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Walang paghahanap sa web: walang caption o keyword ang metadata ng file. Hindi naghahanap gamit lang ang pangalan ng file.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Tanggapin lahat ng malamang ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Tanggapin ang mga iminungkahing pangalan para sa {0} tao?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Mukhang tama lahat</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Italaga agad ang mga siguradong tao</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Itinalaga ng AI model</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Itinatalaga ang mga performer</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Igrupo ulit</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Igrupo ang mga mukha bilang mga tao</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Igrupo ang mga mukha gamit ang AI model</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Igrupo ang mga mukha ng isang video bilang mga tao at pangalanan sila ayon sa mga performer nito</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Iginrupo ng AI model, na tumingin sa mga mukha.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Iginrupo lang ayon sa babae/lalaki: pakisuri.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Ginugrupo ang mga mukha...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Hindi nagrupo ang mga mukha: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Iisang tao ba ito?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Huling hakbang ng malalim na pagsusuri. Sa PC na ito, pinag-iiba ng CLIP ang mga babae at lalaki; tinitingnan din ng AI model sa PC na ito na nakakabasa ng larawan ang mga larawan ng mukha. Hindi kailanman ipinapadala ang mga larawan ng mukha sa online na model. Suriin ang mga resulta sa pahinang 'Mga performer'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Tama</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Lalaki</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Tinanggap ang mga pangalan sa {0} video.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Walang bukas na mukhang igrupo.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Walang susuriin.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Kapag lang tiningnan ng AI model ang mga mukha, sumasang-ayon ang CLIP, at hindi maaaring mapagkamalan ang pangalan (halimbawa isang babae at isang lalaki). Maaaring i-undo bawat video; mga mungkahi na lang ang matatanggap ng video na iyon.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Mga tao sa video na ito</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Mga tao sa mga video na susuriin</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Inaalis ulit ang mga pangalan at sinusuri muli ang mga mukha ng video. Pagkatapos, mga mungkahi na lang ang matatanggap ng video.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Inilalapat ang mga iminungkahing pangalan ng lahat ng taong minarkahang sigurado o malamang.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Hindi maabot ang AI model: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Iginrugrupo ng malalim na pagsusuri ang mga mukha ng mga video na may mga performer. Magagawa mo rin ito sa detalyadong view ng isang video.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Ang mga mukha ng bawat video na iginrupo bilang mga tao at pinangalanan ayon sa mga performer nito. Suriin kung ano ang itinalaga ng AI model at pangalanan ang iba.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Inalis ang mga pangalan. Muling sinusuri ang video sa background at pagkatapos ay mga mungkahi na lang ang matatanggap.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Nagbago ang mga performer.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Susuriin</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Babae</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Hindi malinaw kung babae o lalaki</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} larawan</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Itinago ang {0} larawang walang mukha (sa ilalim ng 'Mga hindi pinapansing mukha').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Igrupo ang mga mukha ng {0} video</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Tinitingnan ng AI model ang mga mukha sa PC na ito.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Kung walang AI model na nakakabasa ng larawan, iginrugrupo lang ang mga mukha ayon sa babae/lalaki (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Magpadala rin ng 3 still frame kasama ng pagkilala</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Gamit lang ang AI model sa PC na ito na nakakabasa ng larawan; hindi kailanman ipinapadala ang mga frame sa online na API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Wala pang taong may ganitong pangalan: hinanap sa mga performer, caption at pangalan ng file</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Hindi maaaring maglaman ang mga album ng mga bahaging ito ng paghahanap, kaya inalis ang mga ito: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Walang anuman sa paghahanap na ito ang maaaring maging panuntunan ng isang album.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Ilarawan ang mga larawan</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Kailangan ng AI model sa PC na ito na nakakabasa ng larawan (gaya ng Inkling 2 Mini). Hindi kailanman ipinapadala ang mga larawan sa online na model.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Ipakita ang bawat larawan nang isang beses sa AI model sa background</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Isang request bawat larawan, pinakabago muna: maikling paglalarawan na may mga keyword para sa paghahanap, ang uri ng larawan kapag hindi nakapagpasya ang mga nakapirming panuntunan, at itinatago ang mga mukhang hindi talaga mukha (poster, estatwa, screen). Naghihintay habang tumatakbo ang pagsusuri ng mga bagong file.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} sa {1} larawan ang nailarawan</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>mga {0} s bawat larawan</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Ilarawan ulit ang lahat ng larawan</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Ilarawan ulit ang lahat ng larawan? Kasintagal ito ng unang beses. Mananatiling nakatago ang mga mukhang itinago na.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Ilarawan ulit</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Inilalarawan ang mga larawan gamit ang AI model (i-click para sa mga setting)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Paglalarawan ng AI model</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Nasa PC na ito na ang model na ito. Magagamit ito kung nasaan ito, nang walang bagong download.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Gamitin ang kasalukuyang model</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>mula sa {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Mag-download ng sariling kopya ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Gagamit kung gayon ang portable na bersyong ito ng file sa labas ng folder nito. Sa ibang PC, wala ang model; pumili ng sariling kopya kung dadalhin mo ang app.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Sinusuri ang kasalukuyang model...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Hindi tugma ang kasalukuyang model sa inaasahang file. Ida-download ito sa halip.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Ginagamit ng {0} - huwag burahin</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Magmungkahi ng pangalan</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Nagmumungkahi ng mga pangalan mula sa mga lugar, petsa at kung ano ang ipinapakita ng mga larawan. Mananatili ang pangalan mo hanggang pumili ka ng isa.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Walang mungkahi: walang petsa o lugar ang mga file.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Gamitin ang pangalang ito</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(lugar at buwan, walang AI model)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Mga iminungkahing event</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Mga larawang kinunan nang magkalapit sa oras at lugar, pinangalanan ayon sa mga lugar, petsa at kung ano ang ipinapakita ng mga ito.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Sumusulat ng pangalan ang AI model...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Ibang pangalan:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Mga TV series</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Mga VR video</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Pinili mula sa pagsusuri: series, pelikula, larawan, ...</value>
+  </data>
 </root>

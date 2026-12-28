@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Mô hình AI cục bộ cần ít nhất 8 GB bộ nhớ và 5 GB dung lượng đĩa trống. Inkling 2 Mini còn cần card đồ họa phù hợp và ứng dụng Strata riêng. Trang AI và mô hình kiểm tra máy tính của bạn và cho biết lựa chọn phù hợp.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Cấp phép cho</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Giấy phép này đã bị thu hồi sau khi hoàn tiền hoặc bồi hoàn thanh toán. Nếu bạn cho rằng đây là nhầm lẫn, vui lòng liên hệ với chúng tôi.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Không tìm kiếm trên web: siêu dữ liệu của tệp không có chú thích hay từ khóa. Không tìm kiếm chỉ dựa trên tên tệp.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Chấp nhận tất cả khả năng cao ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Chấp nhận tên được đề xuất cho {0} người?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Tất cả đều đúng</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Gán ngay những người chắc chắn</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Do mô hình AI gán</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Đang gán diễn viên</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Nhóm lại</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Nhóm khuôn mặt thành người</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Nhóm khuôn mặt bằng mô hình AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Nhóm khuôn mặt trong video thành người và đặt tên theo diễn viên của video</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Được nhóm bởi mô hình AI, mô hình đã xem các khuôn mặt.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Chỉ nhóm theo nữ/nam: vui lòng kiểm tra.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Đang nhóm khuôn mặt...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Không nhóm được khuôn mặt: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Đây có phải là một người không?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Bước cuối của phân tích sâu. Trên PC này, CLIP phân biệt nữ và nam; một mô hình AI trên PC này có thể đọc hình ảnh cũng xem các ảnh khuôn mặt. Ảnh khuôn mặt không bao giờ được gửi tới mô hình trực tuyến. Hãy kiểm tra kết quả trên trang 'Diễn viên'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Đúng</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Nam</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Đã chấp nhận tên trong {0} video.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Không có khuôn mặt nào đang chờ để nhóm.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Không có gì để kiểm tra.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Chỉ khi mô hình AI đã xem các khuôn mặt, CLIP đồng ý và tên không thể bị nhầm (ví dụ một nữ và một nam). Có thể hoàn tác cho từng video; khi đó video đó chỉ nhận đề xuất.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Người trong video này</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Người trong các video cần kiểm tra</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Gỡ tên ra lần nữa và phân tích lại khuôn mặt của video. Sau đó video chỉ nhận đề xuất.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Áp dụng tên được đề xuất của tất cả những người được đánh dấu là chắc chắn hoặc khả năng cao.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Không thể kết nối mô hình AI: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Phân tích sâu nhóm khuôn mặt của các video có diễn viên. Bạn cũng có thể làm việc này trong chế độ xem chi tiết của video.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Khuôn mặt của mỗi video được nhóm thành người và đặt tên theo diễn viên của video. Hãy kiểm tra những gì mô hình AI đã gán và đặt tên cho phần còn lại.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Đã gỡ tên. Video được phân tích lại ở chế độ nền và sau đó chỉ nhận đề xuất.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Diễn viên đã thay đổi.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Cần kiểm tra</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Nữ</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Không rõ nữ hay nam</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} ảnh</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Đã ẩn {0} ảnh không có khuôn mặt (trong 'Khuôn mặt đã bỏ qua').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Nhóm khuôn mặt của {0} video</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Mô hình AI xem các khuôn mặt trên PC này.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Khi không có mô hình AI đọc được hình ảnh, khuôn mặt chỉ được nhóm theo nữ/nam (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Gửi kèm 3 khung hình tĩnh khi nhận diện</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Chỉ với mô hình AI trên PC này có thể đọc hình ảnh; khung hình không bao giờ được gửi tới API trực tuyến.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Chưa có người nào tên này: đã tìm trong diễn viên, chú thích và tên tệp</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Album không thể chứa các phần này của tìm kiếm, chúng bị bỏ qua: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Không có gì trong tìm kiếm này có thể là quy tắc của album.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Mô tả ảnh</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Cần một mô hình AI trên PC này có thể đọc hình ảnh (như Inkling 2 Mini). Ảnh không bao giờ được gửi tới mô hình trực tuyến.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Cho mô hình AI xem mỗi ảnh một lần ở chế độ nền</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Một yêu cầu cho mỗi ảnh, mới nhất trước: một mô tả ngắn kèm từ khóa để tìm kiếm, loại ảnh khi các quy tắc cố định không quyết định được, và các khuôn mặt không phải là khuôn mặt thật (áp phích, tượng, màn hình) sẽ bị ẩn. Chờ trong khi phân tích tệp mới đang chạy.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Đã mô tả {0}/{1} ảnh</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>khoảng {0} giây mỗi ảnh</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Mô tả lại tất cả ảnh</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Mô tả lại tất cả ảnh? Việc này mất thời gian như lần đầu. Các khuôn mặt đã ẩn đến nay vẫn bị ẩn.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Mô tả lại</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Đang mô tả ảnh bằng mô hình AI (nhấp để mở cài đặt)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Mô tả của mô hình AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Mô hình này đã có trên PC này. Có thể dùng ngay tại chỗ, không cần tải xuống lại.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Dùng mô hình hiện có</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>từ {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Tải xuống bản sao riêng ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Khi đó phiên bản portable này dùng một tệp nằm ngoài thư mục của nó. Trên PC khác sẽ thiếu mô hình; hãy chọn bản sao riêng nếu bạn mang ứng dụng theo.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Đang kiểm tra mô hình hiện có...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Mô hình hiện có không khớp với tệp mong đợi. Thay vào đó, mô hình sẽ được tải xuống.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Đang được {0} dùng - đừng xóa</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Đề xuất tên</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Đề xuất tên dựa trên địa điểm, ngày và nội dung ảnh. Tên của bạn được giữ cho đến khi bạn chọn một tên.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Không có đề xuất: các tệp không có ngày cũng không có địa điểm.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Dùng tên này</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(địa điểm và tháng, không dùng mô hình AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Sự kiện được đề xuất</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Ảnh chụp gần nhau về thời gian và địa điểm, được đặt tên theo địa điểm, ngày và nội dung ảnh.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Mô hình AI đang viết tên...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Tên khác:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Phim truyền hình</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Video VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Chọn từ phân tích: phim bộ, phim lẻ, hình ảnh, ...</value>
+  </data>
 </root>

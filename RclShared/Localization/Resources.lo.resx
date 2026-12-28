@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>ໂມເດລ AI ໃນເຄື່ອງຕ້ອງການໜ່ວຍຄວາມຈຳຢ່າງໜ້ອຍ 8 GB ແລະ ພື້ນທີ່ດິສກ໌ຫວ່າງ 5 GB. Inkling 2 Mini ຍັງຕ້ອງການກາດຈໍທີ່ເໝາະສົມ ແລະ ແອັບ Strata ແຍກຕ່າງຫາກ. ໜ້າ AI ແລະ ໂມເດລ ຈະກວດຄອມພິວເຕີຂອງທ່ານ ແລະ ສະແດງສິ່ງທີ່ເໝາະສົມ.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>ອະນຸຍາດໃຫ້</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>ໃບອະນຸຍາດນີ້ຖືກຖອນຄືນຫຼັງຈາກການຄືນເງິນ ຫຼື ການປະຕິເສດການຊຳລະ. ຖ້າທ່ານຄິດວ່ານີ້ເປັນຄວາມຜິດພາດ, ກະລຸນາຕິດຕໍ່ພວກເຮົາ.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>ບໍ່ມີການຊອກຫາເທິງເວັບ: ຂໍ້ມູນເມຕາຂອງໄຟລ໌ບໍ່ມີຄຳບັນຍາຍພາບ ຫຼື ຄຳສຳຄັນ. ຈະບໍ່ຊອກຫາຈາກຊື່ໄຟລ໌ຢ່າງດຽວ.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>ຍອມຮັບທັງໝົດທີ່ອາດແມ່ນ ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>ຍອມຮັບຊື່ທີ່ແນະນຳສຳລັບ {0} ຄົນບໍ?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>ຖືກຕ້ອງທັງໝົດ</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>ກຳນົດບຸກຄົນທີ່ແນ່ໃຈທັນທີ</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>ກຳນົດໂດຍໂມເດລ AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>ກຳລັງກຳນົດນັກສະແດງ</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃໝ່</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃບໜ້າເປັນບຸກຄົນ</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃບໜ້າດ້ວຍໂມເດລ AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃບໜ້າໃນວິດີໂອເປັນບຸກຄົນ ແລະ ຕັ້ງຊື່ຕາມນັກສະແດງຂອງວິດີໂອນັ້ນ</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>ຈັດກຸ່ມໂດຍໂມເດລ AI ທີ່ໄດ້ເບິ່ງໃບໜ້າແລ້ວ.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>ຈັດກຸ່ມຕາມຍິງ/ຊາຍເທົ່ານັ້ນ: ກະລຸນາກວດສອບ.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>ກຳລັງຈັດກຸ່ມໃບໜ້າ...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃບໜ້າບໍ່ສຳເລັດ: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>ນີ້ແມ່ນຄົນດຽວກັນບໍ?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>ຂັ້ນຕອນສຸດທ້າຍຂອງການວິເຄາະແບບລະອຽດ. ໃນ PC ນີ້ CLIP ແຍກຜູ້ຍິງ ແລະ ຜູ້ຊາຍ; ໂມເດລ AI ໃນ PC ນີ້ທີ່ອ່ານຮູບໄດ້ກໍເບິ່ງຮູບໃບໜ້າເຊັ່ນກັນ. ຮູບໃບໜ້າຈະບໍ່ຖືກສົ່ງໄປຫາໂມເດລອອນລາຍເລີຍ. ກວດສອບຜົນໄດ້ທີ່ໜ້າ 'ນັກສະແດງ'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>ຖືກຕ້ອງ</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>ຊາຍ</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>ຍອມຮັບຊື່ໃນ {0} ວິດີໂອແລ້ວ.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>ບໍ່ມີໃບໜ້າທີ່ຍັງບໍ່ໄດ້ຈັດກຸ່ມ.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>ບໍ່ມີຫຍັງຕ້ອງກວດສອບ.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>ສະເພາະເມື່ອໂມເດລ AI ໄດ້ເບິ່ງໃບໜ້າແລ້ວ, CLIP ເຫັນດີ ແລະ ຊື່ບໍ່ອາດສັບສົນໄດ້ (ເຊັ່ນ ຜູ້ຍິງໜຶ່ງຄົນ ແລະ ຜູ້ຊາຍໜຶ່ງຄົນ). ຍົກເລີກໄດ້ເປັນແຕ່ລະວິດີໂອ; ຈາກນັ້ນວິດີໂອນັ້ນຈະໄດ້ຮັບພຽງຄຳແນະນຳ.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>ບຸກຄົນໃນວິດີໂອນີ້</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>ບຸກຄົນໃນວິດີໂອທີ່ຕ້ອງກວດສອບ</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>ເອົາຊື່ອອກອີກຄັ້ງ ແລະ ວິເຄາະໃບໜ້າຂອງວິດີໂອໃໝ່. ຫຼັງຈາກນັ້ນວິດີໂອຈະໄດ້ຮັບພຽງຄຳແນະນຳ.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>ໃຊ້ຊື່ທີ່ແນະນຳຂອງທຸກຄົນທີ່ໝາຍວ່າແນ່ໃຈ ຫຼື ອາດແມ່ນ.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>ບໍ່ສາມາດເຂົ້າເຖິງໂມເດລ AI: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>ການວິເຄາະແບບລະອຽດຈະຈັດກຸ່ມໃບໜ້າໃນວິດີໂອທີ່ມີນັກສະແດງ. ທ່ານຍັງເຮັດໄດ້ໃນມຸມມອງລາຍລະອຽດຂອງວິດີໂອ.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>ໃບໜ້າຂອງແຕ່ລະວິດີໂອຖືກຈັດກຸ່ມເປັນບຸກຄົນ ແລະ ຕັ້ງຊື່ຕາມນັກສະແດງຂອງມັນ. ກວດສອບສິ່ງທີ່ໂມເດລ AI ກຳນົດ ແລະ ຕັ້ງຊື່ສ່ວນທີ່ເຫຼືອ.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>ເອົາຊື່ອອກແລ້ວ. ວິດີໂອຈະຖືກວິເຄາະໃໝ່ໃນພື້ນຫຼັງ ແລະ ຈາກນັ້ນຈະໄດ້ຮັບພຽງຄຳແນະນຳ.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>ນັກສະແດງປ່ຽນແລ້ວ.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>ຕ້ອງກວດສອບ</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>ຍິງ</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>ບໍ່ຊັດເຈນວ່າຍິງ ຫຼື ຊາຍ</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} ຮູບ</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>ເຊື່ອງຮູບທີ່ບໍ່ມີໃບໜ້າ {0} ຮູບແລ້ວ (ໃນ 'ໃບໜ້າທີ່ລະເວັ້ນ').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>ຈັດກຸ່ມໃບໜ້າຂອງ {0} ວິດີໂອ</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>ໂມເດລ AI ເບິ່ງໃບໜ້າໃນ PC ນີ້.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>ຖ້າບໍ່ມີໂມເດລ AI ທີ່ອ່ານຮູບໄດ້, ໃບໜ້າຈະຖືກຈັດກຸ່ມຕາມຍິງ/ຊາຍເທົ່ານັ້ນ (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>ສົ່ງເຟຣມພາບນິ່ງ 3 ເຟຣມໄປພ້ອມການຈົດຈຳນຳ</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>ສະເພາະກັບໂມເດລ AI ໃນ PC ນີ້ທີ່ອ່ານຮູບໄດ້; ເຟຣມຈະບໍ່ຖືກສົ່ງໄປຫາ API ອອນລາຍເລີຍ.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>ຍັງບໍ່ມີບຸກຄົນຊື່ນີ້: ຊອກຫາໃນນັກສະແດງ, ຄຳບັນຍາຍພາບ ແລະ ຊື່ໄຟລ໌ແລ້ວ</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>ອັລບັ້ມບໍ່ສາມາດມີສ່ວນເຫຼົ່ານີ້ຂອງການຊອກຫາ, ຈຶ່ງຖືກລະໄວ້: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>ບໍ່ມີສ່ວນໃດໃນການຊອກຫານີ້ທີ່ເປັນກົດຂອງອັລບັ້ມໄດ້.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>ບັນຍາຍຮູບຖ່າຍ</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>ຕ້ອງມີໂມເດລ AI ໃນ PC ນີ້ທີ່ອ່ານຮູບໄດ້ (ເຊັ່ນ Inkling 2 Mini). ຮູບຖ່າຍຈະບໍ່ຖືກສົ່ງໄປຫາໂມເດລອອນລາຍເລີຍ.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>ສະແດງຮູບຖ່າຍແຕ່ລະຮູບໃຫ້ໂມເດລ AI ເບິ່ງໜຶ່ງຄັ້ງໃນພື້ນຫຼັງ</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>ໜຶ່ງຄຳຂໍຕໍ່ຮູບ, ເລີ່ມຈາກຮູບໃໝ່ສຸດ: ຄຳບັນຍາຍສັ້ນພ້ອມຄຳສຳຄັນສຳລັບການຊອກຫາ, ປະເພດຂອງຮູບໃນກໍລະນີທີ່ກົດຕາຍຕົວຕັດສິນບໍ່ໄດ້, ແລະ ໃບໜ້າທີ່ບໍ່ແມ່ນໃບໜ້າແທ້ (ໂປສເຕີ, ຮູບປັ້ນ, ໜ້າຈໍ) ຈະຖືກເຊື່ອງ. ຈະລໍຖ້າໃນລະຫວ່າງທີ່ການວິເຄາະໄຟລ໌ໃໝ່ກຳລັງເຮັດວຽກ.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>ບັນຍາຍແລ້ວ {0} ຈາກ {1} ຮູບ</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>ປະມານ {0} ວິນາທີຕໍ່ຮູບ</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>ບັນຍາຍຮູບຖ່າຍທັງໝົດໃໝ່</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>ບັນຍາຍຮູບຖ່າຍທັງໝົດໃໝ່ບໍ? ໃຊ້ເວລາເທົ່າກັບຄັ້ງທຳອິດ. ໃບໜ້າທີ່ເຊື່ອງໄວ້ຈົນເຖິງຕອນນີ້ຈະຍັງຖືກເຊື່ອງ.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>ບັນຍາຍໃໝ່</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>ກຳລັງບັນຍາຍຮູບຖ່າຍດ້ວຍໂມເດລ AI (ຄລິກເພື່ອເປີດການຕັ້ງຄ່າ)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>ຄຳບັນຍາຍຈາກໂມເດລ AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>ໂມເດລນີ້ມີຢູ່ໃນ PC ນີ້ແລ້ວ. ໃຊ້ໄດ້ຢູ່ບ່ອນເດີມໂດຍບໍ່ຕ້ອງດາວໂຫຼດໃໝ່.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>ໃຊ້ໂມເດລທີ່ມີຢູ່</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>ຈາກ {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>ດາວໂຫຼດສຳເນົາຂອງຕົນເອງ ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>ລຸ້ນພົກພານີ້ຈະໃຊ້ໄຟລ໌ທີ່ຢູ່ນອກໂຟລເດີຂອງມັນ. ໃນ PC ເຄື່ອງອື່ນຈະບໍ່ມີໂມເດລ; ເລືອກສຳເນົາຂອງຕົນເອງຖ້າທ່ານພົກແອັບໄປນຳ.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>ກຳລັງກວດສອບໂມເດລທີ່ມີຢູ່...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>ໂມເດລທີ່ມີຢູ່ບໍ່ກົງກັບໄຟລ໌ທີ່ຄາດໄວ້. ຈະດາວໂຫຼດແທນ.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>ໃຊ້ໂດຍ {0} - ຢ່າລຶບ</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>ແນະນຳຊື່</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>ແນະນຳຊື່ຈາກສະຖານທີ່, ວັນທີ ແລະ ສິ່ງທີ່ປາກົດໃນຮູບ. ຊື່ຂອງທ່ານຈະຍັງຢູ່ຈົນກວ່າທ່ານຈະເລືອກຊື່ໃດໜຶ່ງ.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>ບໍ່ມີຄຳແນະນຳ: ໄຟລ໌ບໍ່ມີທັງວັນທີ ແລະ ສະຖານທີ່.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>ໃຊ້ຊື່ນີ້</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(ສະຖານທີ່ ແລະ ເດືອນ, ບໍ່ໃຊ້ໂມເດລ AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>ເຫດການທີ່ແນະນຳ</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>ຮູບຖ່າຍທີ່ຖ່າຍໃນເວລາ ແລະ ສະຖານທີ່ໃກ້ກັນ, ຕັ້ງຊື່ຕາມສະຖານທີ່, ວັນທີ ແລະ ສິ່ງທີ່ປາກົດໃນຮູບ.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>ໂມເດລ AI ກຳລັງຂຽນຊື່...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>ຊື່ອື່ນ:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>ຊີຣີສ໌ໂທລະທັດ</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>ວິດີໂອ VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>ເລືອກຈາກການວິເຄາະ: ຊີຣີສ໌, ຮູບເງົາ, ຮູບພາບ, ...</value>
+  </data>
 </root>

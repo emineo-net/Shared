@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Egy helyi AI-modellnek legalább 8 GB memória és 5 GB szabad lemezterület kell. Az Inkling 2 Mini modellhez megfelelő videokártya és a különálló Strata alkalmazás is szükséges. Az AI és modellek oldal ellenőrzi a számítógépét, és megmutatja, mi illik hozzá.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licenc tulajdonosa</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Ezt a licencet visszavonták egy visszatérítés vagy terhelés-visszavonás után. Ha úgy gondolja, hogy ez tévedés, kérjük, vegye fel velünk a kapcsolatot.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Nincs webes keresés: a fájl metaadataiban nincs képaláírás vagy kulcsszó. Csak a fájlnév alapján nem keresünk.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Az összes valószínű elfogadása ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Elfogadja {0} személy javasolt nevét?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Mind helyesnek tűnik</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Biztos személyek azonnali hozzárendelése</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Az AI-modell rendelte hozzá</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Előadók hozzárendelése</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Újracsoportosítás</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Arcok csoportosítása személyekbe</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Arcok csoportosítása az AI-modellel</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Csoportosítsa egy videó arcait személyekbe, és nevezze el őket a videó előadóiról</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Az AI-modell csoportosította, amely megnézte az arcokat.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Csak nő/férfi szerint csoportosítva: kérjük, ellenőrizze.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Arcok csoportosítása...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Az arcok csoportosítása nem sikerült: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Ez egy személy?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>A mélyelemzés utolsó lépése. Ezen a számítógépen a CLIP megkülönbözteti a nőket és a férfiakat; a gépen lévő, képeket olvasni képes AI-modell az arcképeket is megnézi. Az arcképek soha nem kerülnek online modellhez. Ellenőrizze az eredményeket az 'Előadók' oldalon.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Helyes</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Férfi</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Nevek elfogadva {0} videóban.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Nincs csoportosítandó nyitott arc.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Nincs mit ellenőrizni.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Csak ha az AI-modell megnézte az arcokat, a CLIP egyetért, és a név nem téveszthető össze (például egy nő és egy férfi). Videónként visszavonható; az a videó ezután csak javaslatokat kap.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Személyek ebben a videóban</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Személyek az ellenőrizendő videókban</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Ismét eltávolítja a neveket, és újra elemzi a videó arcait. Ezután a videó csak javaslatokat kap.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Átveszi az összes biztosnak vagy valószínűnek jelölt személy javasolt nevét.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Az AI-modell nem érhető el: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>A mélyelemzés csoportosítja az előadókkal rendelkező videók arcait. Ezt egy videó részletes nézetében is megteheti.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Minden videó arcai személyekbe csoportosítva és a videó előadóiról elnevezve. Ellenőrizze, mit rendelt hozzá az AI-modell, és nevezze el a többit.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>A neveket eltávolítottuk. A videó elemzése a háttérben újra lefut, ezután csak javaslatokat kap.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Az előadók megváltoztak.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Ellenőrizendő</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Nő</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Nem egyértelmű, nő vagy férfi</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} kép</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} arc nélküli kép elrejtve (a 'Mellőzött arcok' alatt).</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>{0} videó arcainak csoportosítása</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Az AI-modell ezen a számítógépen nézi meg az arcokat.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Képeket olvasni képes AI-modell nélkül az arcok csak nő/férfi szerint csoportosíthatók (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>3 állókép küldése is a felismeréssel</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Csak a számítógépen lévő, képeket olvasni képes AI-modellel; a képkockák soha nem kerülnek online API-hoz.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Még nincs ilyen nevű személy: keresés az előadók, képaláírások és fájlnevek között</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Az albumok nem tartalmazhatják a keresés ezen részeit, ezért kimaradnak: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>A keresés egyetlen része sem lehet egy album szabálya.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Fotók leírása</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Képeket olvasni képes AI-modell kell ezen a számítógépen (például Inkling 2 Mini). A fotók soha nem kerülnek online modellhez.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Minden fotó egyszeri megmutatása az AI-modellnek a háttérben</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Fotónként egy kérés, a legújabbak elöl: rövid leírás kulcsszavakkal a kereséshez, a fotó típusa, ahol a rögzített szabályok nem döntenek, és az arcok, amelyek nem arcok (plakátok, szobrok, képernyők), elrejtésre kerülnek. Vár, amíg az új fájlok elemzése fut.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{1} fotóból {0} leírva</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>kb. {0} s fotónként</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Az összes fotó újbóli leírása</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Újra leírja az összes fotót? Ugyanannyi ideig tart, mint először. Az eddig elrejtett arcok rejtve maradnak.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Újbóli leírás</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Fotók leírása az AI-modellel (kattintson a beállításokhoz)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Az AI-modell leírása</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Ez a modell már megvan ezen a számítógépen. Ott használható, ahol van, új letöltés nélkül.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>A meglévő modell használata</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>innen: {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Saját példány letöltése ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Ez a hordozható verzió ekkor a mappáján kívüli fájlt használ. Másik számítógépen a modell hiányzik; válasszon saját példányt, ha magával viszi az alkalmazást.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>A meglévő modell ellenőrzése...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>A meglévő modell nem egyezik a várt fájllal. Helyette letöltésre kerül.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Használja: {0} - ne törölje</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Név javaslása</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Neveket javasol a helyek, dátumok és a fotók tartalma alapján. Az Ön neve megmarad, amíg nem választ egyet.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Nincs javaslat: a fájloknak sem dátumuk, sem helyük nincs.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Ennek a névnek a használata</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(hely és hónap, AI-modell nélkül)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Javasolt események</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Időben és térben egymáshoz közel készült fotók, helyek, dátumok és tartalmuk alapján elnevezve.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Az AI-modell nevet ír...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Egyéb nevek:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Tévésorozatok</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR-videók</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Az elemzés alapján kiválasztva: sorozatok, filmek, képek, ...</value>
+  </data>
 </root>

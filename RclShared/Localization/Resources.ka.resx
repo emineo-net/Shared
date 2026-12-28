@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>ლოკალურ AI მოდელს სჭირდება მინიმუმ 8 GB მეხსიერება და 5 GB თავისუფალი ადგილი დისკზე. Inkling 2 Mini-ს ასევე სჭირდება შესაფერისი ვიდეობარათი და ცალკე აპი Strata. გვერდი AI და მოდელები ამოწმებს თქვენს კომპიუტერს და გაჩვენებთ, რა გამოდგება.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>ლიცენზია გაცემულია</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>ეს ლიცენზია გაუქმდა თანხის დაბრუნების ან გადახდის გასაჩივრების შემდეგ. თუ ფიქრობთ, რომ ეს შეცდომაა, დაგვიკავშირდით.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>ვებძიება არ არის: ფაილის მეტამონაცემებში არ არის წარწერა ან საკვანძო სიტყვები. მხოლოდ ფაილის სახელით ძიება არ ხდება.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>ყველა სავარაუდოს მიღება ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>მივიღოთ {0} პირის შემოთავაზებული სახელები?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>ყველაფერი სწორია</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>დარწმუნებული პირების დაუყოვნებლივ მინიჭება</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>მინიჭებულია AI მოდელის მიერ</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>შემსრულებლების მინიჭება</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>ხელახლა დაჯგუფება</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>სახეების პირებად დაჯგუფება</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>სახეების დაჯგუფება AI მოდელით</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>დააჯგუფეთ ვიდეოს სახეები პირებად და დაარქვით მათ ვიდეოს შემსრულებლების სახელები</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>დააჯგუფა AI მოდელმა, რომელმაც სახეები დაათვალიერა.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>დაჯგუფებულია მხოლოდ ქალი/კაცის მიხედვით: გთხოვთ, შეამოწმოთ.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>სახეები ჯგუფდება...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>სახეების დაჯგუფება ვერ მოხერხდა: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>ეს ერთი პირია?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>სიღრმისეული ანალიზის ბოლო ნაბიჯი. ამ კომპიუტერზე CLIP ქალებსა და კაცებს არჩევს; ამ კომპიუტერზე სურათების წამკითხველი AI მოდელიც ათვალიერებს სახის სურათებს. სახის სურათები არასოდეს იგზავნება ონლაინ მოდელთან. შეამოწმეთ შედეგები გვერდზე 'შემსრულებლები'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>სწორია</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>კაცი</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>სახელები მიღებულია {0} ვიდეოში.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>დასაჯგუფებელი ღია სახეები არ არის.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>შესამოწმებელი არაფერია.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>მხოლოდ მაშინ, როცა AI მოდელმა სახეები დაათვალიერა, CLIP ეთანხმება და სახელის აღრევა შეუძლებელია (მაგალითად, ერთი ქალი და ერთი კაცი). შეიძლება გაუქმდეს თითოეული ვიდეოსთვის; ამ შემთხვევაში ვიდეო მხოლოდ შემოთავაზებებს იღებს.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>პირები ამ ვიდეოში</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>პირები შესამოწმებელ ვიდეოებში</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>ისევ შლის სახელებს და ხელახლა აანალიზებს ვიდეოს სახეებს. ამის შემდეგ ვიდეო მხოლოდ შემოთავაზებებს იღებს.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>იღებს დარწმუნებულად ან სავარაუდოდ მონიშნული ყველა პირის შემოთავაზებულ სახელებს.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>AI მოდელი მიუწვდომელია: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>სიღრმისეული ანალიზი აჯგუფებს შემსრულებლებიანი ვიდეოების სახეებს. ამის გაკეთება ვიდეოს დეტალურ ხედშიც შეგიძლიათ.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>თითოეული ვიდეოს სახეები პირებად დაჯგუფებული და მისი შემსრულებლების სახელებით დასახელებული. შეამოწმეთ, რა მიანიჭა AI მოდელმა, და დაასახელეთ დანარჩენი.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>სახელები წაიშალა. ვიდეო ხელახლა ანალიზდება ფონურ რეჟიმში და შემდეგ მხოლოდ შემოთავაზებებს იღებს.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>შემსრულებლები შეიცვალა.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>შესამოწმებელი</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>ქალი</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>გაურკვეველია, ქალია თუ კაცი</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} სურათი</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} სურათი სახის გარეშე დაიმალა ('დაიგნორებული სახეები'-ში).</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>{0} ვიდეოს სახეების დაჯგუფება</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI მოდელი ამ კომპიუტერზე ათვალიერებს სახეებს.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>სურათების წამკითხველი AI მოდელის გარეშე სახეები მხოლოდ ქალი/კაცის მიხედვით ჯგუფდება (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>ამოცნობასთან ერთად 3 სტატიკური კადრის გაგზავნაც</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>მხოლოდ ამ კომპიუტერზე სურათების წამკითხველი AI მოდელით; კადრები არასოდეს იგზავნება ონლაინ API-ზე.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>ამ სახელით პირი ჯერ არ არის: მოიძებნა შემსრულებლებს, წარწერებსა და ფაილის სახელებს შორის</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>ალბომები ვერ შეიცავს ძიების ამ ნაწილებს, ისინი გამოტოვებულია: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>ამ ძიებაში ვერაფერი იქნება ალბომის წესი.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>ფოტოების აღწერა</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>საჭიროა ამ კომპიუტერზე სურათების წამკითხველი AI მოდელი (მაგალითად, Inkling 2 Mini). ფოტოები არასოდეს იგზავნება ონლაინ მოდელთან.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>თითოეული ფოტოს ერთხელ ჩვენება AI მოდელისთვის ფონურ რეჟიმში</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>ერთი მოთხოვნა თითო ფოტოზე, ჯერ უახლესები: მოკლე აღწერა საკვანძო სიტყვებით ძიებისთვის, ფოტოს ტიპი იქ, სადაც ფიქსირებული წესები ვერ წყვეტს, ხოლო სახეები, რომლებიც სახეები არ არის (პლაკატები, ქანდაკებები, ეკრანები), იმალება. ელოდება, სანამ ახალი ფაილების ანალიზი მიმდინარეობს.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>აღწერილია {0} ფოტო {1}-დან</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>დაახლ. {0} წმ თითო ფოტოზე</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>ყველა ფოტოს ხელახლა აღწერა</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>აღვწეროთ ყველა ფოტო ხელახლა? ეს იმდენივე დროს წაიღებს, რამდენსაც პირველად. აქამდე დამალული სახეები დამალული დარჩება.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>ხელახლა აღწერა</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>ფოტოები აღიწერება AI მოდელით (დააწკაპუნეთ პარამეტრებისთვის)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI მოდელის აღწერა</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>ეს მოდელი უკვე არის ამ კომპიუტერზე. მისი გამოყენება შეიძლება იქ, სადაც არის, ახალი ჩამოტვირთვის გარეშე.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>არსებული მოდელის გამოყენება</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0}-დან</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>საკუთარი ასლის ჩამოტვირთვა ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>ამ შემთხვევაში ეს პორტატული ვერსია თავისი საქაღალდის გარეთ არსებულ ფაილს იყენებს. სხვა კომპიუტერზე მოდელი არ იქნება; აირჩიეთ საკუთარი ასლი, თუ აპს თან წაიღებთ.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>მოწმდება არსებული მოდელი...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>არსებული მოდელი არ ემთხვევა მოსალოდნელ ფაილს. სანაცვლოდ ის ჩამოიტვირთება.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>იყენებს {0} - არ წაშალოთ</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>სახელის შეთავაზება</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>გთავაზობთ სახელებს ადგილების, თარიღებისა და ფოტოებზე გამოსახულის მიხედვით. თქვენი სახელი რჩება, სანამ რომელიმეს არ აირჩევთ.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>შეთავაზება არ არის: ფაილებს არც თარიღი აქვს და არც ადგილი.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>ამ სახელის გამოყენება</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(ადგილი და თვე, AI მოდელის გარეშე)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>შემოთავაზებული მოვლენები</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>დროსა და ადგილში ახლოს გადაღებული ფოტოები, დასახელებული ადგილების, თარიღებისა და მათზე გამოსახულის მიხედვით.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI მოდელი სახელს წერს...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>სხვა სახელები:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>სერიალები</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR ვიდეოები</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>არჩეულია ანალიზის მიხედვით: სერიალები, ფილმები, სურათები, ...</value>
+  </data>
 </root>

@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Mudell tal-AI lokali jeħtieġ mill-inqas 8 GB ta' memorja u 5 GB ta' spazju liberu fuq id-diska. Inkling 2 Mini jeħtieġ ukoll karta grafika adattata u l-app separata Strata. Il-paġna AI u mudelli tiċċekkja l-PC tiegħek u turi x'jaqbel.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Liċenzjat lil</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Din il-liċenzja ġiet revokata wara rimborż jew chargeback. Jekk taħseb li dan huwa żball, jekk jogħġbok ikkuntattjana.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>L-ebda tfittxija fuq il-web: il-metadata tal-fajl m'għandhiex didaskalija jew kliem ewlieni. Ma jsirx tfittxija fuq l-isem tal-fajl biss.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Aċċetta dawk kollha probabbli ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Taċċetta l-ismijiet issuġġeriti ta' {0} persuni?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Kollha jidhru tajbin</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Assenja minnufih il-persuni ċerti</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Assenjat mill-mudell AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Qed jiġu assenjati l-atturi</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Erġa' iggruppa</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Iggruppa l-uċuħ f'persuni</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Iggruppa l-uċuħ bil-mudell AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Iggruppa l-uċuħ ta' video f'persuni u semmihom bl-atturi tiegħu</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Iggruppat mill-mudell AI, li ħares lejn l-uċuħ.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Iggruppat skont mara/raġel biss: jekk jogħġbok iċċekkja.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Qed jiġu ggruppati l-uċuħ...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>L-iggruppar tal-uċuħ ma rnexxiex: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Din hija persuna waħda?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>L-aħħar pass tal-analiżi fil-fond. Fuq dan il-PC, CLIP jagħraf in-nisa mill-irġiel; mudell AI fuq dan il-PC li jaqra l-istampi jħares ukoll lejn l-istampi tal-uċuħ. L-istampi tal-uċuħ qatt ma jmorru għand mudell online. Iċċekkja r-riżultati fil-paġna 'Atturi'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Jidher tajjeb</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Raġel</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Ismijiet aċċettati f'{0} video.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>L-ebda wiċċ miftuħ x'jiġi ggruppat.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Xejn x'jiġi ċċekkjat.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Biss meta l-mudell AI ħares lejn l-uċuħ, CLIP jaqbel u l-isem ma jistax jitħawwad (pereżempju mara waħda u raġel wieħed). Jista' jitħassar għal kull video; dak il-video mbagħad jieħu suġġerimenti biss.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Persuni f'dan il-video</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Persuni f'video biex jiġu ċċekkjati</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Ineħħi l-ismijiet mill-ġdid u janalizza mill-ġdid l-uċuħ tal-video. Wara, il-video jieħu suġġerimenti biss.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Jieħu l-ismijiet issuġġeriti tal-persuni kollha mmarkati bħala ċerti jew probabbli.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Il-mudell AI ma jistax jintlaħaq: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>L-analiżi fil-fond tiggruppa l-uċuħ ta' video b'atturi. Tista' tagħmel dan ukoll fil-veduta tad-dettalji ta' video.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>L-uċuħ ta' kull video ggruppati f'persuni u msemmija bl-atturi tiegħu. Iċċekkja x'assenja l-mudell AI u semmi l-bqija.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>L-ismijiet tneħħew. Il-video jerġa' jiġi analizzat fl-isfond u mbagħad jieħu suġġerimenti biss.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>L-atturi nbidlu.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Biex jiġu ċċekkjati</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Mara</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Mara jew raġel mhux ċar</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} stampi</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} stampi mingħajr wiċċ ġew moħbija (taħt 'Uċuħ injorati').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Iggruppa l-uċuħ ta' {0} video</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Il-mudell AI iħares lejn l-uċuħ fuq dan il-PC.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Mingħajr mudell AI li jaqra l-istampi, l-uċuħ jiġu ggruppati skont mara/raġel biss (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Ibgħat ukoll 3 frejms wieqfa mal-għarfien</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Biss b'mudell AI fuq dan il-PC li jaqra l-istampi; il-frejms qatt ma jmorru għand API online.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>L-ebda persuna b'dan l-isem s'issa: fittixt fost l-atturi, id-didaskaliji u l-ismijiet tal-fajls</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>L-albums ma jistgħux iżommu dawn il-partijiet tat-tfittxija, jitħallew barra: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Xejn f'din it-tfittxija ma jista' jkun regola ta' album.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Iddeskrivi r-ritratti</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Jeħtieġ mudell AI fuq dan il-PC li jaqra l-istampi (bħal Inkling 2 Mini). Ir-ritratti qatt ma jmorru għand mudell online.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Uri kull ritratt darba lill-mudell AI fl-isfond</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Talba waħda għal kull ritratt, l-aktar ġodda l-ewwel: deskrizzjoni qasira bi kliem ewlieni għat-tfittxija, it-tip ta' ritratt fejn ir-regoli fissi ma jiddeċidux, u l-uċuħ li mhumiex uċuħ (posters, statwi, skrins) jinħbew. Jistenna sakemm tkun għaddejja l-analiżi tal-fajls ġodda.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} minn {1} ritratti deskritti</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>madwar {0} s għal kull ritratt</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Erġa' ddeskrivi r-ritratti kollha</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Terġa' tiddeskrivi r-ritratti kollha? Jieħu ħin daqs l-ewwel darba. L-uċuħ moħbija s'issa jibqgħu moħbija.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Erġa' ddeskrivi</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Qed jiġu deskritti r-ritratti bil-mudell AI (ikklikkja għas-settings)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Deskrizzjoni mill-mudell AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Dan il-mudell diġà jinsab fuq dan il-PC. Jista' jintuża fejn jinsab, mingħajr download ġdid.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Uża l-mudell eżistenti</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>minn {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Niżżel kopja tiegħek ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Din il-verżjoni portabbli mbagħad tuża fajl barra l-folder tagħha. Fuq PC ieħor il-mudell ikun nieqes; agħżel kopja tiegħek jekk tieħu l-app miegħek.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Qed jiġi ċċekkjat il-mudell eżistenti...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Il-mudell eżistenti ma jaqbilx mal-fajl mistenni. Minflok jitniżżel.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Użat minn {0} - tħassarx</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Issuġġerixxi isem</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Jissuġġerixxi ismijiet minn postijiet, dati u dak li juru r-ritratti. L-isem tiegħek jibqa' sakemm tagħżel wieħed.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>L-ebda suġġeriment: il-fajls m'għandhom la data u lanqas post.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Uża dan l-isem</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(post u xahar, mingħajr il-mudell AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Avvenimenti ssuġġeriti</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Ritratti meħuda qrib xulxin fil-ħin u fil-post, imsemmija għal postijiet, dati u dak li juru.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Il-mudell AI qed jikteb isem...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Ismijiet oħra:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Serje tat-TV</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Video VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Magħżul mill-analiżi: serje, films, stampi, ...</value>
+  </data>
 </root>

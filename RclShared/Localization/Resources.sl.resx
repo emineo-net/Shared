@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Lokalni model UI potrebuje najmanj 8 GB pomnilnika in 5 GB prostega prostora na disku. Inkling 2 Mini potrebuje tudi ustrezno grafično kartico in ločeno aplikacijo Strata. Stran UI in modeli preveri vaš računalnik in pokaže, kaj ustreza.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licenca za</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Ta licenca je bila preklicana po vračilu kupnine ali izpodbijanju plačila. Če menite, da gre za napako, se obrnite na nas.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Brez spletnega iskanja: metapodatki datoteke nimajo napisa ali ključnih besed. Samo po imenu datoteke se ne išče.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Sprejmi vse verjetne ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Želite sprejeti predlagana imena za {0} oseb?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Vse je videti pravilno</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Takoj dodeli zanesljive osebe</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Dodelil model UI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Dodeljevanje nastopajočih</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Znova združi</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Združi obraze v osebe</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Združi obraze z modelom UI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Združite obraze v videoposnetku v osebe in jih poimenujte po nastopajočih v njem</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Združil model UI, ki si je ogledal obraze.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Združeno samo po ženska/moški: preverite.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Združevanje obrazov...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Združevanje obrazov ni uspelo: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Je to ena oseba?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Zadnji korak poglobljene analize. V tem računalniku CLIP razlikuje ženske in moške; model UI v tem računalniku, ki bere slike, si ogleda tudi slike obrazov. Slike obrazov nikoli ne gredo v spletni model. Preverite rezultate na strani 'Nastopajoči'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Pravilno</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Moški</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Imena sprejeta v {0} videoposnetkih.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Ni odprtih obrazov za združevanje.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Ničesar ni treba preveriti.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Samo če si je model UI ogledal obraze, se CLIP strinja in imena ni mogoče zamenjati (na primer ena ženska in en moški). Mogoče je razveljaviti za vsak videoposnetek; ta potem dobi samo predloge.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Osebe v tem videoposnetku</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Osebe v videoposnetkih za preverjanje</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Znova odstrani imena in znova analizira obraze v videoposnetku. Nato videoposnetek dobi samo predloge.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Prevzame predlagana imena vseh oseb, označenih kot zanesljive ali verjetne.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Model UI ni dosegljiv: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Poglobljena analiza združuje obraze v videoposnetkih z nastopajočimi. To lahko storite tudi v podrobnem pogledu videoposnetka.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Obrazi vsakega videoposnetka, združeni v osebe in poimenovani po nastopajočih v njem. Preverite, kaj je dodelil model UI, in poimenujte ostale.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Imena so bila odstranjena. Videoposnetek se znova analizira v ozadju in nato dobi samo predloge.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Nastopajoči so se spremenili.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Za preverjanje</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Ženska</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Ni jasno, ali je ženska ali moški</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Slik: {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Skritih slik brez obraza: {0} (pod 'Prezrti obrazi').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Združi obraze v {0} videoposnetkih</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Model UI si ogleda obraze v tem računalniku.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Brez modela UI, ki bere slike, se obrazi združijo samo po ženska/moški (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>S prepoznavanjem pošlji tudi 3 mirujoče sličice</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Samo z modelom UI v tem računalniku, ki bere slike; sličice nikoli ne gredo v spletni API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Osebe s tem imenom še ni: iskano med nastopajočimi, napisi in imeni datotek</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumi ne morejo vsebovati teh delov iskanja, zato so izpuščeni: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Nič v tem iskanju ne more biti pravilo albuma.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Opiši fotografije</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Potreben je model UI v tem računalniku, ki bere slike (na primer Inkling 2 Mini). Fotografije nikoli ne gredo v spletni model.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Vsako fotografijo enkrat pokaži modelu UI v ozadju</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Ena zahteva na fotografijo, najnovejše najprej: kratek opis s ključnimi besedami za iskanje, vrsta fotografije, kjer fiksna pravila ne odločijo, obrazi, ki niso obrazi (plakati, kipi, zasloni), pa se skrijejo. Počaka, dokler poteka analiza novih datotek.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Opisanih {0} od {1} fotografij</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>približno {0} s na fotografijo</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Znova opiši vse fotografije</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Želite znova opisati vse fotografije? Traja enako dolgo kot prvič. Doslej skriti obrazi ostanejo skriti.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Znova opiši</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Opisovanje fotografij z modelom UI (kliknite za nastavitve)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Opis modela UI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Ta model je že v tem računalniku. Uporabiti ga je mogoče tam, kjer je, brez novega prenosa.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Uporabi obstoječi model</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>iz {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Prenesi lastno kopijo ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Ta prenosna različica nato uporablja datoteko zunaj svoje mape. V drugem računalniku model manjka; izberite lastno kopijo, če aplikacijo vzamete s seboj.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Preverjanje obstoječega modela...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Obstoječi model se ne ujema s pričakovano datoteko. Namesto tega se prenese.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Uporablja ga {0} - ne brišite</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Predlagaj ime</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Predlaga imena glede na kraje, datume in to, kar prikazujejo fotografije. Vaše ime ostane, dokler ne izberete katerega.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Ni predloga: datoteke nimajo ne datuma ne kraja.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Uporabi to ime</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(kraj in mesec, brez modela UI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Predlagani dogodki</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Fotografije, posnete časovno in krajevno blizu, poimenovane po krajih, datumih in tem, kar prikazujejo.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Model UI piše ime...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Druga imena:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV-serije</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR-videoposnetki</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Izbrano na podlagi analize: serije, filmi, slike, ...</value>
+  </data>
 </root>

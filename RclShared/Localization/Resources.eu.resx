@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Tokiko AA eredu batek gutxienez 8 GB memoria eta 5 GB leku libre behar ditu diskoan. Inkling 2 Mini-k txartel grafiko egoki bat eta Strata aplikazio bereizia ere behar ditu. AA eta ereduak orriak zure PCa egiaztatzen du eta zer egokitzen den erakusten du.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Lizentziaren jabea</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Lizentzia hau baliogabetu egin da itzulketa edo kargu-itzulketa baten ondoren. Akatsa dela uste baduzu, jarri gurekin harremanetan.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Web-bilaketarik ez: fitxategiaren metadatuek ez dute epigraferik ez gako-hitzik. Ez da fitxategi-izenaren arabera soilik bilatzen.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Onartu litekeen guztia ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>{0} pertsonaren iradokitako izenak onartu?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Denak zuzen daude</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Esleitu pertsona ziurrak berehala</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>AA ereduak esleitua</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Antzezleak esleitzen</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Taldekatu berriro</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Taldekatu aurpegiak pertsonatan</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Taldekatu aurpegiak AA ereduarekin</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Taldekatu bideo bateko aurpegiak pertsonatan eta jarri izena bideoko antzezleekin</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>AA ereduak taldekatua, aurpegiak aztertu baititu.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Emakumea/gizona irizpidez soilik taldekatua: egiaztatu.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Aurpegiak taldekatzen...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Ezin izan dira aurpegiak taldekatu: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Pertsona bakarra da hau?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Analisi sakonaren azken urratsa. PC honetan CLIPek emakumeak eta gizonak bereizten ditu; irudiak irakurtzen dituen PC honetako AA eredu batek aurpegi-irudiak ere aztertzen ditu. Aurpegi-irudiak ez dira inoiz lineako eredu batera bidaltzen. Egiaztatu emaitzak 'Antzezleak' orrian.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Zuzena da</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Gizona</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Izenak onartu dira {0} bideotan.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Ez dago taldekatzeko aurpegi irekirik.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Ez dago egiaztatzeko ezer.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>AA ereduak aurpegiak aztertu dituenean, CLIP ados dagoenean eta izena nahastu ezin denean soilik (adibidez, emakume bat eta gizon bat). Bideoka desegin daiteke; bideo horrek iradokizunak soilik jasoko ditu.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Bideo honetako pertsonak</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Egiaztatzeko bideoetako pertsonak</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Izenak berriro kentzen ditu eta bideoaren aurpegiak berriro aztertzen ditu. Ondoren, bideoak iradokizunak soilik jasoko ditu.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Ziur edo litekeena gisa markatutako pertsona guztien iradokitako izenak hartzen ditu.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Ezin da AA eredura iritsi: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Analisi sakonak antzezleak dituzten bideoetako aurpegiak taldekatzen ditu. Bideo baten xehetasun-ikuspegian ere egin dezakezu.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Bideo bakoitzeko aurpegiak pertsonatan taldekatuta eta bideoko antzezleekin izendatuta. Egiaztatu AA ereduak zer esleitu duen eta jarri izena gainerakoei.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Izenak kendu dira. Bideoa berriro aztertzen da atzeko planoan eta ondoren iradokizunak soilik jasotzen ditu.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Antzezleak aldatu dira.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Egiaztatzeko</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Emakumea</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Emakumea ala gizona ez dago argi</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} irudi</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Aurpegirik gabeko {0} irudi ezkutatu dira ('Ezikusitako aurpegiak' atalean).</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Taldekatu {0} bideotako aurpegiak</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AA ereduak PC honetan aztertzen ditu aurpegiak.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Irudiak irakurtzen dituen AA eredurik gabe, aurpegiak emakumea/gizona irizpidez soilik taldekatzen dira (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Bidali 3 irudi finko ere ezagutzarekin batera</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Irudiak irakurtzen dituen PC honetako AA eredu batekin soilik; irudiak ez dira inoiz lineako API batera bidaltzen.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Oraindik ez dago izen hau duen pertsonarik: antzezle, epigrafe eta fitxategi-izenen artean bilatu da</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumek ezin dituzte bilaketaren zati hauek eduki, kanpoan uzten dira: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Bilaketa honetako ezer ezin da album baten arau izan.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Deskribatu argazkiak</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Irudiak irakurtzen dituen PC honetako AA eredu bat behar du (adibidez Inkling 2 Mini). Argazkiak ez dira inoiz lineako eredu batera bidaltzen.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Erakutsi argazki bakoitza behin AA ereduari atzeko planoan</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Eskaera bat argazki bakoitzeko, berrienak lehenik: deskribapen labur bat gako-hitzekin bilaketarako, argazki mota arau finkoek erabakitzen ez dutenean, eta aurpegiak ez diren aurpegiak (kartelak, estatuak, pantailak) ezkutatu egiten dira. Fitxategi berrien analisia abian den bitartean itxaroten du.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{1} argazkitik {0} deskribatuta</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>{0} s inguru argazkiko</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Deskribatu berriro argazki guztiak</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Argazki guztiak berriro deskribatu? Lehen aldian adina iraungo du. Orain arte ezkutatutako aurpegiak ezkutuan geratuko dira.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Deskribatu berriro</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Argazkiak AA ereduarekin deskribatzen (egin klik ezarpenetarako)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AA ereduaren deskribapena</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Eredu hau dagoeneko PC honetan dago. Dagoen tokian erabil daiteke, deskarga berririk gabe.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Erabili lehendik dagoen eredua</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0} aplikaziotik</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Deskargatu kopia propio bat ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Bertsio eramangarri honek bere karpetatik kanpoko fitxategi bat erabiliko du orduan. Beste PC batean eredua faltako da; aukeratu kopia propio bat aplikazioa zurekin eramaten baduzu.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Lehendik dagoen eredua egiaztatzen...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Lehendik dagoen eredua ez dator bat espero zen fitxategiarekin. Horren ordez deskargatu egiten da.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} aplikazioak erabilia - ez ezabatu</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Iradoki izen bat</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Izenak iradokitzen ditu lekuetatik, dataetatik eta argazkiek erakusten dutenetik. Zure izenak bere horretan jarraitzen du bat aukeratu arte.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Iradokizunik ez: fitxategiek ez dute ez datarik ez lekurik.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Erabili izen hau</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(lekua eta hilabetea, AA eredurik gabe)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Iradokitako gertaerak</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Denboran eta lekuan elkarrengandik gertu ateratako argazkiak, lekuen, daten eta erakusten dutenaren arabera izendatuak.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AA eredua izen bat idazten ari da...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Beste izen batzuk:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Telesailak</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR bideoak</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Analisitik aukeratua: telesailak, filmak, irudiak, ...</value>
+  </data>
 </root>

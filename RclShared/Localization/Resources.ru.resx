@@ -6764,4 +6764,238 @@ value   : The object must be serialized into a byte array
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Локальной модели ИИ нужно не менее 8 ГБ памяти и 5 ГБ свободного места на диске. Inkling 2 Mini также нужна подходящая видеокарта и отдельное приложение Strata. Страница ИИ и модели проверяет ваш ПК и показывает, что подходит.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Лицензия выдана</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Эта лицензия отозвана после возврата средств или оспаривания платежа. Если вы считаете, что это ошибка, свяжитесь с нами.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Без поиска в интернете: в метаданных файла нет подписи или ключевых слов. Только по имени файла поиск не выполняется.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Принять все вероятные ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Принять предложенные имена для {0} человек?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Всё верно</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Сразу назначать уверенно распознанных людей</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Назначено моделью ИИ</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Назначение исполнителей</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Сгруппировать заново</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Сгруппировать лица по людям</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Сгруппировать лица с помощью модели ИИ</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Сгруппируйте лица в видео по людям и назовите их именами исполнителей этого видео</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Сгруппировано моделью ИИ, которая просмотрела лица.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Сгруппировано только по признаку женщина/мужчина: проверьте.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Группировка лиц...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Не удалось сгруппировать лица: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Это один человек?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Последний шаг глубокого анализа. На этом ПК CLIP различает женщин и мужчин; модель ИИ на этом ПК, которая умеет читать изображения, тоже просматривает снимки лиц. Снимки лиц никогда не отправляются в онлайн-модель. Проверьте результаты на странице 'Исполнители'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Верно</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Мужчина</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Имена приняты в {0} видео.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Нет открытых лиц для группировки.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Нечего проверять.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Только если модель ИИ просмотрела лица, CLIP согласен и имя нельзя перепутать (например, одна женщина и один мужчина). Можно отменить для каждого видео; тогда это видео получает только предложения.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Люди в этом видео</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Люди в видео для проверки</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Снова удаляет имена и заново анализирует лица в видео. После этого видео получает только предложения.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Применяет предложенные имена всех людей, отмеченных как уверенные или вероятные.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Модель ИИ недоступна: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Глубокий анализ группирует лица в видео с исполнителями. Это также можно сделать в подробном просмотре видео.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Лица каждого видео сгруппированы по людям и названы именами его исполнителей. Проверьте, что назначила модель ИИ, и назовите остальных.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Имена удалены. Видео повторно анализируется в фоне и затем получает только предложения.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Исполнители изменились.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>На проверку</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Женщина</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Неясно, женщина или мужчина</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Снимков: {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Скрыто снимков без лица: {0} (в разделе 'Игнорируемые лица').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Сгруппировать лица в {0} видео</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Модель ИИ просматривает лица на этом ПК.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Без модели ИИ, читающей изображения, лица группируются только по признаку женщина/мужчина (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Также отправлять 3 стоп-кадра вместе с распознаванием</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Только с моделью ИИ на этом ПК, которая читает изображения; кадры никогда не отправляются в онлайн-API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Человека с таким именем пока нет: поиск выполнен среди исполнителей, подписей и имён файлов</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Альбомы не могут содержать эти части поиска, они пропущены: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Ничто в этом поиске не может быть правилом альбома.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Описание фото</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Нужна модель ИИ на этом ПК, которая читает изображения (например, Inkling 2 Mini). Фото никогда не отправляются в онлайн-модель.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Показывать каждое фото модели ИИ один раз в фоне</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Один запрос на фото, сначала самые новые: краткое описание с ключевыми словами для поиска, тип фото там, где жёсткие правила не решают, а лица, которые не являются лицами (плакаты, статуи, экраны), скрываются. Ожидает, пока идёт анализ новых файлов.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Описано {0} из {1} фото</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>около {0} с на фото</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Описать все фото заново</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Описать все фото заново? Это займёт столько же времени, сколько в первый раз. Скрытые до сих пор лица останутся скрытыми.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Описать заново</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Описание фото моделью ИИ (нажмите для настроек)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Описание от модели ИИ</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Эта модель уже есть на этом ПК. Её можно использовать там, где она находится, без повторной загрузки.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Использовать имеющуюся модель</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>из {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Скачать собственную копию ({0} ГБ)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Тогда эта портативная версия использует файл вне своей папки. На другом ПК модели не будет; выберите собственную копию, если берёте приложение с собой.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Проверка имеющейся модели...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Имеющаяся модель не соответствует ожидаемому файлу. Вместо неё будет выполнена загрузка.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Используется {0} - не удалять</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Предложить название</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Предлагает названия на основе мест, дат и того, что видно на фото. Ваше название сохраняется, пока вы не выберете другое.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Нет предложения: у файлов нет ни даты, ни места.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Использовать это название</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(место и месяц, без модели ИИ)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Предложенные события</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Фото, снятые близко по времени и месту, названные по местам, датам и тому, что на них видно.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Модель ИИ придумывает название...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Другие названия:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Сериалы</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR-видео</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Выбрано по результатам анализа: сериалы, фильмы, изображения, ...</value>
+  </data>
 </root>

@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Yerel bir yapay zekâ modeli en az 8 GB bellek ve 5 GB boş disk alanı gerektirir. Inkling 2 Mini ayrıca uygun bir ekran kartı ve ayrı Strata uygulamasını gerektirir. Yapay zekâ ve modeller sayfası bilgisayarınızı denetler ve neyin uygun olduğunu gösterir.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Lisans sahibi</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Bu lisans bir para iadesi veya ters ibraz sonrasında iptal edildi. Bunun bir hata olduğunu düşünüyorsanız lütfen bizimle iletişime geçin.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Web araması yok: dosyanın meta verilerinde resim yazısı veya anahtar sözcük yok. Yalnızca dosya adına göre arama yapılmaz.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Tüm olasıları kabul et ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>{0} kişi için önerilen adlar kabul edilsin mi?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Hepsi doğru görünüyor</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Kesin kişileri hemen ata</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Yapay zekâ modeli tarafından atandı</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Oyuncular atanıyor</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Yeniden grupla</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Yüzleri kişilere göre grupla</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Yüzleri yapay zekâ modeliyle grupla</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Bir videodaki yüzleri kişilere göre gruplayın ve videonun oyuncularının adlarını verin</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Yüzlere bakan yapay zekâ modeli tarafından gruplandı.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Yalnızca kadın/erkek olarak gruplandı: lütfen kontrol edin.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Yüzler gruplanıyor...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Yüzler gruplanamadı: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Bu tek bir kişi mi?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Derin analizin son adımı. Bu bilgisayarda CLIP kadınları ve erkekleri ayırt eder; bu bilgisayardaki görüntü okuyabilen bir yapay zekâ modeli de yüz resimlerine bakar. Yüz resimleri asla çevrimiçi bir modele gönderilmez. Sonuçları 'Oyuncular' sayfasında kontrol edin.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Doğru</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Erkek</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>{0} videoda adlar kabul edildi.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Gruplanacak açık yüz yok.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Kontrol edilecek bir şey yok.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Yalnızca yapay zekâ modeli yüzlere baktığında, CLIP aynı fikirde olduğunda ve ad karıştırılamadığında (örneğin bir kadın ve bir erkek). Video başına geri alınabilir; o video bundan sonra yalnızca öneri alır.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Bu videodaki kişiler</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Kontrol edilecek videolardaki kişiler</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Adları yeniden kaldırır ve videodaki yüzleri yeniden analiz eder. Ardından video yalnızca öneri alır.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Kesin veya olası olarak işaretlenen tüm kişilerin önerilen adlarını uygular.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Yapay zekâ modeline ulaşılamıyor: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Derin analiz, oyuncusu olan videolardaki yüzleri gruplar. Bunu bir videonun ayrıntı görünümünde de yapabilirsiniz.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Her videonun yüzleri kişilere göre gruplandı ve videonun oyuncularının adları verildi. Yapay zekâ modelinin neyi atadığını kontrol edin ve kalanlara ad verin.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Adlar kaldırıldı. Video arka planda yeniden analiz edilir ve ardından yalnızca öneri alır.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Oyuncular değişti.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Kontrol edilecek</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Kadın</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Kadın mı erkek mi belirsiz</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} resim</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Yüz içermeyen {0} resim gizlendi ('Yok sayılan yüzler' altında).</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>{0} videonun yüzlerini grupla</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Yapay zekâ modeli yüzlere bu bilgisayarda bakar.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Görüntü okuyabilen bir yapay zekâ modeli olmadan yüzler yalnızca kadın/erkek olarak gruplanır (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Tanımayla birlikte 3 sabit kare de gönder</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Yalnızca bu bilgisayarda görüntü okuyabilen bir yapay zekâ modeliyle; kareler asla çevrimiçi bir API'ye gönderilmez.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Bu adla henüz kimse yok: oyuncular, resim yazıları ve dosya adları arasında arandı</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albümler aramanın bu kısımlarını içeremez, bunlar dışarıda bırakılır: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Bu aramadaki hiçbir şey bir albümün kuralı olamaz.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Fotoğrafları açıkla</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Bu bilgisayarda görüntü okuyabilen bir yapay zekâ modeli gerekir (Inkling 2 Mini gibi). Fotoğraflar asla çevrimiçi bir modele gönderilmez.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Her fotoğrafı arka planda yapay zekâ modeline bir kez göster</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Fotoğraf başına bir istek, en yeniler önce: arama için anahtar sözcükler içeren kısa bir açıklama, sabit kuralların karar vermediği durumlarda fotoğraf türü; yüz olmayan yüzler (posterler, heykeller, ekranlar) ise gizlenir. Yeni dosyaların analizi sürerken bekler.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{1} fotoğraftan {0} tanesi açıklandı</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>fotoğraf başına yaklaşık {0} s</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Tüm fotoğrafları yeniden açıkla</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Tüm fotoğraflar yeniden açıklansın mı? Bu, ilk seferki kadar sürer. Şimdiye kadar gizlenen yüzler gizli kalır.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Yeniden açıkla</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Fotoğraflar yapay zekâ modeliyle açıklanıyor (ayarlar için tıklayın)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Yapay zekâ modelinin açıklaması</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Bu model bu bilgisayarda zaten var. Yeni bir indirme olmadan bulunduğu yerde kullanılabilir.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Mevcut modeli kullan</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0} uygulamasından</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Kendi kopyanızı indirin ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Bu taşınabilir sürüm bu durumda kendi klasörünün dışındaki bir dosyayı kullanır. Başka bir bilgisayarda model eksik olur; uygulamayı yanınızda taşıyorsanız kendi kopyanızı seçin.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Mevcut model kontrol ediliyor...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Mevcut model beklenen dosyayla eşleşmiyor. Bunun yerine indiriliyor.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} tarafından kullanılıyor - silmeyin</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Ad öner</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Yerlere, tarihlere ve fotoğrafların gösterdiklerine göre adlar önerir. Siz birini seçene kadar kendi adınız kalır.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Öneri yok: dosyaların ne tarihi ne de yeri var.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Bu adı kullan</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(yer ve ay, yapay zekâ modeli olmadan)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Önerilen etkinlikler</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Zaman ve yer bakımından birbirine yakın çekilmiş, yerlere, tarihlere ve gösterdiklerine göre adlandırılmış fotoğraflar.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Yapay zekâ modeli bir ad yazıyor...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Diğer adlar:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV dizileri</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR videoları</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Analize göre seçildi: diziler, filmler, görüntüler, ...</value>
+  </data>
 </root>

@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Modeli ya AI ya ndani inahitaji angalau GB 8 za kumbukumbu na GB 5 za nafasi wazi ya diski. Inkling 2 Mini pia inahitaji kadi ya michoro inayofaa na programu tofauti ya Strata. Ukurasa wa AI na modeli hukagua kompyuta yako na kuonyesha kinachofaa.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Imepewa leseni</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Leseni hii ilibatilishwa baada ya kurejeshewa pesa au malipo kurudishwa. Ikiwa unadhani hili ni kosa, tafadhali wasiliana nasi.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Hakuna utafutaji wa wavuti: metadata ya faili haina maelezo mafupi wala maneno muhimu. Haitafutwi kwa jina la faili pekee.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Kubali yote yanayowezekana ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Ukubali majina yaliyopendekezwa ya watu {0}?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Yote yanaonekana sahihi</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Wapangie mara moja watu walio na uhakika</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Imepangiwa na modeli ya AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Inapangia waigizaji</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Panga upya katika vikundi</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Panga nyuso katika vikundi vya watu</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Panga nyuso katika vikundi kwa modeli ya AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Panga nyuso za video katika vikundi vya watu na uwape majina ya waigizaji wa video hiyo</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Imepangwa na modeli ya AI, iliyoangalia nyuso.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Imepangwa kwa mwanamke/mwanamume pekee: tafadhali kagua.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Inapanga nyuso katika vikundi...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Imeshindwa kupanga nyuso katika vikundi: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Je, huyu ni mtu mmoja?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Hatua ya mwisho ya uchanganuzi wa kina. Kwenye kompyuta hii CLIP hutofautisha wanawake na wanaume; modeli ya AI kwenye kompyuta hii inayosoma picha pia huangalia picha za nyuso. Picha za nyuso hazitumwi kamwe kwa modeli ya mtandaoni. Kagua matokeo kwenye ukurasa wa 'Waigizaji'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Ni sahihi</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Mwanamume</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Majina yamekubaliwa katika video {0}.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Hakuna nyuso zilizo wazi za kupanga.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Hakuna cha kukagua.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Pale tu modeli ya AI imeangalia nyuso, CLIP inakubali na jina haliwezi kuchanganywa (kwa mfano mwanamke mmoja na mwanamume mmoja). Inaweza kutenduliwa kwa kila video; kisha video hiyo hupata mapendekezo pekee.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Watu katika video hii</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Watu katika video za kukagua</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Huondoa majina tena na kuchanganua upya nyuso za video. Baadaye video hupata mapendekezo pekee.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Hutumia majina yaliyopendekezwa ya watu wote waliowekwa alama ya uhakika au uwezekano.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Modeli ya AI haiwezi kufikiwa: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Uchanganuzi wa kina hupanga katika vikundi nyuso za video zenye waigizaji. Unaweza pia kufanya hivyo katika mwonekano wa maelezo wa video.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Nyuso za kila video zimepangwa katika vikundi vya watu na kupewa majina ya waigizaji wake. Kagua kile ambacho modeli ya AI imepangia na uwape majina waliobaki.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Majina yameondolewa. Video inachanganuliwa upya chinichini kisha hupata mapendekezo pekee.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Waigizaji wamebadilika.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Ya kukagua</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Mwanamke</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Haijulikani kama ni mwanamke au mwanamume</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Picha {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Picha {0} zisizo na uso zimefichwa (chini ya 'Nyuso zilizopuuzwa').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Panga nyuso za video {0} katika vikundi</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Modeli ya AI huangalia nyuso kwenye kompyuta hii.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Bila modeli ya AI inayosoma picha, nyuso hupangwa kwa mwanamke/mwanamume pekee (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Tuma pia fremu 3 tuli pamoja na utambuzi</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Kwa modeli ya AI kwenye kompyuta hii inayosoma picha pekee; fremu hazitumwi kamwe kwa API ya mtandaoni.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Bado hakuna mtu mwenye jina hili: imetafutwa kwenye waigizaji, maelezo mafupi na majina ya faili</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albamu haziwezi kuwa na sehemu hizi za utafutaji, zimeachwa: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Hakuna kitu katika utafutaji huu kinachoweza kuwa kanuni ya albamu.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Eleza picha</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Inahitaji modeli ya AI kwenye kompyuta hii inayosoma picha (kama Inkling 2 Mini). Picha hazitumwi kamwe kwa modeli ya mtandaoni.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Onyesha modeli ya AI kila picha mara moja chinichini</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Ombi moja kwa kila picha, mpya zaidi kwanza: maelezo mafupi yenye maneno muhimu kwa utafutaji, aina ya picha pale ambapo kanuni zilizowekwa haziamui, na nyuso ambazo si nyuso halisi (mabango, sanamu, skrini) hufichwa. Husubiri wakati uchanganuzi wa faili mpya unaendelea.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Picha {0} kati ya {1} zimeelezwa</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>takriban sekunde {0} kwa kila picha</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Eleza upya picha zote</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Ungependa kueleza upya picha zote? Huchukua muda sawa na mara ya kwanza. Nyuso zilizofichwa hadi sasa zitabaki zimefichwa.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Eleza upya</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Inaeleza picha kwa modeli ya AI (bofya kwa mipangilio)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Maelezo ya modeli ya AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Modeli hii tayari iko kwenye kompyuta hii. Inaweza kutumika ilipo, bila upakuaji mpya.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Tumia modeli iliyopo</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>kutoka {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Pakua nakala yako mwenyewe ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Kisha toleo hili linalobebeka hutumia faili iliyo nje ya folda yake. Kwenye kompyuta nyingine modeli haitakuwepo; chagua nakala yako mwenyewe ukibeba programu.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Inakagua modeli iliyopo...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Modeli iliyopo hailingani na faili inayotarajiwa. Badala yake inapakuliwa.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Inatumiwa na {0} - usifute</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Pendekeza jina</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Hupendekeza majina kutokana na maeneo, tarehe na kile kinachoonekana kwenye picha. Jina lako hubaki hadi uchague moja.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Hakuna pendekezo: faili hazina tarehe wala mahali.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Tumia jina hili</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(mahali na mwezi, bila modeli ya AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Matukio yaliyopendekezwa</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Picha zilizopigwa karibu kwa wakati na mahali, zimepewa majina kulingana na maeneo, tarehe na kile zinachoonyesha.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Modeli ya AI inaandika jina...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Majina mengine:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Mfululizo wa TV</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Video za VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Imechaguliwa kutokana na uchanganuzi: mfululizo, filamu, picha, ...</value>
+  </data>
 </root>

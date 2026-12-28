@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Un model AI local are nevoie de cel puțin 8 GB de memorie și 5 GB de spațiu liber pe disc. Inkling 2 Mini are nevoie și de o placă video potrivită și de aplicația separată Strata. Pagina AI și modele verifică PC-ul dumneavoastră și arată ce se potrivește.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licențiat pentru</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Această licență a fost revocată după o rambursare sau o contestare a plății. Dacă credeți că este o greșeală, vă rugăm să ne contactați.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Fără căutare pe web: metadatele fișierului nu au legendă sau cuvinte cheie. Numai după numele fișierului nu se caută.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Acceptați toate cele probabile ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Acceptați numele sugerate pentru {0} persoane?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Toate par corecte</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Atribuiți imediat persoanele sigure</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Atribuit de modelul AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Se atribuie interpreții</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Grupați din nou</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Grupați fețele în persoane</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Grupați fețele cu modelul AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Grupați fețele unui videoclip în persoane și denumiți-le cu interpreții acestuia</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Grupat de modelul AI, care a examinat fețele.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Grupat doar după femeie/bărbat: vă rugăm să verificați.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Se grupează fețele...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Gruparea fețelor a eșuat: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Este o singură persoană?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Ultimul pas al analizei aprofundate. Pe acest PC, CLIP deosebește femeile de bărbați; un model AI de pe acest PC care citește imagini examinează și imaginile fețelor. Imaginile fețelor nu ajung niciodată la un model online. Verificați rezultatele pe pagina 'Interpreți'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Este corect</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Bărbat</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Nume acceptate în {0} videoclipuri.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Nu există fețe deschise de grupat.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Nimic de verificat.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Numai când modelul AI a examinat fețele, CLIP este de acord și numele nu poate fi confundat (de exemplu, o femeie și un bărbat). Se poate anula pentru fiecare videoclip; acel videoclip primește apoi doar sugestii.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Persoane din acest videoclip</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Persoane din videoclipuri de verificat</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Elimină din nou numele și analizează din nou fețele videoclipului. După aceea, videoclipul primește doar sugestii.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Preia numele sugerate ale tuturor persoanelor marcate ca sigure sau probabile.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Modelul AI nu poate fi accesat: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Analiza aprofundată grupează fețele videoclipurilor cu interpreți. Puteți face acest lucru și în vizualizarea detaliată a unui videoclip.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Fețele fiecărui videoclip grupate în persoane și denumite cu interpreții acestuia. Verificați ce a atribuit modelul AI și denumiți restul.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Numele au fost eliminate. Videoclipul este analizat din nou în fundal și apoi primește doar sugestii.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Interpreții s-au schimbat.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>De verificat</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Femeie</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Femeie sau bărbat neclar</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} imagini</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} imagini fără față au fost ascunse (la 'Fețe ignorate').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Grupați fețele din {0} videoclipuri</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Modelul AI examinează fețele pe acest PC.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Fără un model AI care citește imagini, fețele sunt grupate doar după femeie/bărbat (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Trimiteți și 3 cadre statice cu recunoașterea</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Doar cu un model AI pe acest PC care citește imagini; cadrele nu ajung niciodată la un API online.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Încă nicio persoană cu acest nume: s-a căutat printre interpreți, legende și nume de fișiere</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumele nu pot conține aceste părți ale căutării, ele sunt omise: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Nimic din această căutare nu poate fi o regulă a unui album.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Descrieți fotografiile</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Necesită un model AI pe acest PC care citește imagini (de exemplu Inkling 2 Mini). Fotografiile nu ajung niciodată la un model online.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Arătați fiecare fotografie o dată modelului AI, în fundal</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>O cerere pentru fiecare fotografie, cele mai noi mai întâi: o scurtă descriere cu cuvinte cheie pentru căutare, tipul fotografiei acolo unde regulile fixe nu decid, iar fețele care nu sunt fețe (afișe, statui, ecrane) sunt ascunse. Așteaptă cât timp rulează analiza fișierelor noi.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} din {1} fotografii descrise</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>aproximativ {0} s pe fotografie</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Descrieți din nou toate fotografiile</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Descrieți din nou toate fotografiile? Durează la fel de mult ca prima dată. Fețele ascunse până acum rămân ascunse.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Descrieți din nou</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Se descriu fotografiile cu modelul AI (faceți clic pentru setări)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Descriere de la modelul AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Acest model este deja pe acest PC. Poate fi folosit acolo unde se află, fără o nouă descărcare.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Folosiți modelul existent</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>de la {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Descărcați o copie proprie ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Această versiune portabilă folosește atunci un fișier din afara folderului său. Pe alt PC modelul lipsește; alegeți o copie proprie dacă luați aplicația cu dumneavoastră.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Se verifică modelul existent...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Modelul existent nu corespunde fișierului așteptat. În schimb, este descărcat.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Folosit de {0} - nu ștergeți</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Sugerați un nume</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Sugerează nume pe baza locurilor, datelor și a ceea ce arată fotografiile. Numele dumneavoastră rămâne până când alegeți unul.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Nicio sugestie: fișierele nu au nici dată, nici loc.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Folosiți acest nume</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(loc și lună, fără modelul AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Evenimente sugerate</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Fotografii făcute apropiat în timp și loc, denumite după locuri, date și ceea ce arată.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Modelul AI scrie un nume...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Alte nume:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Seriale TV</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Videoclipuri VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Ales din analiză: seriale, filme, imagini, ...</value>
+  </data>
 </root>

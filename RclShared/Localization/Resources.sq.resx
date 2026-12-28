@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Një model AI lokal kërkon të paktën 8 GB memorie dhe 5 GB hapësirë të lirë në disk. Inkling 2 Mini kërkon gjithashtu një kartë grafike të përshtatshme dhe aplikacionin e veçantë Strata. Faqja AI dhe modelet kontrollon PC-në tuaj dhe tregon çfarë përshtatet.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licencuar për</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Kjo licencë u revokua pas një rimbursimi ose kthimi pagese. Nëse mendoni se është gabim, ju lutemi na kontaktoni.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Pa kërkim në ueb: metadatat e skedarit nuk kanë titull apo fjalë kyçe. Nuk kërkohet vetëm sipas emrit të skedarit.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Prano të gjitha të mundshmet ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>T'i pranoni emrat e sugjeruar për {0} persona?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Të gjitha duken në rregull</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Cakto menjëherë personat e sigurt</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Caktuar nga modeli AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Po caktohen aktorët</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Grupo përsëri</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Grupo fytyrat në persona</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Grupo fytyrat me modelin AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Gruponi fytyrat e një videoje në persona dhe emërtojini me aktorët e saj</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Grupuar nga modeli AI, që i shikoi fytyrat.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Grupuar vetëm sipas grua/burrë: ju lutemi kontrolloni.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Po grupohen fytyrat...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Grupimi i fytyrave dështoi: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>A është ky një person i vetëm?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Hapi i fundit i analizës së thellë. Në këtë PC, CLIP dallon gratë nga burrat; një model AI në këtë PC që lexon imazhe shikon edhe pamjet e fytyrave. Pamjet e fytyrave nuk dërgohen kurrë te një model online. Kontrolloni rezultatet në faqen 'Aktorët'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Është në rregull</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Burrë</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Emrat u pranuan në {0} video.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Nuk ka fytyra të hapura për t'u grupuar.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Asgjë për të kontrolluar.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Vetëm kur modeli AI i ka parë fytyrat, CLIP pajtohet dhe emri nuk mund të ngatërrohet (për shembull një grua dhe një burrë). Mund të zhbëhet për çdo video; ajo video merr atëherë vetëm sugjerime.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Personat në këtë video</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Personat në video për t'u kontrolluar</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>I heq përsëri emrat dhe i analizon sërish fytyrat e videos. Pas kësaj, videoja merr vetëm sugjerime.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Merr emrat e sugjeruar të të gjithë personave të shënuar si të sigurt ose të mundshëm.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Modeli AI nuk mund të arrihet: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Analiza e thellë grupon fytyrat e videove me aktorë. Mund ta bëni këtë edhe në pamjen e detajeve të një videoje.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Fytyrat e çdo videoje të grupuara në persona dhe të emërtuara me aktorët e saj. Kontrolloni çfarë caktoi modeli AI dhe emërtoni të tjerët.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Emrat u hoqën. Videoja analizohet përsëri në sfond dhe pastaj merr vetëm sugjerime.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Aktorët kanë ndryshuar.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Për t'u kontrolluar</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Grua</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>E paqartë nëse është grua apo burrë</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} pamje</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} pamje pa fytyrë u fshehën (te 'Fytyra të ignoruara').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Grupo fytyrat e {0} videove</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Modeli AI i shikon fytyrat në këtë PC.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Pa një model AI që lexon imazhe, fytyrat grupohen vetëm sipas grua/burrë (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Dërgo edhe 3 kuadro të palëvizshme me njohjen</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Vetëm me një model AI në këtë PC që lexon imazhe; kuadrot nuk dërgohen kurrë te një API online.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Ende asnjë person me këtë emër: u kërkua mes aktorëve, titujve dhe emrave të skedarëve</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumet nuk mund t'i mbajnë këto pjesë të kërkimit, ato lihen jashtë: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Asgjë në këtë kërkim nuk mund të jetë rregull i një albumi.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Përshkruaj fotot</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Kërkon një model AI në këtë PC që lexon imazhe (si Inkling 2 Mini). Fotot nuk dërgohen kurrë te një model online.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Trego çdo foto një herë te modeli AI në sfond</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Një kërkesë për çdo foto, më të rejat së pari: një përshkrim i shkurtër me fjalë kyçe për kërkimin, lloji i fotos kur rregullat fikse nuk vendosin, dhe fytyrat që nuk janë fytyra (postera, statuja, ekrane) fshihen. Pret ndërsa po kryhet analiza e skedarëve të rinj.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} nga {1} foto të përshkruara</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>rreth {0} s për foto</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Përshkruaj përsëri të gjitha fotot</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>T'i përshkruani përsëri të gjitha fotot? Zgjat po aq sa herën e parë. Fytyrat e fshehura deri tani mbeten të fshehura.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Përshkruaj përsëri</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Po përshkruhen fotot me modelin AI (klikoni për cilësimet)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Përshkrim nga modeli AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Ky model është tashmë në këtë PC. Mund të përdoret aty ku është, pa një shkarkim të ri.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Përdor modelin ekzistues</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>nga {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Shkarko një kopje tënden ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Ky version portativ përdor atëherë një skedar jashtë dosjes së tij. Në një PC tjetër modeli mungon; zgjidhni një kopje tuajën nëse e merrni aplikacionin me vete.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Po kontrollohet modeli ekzistues...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Modeli ekzistues nuk përputhet me skedarin e pritur. Në vend të tij shkarkohet.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Përdoret nga {0} - mos e fshini</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Sugjero një emër</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Sugjeron emra nga vendet, datat dhe ajo që tregojnë fotot. Emri juaj mbetet derisa të zgjidhni një.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Asnjë sugjerim: skedarët nuk kanë as datë, as vend.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Përdor këtë emër</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(vendi dhe muaji, pa modelin AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Ngjarje të sugjeruara</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Foto të bëra afër njëra-tjetrës në kohë dhe vend, të emërtuara sipas vendeve, datave dhe asaj që tregojnë.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Modeli AI po shkruan një emër...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Emra të tjerë:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Seriale televizive</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Video VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Zgjedhur nga analiza: seriale, filma, imazhe, ...</value>
+  </data>
 </root>

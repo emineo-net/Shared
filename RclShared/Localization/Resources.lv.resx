@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Lokālam MI modelim nepieciešami vismaz 8 GB atmiņas un 5 GB brīvas vietas diskā. Inkling 2 Mini vajag arī piemērotu grafikas karti un atsevišķu lietotni Strata. Lapa MI un modeļi pārbauda jūsu datoru un parāda, kas der.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Licencēts uz</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Šī licence tika atsaukta pēc naudas atmaksas vai maksājuma apstrīdēšanas. Ja domājat, ka tā ir kļūda, lūdzu, sazinieties ar mums.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Bez meklēšanas tīmeklī: faila metadatos nav paraksta vai atslēgvārdu. Tikai pēc faila nosaukuma netiek meklēts.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Pieņemt visus iespējamos ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Vai pieņemt ieteiktos vārdus {0} personām?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Viss izskatās pareizi</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Uzreiz piešķirt drošās personas</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Piešķīra MI modelis</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Tiek piešķirti izpildītāji</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Grupēt vēlreiz</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Grupēt sejas personās</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Grupēt sejas ar MI modeli</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Sagrupējiet video sejas personās un nosauciet tās video izpildītāju vārdos</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Sagrupēja MI modelis, kas aplūkoja sejas.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Grupēts tikai pēc sieviete/vīrietis: lūdzu, pārbaudiet.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Notiek seju grupēšana...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Neizdevās sagrupēt sejas: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Vai tā ir viena persona?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Padziļinātās analīzes pēdējais solis. Šajā datorā CLIP atšķir sievietes no vīriešiem; MI modelis šajā datorā, kas lasa attēlus, aplūko arī seju attēlus. Seju attēli nekad netiek sūtīti tiešsaistes modelim. Pārbaudiet rezultātus lapā 'Izpildītāji'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Pareizi</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Vīrietis</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Vārdi pieņemti {0} video.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Nav atvērtu seju, ko grupēt.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Nav ko pārbaudīt.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Tikai tad, ja MI modelis ir aplūkojis sejas, CLIP piekrīt un vārdu nevar sajaukt (piemēram, viena sieviete un viens vīrietis). Var atsaukt katram video; tad šis video saņem tikai ieteikumus.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Personas šajā video</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Personas video, kas jāpārbauda</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Atkal noņem vārdus un no jauna analizē video sejas. Pēc tam video saņem tikai ieteikumus.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Pieņem visu par drošām vai iespējamām atzīmēto personu ieteiktos vārdus.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>MI modelis nav sasniedzams: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Padziļinātā analīze grupē video ar izpildītājiem sejas. To var izdarīt arī video detalizētajā skatā.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Katra video sejas, sagrupētas personās un nosauktas tā izpildītāju vārdos. Pārbaudiet, ko piešķīra MI modelis, un nosauciet pārējos.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Vārdi tika noņemti. Video tiek atkārtoti analizēts fonā un pēc tam saņem tikai ieteikumus.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Izpildītāji ir mainījušies.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Jāpārbauda</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Sieviete</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Nav skaidrs, sieviete vai vīrietis</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Attēli: {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Paslēpti attēli bez sejas: {0} (sadaļā 'Ignorētās sejas').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Grupēt sejas {0} video</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>MI modelis aplūko sejas šajā datorā.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Bez MI modeļa, kas lasa attēlus, sejas tiek grupētas tikai pēc sieviete/vīrietis (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Kopā ar atpazīšanu sūtīt arī 3 kadrus</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Tikai ar MI modeli šajā datorā, kas lasa attēlus; kadri nekad netiek sūtīti uz tiešsaistes API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Personas ar šo vārdu vēl nav: meklēts starp izpildītājiem, parakstiem un failu nosaukumiem</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumos nevar būt šīs meklēšanas daļas, tās tiek izlaistas: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Nekas šajā meklēšanā nevar būt albuma noteikums.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Aprakstīt fotoattēlus</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Nepieciešams MI modelis šajā datorā, kas lasa attēlus (piemēram, Inkling 2 Mini). Fotoattēli nekad netiek sūtīti tiešsaistes modelim.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Fonā katru fotoattēlu vienreiz parādīt MI modelim</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Viens pieprasījums uz fotoattēlu, jaunākie vispirms: īss apraksts ar atslēgvārdiem meklēšanai, fotoattēla veids, ja fiksētie noteikumi neizšķir, un sejas, kas nav sejas (plakāti, statujas, ekrāni), tiek paslēptas. Gaida, kamēr notiek jauno failu analīze.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Aprakstīti {0} no {1} fotoattēliem</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>aptuveni {0} s uz fotoattēlu</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Aprakstīt visus fotoattēlus no jauna</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Vai aprakstīt visus fotoattēlus no jauna? Tas aizņems tikpat ilgu laiku kā pirmo reizi. Līdz šim paslēptās sejas paliks paslēptas.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Aprakstīt no jauna</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Fotoattēli tiek aprakstīti ar MI modeli (noklikšķiniet, lai atvērtu iestatījumus)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>MI modeļa apraksts</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Šis modelis jau ir šajā datorā. To var izmantot tur, kur tas ir, bez jaunas lejupielādes.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Izmantot esošo modeli</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>no {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Lejupielādēt savu kopiju ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Tad šī portatīvā versija izmanto failu ārpus savas mapes. Citā datorā modeļa nebūs; izvēlieties savu kopiju, ja ņemat lietotni līdzi.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Notiek esošā modeļa pārbaude...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Esošais modelis neatbilst gaidītajam failam. Tā vietā tas tiek lejupielādēts.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Izmanto {0} - nedzēst</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Ieteikt nosaukumu</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Iesaka nosaukumus pēc vietām, datumiem un tā, kas redzams fotoattēlos. Jūsu nosaukums paliek, līdz izvēlaties kādu.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Nav ieteikuma: failiem nav ne datuma, ne vietas.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Izmantot šo nosaukumu</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(vieta un mēnesis, bez MI modeļa)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Ieteiktie notikumi</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Fotoattēli, kas uzņemti tuvu laikā un vietā, nosaukti pēc vietām, datumiem un tā, kas tajos redzams.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>MI modelis raksta nosaukumu...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Citi nosaukumi:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV seriāli</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR video</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Izvēlēts pēc analīzes: seriāli, filmas, attēli, ...</value>
+  </data>
 </root>

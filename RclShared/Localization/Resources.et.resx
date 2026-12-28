@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Kohalik AI mudel vajab vähemalt 8 GB mälu ja 5 GB vaba kettaruumi. Inkling 2 Mini vajab ka sobivat graafikakaarti ja eraldi rakendust Strata. Leht AI ja mudelid kontrollib teie arvutit ja näitab, mis sobib.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Litsentsi omanik</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>See litsents tühistati pärast raha tagastamist või makse vaidlustamist. Kui arvate, et see on viga, võtke meiega ühendust.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Veebiotsingut ei tehta: faili metaandmetes pole pealdist ega märksõnu. Ainult failinime järgi ei otsita.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Nõustu kõigi tõenäolistega ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Kas nõustuda {0} isiku soovitatud nimedega?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Kõik tundub õige</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Määra kindlad isikud kohe</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Määras AI-mudel</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Esinejate määramine</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Rühmita uuesti</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Rühmita näod isikuteks</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Rühmita näod AI-mudeliga</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Rühmitage video näod isikuteks ja nimetage need video esinejate järgi</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Rühmitas AI-mudel, mis vaatas näod läbi.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Rühmitatud ainult naine/mees järgi: kontrollige.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Nägude rühmitamine...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Nägude rühmitamine nurjus: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Kas see on üks isik?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Süvaanalüüsi viimane samm. Selles arvutis eristab CLIP naisi ja mehi; selle arvuti AI-mudel, mis loeb pilte, vaatab läbi ka näopildid. Näopilte ei saadeta kunagi võrgumudelile. Kontrollige tulemusi lehel 'Esinejad'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Õige</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Mees</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Nimed kinnitatud {0} videos.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Rühmitamiseks pole avatud nägusid.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Pole midagi kontrollida.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Ainult siis, kui AI-mudel on näod läbi vaadanud, CLIP on nõus ja nime ei saa segi ajada (näiteks üks naine ja üks mees). Saab tagasi võtta video kaupa; see video saab siis ainult soovitusi.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Isikud selles videos</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Isikud kontrollitavates videotes</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Eemaldab nimed uuesti ja analüüsib video näod uuesti. Seejärel saab video ainult soovitusi.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Võtab üle kõigi kindlaks või tõenäoliseks märgitud isikute soovitatud nimed.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>AI-mudelit ei saa kätte: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Süvaanalüüs rühmitab esinejatega videote näod. Seda saate teha ka video üksikasjavaates.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Iga video näod, rühmitatud isikuteks ja nimetatud video esinejate järgi. Kontrollige, mida AI-mudel määras, ja nimetage ülejäänud.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Nimed eemaldati. Videot analüüsitakse taustal uuesti ja seejärel saab see ainult soovitusi.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Esinejad on muutunud.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Kontrollimiseks</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Naine</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Pole selge, kas naine või mees</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>Pilte: {0}</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Peideti näota pilte: {0} (jaotises 'Eiratud näod').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Rühmita {0} video näod</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI-mudel vaatab näod läbi selles arvutis.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Ilma pilte lugeva AI-mudelita rühmitatakse näod ainult naine/mees järgi (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Saada tuvastusega ka 3 kaadrit</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Ainult selle arvuti pilte lugeva AI-mudeliga; kaadreid ei saadeta kunagi võrgu-API-le.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Selle nimega isikut veel pole: otsiti esinejate, pealdiste ja failinimede seast</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Albumid ei saa neid otsingu osi sisaldada, need jäetakse välja: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Mitte miski selles otsingus ei saa olla albumi reegel.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Kirjelda fotosid</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Vajab selles arvutis pilte lugevat AI-mudelit (näiteks Inkling 2 Mini). Fotosid ei saadeta kunagi võrgumudelile.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Näita iga fotot taustal üks kord AI-mudelile</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Üks päring foto kohta, uusimad enne: lühike kirjeldus märksõnadega otsingu jaoks, foto liik, kui kindlad reeglid ei otsusta, ning näod, mis pole näod (plakatid, kujud, ekraanid), peidetakse. Ootab, kuni uute failide analüüs käib.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Kirjeldatud {0} fotot {1}-st</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>umbes {0} s foto kohta</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Kirjelda kõik fotod uuesti</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Kas kirjeldada kõik fotod uuesti? See võtab sama kaua aega kui esimesel korral. Seni peidetud näod jäävad peidetuks.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Kirjelda uuesti</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Fotode kirjeldamine AI-mudeliga (klõpsake seadete avamiseks)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI-mudeli kirjeldus</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>See mudel on juba selles arvutis. Seda saab kasutada seal, kus see on, ilma uue allalaadimiseta.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Kasuta olemasolevat mudelit</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>rakendusest {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Laadi alla oma koopia ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>See kaasaskantav versioon kasutab siis faili väljaspool oma kausta. Teises arvutis mudel puudub; valige oma koopia, kui võtate rakenduse kaasa.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Olemasoleva mudeli kontrollimine...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Olemasolev mudel ei vasta oodatud failile. Selle asemel laaditakse see alla.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Kasutab {0} - ära kustuta</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Soovita nime</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Soovitab nimesid kohtade, kuupäevade ja fotodel nähtava põhjal. Teie nimi jääb, kuni valite mõne.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Soovitust pole: failidel pole kuupäeva ega kohta.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Kasuta seda nime</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(koht ja kuu, ilma AI-mudelita)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Soovitatud sündmused</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Ajas ja kohas lähestikku tehtud fotod, nimetatud kohtade, kuupäevade ja neil nähtava järgi.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI-mudel kirjutab nime...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Muud nimed:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Telesarjad</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR-videod</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Valitud analüüsi põhjal: sarjad, filmid, pildid, ...</value>
+  </data>
 </root>

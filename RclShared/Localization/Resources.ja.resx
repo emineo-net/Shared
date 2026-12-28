@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>ローカル AI モデルには、8 GB 以上のメモリと 5 GB の空きディスク容量が必要です。Inkling 2 Mini には、適したグラフィックカードと別アプリの Strata も必要です。AI とモデル ページが PC を確認し、合うものを表示します。</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>ライセンス所有者</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>このライセンスは返金またはチャージバックの後に取り消されました。誤りだと思われる場合は、お問い合わせください。</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Web 検索なし: ファイルのメタデータにキャプションもキーワードもありません。ファイル名だけでは検索しません。</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>可能性の高いものをすべて承認 ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>{0} 人の提案された名前を承認しますか?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>すべて正しい</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>確実な人物をすぐに割り当てる</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>AI モデルが割り当て</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>出演者を割り当て中</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>もう一度グループ化</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>顔を人物ごとにグループ化</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>AI モデルで顔をグループ化</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>動画の顔を人物ごとにグループ化し、その動画の出演者の名前を付けます</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>顔を確認した AI モデルがグループ化しました。</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>女性/男性のみでグループ化: 確認してください。</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>顔をグループ化中...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>顔のグループ化に失敗しました: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>これは同一人物ですか?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>詳細分析の最終ステップです。この PC では CLIP が女性と男性を区別し、画像を読み取れるこの PC 上の AI モデルも顔の画像を確認します。顔の画像がオンラインのモデルに送られることはありません。結果は '出演者' ページで確認してください。</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>正しい</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>男性</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>{0} 本の動画で名前を承認しました。</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>グループ化する未処理の顔はありません。</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>確認するものはありません。</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>AI モデルが顔を確認し、CLIP も一致し、名前を取り違えるおそれがない場合 (例: 女性 1 人と男性 1 人) のみ。動画ごとに元に戻せます。その動画はその後、提案だけを受け取ります。</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>この動画の人物</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>確認が必要な動画の人物</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>名前を再び外し、動画の顔を分析し直します。その後、動画は提案だけを受け取ります。</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>確実または可能性が高いとマークされたすべての人物の提案された名前を適用します。</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>AI モデルに接続できません: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>詳細分析は出演者のいる動画の顔をグループ化します。動画の詳細表示でも行えます。</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>各動画の顔を人物ごとにグループ化し、その出演者の名前を付けました。AI モデルが割り当てた内容を確認し、残りに名前を付けてください。</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>名前を外しました。動画はバックグラウンドで再分析され、その後は提案だけを受け取ります。</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>出演者が変更されました。</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>要確認</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>女性</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>女性か男性か不明</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} 枚の画像</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>顔のない画像 {0} 枚を非表示にしました ('無視した顔' 内)。</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>{0} 本の動画の顔をグループ化</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI モデルはこの PC 上で顔を確認します。</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>画像を読み取れる AI モデルがない場合、顔は女性/男性だけでグループ化されます (CLIP)。</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>認識時に静止フレーム 3 枚も送る</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>画像を読み取れるこの PC 上の AI モデルの場合のみ。フレームがオンライン API に送られることはありません。</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>この名前の人物はまだいません: 出演者、キャプション、ファイル名から検索しました</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>アルバムには検索のこれらの部分を含められないため、省略しました: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>この検索のどの部分もアルバムのルールにできません。</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>写真の説明</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>画像を読み取れる AI モデルがこの PC に必要です (Inkling 2 Mini など)。写真がオンラインのモデルに送られることはありません。</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>すべての写真をバックグラウンドで AI モデルに一度ずつ見せる</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>写真 1 枚につき 1 回のリクエスト、新しいものから: 検索用のキーワード付きの短い説明、固定ルールで決まらない場合の写真の種類、そして顔ではない顔 (ポスター、像、画面) は非表示になります。新しいファイルの分析中は待機します。</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{1} 枚中 {0} 枚の写真を説明済み</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>写真 1 枚あたり約 {0} 秒</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>すべての写真をもう一度説明</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>すべての写真をもう一度説明しますか? 初回と同じだけ時間がかかります。これまで非表示にした顔は非表示のままです。</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>もう一度説明</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>AI モデルで写真を説明中 (クリックで設定)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI モデルによる説明</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>このモデルはすでにこの PC にあります。新たにダウンロードせずに、その場所のまま使用できます。</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>既存のモデルを使用</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0} から</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>専用のコピーをダウンロード ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>この場合、このポータブル版はフォルダー外のファイルを使用します。別の PC ではモデルがありません。アプリを持ち歩く場合は専用のコピーを選んでください。</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>既存のモデルを確認中...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>既存のモデルが想定のファイルと一致しません。代わりにダウンロードします。</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} が使用中 - 削除しないでください</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>名前を提案</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>場所、日付、写真に写っている内容から名前を提案します。どれかを選ぶまで、あなたの名前はそのままです。</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>提案なし: ファイルに日付も場所もありません。</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>この名前を使用</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(場所と月、AI モデルなし)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>提案されたイベント</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>時間と場所が近い写真を、場所、日付、写っている内容から名前を付けてまとめたものです。</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI モデルが名前を作成中...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>その他の名前:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>テレビシリーズ</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR 動画</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>分析から選択: シリーズ、映画、画像、...</value>
+  </data>
 </root>

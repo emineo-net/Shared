@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>ಸ್ಥಳೀಯ AI ಮಾಡೆಲ್‌ಗೆ ಕನಿಷ್ಠ 8 GB ಮೆಮೊರಿ ಮತ್ತು 5 GB ಖಾಲಿ ಡಿಸ್ಕ್ ಸ್ಥಳ ಬೇಕು. Inkling 2 Mini ಗೆ ಸೂಕ್ತ ಗ್ರಾಫಿಕ್ಸ್ ಕಾರ್ಡ್ ಮತ್ತು ಪ್ರತ್ಯೇಕ Strata ಆ್ಯಪ್ ಕೂಡ ಬೇಕು. AI ಮತ್ತು ಮಾಡೆಲ್‌ಗಳು ಪುಟ ನಿಮ್ಮ PC ಯನ್ನು ಪರಿಶೀಲಿಸಿ ಯಾವುದು ಸೂಕ್ತ ಎಂದು ತೋರಿಸುತ್ತದೆ.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>ಪರವಾನಗಿದಾರರು</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>ಮರುಪಾವತಿ ಅಥವಾ ಚಾರ್ಜ್‌ಬ್ಯಾಕ್ ನಂತರ ಈ ಪರವಾನಗಿಯನ್ನು ರದ್ದುಪಡಿಸಲಾಗಿದೆ. ಇದು ತಪ್ಪು ಎಂದು ನಿಮಗೆ ಅನಿಸಿದರೆ, ದಯವಿಟ್ಟು ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>ವೆಬ್ ಹುಡುಕಾಟ ಇಲ್ಲ: ಫೈಲ್‌ನ ಮೆಟಾಡೇಟಾದಲ್ಲಿ ಅಡಿಬರಹ ಅಥವಾ ಕೀವರ್ಡ್‌ಗಳಿಲ್ಲ. ಫೈಲ್ ಹೆಸರಿನಿಂದ ಮಾತ್ರ ಹುಡುಕಲಾಗುವುದಿಲ್ಲ.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>ಎಲ್ಲಾ ಸಂಭಾವ್ಯಗಳನ್ನು ಸ್ವೀಕರಿಸಿ ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>{0} ವ್ಯಕ್ತಿಗಳ ಸೂಚಿಸಿದ ಹೆಸರುಗಳನ್ನು ಸ್ವೀಕರಿಸಬೇಕೆ?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>ಎಲ್ಲವೂ ಸರಿಯಾಗಿ ಕಾಣುತ್ತವೆ</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>ಖಚಿತ ವ್ಯಕ್ತಿಗಳನ್ನು ತಕ್ಷಣ ನಿಯೋಜಿಸಿ</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>AI ಮಾಡೆಲ್ ನಿಯೋಜಿಸಿದೆ</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>ಕಲಾವಿದರನ್ನು ನಿಯೋಜಿಸಲಾಗುತ್ತಿದೆ</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>ಮತ್ತೆ ಗುಂಪು ಮಾಡಿ</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>ಮುಖಗಳನ್ನು ವ್ಯಕ್ತಿಗಳಾಗಿ ಗುಂಪು ಮಾಡಿ</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>AI ಮಾಡೆಲ್‌ನಿಂದ ಮುಖಗಳನ್ನು ಗುಂಪು ಮಾಡಿ</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>ವೀಡಿಯೊದ ಮುಖಗಳನ್ನು ವ್ಯಕ್ತಿಗಳಾಗಿ ಗುಂಪು ಮಾಡಿ ಮತ್ತು ಅವುಗಳಿಗೆ ವೀಡಿಯೊದ ಕಲಾವಿದರ ಹೆಸರುಗಳನ್ನು ನೀಡಿ</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>ಮುಖಗಳನ್ನು ನೋಡಿದ AI ಮಾಡೆಲ್ ಗುಂಪು ಮಾಡಿದೆ.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>ಮಹಿಳೆ/ಪುರುಷ ಆಧಾರದಲ್ಲಿ ಮಾತ್ರ ಗುಂಪು ಮಾಡಲಾಗಿದೆ: ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>ಮುಖಗಳನ್ನು ಗುಂಪು ಮಾಡಲಾಗುತ್ತಿದೆ...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>ಮುಖಗಳನ್ನು ಗುಂಪು ಮಾಡಲು ವಿಫಲವಾಗಿದೆ: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>ಇದು ಒಬ್ಬರೇ ವ್ಯಕ್ತಿಯೇ?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>ಆಳವಾದ ವಿಶ್ಲೇಷಣೆಯ ಕೊನೆಯ ಹಂತ. ಈ PC ಯಲ್ಲಿ CLIP ಮಹಿಳೆಯರು ಮತ್ತು ಪುರುಷರನ್ನು ಪ್ರತ್ಯೇಕಿಸುತ್ತದೆ; ಈ PC ಯಲ್ಲಿ ಚಿತ್ರಗಳನ್ನು ಓದುವ AI ಮಾಡೆಲ್ ಕೂಡ ಮುಖದ ಚಿತ್ರಗಳನ್ನು ನೋಡುತ್ತದೆ. ಮುಖದ ಚಿತ್ರಗಳನ್ನು ಎಂದಿಗೂ ಆನ್‌ಲೈನ್ ಮಾಡೆಲ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಫಲಿತಾಂಶಗಳನ್ನು 'ಕಲಾವಿದರು' ಪುಟದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>ಸರಿ</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>ಪುರುಷ</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>{0} ವೀಡಿಯೊಗಳಲ್ಲಿ ಹೆಸರುಗಳನ್ನು ಸ್ವೀಕರಿಸಲಾಗಿದೆ.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>ಗುಂಪು ಮಾಡಲು ತೆರೆದ ಮುಖಗಳಿಲ್ಲ.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>ಪರಿಶೀಲಿಸಲು ಏನೂ ಇಲ್ಲ.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>AI ಮಾಡೆಲ್ ಮುಖಗಳನ್ನು ನೋಡಿದ್ದು, CLIP ಒಪ್ಪಿದ್ದು ಮತ್ತು ಹೆಸರಿನಲ್ಲಿ ಗೊಂದಲವಾಗಲು ಸಾಧ್ಯವಿಲ್ಲದಾಗ ಮಾತ್ರ (ಉದಾ. ಒಬ್ಬ ಮಹಿಳೆ ಮತ್ತು ಒಬ್ಬ ಪುರುಷ). ಪ್ರತಿ ವೀಡಿಯೊಗೆ ರದ್ದುಗೊಳಿಸಬಹುದು; ಆಗ ಆ ವೀಡಿಯೊ ಸಲಹೆಗಳನ್ನು ಮಾತ್ರ ಪಡೆಯುತ್ತದೆ.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>ಈ ವೀಡಿಯೊದಲ್ಲಿನ ವ್ಯಕ್ತಿಗಳು</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>ಪರಿಶೀಲಿಸಬೇಕಾದ ವೀಡಿಯೊಗಳಲ್ಲಿನ ವ್ಯಕ್ತಿಗಳು</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>ಹೆಸರುಗಳನ್ನು ಮತ್ತೆ ತೆಗೆದುಹಾಕಿ ವೀಡಿಯೊದ ಮುಖಗಳನ್ನು ಮತ್ತೆ ವಿಶ್ಲೇಷಿಸುತ್ತದೆ. ನಂತರ ವೀಡಿಯೊ ಸಲಹೆಗಳನ್ನು ಮಾತ್ರ ಪಡೆಯುತ್ತದೆ.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>ಖಚಿತ ಅಥವಾ ಸಂಭಾವ್ಯ ಎಂದು ಗುರುತಿಸಿದ ಎಲ್ಲಾ ವ್ಯಕ್ತಿಗಳ ಸೂಚಿಸಿದ ಹೆಸರುಗಳನ್ನು ಅನ್ವಯಿಸುತ್ತದೆ.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>AI ಮಾಡೆಲ್ ತಲುಪಲು ಸಾಧ್ಯವಿಲ್ಲ: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>ಆಳವಾದ ವಿಶ್ಲೇಷಣೆ ಕಲಾವಿದರಿರುವ ವೀಡಿಯೊಗಳ ಮುಖಗಳನ್ನು ಗುಂಪು ಮಾಡುತ್ತದೆ. ಇದನ್ನು ವೀಡಿಯೊದ ವಿವರ ವೀಕ್ಷಣೆಯಲ್ಲೂ ಮಾಡಬಹುದು.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>ಪ್ರತಿ ವೀಡಿಯೊದ ಮುಖಗಳನ್ನು ವ್ಯಕ್ತಿಗಳಾಗಿ ಗುಂಪು ಮಾಡಿ ಅದರ ಕಲಾವಿದರ ಹೆಸರು ನೀಡಲಾಗಿದೆ. AI ಮಾಡೆಲ್ ಏನು ನಿಯೋಜಿಸಿದೆ ಎಂದು ಪರಿಶೀಲಿಸಿ ಉಳಿದವರಿಗೆ ಹೆಸರು ನೀಡಿ.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>ಹೆಸರುಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ. ವೀಡಿಯೊವನ್ನು ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಮತ್ತೆ ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ನಂತರ ಅದು ಸಲಹೆಗಳನ್ನು ಮಾತ್ರ ಪಡೆಯುತ್ತದೆ.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>ಕಲಾವಿದರು ಬದಲಾಗಿದ್ದಾರೆ.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>ಪರಿಶೀಲನೆಗೆ</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>ಮಹಿಳೆ</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>ಮಹಿಳೆಯೋ ಪುರುಷನೋ ಅಸ್ಪಷ್ಟ</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} ಚಿತ್ರಗಳು</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>ಮುಖವಿಲ್ಲದ {0} ಚಿತ್ರಗಳನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ ('ನಿರ್ಲಕ್ಷಿಸಿದ ಮುಖಗಳು' ಅಡಿಯಲ್ಲಿ).</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>{0} ವೀಡಿಯೊಗಳ ಮುಖಗಳನ್ನು ಗುಂಪು ಮಾಡಿ</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>AI ಮಾಡೆಲ್ ಈ PC ಯಲ್ಲಿ ಮುಖಗಳನ್ನು ನೋಡುತ್ತದೆ.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>ಚಿತ್ರಗಳನ್ನು ಓದುವ AI ಮಾಡೆಲ್ ಇಲ್ಲದೆ, ಮುಖಗಳನ್ನು ಮಹಿಳೆ/ಪುರುಷ ಆಧಾರದಲ್ಲಿ ಮಾತ್ರ ಗುಂಪು ಮಾಡಲಾಗುತ್ತದೆ (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>ಗುರುತಿಸುವಿಕೆಯೊಂದಿಗೆ 3 ಸ್ಥಿರ ಫ್ರೇಮ್‌ಗಳನ್ನೂ ಕಳುಹಿಸಿ</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>ಈ PC ಯಲ್ಲಿ ಚಿತ್ರಗಳನ್ನು ಓದುವ AI ಮಾಡೆಲ್‌ನೊಂದಿಗೆ ಮಾತ್ರ; ಫ್ರೇಮ್‌ಗಳನ್ನು ಎಂದಿಗೂ ಆನ್‌ಲೈನ್ API ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>ಈ ಹೆಸರಿನ ವ್ಯಕ್ತಿ ಇನ್ನೂ ಇಲ್ಲ: ಕಲಾವಿದರು, ಅಡಿಬರಹಗಳು ಮತ್ತು ಫೈಲ್ ಹೆಸರುಗಳಲ್ಲಿ ಹುಡುಕಲಾಗಿದೆ</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>ಆಲ್ಬಮ್‌ಗಳು ಹುಡುಕಾಟದ ಈ ಭಾಗಗಳನ್ನು ಹೊಂದಲು ಸಾಧ್ಯವಿಲ್ಲ, ಅವುಗಳನ್ನು ಬಿಡಲಾಗಿದೆ: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>ಈ ಹುಡುಕಾಟದಲ್ಲಿ ಯಾವುದೂ ಆಲ್ಬಮ್‌ನ ನಿಯಮವಾಗಲು ಸಾಧ್ಯವಿಲ್ಲ.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>ಫೋಟೋಗಳನ್ನು ವಿವರಿಸಿ</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>ಈ PC ಯಲ್ಲಿ ಚಿತ್ರಗಳನ್ನು ಓದುವ AI ಮಾಡೆಲ್ ಅಗತ್ಯವಿದೆ (ಉದಾ. Inkling 2 Mini). ಫೋಟೋಗಳನ್ನು ಎಂದಿಗೂ ಆನ್‌ಲೈನ್ ಮಾಡೆಲ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>ಪ್ರತಿ ಫೋಟೋವನ್ನು ಹಿನ್ನೆಲೆಯಲ್ಲಿ AI ಮಾಡೆಲ್‌ಗೆ ಒಮ್ಮೆ ತೋರಿಸಿ</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>ಪ್ರತಿ ಫೋಟೋಗೆ ಒಂದು ವಿನಂತಿ, ಹೊಸವು ಮೊದಲು: ಹುಡುಕಾಟಕ್ಕಾಗಿ ಕೀವರ್ಡ್‌ಗಳಿರುವ ಸಣ್ಣ ವಿವರಣೆ, ನಿಗದಿತ ನಿಯಮಗಳು ನಿರ್ಧರಿಸದಲ್ಲಿ ಫೋಟೋದ ಪ್ರಕಾರ, ಮತ್ತು ಮುಖಗಳಲ್ಲದ ಮುಖಗಳನ್ನು (ಪೋಸ್ಟರ್‌ಗಳು, ಪ್ರತಿಮೆಗಳು, ಪರದೆಗಳು) ಮರೆಮಾಡಲಾಗುತ್ತದೆ. ಹೊಸ ಫೈಲ್‌ಗಳ ವಿಶ್ಲೇಷಣೆ ನಡೆಯುತ್ತಿರುವಾಗ ಕಾಯುತ್ತದೆ.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{1} ರಲ್ಲಿ {0} ಫೋಟೋಗಳನ್ನು ವಿವರಿಸಲಾಗಿದೆ</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>ಪ್ರತಿ ಫೋಟೋಗೆ ಸುಮಾರು {0} ಸೆ</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>ಎಲ್ಲಾ ಫೋಟೋಗಳನ್ನು ಮತ್ತೆ ವಿವರಿಸಿ</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>ಎಲ್ಲಾ ಫೋಟೋಗಳನ್ನು ಮತ್ತೆ ವಿವರಿಸಬೇಕೆ? ಮೊದಲ ಬಾರಿಯಷ್ಟೇ ಸಮಯ ಹಿಡಿಯುತ್ತದೆ. ಇಲ್ಲಿಯವರೆಗೆ ಮರೆಮಾಡಿದ ಮುಖಗಳು ಮರೆಯಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>ಮತ್ತೆ ವಿವರಿಸಿ</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>AI ಮಾಡೆಲ್‌ನಿಂದ ಫೋಟೋಗಳನ್ನು ವಿವರಿಸಲಾಗುತ್ತಿದೆ (ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗಾಗಿ ಕ್ಲಿಕ್ ಮಾಡಿ)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>AI ಮಾಡೆಲ್‌ನ ವಿವರಣೆ</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>ಈ ಮಾಡೆಲ್ ಈಗಾಗಲೇ ಈ PC ಯಲ್ಲಿದೆ. ಹೊಸ ಡೌನ್‌ಲೋಡ್ ಇಲ್ಲದೆ ಅದು ಇರುವಲ್ಲೇ ಬಳಸಬಹುದು.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>ಇರುವ ಮಾಡೆಲ್ ಬಳಸಿ</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>{0} ನಿಂದ</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>ಸ್ವಂತ ಪ್ರತಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>ಆಗ ಈ ಪೋರ್ಟಬಲ್ ಆವೃತ್ತಿ ತನ್ನ ಫೋಲ್ಡರ್‌ನ ಹೊರಗಿನ ಫೈಲ್ ಅನ್ನು ಬಳಸುತ್ತದೆ. ಬೇರೆ PC ಯಲ್ಲಿ ಮಾಡೆಲ್ ಇರುವುದಿಲ್ಲ; ಆ್ಯಪ್ ಅನ್ನು ಜೊತೆಗೆ ಒಯ್ಯುತ್ತಿದ್ದರೆ ಸ್ವಂತ ಪ್ರತಿಯನ್ನು ಆರಿಸಿ.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>ಇರುವ ಮಾಡೆಲ್ ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>ಇರುವ ಮಾಡೆಲ್ ನಿರೀಕ್ಷಿತ ಫೈಲ್‌ಗೆ ಹೊಂದುವುದಿಲ್ಲ. ಬದಲಿಗೆ ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>{0} ಬಳಸುತ್ತಿದೆ - ಅಳಿಸಬೇಡಿ</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>ಹೆಸರು ಸೂಚಿಸಿ</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>ಸ್ಥಳಗಳು, ದಿನಾಂಕಗಳು ಮತ್ತು ಫೋಟೋಗಳಲ್ಲಿ ಕಾಣುವುದರಿಂದ ಹೆಸರುಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನೀವು ಒಂದನ್ನು ಆರಿಸುವವರೆಗೆ ನಿಮ್ಮ ಹೆಸರು ಉಳಿಯುತ್ತದೆ.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>ಸಲಹೆ ಇಲ್ಲ: ಫೈಲ್‌ಗಳಿಗೆ ದಿನಾಂಕವೂ ಇಲ್ಲ, ಸ್ಥಳವೂ ಇಲ್ಲ.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>ಈ ಹೆಸರನ್ನು ಬಳಸಿ</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(ಸ್ಥಳ ಮತ್ತು ತಿಂಗಳು, AI ಮಾಡೆಲ್ ಇಲ್ಲದೆ)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>ಸೂಚಿಸಿದ ಘಟನೆಗಳು</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>ಸಮಯ ಮತ್ತು ಸ್ಥಳದಲ್ಲಿ ಹತ್ತಿರ ತೆಗೆದ ಫೋಟೋಗಳು, ಸ್ಥಳಗಳು, ದಿನಾಂಕಗಳು ಮತ್ತು ಅವುಗಳಲ್ಲಿ ಕಾಣುವುದರ ಪ್ರಕಾರ ಹೆಸರಿಸಲಾಗಿದೆ.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>AI ಮಾಡೆಲ್ ಹೆಸರು ಬರೆಯುತ್ತಿದೆ...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>ಇತರ ಹೆಸರುಗಳು:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>ಟಿವಿ ಸರಣಿಗಳು</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR ವೀಡಿಯೊಗಳು</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>ವಿಶ್ಲೇಷಣೆಯಿಂದ ಆರಿಸಲಾಗಿದೆ: ಸರಣಿಗಳು, ಚಲನಚಿತ್ರಗಳು, ಚಿತ್ರಗಳು, ...</value>
+  </data>
 </root>

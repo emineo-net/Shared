@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Teastaíonn 8 GB cuimhne ar a laghad agus 5 GB spáis saor ar an diosca ó shamhail AI áitiúil. Teastaíonn cárta grafaice oiriúnach agus an aip ar leith Strata ó Inkling 2 Mini freisin. Seiceálann an leathanach AI agus samhlacha do ríomhaire agus taispeánann sé cad a oireann.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Ceadúnaithe do</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Cúlghaireadh an ceadúnas seo tar éis aisíocaíochta nó aisghabhála muirir. Má cheapann tú gur botún é seo, déan teagmháil linn.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Gan cuardach gréasáin: níl ceannteideal ná eochairfhocail i meiteashonraí an chomhaid. Ní dhéantar cuardach ar ainm an chomhaid amháin.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Glac le gach rud dóchúil ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Glac leis na hainmneacha molta do {0} duine?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Tá cuma cheart ar gach ceann</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Sann daoine cinnte láithreach</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Sannta ag an tsamhail AI</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Taibheoirí á sannadh</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Grúpáil arís</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Grúpáil aghaidheanna ina ndaoine</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Grúpáil aghaidheanna leis an tsamhail AI</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Grúpáil aghaidheanna físeáin ina ndaoine agus ainmnigh iad le taibheoirí an fhíseáin</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Grúpáilte ag an tsamhail AI, a d'fhéach ar na haghaidheanna.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Grúpáilte de réir bean/fear amháin: seiceáil é seo.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Aghaidheanna á ngrúpáil...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>Theip ar ghrúpáil na n-aghaidheanna: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>An duine amháin é seo?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Céim dheireanach na hanailíse doimhne. Ar an ríomhaire seo déanann CLIP idirdhealú idir mná agus fir; féachann samhail AI ar an ríomhaire seo a léann íomhánna ar phictiúir na n-aghaidheanna freisin. Ní théann pictiúir aghaidheanna chuig samhail ar líne riamh. Seiceáil na torthaí ar an leathanach 'Taibheoirí'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Tá sé ceart</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Fear</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Glacadh le hainmneacha i {0} físeán.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Níl aon aghaidheanna oscailte le grúpáil.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Níl aon rud le seiceáil.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Ach amháin nuair a d'fhéach an tsamhail AI ar na haghaidheanna, nuair a aontaíonn CLIP agus nuair nach féidir an t-ainm a mheascadh (mar shampla bean amháin agus fear amháin). Is féidir é a chealú in aghaidh an fhíseáin; ní fhaigheann an físeán sin ach moltaí ansin.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Daoine san fhíseán seo</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Daoine i bhfíseáin le seiceáil</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Baineann sé na hainmneacha arís agus déanann sé anailís arís ar aghaidheanna an fhíseáin. Ina dhiaidh sin ní fhaigheann an físeán ach moltaí.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Glacann sé ainmneacha molta gach duine atá marcáilte cinnte nó dóchúil.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>Ní féidir teacht ar an tsamhail AI: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Grúpálann an anailís dhomhain aghaidheanna físeán a bhfuil taibheoirí acu. Is féidir é a dhéanamh freisin in amharc mionsonraí físeáin.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Aghaidheanna gach físeáin grúpáilte ina ndaoine agus ainmnithe le taibheoirí an fhíseáin. Seiceáil cad a shann an tsamhail AI agus ainmnigh an chuid eile.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>Baineadh na hainmneacha. Déantar anailís arís ar an bhfíseán sa chúlra agus ansin ní fhaigheann sé ach moltaí.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Tá na taibheoirí athraithe.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Le seiceáil</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Bean</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Níl sé soiléir an bean nó fear é</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} pictiúr</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>Folaíodh {0} pictiúr gan aghaidh (faoi 'Aghaidheanna ar a ndearnadh neamhaird').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Grúpáil aghaidheanna {0} físeán</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>Féachann an tsamhail AI ar na haghaidheanna ar an ríomhaire seo.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Gan samhail AI a léann íomhánna, ní ghrúpáiltear na haghaidheanna ach de réir bean/fear (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Seol 3 fráma socra leis an aithint freisin</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Ach le samhail AI ar an ríomhaire seo a léann íomhánna; ní théann frámaí chuig API ar líne riamh.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Níl aon duine leis an ainm seo fós: cuardaíodh i measc taibheoirí, ceannteideal agus ainmneacha comhad</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Ní féidir le halbaim na codanna seo den chuardach a choinneáil, fágtar ar lár iad: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Ní féidir le haon rud sa chuardach seo a bheith ina riail albaim.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Déan cur síos ar ghrianghraif</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Teastaíonn samhail AI ar an ríomhaire seo a léann íomhánna (mar shampla Inkling 2 Mini). Ní théann grianghraif chuig samhail ar líne riamh.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Taispeáin gach grianghraf don tsamhail AI uair amháin sa chúlra</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Iarratas amháin in aghaidh an ghrianghraif, na cinn is nuaí ar dtús: cur síos gearr le heochairfhocail don chuardach, an cineál grianghraif nuair nach gcinneann na rialacha seasta é, agus folaítear aghaidheanna nach aghaidheanna iad (póstaeir, dealbha, scáileáin). Fanann sé fad atá anailís na gcomhad nua ar siúl.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>Cur síos déanta ar {0} as {1} grianghraf</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>thart ar {0} s in aghaidh an ghrianghraif</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Déan cur síos arís ar gach grianghraf</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Cur síos a dhéanamh arís ar gach grianghraf? Tógann sé chomh fada leis an gcéad uair. Fanann aghaidheanna atá folaithe go dtí seo folaithe.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Déan cur síos arís</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Cur síos á dhéanamh ar ghrianghraif leis an tsamhail AI (cliceáil le haghaidh na socruithe)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Cur síos ón tsamhail AI</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Tá an tsamhail seo ar an ríomhaire seo cheana féin. Is féidir í a úsáid san áit a bhfuil sí, gan íoslódáil nua.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Úsáid an tsamhail atá ann</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>ó {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Íoslódáil do chóip féin ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Úsáideann an leagan iniompartha seo comhad lasmuigh dá fhillteán ansin. Ar ríomhaire eile beidh an tsamhail in easnamh; roghnaigh do chóip féin má thógann tú an aip leat.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>An tsamhail atá ann á seiceáil...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Ní mheaitseálann an tsamhail atá ann an comhad a rabhthas ag súil leis. Íoslódáiltear í ina háit.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>In úsáid ag {0} - ná scrios</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Mol ainm</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Molann sé ainmneacha ó áiteanna, dátaí agus an méid a thaispeánann na grianghraif. Fanann d'ainm go dtí go roghnaíonn tú ceann.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Gan mholadh: níl dáta ná áit ag na comhaid.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Úsáid an t-ainm seo</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(áit agus mí, gan an tsamhail AI)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Imeachtaí molta</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Grianghraif a tógadh gar dá chéile in am agus in áit, ainmnithe de réir áiteanna, dátaí agus an méid a thaispeánann siad.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>Tá an tsamhail AI ag scríobh ainm...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Ainmneacha eile:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Sraitheanna teilifíse</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Físeáin VR</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Roghnaithe ón anailís: sraitheanna, scannáin, íomhánna, ...</value>
+  </data>
 </root>
