@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>E lokale KI-Modell brauch mindestens 8 GB Aarbechtsspäicher a 5 GB fräi Plaz op der Disk. Inkling 2 Mini brauch och eng passend Grafikkaart an déi separat App Strata. D'Säit KI a Modeller kontrolléiert Äre PC a weist, wat passt.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Lizenzéiert op</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Dës Lizenz gouf no enger Remboursement oder engem Réckbuchung zréckgezunn. Wann Dir mengt, dat ass e Feeler, kontaktéiert eis w.e.g.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Keng Websich: D'Metadate vum Fichier hu keng Bildënnerschrëft a keng Schlësselwierder. Nëmmen nom Fichiersnumm gëtt net gesicht.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>All Wahrscheinlech akzeptéieren ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Déi proposéiert Nimm vun {0} Persoune akzeptéieren?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Alles gesäit richteg aus</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Sécher Persounen direkt zouuerdnen</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Vum KI-Modell zougeuerdnet</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>Duersteller gi zougeuerdnet</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Nees gruppéieren</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Gesiichter a Persoune gruppéieren</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Gesiichter mam KI-Modell gruppéieren</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>D'Gesiichter vun engem Video a Persoune gruppéieren a mat sengen Duersteller benennen</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Vum KI-Modell gruppéiert, dat d'Gesiichter ugekuckt huet.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Just no Fra/Mann gruppéiert: w.e.g. iwwerpréiwen.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>Gesiichter gi gruppéiert...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>D'Gruppéiere vun de Gesiichter ass feelgeschloen: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>Ass dat eng Persoun?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Leschte Schrëtt vun der déiwer Analys. Op dësem PC ënnerscheet CLIP Fraen a Männer; e KI-Modell op dësem PC, dat Biller liest, kuckt sech och d'Gesiichtsbiller un. Gesiichtsbiller ginn ni un en Online-Modell. Iwwerpréift d'Resultater op der Säit 'Duersteller'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>Gesäit richteg aus</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Mann</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Nimm an {0} Videoen akzeptéiert.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>Keng oppe Gesiichter fir ze gruppéieren.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>Näischt z'iwwerpréiwen.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Just wann d'KI-Modell d'Gesiichter ugekuckt huet, CLIP d'accord ass an den Numm net verwiesselt ka ginn (zum Beispill eng Fra an ee Mann). Kann pro Video réckgängeg gemaach ginn; dee Video kritt dann nëmme Virschléi.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Persounen an dësem Video</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Persounen a Videoen z'iwwerpréiwen</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Hëlt d'Nimm erëm ewech an analyséiert d'Gesiichter vum Video nei. Duerno kritt de Video nëmme Virschléi.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Iwwerhëlt déi proposéiert Nimm vun alle Persounen, déi als sécher oder wahrscheinlech markéiert sinn.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>D'KI-Modell ass net z'erreechen: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>Déi déif Analys gruppéiert d'Gesiichter vu Videoe mat Duersteller. Dir kënnt dat och an der Detailusiicht vun engem Video maachen.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>D'Gesiichter vun all Video a Persoune gruppéiert a mat sengen Duersteller benannt. Iwwerpréift, wat d'KI-Modell zougeuerdnet huet, a benennt de Rescht.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>D'Nimm goufen ewechgeholl. De Video gëtt am Hannergrond nei analyséiert a kritt dann nëmme Virschléi.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>D'Duersteller hu geännert.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Z'iwwerpréiwen</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Fra</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>Fra oder Mann onkloer</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} Biller</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>{0} Biller ouni Gesiicht goufe verstoppt (ënner 'Ignoréiert Gesiichter').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>D'Gesiichter vun {0} Videoe gruppéieren</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>D'KI-Modell kuckt sech d'Gesiichter op dësem PC un.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Ouni KI-Modell, dat Biller liest, ginn d'Gesiichter nëmmen no Fra/Mann gruppéiert (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Och 3 Standbiller mat der Erkennung schécken</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Just mat engem KI-Modell op dësem PC, dat Biller liest; Biller ginn ni un eng Online-API.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Nach keng Persoun mat dësem Numm: gesicht ënner Duersteller, Bildënnerschrëften a Fichiersnimm</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Alben kënnen dës Deeler vun der Sich net enthalen, si ginn ewechgelooss: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Näischt an dëser Sich ka Regel vun engem Album sinn.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Fotoe beschreiwen</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Brauch e KI-Modell op dësem PC, dat Biller liest (wéi Inkling 2 Mini). Fotoe ginn ni un en Online-Modell.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>All Foto eemol am Hannergrond dem KI-Modell weisen</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Eng Ufro pro Foto, déi neist fir d'éischt: eng kuerz Beschreiwung mat Schlësselwierder fir d'Sich, d'Zort vu Foto, wou déi fix Reegelen net entscheeden, a Gesiichter, déi keng sinn (Affichen, Statuen, Schiirmer), ginn verstoppt. Waart, soulaang d'Analys vun neie Fichieren leeft.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} vun {1} Fotoe beschriwwen</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>ongeféier {0} s pro Foto</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>All Fotoe nei beschreiwen</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>All Fotoe nei beschreiwen? Dat dauert esou laang wéi déi éischte Kéier. Gesiichter, déi bis elo verstoppt sinn, bleiwe verstoppt.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Nei beschreiwen</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>Fotoe gi mam KI-Modell beschriwwen (klickt fir d'Astellungen)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Beschreiwung vum KI-Modell</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Dëst Modell ass schonn op dësem PC. Et ka benotzt ginn, wou et ass, ouni neien Download.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Dat bestehend Modell benotzen</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>vun {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Eng eege Kopie eroflueden ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Dës portabel Versioun benotzt dann e Fichier baussent hirem Dossier. Op engem anere PC feelt d'Modell; wielt eng eege Kopie, wann Dir d'App mathuelt.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>Bestehend Modell gëtt iwwerpréift...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>Dat bestehend Modell passt net zum erwaarte Fichier. Et gëtt amplaz erofgelueden.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Benotzt vun {0} - net läschen</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>En Numm proposéieren</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Proposéiert Nimm aus Plazen, Datumen an deem, wat d'Fotoe weisen. Ären Numm bleift, bis Dir een auswielt.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Kee Virschlag: D'Fichieren hu weder en Datum nach eng Plaz.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Dësen Numm benotzen</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(Plaz a Mount, ouni KI-Modell)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Proposéiert Evenementer</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Fotoen, déi zäitlech a räumlech no beieneen opgeholl goufen, benannt no Plazen, Datumen an deem, wat d'Fotoe weisen.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>D'KI-Modell schreift en Numm...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Aner Nimm:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>TV-Serien</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>VR-Videoen</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Aus der Analys gewielt: Serien, Filmer, Biller, ...</value>
+  </data>
 </root>

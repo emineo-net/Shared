@@ -6775,4 +6775,238 @@
   <data name="A local AI model needs at least 8 GB of memory and 5 GB of free disk space. Inkling 2 Mini also needs a suitable graphics card and the separate Strata app. The page AI and models checks your PC and shows what fits." xml:space="preserve">
 		<value>Un model d'IA local necessita com a mínim 8 GB de memòria i 5 GB d'espai lliure al disc. Inkling 2 Mini també necessita una targeta gràfica adequada i l'aplicació Strata, que és independent. La pàgina IA i models comprova el vostre PC i mostra què hi encaixa.</value>
 	</data>
+  <data name="Licensed to" xml:space="preserve">
+    <value>Llicència a nom de</value>
+  </data>
+  <data name="This license was revoked after a refund or chargeback. If you think this is a mistake, please contact us." xml:space="preserve">
+		<value>Aquesta llicència s'ha revocat després d'un reemborsament o una devolució de càrrec. Si creieu que és un error, poseu-vos en contacte amb nosaltres.</value>
+	</data>
+  <data name="No web search: the file's metadata has no caption or keywords. The file name alone is not searched." xml:space="preserve">
+		<value>Sense cerca web: les metadades del fitxer no tenen llegenda ni paraules clau. No es cerca només pel nom del fitxer.</value>
+	</data>
+  <data name="Accept all likely ({0})" xml:space="preserve">
+		<value>Accepta tots els probables ({0})</value>
+	</data>
+  <data name="Accept the suggested names of {0} persons?" xml:space="preserve">
+		<value>Voleu acceptar els noms suggerits de {0} persones?</value>
+	</data>
+  <data name="All look right" xml:space="preserve">
+		<value>Tot sembla correcte</value>
+	</data>
+  <data name="Assign sure persons right away" xml:space="preserve">
+		<value>Assigna de seguida les persones segures</value>
+	</data>
+  <data name="Assigned by the AI model" xml:space="preserve">
+		<value>Assignat pel model d'IA</value>
+	</data>
+  <data name="Assigning performers" xml:space="preserve">
+		<value>S'estan assignant els intèrprets</value>
+	</data>
+  <data name="Group again" xml:space="preserve">
+		<value>Torna a agrupar</value>
+	</data>
+  <data name="Group faces into persons" xml:space="preserve">
+		<value>Agrupa les cares en persones</value>
+	</data>
+  <data name="Group faces with the AI model" xml:space="preserve">
+		<value>Agrupa les cares amb el model d'IA</value>
+	</data>
+  <data name="Group the faces of a video into persons and name them with its performers" xml:space="preserve">
+		<value>Agrupa les cares d'un vídeo en persones i anomena-les amb els seus intèrprets</value>
+	</data>
+  <data name="Grouped by the AI model, which looked at the faces." xml:space="preserve">
+		<value>Agrupat pel model d'IA, que ha examinat les cares.</value>
+	</data>
+  <data name="Grouped by woman/man only: please check." xml:space="preserve">
+		<value>Agrupat només per dona/home: comproveu-ho.</value>
+	</data>
+  <data name="Grouping faces..." xml:space="preserve">
+		<value>S'estan agrupant les cares...</value>
+	</data>
+  <data name="Grouping the faces failed: {0}" xml:space="preserve">
+		<value>No s'han pogut agrupar les cares: {0}</value>
+	</data>
+  <data name="Is this one person?" xml:space="preserve">
+		<value>És una sola persona?</value>
+	</data>
+  <data name="Last step of the deep analysis. On this PC CLIP tells women and men apart; an AI model on this PC that reads images also looks at the face pictures. Face pictures never go to an online model. Check the results on the page 'Performers'." xml:space="preserve">
+		<value>Darrer pas de l'anàlisi profunda. En aquest PC, CLIP distingeix dones i homes; un model d'IA en aquest PC que llegeix imatges també examina les imatges de les cares. Les imatges de cares mai no s'envien a un model en línia. Comproveu els resultats a la pàgina 'Intèrprets'.</value>
+	</data>
+  <data name="Looks right" xml:space="preserve">
+		<value>És correcte</value>
+	</data>
+  <data name="Man" xml:space="preserve">
+		<value>Home</value>
+	</data>
+  <data name="Names accepted in {0} videos." xml:space="preserve">
+		<value>Noms acceptats en {0} vídeos.</value>
+	</data>
+  <data name="No open faces to group." xml:space="preserve">
+		<value>No hi ha cares obertes per agrupar.</value>
+	</data>
+  <data name="Nothing to check." xml:space="preserve">
+		<value>No hi ha res per comprovar.</value>
+	</data>
+  <data name="Only when the AI model looked at the faces, CLIP agrees and the name cannot be mixed up (for example one woman and one man). Can be undone per video; that video then only gets suggestions." xml:space="preserve">
+		<value>Només quan el model d'IA ha examinat les cares, CLIP hi està d'acord i el nom no es pot confondre (per exemple, una dona i un home). Es pot desfer per vídeo; aquell vídeo només rep suggeriments.</value>
+	</data>
+  <data name="Persons in this video" xml:space="preserve">
+		<value>Persones en aquest vídeo</value>
+	</data>
+  <data name="Persons in videos to check" xml:space="preserve">
+		<value>Persones en vídeos per comprovar</value>
+	</data>
+  <data name="Takes the names away again and analyzes the faces of the video again. Afterwards the video only gets suggestions." xml:space="preserve">
+		<value>Torna a treure els noms i analitza de nou les cares del vídeo. Després el vídeo només rep suggeriments.</value>
+	</data>
+  <data name="Takes the suggested names of all persons marked sure or likely." xml:space="preserve">
+		<value>Pren els noms suggerits de totes les persones marcades com a segures o probables.</value>
+	</data>
+  <data name="The AI model cannot be reached: {0}" xml:space="preserve">
+		<value>No es pot accedir al model d'IA: {0}</value>
+	</data>
+  <data name="The deep analysis groups the faces of videos with performers. You can also do it in the detail view of a video." xml:space="preserve">
+		<value>L'anàlisi profunda agrupa les cares dels vídeos amb intèrprets. També ho podeu fer a la vista de detall d'un vídeo.</value>
+	</data>
+  <data name="The faces of each video grouped into persons and named with its performers. Check what the AI model assigned and name the rest." xml:space="preserve">
+		<value>Les cares de cada vídeo agrupades en persones i anomenades amb els seus intèrprets. Comproveu què ha assignat el model d'IA i anomeneu la resta.</value>
+	</data>
+  <data name="The names were taken away. The video is analyzed again in the background and then only gets suggestions." xml:space="preserve">
+		<value>S'han tret els noms. El vídeo es torna a analitzar en segon pla i després només rep suggeriments.</value>
+	</data>
+  <data name="The performers have changed." xml:space="preserve">
+		<value>Els intèrprets han canviat.</value>
+	</data>
+  <data name="To check" xml:space="preserve">
+		<value>Per comprovar</value>
+	</data>
+  <data name="Woman" xml:space="preserve">
+		<value>Dona</value>
+	</data>
+  <data name="Woman or man unclear" xml:space="preserve">
+		<value>No és clar si és dona o home</value>
+	</data>
+  <data name="{0} pictures" xml:space="preserve">
+		<value>{0} imatges</value>
+	</data>
+  <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
+		<value>S'han amagat {0} imatges sense cara (a 'Cares ignorades').</value>
+	</data>
+  <data name="Group the faces of {0} videos" xml:space="preserve">
+		<value>Agrupa les cares de {0} vídeos</value>
+	</data>
+  <data name="The AI model looks at the faces on this PC." xml:space="preserve">
+		<value>El model d'IA examina les cares en aquest PC.</value>
+	</data>
+  <data name="Without an AI model that reads images, the faces are only grouped by woman/man (CLIP)." xml:space="preserve">
+		<value>Sense un model d'IA que llegeixi imatges, les cares només s'agrupen per dona/home (CLIP).</value>
+	</data>
+  <data name="Also send 3 still frames with the recognition" xml:space="preserve">
+		<value>Envia també 3 fotogrames fixos amb el reconeixement</value>
+	</data>
+  <data name="Only with an AI model on this PC that reads images; frames never go to an online API." xml:space="preserve">
+		<value>Només amb un model d'IA en aquest PC que llegeixi imatges; els fotogrames mai no s'envien a una API en línia.</value>
+	</data>
+  <data name="No person with this name yet: looked for among performers, captions and file names" xml:space="preserve">
+    <value>Encara no hi ha cap persona amb aquest nom: s'ha cercat entre intèrprets, llegendes i noms de fitxer</value>
+  </data>
+  <data name="Albums cannot hold these parts of the search, they are left out: {0}" xml:space="preserve">
+    <value>Els àlbums no poden contenir aquestes parts de la cerca; s'ometen: {0}</value>
+  </data>
+  <data name="Nothing in this search can be a rule of an album." xml:space="preserve">
+    <value>Res d'aquesta cerca no pot ser una regla d'un àlbum.</value>
+  </data>
+  <data name="Describe photos" xml:space="preserve">
+    <value>Descriu les fotos</value>
+  </data>
+  <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
+    <value>Cal un model d'IA en aquest PC que llegeixi imatges (com Inkling 2 Mini). Les fotos mai no s'envien a un model en línia.</value>
+  </data>
+  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
+    <value>Mostra cada foto una vegada al model d'IA en segon pla</value>
+  </data>
+  <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
+    <value>Una petició per foto, primer les més noves: una descripció breu amb paraules clau per a la cerca, el tipus de foto quan les regles fixes no ho decideixen, i s'amaguen les cares que no ho són (pòsters, estàtues, pantalles). Espera mentre s'executa l'anàlisi dels fitxers nous.</value>
+  </data>
+  <data name="{0} of {1} photos described" xml:space="preserve">
+    <value>{0} de {1} fotos descrites</value>
+  </data>
+  <data name="about {0} s per photo" xml:space="preserve">
+    <value>uns {0} s per foto</value>
+  </data>
+  <data name="Describe all photos again" xml:space="preserve">
+    <value>Torna a descriure totes les fotos</value>
+  </data>
+  <data name="Describe all photos again? This takes as long as the first time. Faces hidden so far stay hidden." xml:space="preserve">
+    <value>Voleu tornar a descriure totes les fotos? Triga tant com la primera vegada. Les cares amagades fins ara continuen amagades.</value>
+  </data>
+  <data name="Describe again" xml:space="preserve">
+    <value>Torna a descriure</value>
+  </data>
+  <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
+    <value>S'estan descrivint les fotos amb el model d'IA (feu clic per a la configuració)</value>
+  </data>
+  <data name="Description by the AI model" xml:space="preserve">
+    <value>Descripció del model d'IA</value>
+  </data>
+  <data name="This model is already on this PC. It can be used where it is, without a new download." xml:space="preserve">
+    <value>Aquest model ja és en aquest PC. Es pot utilitzar on és, sense una baixada nova.</value>
+  </data>
+  <data name="Use the existing model" xml:space="preserve">
+    <value>Utilitza el model existent</value>
+  </data>
+  <data name="from {0}" xml:space="preserve">
+    <value>de {0}</value>
+  </data>
+  <data name="Download an own copy ({0} GB)" xml:space="preserve">
+    <value>Baixa una còpia pròpia ({0} GB)</value>
+  </data>
+  <data name="This portable copy then uses a file outside its folder. On another PC the model is missing; choose an own copy if you take the app with you." xml:space="preserve">
+    <value>Aleshores aquesta versió portàtil utilitza un fitxer fora de la seva carpeta. En un altre PC el model no hi és; trieu una còpia pròpia si us emporteu l'aplicació.</value>
+  </data>
+  <data name="Checking the existing model..." xml:space="preserve">
+    <value>S'està comprovant el model existent...</value>
+  </data>
+  <data name="The existing model does not match the expected file. It is downloaded instead." xml:space="preserve">
+    <value>El model existent no coincideix amb el fitxer esperat. Es baixa en lloc seu.</value>
+  </data>
+  <data name="Used by {0} - do not delete" xml:space="preserve">
+    <value>Utilitzat per {0} - no l'elimineu</value>
+  </data>
+  <data name="Suggest a name" xml:space="preserve">
+    <value>Suggereix un nom</value>
+  </data>
+  <data name="Suggests names from places, dates and what the photos show. Your name stays until you pick one." xml:space="preserve">
+    <value>Suggereix noms a partir de llocs, dates i el que mostren les fotos. El vostre nom es manté fins que en trieu un.</value>
+  </data>
+  <data name="No suggestion: the files have neither a date nor a place." xml:space="preserve">
+    <value>Cap suggeriment: els fitxers no tenen ni data ni lloc.</value>
+  </data>
+  <data name="Use this name" xml:space="preserve">
+    <value>Utilitza aquest nom</value>
+  </data>
+  <data name="(place and month, without the AI model)" xml:space="preserve">
+    <value>(lloc i mes, sense el model d'IA)</value>
+  </data>
+  <data name="Suggested events" xml:space="preserve">
+    <value>Esdeveniments suggerits</value>
+  </data>
+  <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
+    <value>Fotos fetes a prop en el temps i en l'espai, anomenades segons llocs, dates i el que mostren.</value>
+  </data>
+  <data name="The AI model is writing a name..." xml:space="preserve">
+    <value>El model d'IA està escrivint un nom...</value>
+  </data>
+  <data name="Other names:" xml:space="preserve">
+    <value>Altres noms:</value>
+  </data>
+  <data name="TV series" xml:space="preserve">
+    <value>Sèries de televisió</value>
+  </data>
+  <data name="VR videos" xml:space="preserve">
+    <value>Vídeos de RV</value>
+  </data>
+  <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
+    <value>Triat a partir de l'anàlisi: sèries, pel·lícules, imatges, ...</value>
+  </data>
 </root>

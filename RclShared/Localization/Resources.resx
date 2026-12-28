@@ -2820,6 +2820,7 @@
 	</data>
   <data name="Licensed to" xml:space="preserve">
     <value>Licensed to</value>
+		<comment>Label in the license dialog; the value next to it is the buyer's name or masked email address</comment>
   </data>
   <data name="Customer" xml:space="preserve">
 		<value>Customer</value>
@@ -6916,9 +6917,11 @@
 	</data>
   <data name="Assigning performers" xml:space="preserve">
 		<value>Assigning performers</value>
+		<comment>Progress status of the background analysis: faces are being assigned to known performers (persons)</comment>
 	</data>
   <data name="Group again" xml:space="preserve">
 		<value>Group again</value>
+		<comment>Link button: group the faces of this video into persons once more</comment>
 	</data>
   <data name="Group faces into persons" xml:space="preserve">
 		<value>Group faces into persons</value>
@@ -6937,6 +6940,7 @@
 	</data>
   <data name="Grouping faces..." xml:space="preserve">
 		<value>Grouping faces...</value>
+		<comment>Progress status: faces are being grouped into persons</comment>
 	</data>
   <data name="Grouping the faces failed: {0}" xml:space="preserve">
 		<value>Grouping the faces failed: {0}</value>
@@ -6949,9 +6953,11 @@
 	</data>
   <data name="Looks right" xml:space="preserve">
 		<value>Looks right</value>
+		<comment>Button: confirms that the app assigned this face group to the correct person (right = correct)</comment>
 	</data>
   <data name="Man" xml:space="preserve">
 		<value>Man</value>
+		<comment>Gender of a person in a face group (male)</comment>
 	</data>
   <data name="Names accepted in {0} videos." xml:space="preserve">
 		<value>Names accepted in {0} videos.</value>
@@ -6994,15 +7000,18 @@
 	</data>
   <data name="To check" xml:space="preserve">
 		<value>To check</value>
+		<comment>Section heading on the Performers page: suggested names that wait for the user to review them</comment>
 	</data>
   <data name="Woman" xml:space="preserve">
 		<value>Woman</value>
+		<comment>Gender of a person in a face group (female)</comment>
 	</data>
   <data name="Woman or man unclear" xml:space="preserve">
 		<value>Woman or man unclear</value>
 	</data>
   <data name="{0} pictures" xml:space="preserve">
 		<value>{0} pictures</value>
+		<comment>Number of face pictures in a face group</comment>
 	</data>
   <data name="{0} pictures without a face were hidden (under 'Ignored faces')." xml:space="preserve">
 		<value>{0} pictures without a face were hidden (under 'Ignored faces').</value>
@@ -7033,6 +7042,7 @@
   </data>
   <data name="Describe photos" xml:space="preserve">
     <value>Describe photos</value>
+		<comment>Title of a settings card: the AI model writes a description and keywords for every photo</comment>
   </data>
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model.</value>
@@ -7057,6 +7067,7 @@
   </data>
   <data name="Describe again" xml:space="preserve">
     <value>Describe again</value>
+		<comment>Confirm button: let the AI model describe all photos once more</comment>
   </data>
   <data name="Describing photos with the AI model (click for the settings)" xml:space="preserve">
     <value>Describing photos with the AI model (click for the settings)</value>
@@ -7072,6 +7083,7 @@
   </data>
   <data name="from {0}" xml:space="preserve">
     <value>from {0}</value>
+		<comment>In brackets after an AI model name: {0} is the app that downloaded the model, e.g. '(from LetterLoom)'</comment>
   </data>
   <data name="Download an own copy ({0} GB)" xml:space="preserve">
     <value>Download an own copy ({0} GB)</value>
@@ -7105,6 +7117,7 @@
   </data>
   <data name="Suggested events" xml:space="preserve">
     <value>Suggested events</value>
+		<comment>Card title on the Albums page: photos taken together (a day out, a trip) offered as new albums</comment>
   </data>
   <data name="Photos taken close together in time and place, named after places, dates and what the photos show." xml:space="preserve">
     <value>Photos taken close together in time and place, named after places, dates and what the photos show.</value>
@@ -7114,12 +7127,15 @@
   </data>
   <data name="Other names:" xml:space="preserve">
     <value>Other names:</value>
+		<comment>Label before alternative album names the user can pick for a suggested event album</comment>
   </data>
   <data name="TV series" xml:space="preserve">
     <value>TV series</value>
+		<comment>Name of a video collection category (episodes of TV series)</comment>
   </data>
   <data name="VR videos" xml:space="preserve">
     <value>VR videos</value>
+		<comment>Name of a video collection category (virtual reality videos)</comment>
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Chosen from the analysis: series, movies, images, ...</value>
