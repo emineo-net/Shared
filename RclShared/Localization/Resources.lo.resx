@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>ຂໍ້ກຳນົດ ແລະ ເງື່ອນໄຂ</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>ສິດຖອນຕົວ</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>ໜ້າຫຼັກ</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>AI ໃນເຄື່ອງ ຫຼື API ຂອງທ່ານເອງ</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>ສິດຖອນຕົວພາຍໃນ 14 ວັນ</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>ຍັງບໍ່ໄດ້ກຳນົດຄ່າລະບົບຊຳລະເງິນ.</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, ແລະ ການສຳເນົາຂໍ້ຄວາມເຕັມຖືກລັອກໄວ້. ຄລາວຟຣີໃຫ້ທ່ານສ້າງຈົດໝາຍສະໝັກງານ 2 ສະບັບຕໍ່ມື້ໂດຍບໍ່ຕ້ອງມີໂມເດລຂອງຕົນເອງ. ມັນໃຊ້ໂມເດລຟຣີທີ່ໃຫ້ບໍລິການຜ່ານຄລາວ, ດັ່ງນັ້ນຄວາມໄວ ແລະ ຄຸນນະພາບອາດແຕກຕ່າງກັນ. ດ້ວຍໃບອະນຸຍາດລາຄາ EUR 39, ທ່ານຈະໄດ້ຂໍ້ຄວາມເຕັມ.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. ສຳລັບຜູ້ບໍລິໂພກ, ມີສິດຖອນຕົວພາຍໃນ 14 ວັນ. ເນື່ອງຈາກທ່ານສາມາດທົດລອງ LetterLoom ຟຣີກ່ອນ, ພວກເຮົາແນະນຳໃຫ້ໃຊ້ຊ່ວງທົດລອງກ່ອນຊື້.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>ທົດລອງ LetterLoom ໄດ້ດົນເທົ່າທີ່ທ່ານຕ້ອງການ ແລະ ປົດລັອກຈົດໝາຍສະໝັກງານສະບັບເຕັມໄດ້ທຸກເວລາດ້ວຍການຈ່າຍຄັ້ງດຽວ - ລວມທັງການອັບເດດທັງໝົດພາຍໃນລຸ້ນຫຼັກ. ບໍ່ມີຄ່າລາຍເດືອນ, ບໍ່ມີສັນຍາຜູກມັດ.</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>ໜ້ານີ້ເປີດລິ້ງຊຳລະເງິນຈາກ Paddle. ເພື່ອຊື້ແອັບ, ກະລຸນາໄປທີ່ໜ້າ 'ລາຄາ'.</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>ນະໂຍບາຍການຄືນເງິນ</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>ຮັບປະກັນຄືນເງິນພາຍໃນ 14 ວັນ</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>ແມ່ນ. ພາຍໃນ 14 ວັນຫຼັງຈາກຊື້ ທ່ານຈະໄດ້ຮັບເງິນຄືນເຕັມຈຳນວນໂດຍບໍ່ຕ້ອງໃຫ້ເຫດຜົນ. Paddle (Merchant of Record) ເປັນຜູ້ດຳເນີນການຊື້ ແລະ ການຄືນເງິນ.</value>
   </data>
 </root>

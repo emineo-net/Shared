@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>Üldtingimused</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>Taganemisõigus</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>Avaleht</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Kohalik AI või oma API</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>14-päevane taganemisõigus</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Maksmine pole veel seadistatud.</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, kogu teksti kopeerimine on lukustatud. Tasuta pilve kaudu saate koostada 2 kaaskirja päevas ilma oma mudelita. See kasutab tasuta majutatud mudeleid, seega võivad kiirus ja kvaliteet erineda. 39 € maksva litsentsiga saate kogu teksti.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. Tarbijatel on 14-päevane taganemisõigus. Kuna saate LetterLoomi enne tasuta proovida, soovitame enne ostmist kasutada prooviversiooni.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>Testige LetterLoomi nii kaua, kui soovite, ja avage terviklikud kaaskirjad igal ajal ühekordse maksega - hind sisaldab kõiki põhiversiooni uuendusi. Igakuiseid kulusid ega lepingulist kohustust pole.</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>See leht avab Paddle'i makselinke. Rakenduse ostmiseks minge lehele 'Hinnad'.</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>Tagasimaksete põhimõtted</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>14-päevane raha tagastamise garantii</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>Jah. 14 päeva jooksul pärast ostu saate kogu summa tagasi ilma põhjust esitamata. Ostu ja tagasimakse töötleb Paddle (Merchant of Record).</value>
   </data>
 </root>

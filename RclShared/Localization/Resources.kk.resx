@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>Шарттар мен талаптар</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>Шарттан бас тарту құқығы</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>Басты бет</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Жергілікті ЖИ немесе өз API-іңіз</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>Шарттан 14 күн ішінде бас тарту құқығы</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Төлем беті әлі бапталмаған.</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, ал толық мәтінді көшіру бұғатталған. Тегін бұлт өз моделіңізсіз күніне 2 ілеспе хат жасауға мүмкіндік береді. Ол тегін хостинг модельдерін пайдаланатындықтан, жылдамдық пен сапа әртүрлі болуы мүмкін. EUR 39 лицензиясымен толық мәтінді аласыз.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. Тұтынушыларға шарттан 14 күн ішінде бас тарту құқығы қолданылады. LetterLoom-ды алдын ала тегін сынай алатындықтан, сатып алар алдында сынақ нұсқаны пайдалануды ұсынамыз.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>LetterLoom-ды қалағаныңызша сынап, толық ілеспе хаттарды кез келген уақытта бір реттік төлеммен ашыңыз - негізгі нұсқа ішіндегі барлық жаңартуларымен бірге. Ай сайынғы шығын да, келісімшарттық міндеттеме де жоқ.</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>Бұл бет Paddle төлем сілтемелерін ашады. Қолданба сатып алу үшін 'Бағалар' бетіне өтіңіз.</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>Ақшаны қайтару саясаты</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>Ақшаны қайтарудың 14 күндік кепілдігі</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>Иә. Сатып алғаннан кейін 14 күн ішінде себебін көрсетпей толық соманы қайтарып аласыз. Сатып алу мен қайтаруды Paddle (Merchant of Record) өңдейді.</value>
   </data>
 </root>

@@ -115,24 +115,6 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to . For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing..
-        /// </summary>
-        public static string __For_consumers__the_14_day_right_of_withdrawal_applies__Since_you_can_test_LetterLoom_for_free_beforehand__we_recommend_using_the_trial_before_purchasing_ {
-            get {
-                return ResourceManager.GetString(". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to . For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom with 5 cover letters for free beforehand, we recommend using the trial before purchasing..
-        /// </summary>
-        public static string __For_consumers__the_14_day_right_of_withdrawal_applies__Since_you_can_test_LetterLoom_with_5_cover_letters_for_free_beforehand__we_recommend_using_the_trial_before_purchasing_ {
-            get {
-                return ResourceManager.GetString(". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom with 5 cover letters for free beforehand, we recommend using the trial before purchasing.", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to . From the 6th cover letter onwards, the result is displayed as a shortened preview image with watermark - but the app remains fully usable. This way you can calmly check whether LetterLoom is right for you..
         /// </summary>
         public static string __From_the_6th_cover_letter_onwards__the_result_is_displayed_as_a_shortened_preview_image_with_watermark___but_the_app_remains_fully_usable__This_way_you_can_calmly_check_whether_LetterLoom_is_right_for_you_ {
@@ -399,15 +381,6 @@ namespace RclShared.Localization {
         public static string _1_3_min {
             get {
                 return ResourceManager.GetString("1-3 min", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to 14-day right of withdrawal.
-        /// </summary>
-        public static string _14_day_right_of_withdrawal {
-            get {
-                return ResourceManager.GetString("14-day right of withdrawal", resourceCulture);
             }
         }
         
@@ -5659,15 +5632,6 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Right of withdrawal.
-        /// </summary>
-        public static string Right_of_withdrawal {
-            get {
-                return ResourceManager.GetString("Right of withdrawal", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to run on your terms.
         /// </summary>
         public static string run_on_your_terms {
@@ -6622,15 +6586,6 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to The purchase is processed via Paddle (Merchant of Record). Statutory withdrawal rules apply - details can be found in our.
-        /// </summary>
-        public static string The_purchase_is_processed_via_Paddle__Merchant_of_Record___Statutory_withdrawal_rules_apply___details_can_be_found_in_our {
-            get {
-                return ResourceManager.GetString("The purchase is processed via Paddle (Merchant of Record). Statutory withdrawal rules apply - details can be found in our", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to The requested page does not exist..
         /// </summary>
         public static string The_requested_page_does_not_exist_ {
@@ -7158,15 +7113,6 @@ namespace RclShared.Localization {
         public static string With_local_use__your_data {
             get {
                 return ResourceManager.GetString("With local use, your data", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to withdrawal policy.
-        /// </summary>
-        public static string withdrawal_policy {
-            get {
-                return ResourceManager.GetString("withdrawal policy", resourceCulture);
             }
         }
         

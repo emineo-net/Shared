@@ -1861,9 +1861,18 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>Terms and Conditions</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>Right of withdrawal</value>
-	</data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>14-day money-back guarantee</value>
+    <comment>Pricing card bullet: full refund within 14 days of purchase, no reason needed</comment>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund.</value>
+    <comment>FAQ answer to 'Is there a refund?'; a link 'Refund policy' follows</comment>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>Refund policy</value>
+    <comment>Footer link to the page with the refund policy (14-day money-back guarantee) and the right of withdrawal</comment>
+  </data>
   <data name="Home" xml:space="preserve">
 		<value>Home</value>
 	</data>
@@ -2013,9 +2022,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>Local AI or your own API</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>14-day right of withdrawal</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Checkout is not configured yet.</value>
@@ -2325,9 +2331,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment.</value>

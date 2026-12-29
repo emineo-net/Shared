@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>이용 약관</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>청약 철회권</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>홈</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>로컬 AI 또는 자체 API</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>14일 청약 철회권</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>결제 창이 아직 구성되지 않았습니다.</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>이며, 전체 텍스트 복사는 잠겨 있습니다. 무료 클라우드를 사용하면 자체 모델 없이 하루에 자기소개서 2건을 만들 수 있습니다. 무료 호스팅 모델을 사용하므로 속도와 품질이 달라질 수 있습니다. 39유로 라이선스를 구매하면 전체 텍스트를 받을 수 있습니다.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. 소비자에게는 14일의 청약 철회권이 적용됩니다. 구매 전에 LetterLoom을 무료로 체험할 수 있으므로, 먼저 체험해 보시기를 권장합니다.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>원하는 만큼 LetterLoom을 체험하고 1회 결제로 언제든 전체 자기소개서를 잠금 해제하세요. 메이저 버전 내의 모든 업데이트가 포함됩니다. 월 요금도 약정도 없습니다.</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>이 페이지는 Paddle 결제 링크를 여는 페이지입니다. 앱을 구매하려면 '가격' 페이지로 이동해 주세요.</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>환불 정책</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>14일 환불 보장</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>네. 구매 후 14일 이내에는 사유 없이 전액 환불받을 수 있습니다. 구매와 환불은 Paddle (Merchant of Record)이(가) 처리합니다.</value>
   </data>
 </root>

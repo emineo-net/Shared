@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>விதிமுறைகளும் நிபந்தனைகளும்</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>விலகல் உரிமை</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>முகப்பு</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>உள்ளூர் AI அல்லது உங்கள் சொந்த API</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>14 நாள் விலகல் உரிமை</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>கட்டணப் பக்கம் இன்னும் உள்ளமைக்கப்படவில்லை.</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, மேலும் முழு உரையை நகலெடுப்பது பூட்டப்பட்டிருக்கும். இலவச கிளவுட் மூலம், சொந்த மாதிரி இல்லாமல் ஒரு நாளைக்கு 2 முகப்புக் கடிதங்களை உருவாக்கலாம். அது ஹோஸ்ட் செய்யப்பட்ட இலவச மாதிரிகளைப் பயன்படுத்துவதால் வேகமும் தரமும் மாறுபடலாம். EUR 39 உரிமத்துடன் முழு உரையும் கிடைக்கும்.</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>. நுகர்வோருக்கு 14 நாள் விலகல் உரிமை உண்டு. முன்கூட்டியே LetterLoom-ஐ இலவசமாகச் சோதிக்க முடியும் என்பதால், வாங்கும் முன் சோதனையைப் பயன்படுத்தப் பரிந்துரைக்கிறோம்.</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>LetterLoom-ஐ விரும்பும் காலம் வரை சோதித்துப் பாருங்கள், ஒருமுறை கட்டணம் செலுத்தி எப்போது வேண்டுமானாலும் முழு முகப்புக் கடிதங்களைத் திறக்கலாம் - முதன்மைப் பதிப்புக்குள் வரும் அனைத்துப் புதுப்பிப்புகளும் அடங்கும். மாதக் கட்டணம் இல்லை, ஒப்பந்தக் கட்டுப்பாடு இல்லை.</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>இந்தப் பக்கம் Paddle கட்டண இணைப்புகளைத் திறக்கிறது. ஆப்ஸை வாங்க 'விலை' பக்கத்திற்குச் செல்லவும்.</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>பணத்திருப்பக் கொள்கை</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>14 நாள் பணத்திருப்ப உத்தரவாதம்</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>ஆம். வாங்கிய 14 நாட்களுக்குள் காரணம் எதுவும் கூறாமல் முழுத் தொகையும் திருப்பித் தரப்படும். வாங்குதலையும் பணத்திருப்பத்தையும் Paddle (Merchant of Record) கையாளுகிறது.</value>
   </data>
 </root>

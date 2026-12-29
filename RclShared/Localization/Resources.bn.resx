@@ -1861,9 +1861,6 @@
   <data name="Terms and Conditions" xml:space="preserve">
 		<value>শর্তাবলি</value>
 	</data>
-  <data name="Right of withdrawal" xml:space="preserve">
-		<value>প্রত্যাহারের অধিকার</value>
-	</data>
   <data name="Home" xml:space="preserve">
 		<value>হোম</value>
 	</data>
@@ -2013,9 +2010,6 @@
 	</data>
   <data name="Local AI or your own API" xml:space="preserve">
 		<value>স্থানীয় AI বা আপনার নিজের API</value>
-	</data>
-  <data name="14-day right of withdrawal" xml:space="preserve">
-		<value>১৪ দিনের প্রত্যাহারের অধিকার</value>
 	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>চেকআউট এখনও কনফিগার করা হয়নি।</value>
@@ -2325,9 +2319,6 @@
 	</data>
   <data name=", and copying the full text is locked. The free cloud lets you create 2 cover letters per day without your own model. It uses free hosted models, so speed and quality may vary. With a license for EUR 39, you get the full text." xml:space="preserve">
 		<value>, এবং পূর্ণ টেক্সট কপি করা লক করা থাকে। বিনামূল্যের ক্লাউড আপনাকে নিজের মডেল ছাড়াই প্রতিদিন ২টি কভার লেটার তৈরি করতে দেয়। এটি বিনামূল্যের হোস্ট করা মডেল ব্যবহার করে, তাই গতি ও মান পরিবর্তিত হতে পারে। EUR 39-এর লাইসেন্সের সাথে, আপনি পূর্ণ টেক্সট পান।</value>
-	</data>
-  <data name=". For consumers, the 14-day right of withdrawal applies. Since you can test LetterLoom for free beforehand, we recommend using the trial before purchasing." xml:space="preserve">
-		<value>। ভোক্তাদের জন্য ১৪ দিনের প্রত্যাহারের অধিকার প্রযোজ্য। যেহেতু আপনি আগে থেকেই LetterLoom বিনামূল্যে পরীক্ষা করতে পারেন, তাই কেনার আগে ট্রায়াল ব্যবহার করার সুপারিশ করি।</value>
 	</data>
   <data name="Test LetterLoom for as long as you like and unlock the full cover letters at any time with a one-time payment - including all updates within the major version. No monthly costs, no contract commitment." xml:space="preserve">
 		<value>LetterLoom যতক্ষণ চান পরীক্ষা করুন এবং যেকোনো সময় এককালীন পেমেন্টে পূর্ণ কভার লেটার আনলক করুন - প্রধান সংস্করণের মধ্যে সব আপডেটসহ। কোনো মাসিক খরচ নেই, কোনো চুক্তির বাধ্যবাধকতা নেই।</value>
@@ -7026,5 +7017,14 @@
   </data>
   <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
     <value>এই পেজ Paddle-এর পেমেন্ট লিংক খোলে। অ্যাপ কিনতে অনুগ্রহ করে 'মূল্য' পেজে যান।</value>
+  </data>
+  <data name="Refund policy" xml:space="preserve">
+    <value>ফেরত নীতি</value>
+  </data>
+  <data name="14-day money-back guarantee" xml:space="preserve">
+    <value>14 দিনের টাকা ফেরতের নিশ্চয়তা</value>
+  </data>
+  <data name="Yes. Within 14 days of purchase you get a full refund, without giving a reason. Paddle (Merchant of Record) processes the purchase and the refund." xml:space="preserve">
+    <value>হ্যাঁ। কেনার 14 দিনের মধ্যে কোনো কারণ না দেখিয়েই আপনি পুরো টাকা ফেরত পাবেন। কেনা ও টাকা ফেরতের কাজ Paddle (Merchant of Record) পরিচালনা করে।</value>
   </data>
 </root>
