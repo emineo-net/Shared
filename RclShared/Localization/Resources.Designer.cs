@@ -2364,14 +2364,6 @@ namespace RclShared.Localization {
             }
         }
         
-        /// <summary>
-        ///   Looks up a localized string similar to Every AI tool can run against a local model, so your data can stay on your machine..
-        /// </summary>
-        public static string Every_AI_tool_can_run_against_a_local_model__so_your_data_can_stay_on_your_machine_ {
-            get {
-                return ResourceManager.GetString("Every AI tool can run against a local model, so your data can stay on your machine.", resourceCulture);
-            }
-        }
         
         /// <summary>
         ///   Looks up a localized string similar to Everything you need for a convincing application.
@@ -4587,14 +4579,6 @@ namespace RclShared.Localization {
             }
         }
         
-        /// <summary>
-        ///   Looks up a localized string similar to Ollama, LM Studio, llama.cpp or a hosted API - you choose the model..
-        /// </summary>
-        public static string Ollama__LM_Studio__llama_cpp_or_a_hosted_API___you_choose_the_model_ {
-            get {
-                return ResourceManager.GetString("Ollama, LM Studio, llama.cpp or a hosted API - you choose the model.", resourceCulture);
-            }
-        }
         
         /// <summary>
         ///   Looks up a localized string similar to one computer.
@@ -5199,23 +5183,7 @@ namespace RclShared.Localization {
             }
         }
         
-        /// <summary>
-        ///   Looks up a localized string similar to Practical AI tools for Windows and .NET.
-        /// </summary>
-        public static string Practical_AI_tools_for_Windows_and__NET {
-            get {
-                return ResourceManager.GetString("Practical AI tools for Windows and .NET", resourceCulture);
-            }
-        }
         
-        /// <summary>
-        ///   Looks up a localized string similar to Practical AI tools for Windows and .NET. Fair one-time prices and open source under MIT..
-        /// </summary>
-        public static string Practical_AI_tools_for_Windows_and__NET__Fair_one_time_prices_and_open_source_under_MIT_ {
-            get {
-                return ResourceManager.GetString("Practical AI tools for Windows and .NET. Fair one-time prices and open source under MIT.", resourceCulture);
-            }
-        }
         
         /// <summary>
         ///   Looks up a localized string similar to Practical AI tools that.
