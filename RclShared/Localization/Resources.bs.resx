@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-dnevno pravo na odustanak</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Kupi sada za 39 EUR</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Naplata još nije konfigurisana.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Odabrano na osnovu analize: serije, filmovi, slike, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Jednokratno {0}. Bez pretplate.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Kupite sada za {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Cijena u lokalnoj valuti, s uključenim porezima.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Cijena s uključenim porezima. Izvan eurozone stranica za plaćanje prikazuje cijenu u lokalnoj valuti.</value>
   </data>
 </root>

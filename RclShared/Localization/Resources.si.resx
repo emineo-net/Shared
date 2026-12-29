@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>දින 14ක ඉවත්වීමේ අයිතිය</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>දැන් EUR 39කට මිලදී ගන්න</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>ගෙවීම් පිටුව තවම වින්‍යාස කර නැත.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>විශ්ලේෂණයෙන් තෝරා ගන්නා ලදී: කතාමාලා, චිත්‍රපට, රූප, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>එක් වරක් {0}. දායකත්වයක් නැත.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>දැන්ම {0}කට මිලදී ගන්න</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>දේශීය මුදලින් මිල, බදු ඇතුළුව.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>මිල බදු ඇතුළුව. යුරෝ කලාපයෙන් පිටත ගෙවීම් පිටුව මිල දේශීය මුදලින් පෙන්වයි.</value>
   </data>
 </root>

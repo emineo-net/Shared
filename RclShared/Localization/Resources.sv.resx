@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 dagars ångerrätt</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Köp nu för EUR 39</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Kassan är inte konfigurerad ännu.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Vald utifrån analysen: serier, filmer, bilder, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Engångsköp för {0}. Ingen prenumeration.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Köp nu för {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Pris i din lokala valuta, inklusive skatter.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Pris inklusive skatter. Utanför euroområdet visar kassan priset i din lokala valuta.</value>
   </data>
 </root>

@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 天撤銷權</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>立即購買，39 歐元</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>結帳尚未設定。</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>依分析選擇：劇集、電影、圖片、...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>一次性 {0}。無訂閱。</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>立即以 {0} 購買</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>以當地貨幣顯示的價格，含稅。</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>價格含稅。在歐元區以外，結帳頁面會以當地貨幣顯示價格。</value>
   </data>
 </root>

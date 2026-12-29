@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 napos elállási jog</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Vásárlás most 39 EUR áron</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>A fizetés még nincs beállítva.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Az elemzés alapján kiválasztva: sorozatok, filmek, képek, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Egyszeri {0}. Nincs előfizetés.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Megveszem most {0} összegért</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Ár helyi pénznemben, adókkal együtt.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Ár adókkal együtt. Az eurózónán kívül a fizetési oldal helyi pénznemben mutatja az árat.</value>
   </data>
 </root>

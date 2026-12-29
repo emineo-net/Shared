@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Haki ya kujiondoa ya siku 14</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Nunua sasa kwa EUR 39</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Malipo bado hayajasanidiwa.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Imechaguliwa kutokana na uchanganuzi: mfululizo, filamu, picha, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>{0} mara moja. Hakuna usajili.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Nunua sasa kwa {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Bei kwa sarafu ya ndani, pamoja na kodi.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Bei pamoja na kodi. Nje ya ukanda wa euro, ukurasa wa malipo unaonyesha bei kwa sarafu ya ndani.</value>
   </data>
 </root>

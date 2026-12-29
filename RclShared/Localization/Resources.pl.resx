@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14-dniowe prawo odstąpienia od umowy</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Kup teraz za EUR 39</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Płatność nie jest jeszcze skonfigurowana.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Wybrane na podstawie analizy: seriale, filmy, obrazy, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Jednorazowo {0}. Bez abonamentu.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Kup teraz za {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Cena w lokalnej walucie, z podatkami.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Cena z podatkami. Poza strefą euro strona płatności pokazuje cenę w lokalnej walucie.</value>
   </data>
 </root>

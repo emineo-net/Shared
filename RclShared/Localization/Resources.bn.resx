@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>১৪ দিনের প্রত্যাহারের অধিকার</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>এখনই EUR 39-এ কিনুন</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>চেকআউট এখনও কনফিগার করা হয়নি।</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>বিশ্লেষণ থেকে বেছে নেওয়া: সিরিজ, মুভি, ছবি, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>এককালীন {0}। কোনো সাবস্ক্রিপশন নেই।</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>এখনই {0}-এ কিনুন</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>স্থানীয় মুদ্রায় মূল্য, কর সহ।</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>মূল্য কর সহ। ইউরো অঞ্চলের বাইরে পেমেন্ট পেজ মূল্য স্থানীয় মুদ্রায় দেখায়।</value>
   </data>
 </root>

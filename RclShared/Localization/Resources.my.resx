@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 ရက်အတွင်း ရုပ်သိမ်းခွင့်</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>EUR 39 ဖြင့် ယခု ဝယ်ရန်</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>ငွေချေစနစ်ကို မသတ်မှတ်ရသေးပါ။</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>ခွဲခြမ်းစိတ်ဖြာမှုမှ ရွေးချယ်ထားသည်- စီးရီးများ၊ ရုပ်ရှင်များ၊ ပုံများ၊ ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>တစ်ကြိမ်တည်း {0}။ စာရင်းသွင်းမှု မရှိပါ။</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>ယခု {0} ဖြင့် ဝယ်ရန်</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>ဒေသတွင်းငွေကြေးဖြင့် ဈေးနှုန်း၊ အခွန်ပါဝင်ပြီး။</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>ဈေးနှုန်းတွင် အခွန်ပါဝင်ပါသည်။ ယူရိုဇုန်အပြင်ဘက်တွင် ငွေပေးချေမှုစာမျက်နှာက ဈေးနှုန်းကို ဒေသတွင်းငွေကြေးဖြင့် ပြသပါသည်။</value>
   </data>
 </root>

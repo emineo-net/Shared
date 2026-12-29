@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 päivän peruuttamisoikeus</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Osta nyt hintaan 39 EUR</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Kassaa ei ole vielä määritetty.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Valittu analyysin perusteella: sarjat, elokuvat, kuvat, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Kertamaksu {0}. Ei tilausta.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Osta nyt hintaan {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Hinta paikallisessa valuutassa, verot sisältyvät.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Hinta sisältää verot. Euroalueen ulkopuolella maksusivu näyttää hinnan paikallisessa valuutassa.</value>
   </data>
 </root>

@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 daga réttur til að falla frá samningi</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Kaupa núna á 39 EUR</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Greiðslusíðan hefur ekki verið stillt enn.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Valið út frá greiningunni: þáttaraðir, kvikmyndir, myndir, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>{0} í eitt skipti. Engin áskrift.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Kaupa núna fyrir {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Verð í þínum gjaldmiðli, með sköttum.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Verð með sköttum. Utan evrusvæðisins sýnir greiðslusíðan verðið í þínum gjaldmiðli.</value>
   </data>
 </root>

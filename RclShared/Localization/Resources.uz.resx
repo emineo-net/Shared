@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 kunlik shartnomadan voz kechish huquqi</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>39 EUR evaziga hozir sotib olish</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Toʻlov hali sozlanmagan.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Tahlil asosida tanlangan: seriallar, filmlar, rasmlar, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Bir martalik {0}. Obunasiz.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Hozir {0} evaziga sotib olish</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Mahalliy valyutadagi narx, soliqlar bilan.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Soliqlar bilan narx. Yevrohududdan tashqarida toʻlov sahifasi narxni mahalliy valyutada koʻrsatadi.</value>
   </data>
 </root>

@@ -2006,9 +2006,6 @@ value   : The object must be serialized into a byte array
 <data name="14-day right of withdrawal" xml:space="preserve">
 <value>14-дневное право на отказ</value>
 </data>
-<data name="Buy now for EUR 39" xml:space="preserve">
-<value>Купить сейчас за 39 евро</value>
-</data>
 <data name="Checkout is not configured yet." xml:space="preserve">
 <value>Оформление заказа еще не настроено.</value>
 </data>
@@ -6997,5 +6994,17 @@ value   : The object must be serialized into a byte array
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Выбрано по результатам анализа: сериалы, фильмы, изображения, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Единоразово {0}. Без подписки.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Купить сейчас за {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Цена в местной валюте, включая налоги.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Цена с учётом налогов. За пределами еврозоны страница оплаты показывает цену в местной валюте.</value>
   </data>
 </root>

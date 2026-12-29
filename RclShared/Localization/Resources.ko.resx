@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14일 청약 철회권</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>39유로에 지금 구매</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>결제 창이 아직 구성되지 않았습니다.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>분석에서 선택: 시리즈, 영화, 이미지, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>{0} 1회 결제. 구독 없음.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>지금 {0}에 구매</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>현지 통화 가격, 세금 포함.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>세금 포함 가격입니다. 유로존 밖에서는 결제 페이지에 현지 통화 가격이 표시됩니다.</value>
   </data>
 </root>

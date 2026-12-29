@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Dritt ta' rtirar ta' 14-il jum</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Ixtri issa għal EUR 39</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Il-checkout għadu mhux ikkonfigurat.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Magħżul mill-analiżi: serje, films, stampi, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>{0} darba biss. Mingħajr abbonament.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Ixtri issa għal {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Prezz fil-munita lokali, taxxi inklużi.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Prezz bit-taxxi inklużi. Barra ż-żona tal-euro, il-paġna tal-ħlas turi l-prezz fil-munita lokali.</value>
   </data>
 </root>

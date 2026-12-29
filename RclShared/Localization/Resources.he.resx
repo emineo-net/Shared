@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>זכות ביטול עסקה למשך 14 יום</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>קנייה עכשיו ב-39 אירו</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>התשלום עדיין לא הוגדר.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>נבחר לפי הניתוח: סדרות, סרטים, תמונות, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>{0} חד-פעמי. בלי מינוי.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>לקנות עכשיו ב-{0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>מחיר במטבע המקומי, כולל מסים.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>המחיר כולל מסים. מחוץ לגוש האירו, דף התשלום מציג את המחיר במטבע המקומי.</value>
   </data>
 </root>

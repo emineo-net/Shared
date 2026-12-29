@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Právo na odstúpenie od zmluvy do 14 dní</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Kúpiť teraz za 39 EUR</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Pokladňa ešte nie je nakonfigurovaná.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Vybrané podľa analýzy: seriály, filmy, obrázky, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Jednorazovo {0}. Bez predplatného.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Kúpiť teraz za {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Cena v miestnej mene vrátane daní.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Cena vrátane daní. Mimo eurozóny zobrazí platobná stránka cenu v miestnej mene.</value>
   </data>
 </root>

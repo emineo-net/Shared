@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 நாள் விலகல் உரிமை</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>EUR 39-க்கு இப்போது வாங்கு</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>கட்டணப் பக்கம் இன்னும் உள்ளமைக்கப்படவில்லை.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>பகுப்பாய்விலிருந்து தேர்ந்தெடுக்கப்பட்டது: தொடர்கள், திரைப்படங்கள், படங்கள், ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>ஒருமுறை மட்டும் {0}. சந்தா இல்லை.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>இப்போதே {0}க்கு வாங்கவும்</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>உள்ளூர் நாணயத்தில் விலை, வரிகள் உட்பட.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>விலை வரிகள் உட்பட. யூரோ மண்டலத்திற்கு வெளியே கட்டணப் பக்கம் விலையை உள்ளூர் நாணயத்தில் காட்டும்.</value>
   </data>
 </root>

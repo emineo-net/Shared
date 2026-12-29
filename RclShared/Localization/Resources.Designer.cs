@@ -1411,15 +1411,6 @@ namespace RclShared.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Buy now for EUR 39.
-        /// </summary>
-        public static string Buy_now_for_EUR_39 {
-            get {
-                return ResourceManager.GetString("Buy now for EUR 39", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to C# only. Your project needs a .sln or .slnx file in a parent folder..
         /// </summary>
         public static string C__only__Your_project_needs_a__sln_or__slnx_file_in_a_parent_folder_ {

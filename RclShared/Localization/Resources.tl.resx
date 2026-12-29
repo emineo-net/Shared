@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 na araw na karapatang mag-withdraw</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>Bilhin ngayon sa halagang EUR 39</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Hindi pa naka-configure ang checkout.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Pinili mula sa pagsusuri: series, pelikula, larawan, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Isang beses na bayad na {0}. Walang subscription.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Bilhin ngayon sa halagang {0}</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Presyo sa lokal na pera, kasama ang buwis.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Kasama ang buwis sa presyo. Sa labas ng eurozone, ipinapakita ng pahina ng bayad ang presyo sa lokal na pera.</value>
   </data>
 </root>

@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>14 दिनको फिर्ता अधिकार</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>EUR 39 मा अहिले किन्नुहोस्</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>चेकआउट अहिलेसम्म कन्फिगर गरिएको छैन।</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>विश्लेषणबाट छानिएको: शृङ्खला, चलचित्र, छवि, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>एकपटक {0}। सदस्यता छैन।</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>अहिले {0} मा किन्नुहोस्</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>स्थानीय मुद्रामा मूल्य, करसहित।</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>मूल्य करसहित। युरो क्षेत्रबाहिर भुक्तानी पृष्ठले मूल्य स्थानीय मुद्रामा देखाउँछ।</value>
   </data>
 </root>

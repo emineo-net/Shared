@@ -2017,9 +2017,6 @@
   <data name="14-day right of withdrawal" xml:space="preserve">
 		<value>Шарттан 14 күн ішінде бас тарту құқығы</value>
 	</data>
-  <data name="Buy now for EUR 39" xml:space="preserve">
-		<value>EUR 39 төлеп қазір сатып алу</value>
-	</data>
   <data name="Checkout is not configured yet." xml:space="preserve">
 		<value>Төлем беті әлі бапталмаған.</value>
 	</data>
@@ -7008,5 +7005,17 @@
   </data>
   <data name="Chosen from the analysis: series, movies, images, ..." xml:space="preserve">
     <value>Талдау бойынша таңдалған: хикаялар, фильмдер, суреттер, ...</value>
+  </data>
+  <data name="One-time {0}. No subscription." xml:space="preserve">
+    <value>Бір реттік {0}. Жазылымсыз.</value>
+  </data>
+  <data name="Buy now for {0}" xml:space="preserve">
+    <value>Қазір {0} бағасымен сатып алу</value>
+  </data>
+  <data name="Price in your local currency, including taxes." xml:space="preserve">
+    <value>Жергілікті валютадағы баға, салықтарды қоса алғанда.</value>
+  </data>
+  <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
+    <value>Баға салықтарды қоса алғанда. Еуроаймақтан тыс жерде төлем беті бағаны жергілікті валютада көрсетеді.</value>
   </data>
 </root>
