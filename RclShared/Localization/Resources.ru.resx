@@ -7007,4 +7007,13 @@ value   : The object must be serialized into a byte array
   <data name="Price including taxes. Outside the euro area, the checkout shows the price in your local currency." xml:space="preserve">
     <value>Цена с учётом налогов. За пределами еврозоны страница оплаты показывает цену в местной валюте.</value>
   </data>
+  <data name="Complete your payment" xml:space="preserve">
+    <value>Завершите оплату</value>
+  </data>
+  <data name="The secure Paddle checkout opens in a moment. If it does not open, please reload the page." xml:space="preserve">
+    <value>Защищённая страница оплаты Paddle сейчас откроется. Если она не открылась, перезагрузите страницу.</value>
+  </data>
+  <data name="This page opens payment links from Paddle. To buy an app, please go to the pricing page." xml:space="preserve">
+    <value>Эта страница открывает ссылки на оплату от Paddle. Чтобы купить приложение, перейдите на страницу 'Цены'.</value>
+  </data>
 </root>
