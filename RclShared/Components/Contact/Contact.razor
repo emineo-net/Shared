@@ -16,7 +16,7 @@
         {
             <div class="alert alert-success" role="status">
                 <i class="bi bi-check-circle"></i>
-                @Loc["Thank you! Your message has been sent."]
+                @(notice ?? Loc["Thank you! Your message has been sent."].Value)
             </div>
         }
         else
@@ -82,6 +82,7 @@
     private bool busy;
     private bool sent;
     private string? error;
+    private string? notice;
 
     private async Task SubmitAsync()
     {
@@ -107,7 +108,10 @@
         {
             var result = await ContactService.SendAsync(model);
             if (result.Success)
+            {
+                notice = result.Notice;
                 sent = true;
+            }
             else
                 error = result.ErrorMessage ?? Loc["The message could not be sent."].Value;
         }

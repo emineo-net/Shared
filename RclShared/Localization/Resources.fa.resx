@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>دربارهٔ این ویدیو چیزی دانسته نیست که جستجو بتواند استفاده کند. نام فایل به‌تنهایی جستجو نمی‌شود.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>شرح یا کلیدواژه‌ای در فایل نیست. نام فایل به‌تنهایی جستجو نمی‌شود.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>تلاش دوباره با مصرف حافظهٔ کمتر نیز ناموفق بود: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>برای ساخت کلید، MediaLoom مدرک خرید شما از Microsoft Store را به سرور ما می‌فرستد. سرور آن را نزد Microsoft بررسی می‌کند و شمارهٔ خرید را همراه کلید ذخیره می‌کند. نام، نشانی ایمیل، عکس‌ها و ویدیوهای شما فرستاده نمی‌شوند. ادامه می‌دهید؟</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>برنامه ایمیل شما فقط ابتدای پیام را نشان می‌دهد. متن کامل در کلیپ‌بورد است، لطفاً آن را در ایمیل جای‌گذاری کنید.</value>
   </data>
 </root>

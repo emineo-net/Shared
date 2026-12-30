@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Er is niets over deze video bekend dat voor een zoekopdracht bruikbaar is. Op alleen de bestandsnaam wordt niet gezocht.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Geen bijschrift of trefwoorden in het bestand. Op alleen de bestandsnaam wordt niet gezocht.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>De nieuwe poging met minder geheugengebruik is ook mislukt: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Om de sleutel te maken, stuurt MediaLoom een bewijs van je aankoop uit de Microsoft Store naar onze server. De server controleert dit bij Microsoft en slaat het aankoopnummer samen met de sleutel op. Je naam, e-mailadres, foto's en video's worden niet verstuurd. Doorgaan?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Je e-mailapp toont alleen het begin van het bericht. De volledige tekst staat op het klembord, plak deze in de e-mail.</value>
   </data>
 </root>

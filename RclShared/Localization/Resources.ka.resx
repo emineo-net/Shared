@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>ამ ვიდეოზე ძებნისთვის გამოსადეგი არაფერია ცნობილი. მხოლოდ ფაილის სახელით ძებნა არ ხდება.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>ფაილში წარწერა ან საკვანძო სიტყვები არ არის. მხოლოდ ფაილის სახელით ძებნა არ ხდება.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>მეხსიერების შემცირებული გამოყენებით ხელახალი ცდაც ვერ მოხერხდა: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>გასაღების შესაქმნელად MediaLoom ჩვენს სერვერს უგზავნის Microsoft Store-ში თქვენი შენაძენის დადასტურებას. სერვერი მას Microsoft-თან ამოწმებს და შენაძენის ნომერს გასაღებთან ერთად ინახავს. თქვენი სახელი, ელფოსტის მისამართი, ფოტოები და ვიდეოები არ იგზავნება. გავაგრძელოთ?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>თქვენი ელფოსტის აპი შეტყობინების მხოლოდ დასაწყისს აჩვენებს. სრული ტექსტი გაცვლის ბუფერშია, გთხოვთ, ჩასვათ ის წერილში.</value>
   </data>
 </root>

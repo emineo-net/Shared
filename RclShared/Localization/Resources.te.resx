@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>శోధనకు ఉపయోగపడే సమాచారం ఏదీ ఈ వీడియో గురించి తెలియదు. కేవలం ఫైల్ పేరుతో శోధన జరగదు.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>ఫైల్‌లో క్యాప్షన్ లేదా కీలకపదాలు లేవు. కేవలం ఫైల్ పేరుతో శోధన జరగదు.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>తక్కువ మెమరీ వినియోగంతో మళ్లీ ప్రయత్నించడం కూడా విఫలమైంది: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>కీని సృష్టించడానికి, MediaLoom మీ Microsoft Store కొనుగోలుకు సంబంధించిన రుజువును మా సర్వర్‌కు పంపుతుంది. సర్వర్ దాన్ని Microsoft వద్ద తనిఖీ చేసి, కొనుగోలు సంఖ్యను కీతో పాటు నిల్వ చేస్తుంది. మీ పేరు, ఈమెయిల్ చిరునామా, ఫోటోలు, వీడియోలు పంపబడవు. కొనసాగించాలా?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>మీ ఇమెయిల్ యాప్ సందేశం ప్రారంభాన్ని మాత్రమే చూపిస్తుంది. పూర్తి వచనం క్లిప్‌బోర్డ్‌లో ఉంది, దయచేసి దాన్ని ఇమెయిల్‌లో అతికించండి.</value>
   </data>
 </root>

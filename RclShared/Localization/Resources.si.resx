@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>සෙවුමකට භාවිත කළ හැකි කිසිවක් මෙම වීඩියෝව ගැන නොදනී. ගොනු නාමය පමණක් සොයනු නොලැබේ.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>ගොනුවේ රූප විස්තරයක් හෝ මූල පද නැත. ගොනු නාමය පමණක් සොයනු නොලැබේ.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>අඩු මතක භාවිතය සමඟ නැවත උත්සාහයද අසාර්ථක විය: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>යතුර සෑදීමට, MediaLoom ඔබේ Microsoft Store මිලදී ගැනීමේ සාක්ෂියක් අපගේ සේවාදායකයට යවයි. සේවාදායකය එය Microsoft සමඟ පරීක්ෂා කර මිලදී ගැනීමේ අංකය යතුර සමඟ ගබඩා කරයි. ඔබේ නම, විද්‍යුත් තැපැල් ලිපිනය, ඡායාරූප සහ වීඩියෝ යවන්නේ නැත. ඉදිරියට යන්නද?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>ඔබේ ඊමේල් යෙදුම පෙන්වන්නේ පණිවිඩයේ මුල් කොටස පමණි. සම්පූර්ණ පෙළ පසුරු පුවරුවේ ඇත, කරුණාකර එය ඊමේල් පණිවිඩයට අලවන්න.</value>
   </data>
 </root>

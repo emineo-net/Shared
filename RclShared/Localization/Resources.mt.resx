@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Ma jinsab xejn magħruf dwar dan il-vidjow li tiftix jista' juża. L-isem tal-fajl waħdu ma jiġix imfittex.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>M'hemm l-ebda didaskalija jew kliem ewlieni fil-fajl. L-isem tal-fajl waħdu ma jiġix imfittex.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>It-tentattiv mill-ġdid b'użu mnaqqas tal-memorja falla wkoll: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Biex joħloq iċ-ċavetta, MediaLoom jibgħat prova tax-xirja tiegħek mill-Microsoft Store lis-server tagħna. Is-server jiċċekkjaha ma' Microsoft u jaħżen in-numru tax-xirja maċ-ċavetta. Ismek, l-indirizz tal-email, ir-ritratti u l-vidjows tiegħek ma jintbagħtux. Tkompli?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>L-app tal-email turi biss il-bidu tal-messaġġ. It-test sħiħ jinsab fil-clipboard, jekk jogħġbok waħħlu fl-email.</value>
   </data>
 </root>

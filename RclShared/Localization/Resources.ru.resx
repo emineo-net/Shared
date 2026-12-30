@@ -3896,9 +3896,6 @@ value   : The object must be serialized into a byte array
 <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 <value>Об этом видео ничего не известно, что могло бы использовать поиск. Имя файла само по себе не ищется.</value>
 </data>
-<data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-<value>В файле нет подписи или ключевых слов. Имя файла само по себе не ищется.</value>
-</data>
 <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 <value>Повторная попытка с уменьшенным использованием памяти также не удалась: {0}</value>
 </data>
@@ -7114,5 +7111,8 @@ value   : The object must be serialized into a byte array
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Чтобы создать ключ, MediaLoom отправляет на наш сервер подтверждение вашей покупки в Microsoft Store. Сервер проверяет его у Microsoft и сохраняет номер покупки вместе с ключом. Ваше имя, адрес электронной почты, фото и видео не отправляются. Продолжить?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Почтовое приложение показывает только начало сообщения. Полный текст находится в буфере обмена, вставьте его в письмо.</value>
   </data>
 </root>

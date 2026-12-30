@@ -3910,9 +3910,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Ez da ezer ezagutzen bideo honi buruz bilaketa batek erabil dezakeenik. Fitxategi-izena bakarrik ez da bilatzen.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Ez dago epigraferik edo gako-hitzik fitxategian. Fitxategi-izena bakarrik ez da bilatzen.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Memoria-erabilera murriztuarekin egindako saiakerak ere huts egin du: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Gakoa sortzeko, MediaLoom-ek Microsoft Store-ko zure erosketaren egiaztagiri bat bidaltzen du gure zerbitzarira. Zerbitzariak Microsoftekin egiaztatzen du, eta erosketa-zenbakia gakoarekin batera gordetzen du. Zure izena, helbide elektronikoa, argazkiak eta bideoak ez dira bidaltzen. Jarraitu?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Zure posta-aplikazioak mezuaren hasiera bakarrik erakusten du. Testu osoa arbelean dago, itsatsi mezu elektronikoan.</value>
   </data>
 </root>

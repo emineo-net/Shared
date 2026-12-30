@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Այս տեսանյութի մասին ոչինչ հայտնի չէ, որ որոնումը կարող է օգտագործել: Միայն ֆայլի անունը չի որոնվում:</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Ֆայլում նկարագրություն կամ բանալի բառեր չկան: Միայն ֆայլի անունը չի որոնվում:</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Նվազեցված հիշողության օգտագործմամբ կրկին փորձը նույնպես ձախողվեց. {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Բանալին ստեղծելու համար MediaLoom-ը մեր սերվերին է ուղարկում Microsoft Store-ում կատարված ձեր գնման ապացույցը: Սերվերը ստուգում է այն Microsoft-ում և պահում գնման համարը բանալու հետ միասին: Ձեր անունը, էլ. փոստի հասցեն, լուսանկարներն ու տեսանյութերը չեն ուղարկվում: Շարունակե՞լ:</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Ձեր էլ. փոստի հավելվածը ցույց է տալիս միայն հաղորդագրության սկիզբը: Ամբողջ տեքստը սեղմատախտակում է, խնդրում ենք տեղադրել այն նամակում:</value>
   </data>
 </root>

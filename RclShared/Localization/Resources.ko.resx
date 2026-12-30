@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>이 동영상에 대해 검색에 쓸 만한 정보가 없습니다. 파일 이름만으로는 검색하지 않습니다.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>파일에 캡션이나 키워드가 없습니다. 파일 이름만으로는 검색하지 않습니다.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>메모리 사용을 줄여 다시 시도했지만 실패했습니다: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>키를 만들기 위해 MediaLoom은 Microsoft Store 구매 증명을 당사 서버로 보냅니다. 서버는 이를 Microsoft에 확인하고 구매 번호를 키와 함께 저장합니다. 이름, 이메일 주소, 사진, 동영상은 전송되지 않습니다. 계속할까요?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>이메일 앱에는 메시지의 앞부분만 표시됩니다. 전체 텍스트는 클립보드에 있으니 이메일에 붙여넣어 주세요.</value>
   </data>
 </root>

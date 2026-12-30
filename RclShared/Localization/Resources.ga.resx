@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Níl aon eolas ar an bhfíseán seo a d'fhéadfadh cuardach a úsáid. Ní chuardaítear ainm an chomhaid leis féin.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Níl ceannteideal ná eochairfhocail sa chomhad. Ní chuardaítear ainm an chomhaid leis féin.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Theip ar an athiarracht le húsáid laghdaithe cuimhne freisin: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Chun an eochair a chruthú, seolann MediaLoom cruthúnas ar do cheannach ón Microsoft Store chuig ár bhfreastalaí. Seiceálann an freastalaí é le Microsoft agus stórálann sé uimhir an cheannaigh leis an eochair. Ní sheoltar d'ainm, do sheoladh ríomhphoist, do ghrianghraif ná d'fhíseáin. Ar aghaidh?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Ní thaispeánann d'aip ríomhphoist ach tús na teachtaireachta. Tá an téacs iomlán ar an ngearrthaisce, greamaigh sa ríomhphost é le do thoil.</value>
   </data>
 </root>

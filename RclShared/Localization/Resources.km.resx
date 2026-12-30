@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>មិនមានអ្វីដឹងអំពីវីដេអូនេះដែលការស្វែងរកអាចប្រើបានទេ។ ឈ្មោះឯកសារតែមួយមុខមិនត្រូវបានស្វែងរកទេ។</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>ឯកសារគ្មានអក្សរពណ៌នា ឬពាក្យគន្លឹះ។ ឈ្មោះឯកសារតែមួយមុខមិនត្រូវបានស្វែងរកទេ។</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>ការព្យាយាមម្ដងទៀតដោយប្រើអង្គចងចាំតិចជាងក៏បរាជ័យដែរ: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>ដើម្បីបង្កើតសោ MediaLoom ផ្ញើភស្តុតាងនៃការទិញរបស់អ្នកពី Microsoft Store ទៅម៉ាស៊ីនមេរបស់យើង។ ម៉ាស៊ីនមេពិនិត្យវាជាមួយ Microsoft ហើយរក្សាទុកលេខការទិញជាមួយសោ។ ឈ្មោះ អាសយដ្ឋានអ៊ីមែល រូបថត និងវីដេអូរបស់អ្នកមិនត្រូវបានផ្ញើទេ។ បន្តទេ?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>កម្មវិធីអ៊ីមែលរបស់អ្នកបង្ហាញតែផ្នែកដើមនៃសារប៉ុណ្ណោះ។ អត្ថបទពេញលេញនៅលើក្ដារតម្បៀតខ្ទាស់ សូមបិទភ្ជាប់វាទៅក្នុងអ៊ីមែល។</value>
   </data>
 </root>

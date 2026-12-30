@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>या व्हिडिओबद्दल शोधात वापरता येईल असे काहीही माहीत नाही. फक्त फाइलचे नाव शोधले जात नाही.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>फाइलमध्ये मथळा किंवा कीवर्ड नाहीत. फक्त फाइलचे नाव शोधले जात नाही.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>कमी मेमरी वापरून केलेला पुन्हा प्रयत्नही अयशस्वी झाला: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>की तयार करण्यासाठी MediaLoom तुमच्या Microsoft Store खरेदीचा पुरावा आमच्या सर्व्हरला पाठवते. सर्व्हर तो Microsoft कडे तपासतो आणि खरेदी क्रमांक की सोबत साठवतो. तुमचे नाव, ईमेल पत्ता, फोटो आणि व्हिडिओ पाठवले जात नाहीत. पुढे जायचे?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>तुमचे ईमेल अ‍ॅप संदेशाची फक्त सुरुवात दाखवते. पूर्ण मजकूर क्लिपबोर्डवर आहे, कृपया तो ईमेलमध्ये पेस्ट करा.</value>
   </data>
 </root>

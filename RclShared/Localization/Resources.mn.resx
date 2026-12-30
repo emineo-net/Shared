@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Энэ видеоны талаар хайлтад ашиглах зүйл мэдэгдэхгүй байна. Зөвхөн файлын нэрээр хайхгүй.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Файлд тайлбар, түлхүүр үг алга. Зөвхөн файлын нэрээр хайхгүй.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Санах ойн хэрэглээг багасгасан дахин оролдлого ч амжилтгүй: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Түлхүүр үүсгэхийн тулд MediaLoom таны Microsoft Store дахь худалдан авалтын баталгааг манай сервер рүү илгээнэ. Сервер үүнийг Microsoft-оор шалгаж, худалдан авалтын дугаарыг түлхүүртэй хамт хадгална. Таны нэр, имэйл хаяг, зураг, видеог илгээхгүй. Үргэлжлүүлэх үү?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Таны имэйл апп мессежийн зөвхөн эхлэлийг харуулж байна. Бүтэн текст түр санах ойд байгаа тул имэйлдээ буулгана уу.</value>
   </data>
 </root>

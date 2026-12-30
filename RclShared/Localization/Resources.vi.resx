@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>Chưa biết gì về video này để có thể tìm kiếm. Không tìm kiếm chỉ bằng tên tệp.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>Tệp không có chú thích hay từ khóa. Không tìm kiếm chỉ bằng tên tệp.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Lần thử lại với mức dùng bộ nhớ thấp hơn cũng thất bại: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Để tạo khóa, MediaLoom gửi bằng chứng mua hàng của bạn từ Microsoft Store đến máy chủ của chúng tôi. Máy chủ kiểm tra bằng chứng đó với Microsoft và lưu mã giao dịch mua cùng với khóa. Tên, địa chỉ email, ảnh và video của bạn không được gửi. Tiếp tục?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Ứng dụng email của bạn chỉ hiển thị phần đầu của tin nhắn. Toàn bộ văn bản đang ở bảng nhớ tạm, vui lòng dán vào email.</value>
   </data>
 </root>

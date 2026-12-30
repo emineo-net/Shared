@@ -1,6 +1,7 @@
 ﻿namespace RclShared.Services;
 
-public sealed record ContactResult(bool Success, string? ErrorMessage = null);
+/// <param name="Notice">Shown after success instead of the usual thank you, already translated.</param>
+public sealed record ContactResult(bool Success, string? ErrorMessage = null, string? Notice = null);
 
 public interface IContactFormService
 {

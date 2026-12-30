@@ -3907,9 +3907,6 @@
   <data name="Nothing is known about this video that a search could use. The file name alone is not searched." xml:space="preserve">
 		<value>O ovom videozapisu nije poznato ništa što bi pretraživanje moglo iskoristiti. Sam naziv datoteke se ne pretražuje.</value>
 	</data>
-  <data name="No caption or keywords in the file. The file name alone is not searched." xml:space="preserve">
-		<value>U datoteci nema natpisa ni ključnih riječi. Sam naziv datoteke se ne pretražuje.</value>
-	</data>
   <data name="The retry with reduced memory use failed as well: {0}" xml:space="preserve">
 		<value>Nije uspio ni ponovni pokušaj sa smanjenom potrošnjom memorije: {0}</value>
 	</data>
@@ -7125,5 +7122,8 @@
   </data>
   <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
     <value>Kako bi izradio ključ, MediaLoom našem poslužitelju šalje dokaz o vašoj kupnji iz trgovine Microsoft Store. Poslužitelj ga provjerava kod Microsofta i sprema broj kupnje zajedno s ključem. Vaše ime, adresa e-pošte, fotografije i videozapisi ne šalju se. Nastaviti?</value>
+  </data>
+  <data name="Your email app shows only the start of the message. The full text is on the clipboard, please paste it into the email." xml:space="preserve">
+    <value>Aplikacija za e-poštu prikazuje samo početak poruke. Cijeli tekst je u međuspremniku, zalijepite ga u e-poruku.</value>
   </data>
 </root>
