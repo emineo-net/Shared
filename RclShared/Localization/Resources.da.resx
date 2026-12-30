@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>Dine fotos og videoer analyseres på din pc, uden en cloudkonto.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>Brug den medfølgende llama-server</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>Videoværktøjer: FFmpeg (ffmpeg.org), LGPL 3.0. AI-motor: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom leder efter ansigter i dine fotos og videoer og grupperer dem, der ligner hinanden, så du kan finde en person igen. Det sker kun på denne pc, og ansigtsdata uploades aldrig.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>Du navngiver en person én gang. Derefter foreslår appen navne eller tildeler dem, når den er sikker. Det kan du fortryde.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>Brug ansigtsgenkendelse</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>Du kan altid ændre det i indstillingerne under 'Ansigter og personer'.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Engangsbetaling i Microsoft Store</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>Køb den fulde version</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft håndterer betalingen. Den fulde version hører til din Microsoft-konto og virker også på dine andre pc'er.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>Allerede købt? Gendan køb</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>Tak! Den fulde version er låst op.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store kan ikke nås eller tilbyder ikke den fulde version lige nu. Prøv igen senere.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>Købet lykkedes ikke. Intet blev låst op. Prøv igen senere.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>Købet er gendannet. Den fulde version er låst op.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Der blev ikke fundet noget køb for den Microsoft-konto, der er logget på i Store.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>Rapportér AI-indhold</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>Hvad er forkert eller upassende?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>Tekst fra AI-modellen:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>Leder efter ansigter i fotos og videoer og grupperer dem, der ligner hinanden, kun på denne pc. Når funktionen er slået fra, gennemsøges nye filer ikke for ansigter. Ansigter og navne, der allerede er fundet, bliver i biblioteket.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Købt i Microsoft Store. Den fulde version hører til din Microsoft-konto og virker også på dine andre pc'er.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>Beskrivelser, titler og navne foreslået af AI kan være forkerte. Rapportér upassende indhold.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>Ansigtsgenkendelse er slået fra i indstillingerne.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>Analyseret: indholdssøgningen er klar</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Nøgle til Android-appen</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>Dit køb låser også MediaLoom-appen til Android op. Hent din licensnøgle her, og indtast den dér i feltet 'License key'. Du får altid den samme nøgle.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>Hent nøglen</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>Licensnøgle</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>Kopiér nøglen</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>Nøglen er kun til dig. Giv den ikke videre.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft viser endnu ikke dit køb. Prøv igen om et par minutter.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>Vores server kan ikke nås. Kontrollér din internetforbindelse.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>Nøglen kunne ikke oprettes lige nu. Prøv igen senere.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>Nøglen er kopieret.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>Nøglen kunne ikke kopieres.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>For at oprette nøglen sender MediaLoom et bevis for dit køb fra Microsoft Store til vores server. Serveren kontrollerer det hos Microsoft og gemmer købsnummeret sammen med nøglen. Dit navn, din e-mailadresse, dine fotos og videoer sendes ikke. Vil du fortsætte?</value>
+  </data>
 </root>

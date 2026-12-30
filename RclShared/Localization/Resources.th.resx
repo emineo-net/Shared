@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>ภาพถ่ายและวิดีโอของคุณได้รับการวิเคราะห์บนพีซีของคุณ โดยไม่ต้องมีบัญชีคลาวด์</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>ใช้ llama-server ที่มาพร้อมแอป</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>เครื่องมือวิดีโอ: FFmpeg (ffmpeg.org), LGPL 3.0 เอนจิน AI: llama.cpp (MIT)</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom ค้นหาใบหน้าในภาพถ่ายและวิดีโอของคุณและจัดกลุ่มใบหน้าที่คล้ายกัน เพื่อให้คุณค้นหาบุคคลได้อีกครั้ง ทั้งหมดนี้เกิดขึ้นบนพีซีเครื่องนี้เท่านั้น ข้อมูลใบหน้าจะไม่ถูกอัปโหลด</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>คุณตั้งชื่อบุคคลเพียงครั้งเดียว หลังจากนั้นแอปจะแนะนำชื่อ หรือกำหนดให้เมื่อแน่ใจ คุณเลิกทำได้</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>ใช้การจดจำใบหน้า</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>คุณเปลี่ยนตัวเลือกนี้ได้ทุกเมื่อในการตั้งค่า ภายใต้ 'ใบหน้าและบุคคล'</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>ชำระเงินครั้งเดียวใน Microsoft Store</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>ซื้อเวอร์ชันเต็ม</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft เป็นผู้ดำเนินการชำระเงิน เวอร์ชันเต็มผูกกับบัญชี Microsoft ของคุณ และใช้งานบนพีซีเครื่องอื่นของคุณได้ด้วย</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>ซื้อแล้วใช่ไหม กู้คืนการซื้อ</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>ขอบคุณ! ปลดล็อกเวอร์ชันเต็มแล้ว</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>เข้าถึง Microsoft Store ไม่ได้ หรือขณะนี้ไม่มีเวอร์ชันเต็มให้บริการ โปรดลองอีกครั้งในภายหลัง</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>การซื้อไม่สำเร็จ ไม่มีการปลดล็อกใดๆ โปรดลองอีกครั้งในภายหลัง</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>กู้คืนการซื้อแล้ว ปลดล็อกเวอร์ชันเต็มแล้ว</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>ไม่พบการซื้อสำหรับบัญชี Microsoft ที่ลงชื่อเข้าใช้ใน Store</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>รายงานเนื้อหา AI</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>มีอะไรผิดหรือไม่เหมาะสม</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>ข้อความจากโมเดล AI:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>ค้นหาใบหน้าในภาพถ่ายและวิดีโอและจัดกลุ่มใบหน้าที่คล้ายกัน บนพีซีเครื่องนี้เท่านั้น เมื่อปิดอยู่ จะไม่ค้นหาใบหน้าในไฟล์ใหม่ ใบหน้าและชื่อที่พบแล้วจะยังคงอยู่ในคลัง</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>ซื้อใน Microsoft Store แล้ว เวอร์ชันเต็มผูกกับบัญชี Microsoft ของคุณ และใช้งานบนพีซีเครื่องอื่นของคุณได้ด้วย</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>คำอธิบาย ชื่อเรื่อง และชื่อที่ AI แนะนำอาจไม่ถูกต้อง โปรดรายงานเนื้อหาที่ไม่เหมาะสม</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>การจดจำใบหน้าถูกปิดในการตั้งค่า</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>วิเคราะห์แล้ว: การค้นหาเนื้อหาพร้อมใช้งาน</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>คีย์สำหรับแอป Android</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>การซื้อของคุณยังปลดล็อกแอป MediaLoom สำหรับ Android ด้วย รับคีย์ไลเซนส์ของคุณที่นี่ แล้วป้อนในช่อง 'License key' ในแอปนั้น คุณจะได้รับคีย์เดิมเสมอ</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>รับคีย์</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>คีย์ไลเซนส์</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>คัดลอกคีย์</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>คีย์นี้มีไว้สำหรับคุณเท่านั้น โปรดอย่าส่งต่อให้ผู้อื่น</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft ยังไม่แสดงการซื้อของคุณ โปรดลองอีกครั้งในอีกไม่กี่นาที</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>เข้าถึงเซิร์ฟเวอร์ของเราไม่ได้ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>สร้างคีย์ไม่ได้ในขณะนี้ โปรดลองอีกครั้งในภายหลัง</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>คัดลอกคีย์แล้ว</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>คัดลอกคีย์ไม่ได้</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>ในการสร้างคีย์ MediaLoom จะส่งหลักฐานการซื้อของคุณจาก Microsoft Store ไปยังเซิร์ฟเวอร์ของเรา เซิร์ฟเวอร์จะตรวจสอบกับ Microsoft และจัดเก็บหมายเลขการซื้อไว้กับคีย์ ชื่อ ที่อยู่อีเมล ภาพถ่าย และวิดีโอของคุณจะไม่ถูกส่ง ดำเนินการต่อหรือไม่</value>
+  </data>
 </root>

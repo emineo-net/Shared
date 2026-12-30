@@ -28,13 +28,17 @@ public static class LlamaBuildSelector
     /// </summary>
     public const int MinVramGbForGpu = 4;
 
-    public static LlamaBuildChoice Select(HardwareInfo hw)
+    /// <param name="cudaAvailable">
+    ///     False when the app has no CUDA build to offer (Microsoft Store package: only CPU and Vulkan are inside); NVIDIA
+    ///     cards then use Vulkan.
+    /// </param>
+    public static LlamaBuildChoice Select(HardwareInfo hw, bool cudaAvailable = true)
     {
         ArgumentNullException.ThrowIfNull(hw);
 
         var cudaVersion = LlmDownloads.LlamaCudaVersion;
         var nvidia = hw.Gpus.Where(g => g.Vendor == GpuVendor.Nvidia).OrderByDescending(g => g.VramBytes).FirstOrDefault();
-        if (nvidia is not null && nvidia.VramBytes >= MinVramGbForGpu * Gb && hw.Runtimes.CudaDriverVersion is { } driver &&
+        if (cudaAvailable && nvidia is not null && nvidia.VramBytes >= MinVramGbForGpu * Gb && hw.Runtimes.CudaDriverVersion is { } driver &&
             driver >= cudaVersion)
         {
             return new LlamaBuildChoice(LlamaBuildKind.Cuda, LlmText.Of("CUDA build for {0}.", nvidia.Name));
@@ -47,7 +51,7 @@ public static class LlamaBuildSelector
 
         if (gpu is not null && gpu.VramBytes >= MinVramGbForGpu * Gb && hw.Runtimes.HasVulkan)
         {
-            return gpu.Vendor == GpuVendor.Nvidia
+            return cudaAvailable && gpu.Vendor == GpuVendor.Nvidia
                 ? new LlamaBuildChoice(LlamaBuildKind.Vulkan,
                     LlmText.Of("Vulkan build for {0}: CUDA driver missing or older than {1}.", gpu.Name, cudaVersion.ToString()))
                 : new LlamaBuildChoice(LlamaBuildKind.Vulkan, LlmText.Of("Vulkan build for {0}.", gpu.Name));

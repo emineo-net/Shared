@@ -60,14 +60,15 @@ public static class LlmTierAdvisor
     /// <summary>Model (3.0 GB), image projector (0.4 GB) and llama-server (up to 0.8 GB with CUDA).</summary>
     public const int LocalMinDiskGb = 5;
 
-    public static LlmTierAssessment Evaluate(HardwareInfo hw)
+    /// <param name="cudaAvailable">See <see cref="LlamaBuildSelector.Select" />.</param>
+    public static LlmTierAssessment Evaluate(HardwareInfo hw, bool cudaAvailable = true)
     {
         ArgumentNullException.ThrowIfNull(hw);
 
         var strata = EvaluateStrata(hw);
         var local = EvaluateLocal(hw);
         var recommended = strata.Fits ? LlmTier.Strata : local.Fits ? LlmTier.Local : LlmTier.Api;
-        return new LlmTierAssessment(strata, local, recommended, LlamaBuildSelector.Select(hw));
+        return new LlmTierAssessment(strata, local, recommended, LlamaBuildSelector.Select(hw, cudaAvailable));
     }
 
     /// <summary>

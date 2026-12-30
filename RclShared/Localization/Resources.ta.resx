@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>உங்கள் புகைப்படங்களும் வீடியோக்களும் உங்கள் கணினியிலேயே பகுப்பாய்வு செய்யப்படுகின்றன, கிளவுட் கணக்கு இல்லாமல்.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>உள்ளமைந்த llama-server-ஐப் பயன்படுத்து</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>வீடியோக் கருவிகள்: FFmpeg (ffmpeg.org), LGPL 3.0. AI இயந்திரம்: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom உங்கள் புகைப்படங்களிலும் வீடியோக்களிலும் முகங்களைத் தேடி, ஒத்த முகங்களைக் குழுவாக்குகிறது; இதனால் ஒரு நபரை மீண்டும் கண்டறியலாம். இது இந்தக் கணினியில் மட்டுமே நடக்கிறது, முகத் தரவு ஒருபோதும் பதிவேற்றப்படாது.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>ஒரு நபருக்கு ஒருமுறை பெயரிடுகிறீர்கள். அதன் பிறகு செயலி பெயர்களைப் பரிந்துரைக்கும், அல்லது உறுதியாக இருக்கும்போது தானே ஒதுக்கும்; இதை நீங்கள் செயல்தவிர்க்கலாம்.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>முக அங்கீகாரத்தைப் பயன்படுத்து</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>இதை எப்போது வேண்டுமானாலும் அமைப்புகளில் 'முகங்களும் நபர்களும்' என்பதன் கீழ் மாற்றலாம்.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Microsoft Store-இல் ஒருமுறை கட்டணம்</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>முழுப் பதிப்பை வாங்கு</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>கட்டணத்தை Microsoft கையாளுகிறது. முழுப் பதிப்பு உங்கள் Microsoft கணக்குடன் இணைக்கப்பட்டுள்ளது, உங்கள் பிற கணினிகளிலும் இயங்கும்.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>ஏற்கனவே வாங்கிவிட்டீர்களா? வாங்கியதை மீட்டெடு</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>நன்றி! முழுப் பதிப்பு திறக்கப்பட்டது.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store-ஐ அணுக முடியவில்லை அல்லது அது இப்போது முழுப் பதிப்பை வழங்கவில்லை. பின்னர் மீண்டும் முயற்சி செய்யவும்.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>வாங்குதல் வெற்றியடையவில்லை. எதுவும் திறக்கப்படவில்லை. பின்னர் மீண்டும் முயற்சி செய்யவும்.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>வாங்கியது மீட்டெடுக்கப்பட்டது. முழுப் பதிப்பு திறக்கப்பட்டது.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Store-இல் உள்நுழைந்துள்ள Microsoft கணக்கிற்கு எந்த வாங்குதலும் கிடைக்கவில்லை.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI உள்ளடக்கத்தைப் புகாரளி</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>எது தவறானது அல்லது பொருத்தமற்றது?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI மாதிரியின் உரை:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>புகைப்படங்களிலும் வீடியோக்களிலும் முகங்களைத் தேடி, ஒத்த முகங்களைக் குழுவாக்குகிறது, இந்தக் கணினியில் மட்டும். இது முடக்கப்பட்டிருக்கும்போது புதிய கோப்புகளில் முகங்கள் தேடப்படாது; இதுவரை கண்டறியப்பட்ட முகங்களும் பெயர்களும் நூலகத்தில் இருக்கும்.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store-இல் வாங்கப்பட்டது. முழுப் பதிப்பு உங்கள் Microsoft கணக்குடன் இணைக்கப்பட்டுள்ளது, உங்கள் பிற கணினிகளிலும் இயங்கும்.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI பரிந்துரைக்கும் விளக்கங்கள், தலைப்புகள் மற்றும் பெயர்கள் தவறாக இருக்கலாம். பொருத்தமற்ற உள்ளடக்கத்தைப் புகாரளிக்கவும்.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>முக அங்கீகாரம் அமைப்புகளில் முடக்கப்பட்டுள்ளது.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>பகுப்பாய்வு செய்யப்பட்டது: உள்ளடக்கத் தேடல் தயார்</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android செயலிக்கான விசை</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>நீங்கள் வாங்கியது Android-க்கான MediaLoom செயலியையும் திறக்கும். உங்கள் உரிம விசையை இங்கே பெற்று, அங்கே 'License key' புலத்தில் உள்ளிடவும். எப்போதும் அதே விசையைப் பெறுவீர்கள்.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>விசையைப் பெறு</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>உரிம விசை</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>விசையை நகலெடு</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>இந்த விசை உங்களுக்கு மட்டுமே உரியது. பிறருக்குக் கொடுக்க வேண்டாம்.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>நீங்கள் வாங்கியதை Microsoft இன்னும் காட்டவில்லை. சில நிமிடங்களில் மீண்டும் முயற்சி செய்யவும்.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>எங்கள் சேவையகத்தை அணுக முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>விசையை இப்போது உருவாக்க முடியவில்லை. பின்னர் மீண்டும் முயற்சி செய்யவும்.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>விசை நகலெடுக்கப்பட்டது.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>விசையை நகலெடுக்க முடியவில்லை.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>விசையை உருவாக்க, நீங்கள் Microsoft Store-இல் வாங்கியதற்கான சான்றை MediaLoom எங்கள் சேவையகத்திற்கு அனுப்புகிறது. சேவையகம் அதை Microsoft-இடம் சரிபார்த்து, வாங்குதல் எண்ணை விசையுடன் சேமிக்கிறது. உங்கள் பெயர், மின்னஞ்சல் முகவரி, புகைப்படங்கள் மற்றும் வீடியோக்கள் அனுப்பப்படாது. தொடரவா?</value>
+  </data>
 </root>

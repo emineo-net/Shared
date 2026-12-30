@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>आपकी फ़ोटो और वीडियो का विश्लेषण आपके PC पर होता है, बिना क्लाउड खाते के।</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>शामिल llama-server का उपयोग करें</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>वीडियो टूल: FFmpeg (ffmpeg.org), LGPL 3.0. AI इंजन: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom आपकी फ़ोटो और वीडियो में चेहरे खोजता है और मिलते-जुलते चेहरों के समूह बनाता है, ताकि आप किसी व्यक्ति को फिर से ढूँढ सकें। यह केवल इसी PC पर होता है, चेहरों का डेटा कभी अपलोड नहीं किया जाता।</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>आप किसी व्यक्ति को एक बार नाम देते हैं। उसके बाद ऐप नाम सुझाता है, या पक्का होने पर उन्हें असाइन कर देता है; आप इसे पूर्ववत कर सकते हैं।</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>चेहरे की पहचान का उपयोग करें</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>आप इसे कभी भी सेटिंग में 'चेहरे और व्यक्ति' के अंतर्गत बदल सकते हैं।</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Microsoft Store में एकमुश्त भुगतान</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>पूर्ण संस्करण खरीदें</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>भुगतान Microsoft संभालता है। पूर्ण संस्करण आपके Microsoft खाते से जुड़ा है और आपके दूसरे PC पर भी काम करता है।</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>पहले ही खरीद चुके हैं? खरीद बहाल करें</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>धन्यवाद! पूर्ण संस्करण अनलॉक हो गया है।</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store तक पहुँचा नहीं जा सका या वह अभी पूर्ण संस्करण उपलब्ध नहीं करा रहा है। कृपया बाद में फिर से कोशिश करें।</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>खरीद नहीं हो सकी। कुछ भी अनलॉक नहीं हुआ। कृपया बाद में फिर से कोशिश करें।</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>खरीद बहाल हो गई। पूर्ण संस्करण अनलॉक हो गया है।</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Store में साइन इन किए गए Microsoft खाते के लिए कोई खरीद नहीं मिली।</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI सामग्री की रिपोर्ट करें</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>क्या गलत या अनुचित है?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI मॉडल का टेक्स्ट:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>फ़ोटो और वीडियो में चेहरे खोजता है और मिलते-जुलते चेहरों के समूह बनाता है, केवल इसी PC पर। बंद होने पर नई फ़ाइलों में चेहरे नहीं खोजे जाते; अब तक मिले चेहरे और नाम लाइब्रेरी में बने रहते हैं।</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store से खरीदा गया। पूर्ण संस्करण आपके Microsoft खाते से जुड़ा है और आपके दूसरे PC पर भी काम करता है।</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI द्वारा सुझाए गए विवरण, शीर्षक और नाम गलत हो सकते हैं। कृपया अनुचित सामग्री की रिपोर्ट करें।</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>चेहरे की पहचान सेटिंग में बंद है।</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>विश्लेषित: सामग्री खोज तैयार है</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android ऐप के लिए कुंजी</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>आपकी खरीद Android के लिए MediaLoom ऐप को भी अनलॉक करती है। अपनी लाइसेंस कुंजी यहाँ पाएँ और उसे वहाँ 'License key' फ़ील्ड में दर्ज करें। आपको हमेशा वही कुंजी मिलती है।</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>कुंजी पाएँ</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>लाइसेंस कुंजी</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>कुंजी कॉपी करें</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>यह कुंजी केवल आपके लिए है। इसे किसी और को न दें।</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft अभी आपकी खरीद नहीं दिखा रहा है। कृपया कुछ मिनट बाद फिर से कोशिश करें।</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>हमारे सर्वर तक पहुँचा नहीं जा सका। कृपया अपना इंटरनेट कनेक्शन जाँचें।</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>कुंजी अभी नहीं बनाई जा सकी। कृपया बाद में फिर से कोशिश करें।</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>कुंजी कॉपी हो गई।</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>कुंजी कॉपी नहीं की जा सकी।</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>कुंजी बनाने के लिए MediaLoom आपकी Microsoft Store खरीद का प्रमाण हमारे सर्वर को भेजता है। सर्वर Microsoft से उसकी जाँच करता है और खरीद संख्या को कुंजी के साथ सहेजता है। आपका नाम, ईमेल पता, फ़ोटो और वीडियो नहीं भेजे जाते। जारी रखें?</value>
+  </data>
 </root>

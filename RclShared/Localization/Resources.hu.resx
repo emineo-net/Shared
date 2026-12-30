@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>Fotóit és videóit a számítógépén elemzi a program, felhőfiók nélkül.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>A mellékelt llama-server használata</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>Videóeszközök: FFmpeg (ffmpeg.org), LGPL 3.0. AI-motor: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>A MediaLoom arcokat keres a fotóiban és videóiban, és csoportosítja a hasonlókat, hogy újra megtalálhasson egy személyt. Ez csak ezen a számítógépen történik, az arcadatok soha nem kerülnek feltöltésre.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>Egy személyt egyszer kell elneveznie. Ezután az alkalmazás neveket javasol, vagy hozzárendeli őket, ha biztos a dolgában; ezt visszavonhatja.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>Arcfelismerés használata</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>Ezt bármikor módosíthatja a beállításokban az 'Arcok és személyek' részben.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Egyszeri fizetés a Microsoft Store-ban</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>Teljes verzió megvásárlása</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>A fizetést a Microsoft bonyolítja le. A teljes verzió az Ön Microsoft-fiókjához tartozik, és a többi számítógépén is működik.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>Már megvásárolta? Vásárlás visszaállítása</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>Köszönjük! A teljes verzió fel van oldva.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>A Microsoft Store nem érhető el, vagy jelenleg nem kínálja a teljes verziót. Próbálja újra később.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>A vásárlás nem sikerült. Semmi sem lett feloldva. Próbálja újra később.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>A vásárlás visszaállítva. A teljes verzió fel van oldva.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Nem található vásárlás a Store-ba bejelentkezett Microsoft-fiókhoz.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI-tartalom jelentése</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>Mi a hibás vagy nem megfelelő?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>Az AI-modell szövege:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>Arcokat keres a fotókban és videókban, és csoportosítja a hasonlókat, csak ezen a számítógépen. Ha ki van kapcsolva, az új fájlokban nem keres arcokat; az eddig talált arcok és nevek a médiatárban maradnak.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>A Microsoft Store-ban vásárolva. A teljes verzió az Ön Microsoft-fiókjához tartozik, és a többi számítógépén is működik.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>Az AI által javasolt leírások, címek és nevek hibásak lehetnek. Kérjük, jelentse a nem megfelelő tartalmat.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>Az arcfelismerés ki van kapcsolva a beállításokban.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>Elemezve: a tartalomkeresés készen áll</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Kulcs az Android-alkalmazáshoz</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>A vásárlása a MediaLoom Android-alkalmazását is feloldja. Itt kérheti le a licenckulcsát, amelyet ott a 'License key' mezőben kell megadnia. Mindig ugyanazt a kulcsot kapja.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>Kulcs lekérése</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>Licenckulcs</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>Kulcs másolása</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>A kulcs csak Önnek szól. Ne adja tovább.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>A Microsoft még nem mutatja a vásárlását. Próbálja újra néhány perc múlva.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>A kiszolgálónk nem érhető el. Ellenőrizze az internetkapcsolatot.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>A kulcs most nem hozható létre. Próbálja újra később.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>A kulcs másolva.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>A kulcs nem másolható.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>A kulcs létrehozásához a MediaLoom elküldi a kiszolgálónknak a Microsoft Store-beli vásárlásának igazolását. A kiszolgáló ellenőrzi ezt a Microsoftnál, és a vásárlás számát a kulccsal együtt eltárolja. A nevét, e-mail-címét, fotóit és videóit nem küldjük el. Folytatja?</value>
+  </data>
 </root>

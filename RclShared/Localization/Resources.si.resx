@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>ඔබේ ඡායාරූප සහ වීඩියෝ ඔබේ PC එකේම විශ්ලේෂණය කෙරේ, වලාකුළු ගිණුමක් නොමැතිව.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>ඇතුළත් llama-server භාවිත කරන්න</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>වීඩියෝ මෙවලම්: FFmpeg (ffmpeg.org), LGPL 3.0. AI එන්ජිම: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom ඔබේ ඡායාරූප සහ වීඩියෝවල මුහුණු සොයා සමාන ඒවා කණ්ඩායම් කරයි, එවිට ඔබට පුද්ගලයෙකු නැවත සොයාගත හැක. මෙය සිදු වන්නේ මෙම PC එකේ පමණි, මුහුණු දත්ත කිසි විටෙක උඩුගත නොකෙරේ.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>ඔබ පුද්ගලයෙකු එක් වරක් නම් කරයි. ඉන්පසු යෙදුම නම් යෝජනා කරයි, නැතහොත් විශ්වාස නම් ඒවා පවරයි; ඔබට එය අස් කළ හැක.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>මුහුණු හඳුනාගැනීම භාවිත කරන්න</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>ඔබට මෙය ඕනෑම වේලාවක සැකසුම්වල 'මුහුණු සහ පුද්ගලයින්' යටතේ වෙනස් කළ හැක.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Microsoft Store හි එක් වරක් ගෙවීම</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>සම්පූර්ණ අනුවාදය මිලදී ගන්න</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>ගෙවීම Microsoft විසින් හසුරුවයි. සම්පූර්ණ අනුවාදය ඔබේ Microsoft ගිණුමට සම්බන්ධ වන අතර ඔබේ අනෙක් PC වලද ක්‍රියා කරයි.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>දැනටමත් මිලදී ගෙන තිබේද? මිලදී ගැනීම ප්‍රතිසාධනය කරන්න</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>ස්තුතියි! සම්පූර්ණ අනුවාදය අගුළු හැර ඇත.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store වෙත ළඟා විය නොහැක, නැතහොත් එය දැනට සම්පූර්ණ අනුවාදය ලබා නොදේ. කරුණාකර පසුව නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>මිලදී ගැනීම සාර්ථක වූයේ නැත. කිසිවක් අගුළු හැරියේ නැත. කරුණාකර පසුව නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>මිලදී ගැනීම ප්‍රතිසාධනය කරන ලදී. සම්පූර්ණ අනුවාදය අගුළු හැර ඇත.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Store වෙත පුරනය වී ඇති Microsoft ගිණුම සඳහා මිලදී ගැනීමක් හමු නොවීය.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI අන්තර්ගතය වාර්තා කරන්න</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>වැරදි හෝ නුසුදුසු දේ කුමක්ද?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI ආකෘතියේ පෙළ:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>ඡායාරූප සහ වීඩියෝවල මුහුණු සොයා සමාන ඒවා කණ්ඩායම් කරයි, මෙම PC එකේ පමණි. ක්‍රියාවිරහිත විට නව ගොනුවල මුහුණු සොයන්නේ නැත; මේ දක්වා හමු වූ මුහුණු සහ නම් පුස්තකාලයේ පවතී.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store හි මිලදී ගන්නා ලදී. සම්පූර්ණ අනුවාදය ඔබේ Microsoft ගිණුමට සම්බන්ධ වන අතර ඔබේ අනෙක් PC වලද ක්‍රියා කරයි.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI යෝජනා කරන විස්තර, මාතෘකා සහ නම් වැරදි විය හැක. කරුණාකර නුසුදුසු අන්තර්ගතය වාර්තා කරන්න.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>මුහුණු හඳුනාගැනීම සැකසුම්වල ක්‍රියාවිරහිත කර ඇත.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>විශ්ලේෂණය කර ඇත: අන්තර්ගත සෙවුම සූදානම්</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android යෙදුම සඳහා යතුර</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>ඔබේ මිලදී ගැනීම Android සඳහා වන MediaLoom යෙදුමද අගුළු හරියි. ඔබේ බලපත්‍ර යතුර මෙතැනින් ලබා ගෙන එහි 'License key' ක්ෂේත්‍රයේ ඇතුළු කරන්න. ඔබට සැමවිටම එකම යතුර ලැබේ.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>යතුර ලබා ගන්න</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>බලපත්‍ර යතුර</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>යතුර පිටපත් කරන්න</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>මෙම යතුර ඔබට පමණි. එය අන් අයට ලබා නොදෙන්න.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft තවමත් ඔබේ මිලදී ගැනීම පෙන්වන්නේ නැත. කරුණාකර මිනිත්තු කිහිපයකින් නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>අපගේ සේවාදායකයට ළඟා විය නොහැක. ඔබේ අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කරන්න.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>යතුර දැනට සෑදිය නොහැකි විය. කරුණාකර පසුව නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>යතුර පිටපත් කරන ලදී.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>යතුර පිටපත් කළ නොහැකි විය.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>යතුර සෑදීමට, MediaLoom ඔබේ Microsoft Store මිලදී ගැනීමේ සාක්ෂියක් අපගේ සේවාදායකයට යවයි. සේවාදායකය එය Microsoft සමඟ පරීක්ෂා කර මිලදී ගැනීමේ අංකය යතුර සමඟ ගබඩා කරයි. ඔබේ නම, විද්‍යුත් තැපැල් ලිපිනය, ඡායාරූප සහ වීඩියෝ යවන්නේ නැත. ඉදිරියට යන්නද?</value>
+  </data>
 </root>

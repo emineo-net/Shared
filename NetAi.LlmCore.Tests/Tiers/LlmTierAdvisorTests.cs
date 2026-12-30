@@ -147,6 +147,21 @@ public class LlamaBuildSelectorTests
     }
 
     [Fact]
+    public void Select_NvidiaWithoutCudaBuild_PicksVulkan()
+    {
+        // Arrange
+        var hw = LlmTierAdvisorTests.Pc(16, 50, new GpuRuntimes(true, new Version(12, 4), true),
+            new GpuInfo("NVIDIA GeForce RTX 3060", 12 * Gb, GpuVendor.Nvidia));
+
+        // Act
+        var choice = LlamaBuildSelector.Select(hw, false);
+
+        // Assert
+        choice.Kind.Should().Be(LlamaBuildKind.Vulkan);
+        choice.Reason.Format.Should().NotContain("CUDA");
+    }
+
+    [Fact]
     public void Select_NvidiaWithOldDriver_FallsBackToVulkan()
     {
         // Arrange

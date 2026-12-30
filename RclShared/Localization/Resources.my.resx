@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>သင့်ဓာတ်ပုံနှင့် ဗီဒီယိုများကို သင့် PC ပေါ်တွင်ပင် ခွဲခြမ်းစိတ်ဖြာပြီး cloud အကောင့် မလိုပါ။</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>ပါဝင်ပြီးသား llama-server ကို သုံးရန်</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>ဗီဒီယို ကိရိယာများ- FFmpeg (ffmpeg.org), LGPL 3.0။ AI အင်ဂျင်- llama.cpp (MIT)။</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom သည် သင့်ဓာတ်ပုံနှင့် ဗီဒီယိုများတွင် မျက်နှာများကို ရှာဖွေပြီး ဆင်တူသည်များကို အုပ်စုဖွဲ့ပေးသဖြင့် လူတစ်ဦးကို ပြန်ရှာနိုင်ပါသည်။ ၎င်းကို ဤ PC ပေါ်တွင်သာ လုပ်ဆောင်ပြီး မျက်နှာဒေတာကို ဘယ်တော့မှ အပ်လုဒ်မလုပ်ပါ။</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>လူတစ်ဦးကို တစ်ကြိမ်သာ အမည်ပေးရပါသည်။ ထို့နောက် အက်ပ်က အမည်များကို အကြံပြုသည်၊ သို့မဟုတ် သေချာသည့်အခါ သတ်မှတ်ပေးသည်။ ၎င်းကို ပြန်ဖျက်နိုင်ပါသည်။</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>မျက်နှာမှတ်သားသိရှိမှုကို သုံးရန်</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>၎င်းကို ဆက်တင်များရှိ 'မျက်နှာများနှင့် လူများ' အောက်တွင် အချိန်မရွေး ပြောင်းနိုင်ပါသည်။</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Microsoft Store တွင် တစ်ကြိမ်တည်း ငွေချေမှု</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>ဗားရှင်းအပြည့် ဝယ်ယူရန်</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>ငွေချေမှုကို Microsoft က ဆောင်ရွက်ပါသည်။ ဗားရှင်းအပြည့်သည် သင့် Microsoft အကောင့်နှင့် ချိတ်ဆက်ထားပြီး သင့်အခြား PC များတွင်လည်း အလုပ်လုပ်ပါသည်။</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>ဝယ်ပြီးပြီလား။ ဝယ်ယူမှုကို ပြန်ယူရန်</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>ကျေးဇူးတင်ပါသည်။ ဗားရှင်းအပြည့် ပွင့်ပါပြီ။</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store ကို ချိတ်ဆက်၍မရပါ၊ သို့မဟုတ် ယခု ဗားရှင်းအပြည့်ကို မရောင်းချသေးပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>ဝယ်ယူမှု မအောင်မြင်ပါ။ ဘာမျှ မဖွင့်ရသေးပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>ဝယ်ယူမှုကို ပြန်ယူပြီးပါပြီ။ ဗားရှင်းအပြည့် ပွင့်ပါပြီ။</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Store တွင် ဝင်ထားသော Microsoft အကောင့်အတွက် ဝယ်ယူမှု မတွေ့ပါ။</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI အကြောင်းအရာကို တိုင်ကြားရန်</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>မည်သည့်အရာ မှားနေသနည်း သို့မဟုတ် မသင့်လျော်သနည်း။</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI မော်ဒယ်၏ စာသား-</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>ဓာတ်ပုံနှင့် ဗီဒီယိုများတွင် မျက်နှာများကို ရှာဖွေပြီး ဆင်တူသည်များကို အုပ်စုဖွဲ့ပေးသည်၊ ဤ PC ပေါ်တွင်သာ ဖြစ်သည်။ ပိတ်ထားသည့်အခါ ဖိုင်အသစ်များတွင် မျက်နှာများကို မရှာပါ။ ယခုအထိ တွေ့ရှိပြီးသော မျက်နှာများနှင့် အမည်များသည် လိုက်ဘရီတွင် ဆက်ရှိနေပါမည်။</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store တွင် ဝယ်ယူထားသည်။ ဗားရှင်းအပြည့်သည် သင့် Microsoft အကောင့်နှင့် ချိတ်ဆက်ထားပြီး သင့်အခြား PC များတွင်လည်း အလုပ်လုပ်ပါသည်။</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI အကြံပြုသော ဖော်ပြချက်များ၊ ခေါင်းစဉ်များနှင့် အမည်များ မှားနိုင်ပါသည်။ မသင့်လျော်သော အကြောင်းအရာကို တိုင်ကြားပါ။</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>ဆက်တင်များတွင် မျက်နှာမှတ်သားသိရှိမှုကို ပိတ်ထားသည်။</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>ခွဲခြမ်းစိတ်ဖြာပြီး- အကြောင်းအရာ ရှာဖွေမှု အဆင်သင့်ဖြစ်ပါပြီ</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android အက်ပ်အတွက် ကီး</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>သင့်ဝယ်ယူမှုသည် Android အတွက် MediaLoom အက်ပ်ကိုလည်း ဖွင့်ပေးပါသည်။ သင့်လိုင်စင်ကီးကို ဤနေရာတွင် ရယူပြီး ထိုအက်ပ်ရှိ 'License key' အကွက်တွင် ထည့်ပါ။ သင်သည် ကီးတစ်ခုတည်းကိုသာ အမြဲရရှိပါမည်။</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>ကီး ရယူရန်</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>လိုင်စင်ကီး</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>ကီး ကူးယူရန်</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>ဤကီးသည် သင့်အတွက်သာ ဖြစ်ပါသည်။ အခြားသူများကို မပေးပါနှင့်။</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft တွင် သင့်ဝယ်ယူမှုကို မပြသသေးပါ။ မိနစ်အနည်းငယ်အကြာတွင် ထပ်စမ်းကြည့်ပါ။</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>ကျွန်ုပ်တို့၏ ဆာဗာကို ချိတ်ဆက်၍မရပါ။ သင့်အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>ယခု ကီးကို ဖန်တီး၍မရပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>ကီးကို ကူးယူပြီးပါပြီ။</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>ကီးကို ကူးယူ၍မရပါ။</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>ကီးကို ဖန်တီးရန် MediaLoom သည် Microsoft Store မှ သင့်ဝယ်ယူမှု အထောက်အထားကို ကျွန်ုပ်တို့၏ ဆာဗာသို့ ပို့ပါသည်။ ဆာဗာက ၎င်းကို Microsoft နှင့် စစ်ဆေးပြီး ဝယ်ယူမှုနံပါတ်ကို ကီးနှင့်အတူ သိမ်းဆည်းပါသည်။ သင့်အမည်၊ အီးမေးလ်လိပ်စာ၊ ဓာတ်ပုံများနှင့် ဗီဒီယိုများကို မပို့ပါ။ ဆက်လုပ်မလား။</value>
+  </data>
 </root>

@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>Таны зураг, бичлэгийг таны компьютер дээр шинжилнэ, үүлэн бүртгэл шаардлагагүй.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>Багтсан llama-server ашиглах</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>Видео хэрэгсэл: FFmpeg (ffmpeg.org), LGPL 3.0. AI хөдөлгүүр: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom таны зураг, видеоноос царай хайж, төстэйг нь бүлэглэдэг тул та хүнийг дахин олох боломжтой. Энэ нь зөвхөн энэ компьютер дээр хийгддэг, царайны өгөгдлийг хэзээ ч интернэтэд илгээдэггүй.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>Та хүнийг нэг удаа нэрлэнэ. Үүний дараа апп нэр санал болгох эсвэл итгэлтэй үедээ нэрийг нь оноодог; та үүнийг буцааж болно.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>Царай танихыг ашиглах</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>Та үүнийг хүссэн үедээ тохиргооны 'Царай ба хүмүүс' хэсэгт өөрчилж болно.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Microsoft Store дахь нэг удаагийн төлбөр</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>Бүрэн хувилбарыг худалдаж авах</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Төлбөрийг Microsoft гүйцэтгэнэ. Бүрэн хувилбар таны Microsoft бүртгэлтэй холбогдсон бөгөөд таны бусад компьютер дээр ч ажиллана.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>Аль хэдийн худалдаж авсан уу? Худалдан авалтыг сэргээх</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>Баярлалаа! Бүрэн хувилбар нээгдлээ.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Microsoft Store-т холбогдож чадсангүй эсвэл одоогоор бүрэн хувилбарыг санал болгохгүй байна. Дараа дахин оролдоно уу.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>Худалдан авалт амжилтгүй боллоо. Юу ч нээгдээгүй. Дараа дахин оролдоно уу.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>Худалдан авалтыг сэргээлээ. Бүрэн хувилбар нээгдлээ.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Store-т нэвтэрсэн Microsoft бүртгэлд худалдан авалт олдсонгүй.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>AI контентыг мэдээлэх</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>Юу нь буруу эсвэл зохисгүй байна вэ?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI загварын текст:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>Зураг, видеоноос царай хайж, төстэйг нь бүлэглэдэг, зөвхөн энэ компьютер дээр. Унтраалттай үед шинэ файлаас царай хайхгүй; өнөөг хүртэл олдсон царай, нэрс санд үлдэнэ.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store-оос худалдаж авсан. Бүрэн хувилбар таны Microsoft бүртгэлтэй холбогдсон бөгөөд таны бусад компьютер дээр ч ажиллана.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI-ийн санал болгосон тайлбар, гарчиг, нэр буруу байж болно. Зохисгүй контентыг мэдээлнэ үү.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>Царай таних тохиргоонд унтраалттай байна.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>Шинжилсэн: агуулгын хайлт бэлэн</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android аппын түлхүүр</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>Таны худалдан авалт Android-д зориулсан MediaLoom аппыг мөн нээнэ. Лицензийн түлхүүрээ эндээс аваад тэнд 'License key' талбарт оруулна уу. Та үргэлж ижил түлхүүр авна.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>Түлхүүр авах</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>Лицензийн түлхүүр</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>Түлхүүрийг хуулах</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>Түлхүүр зөвхөн танд зориулагдсан. Бусдад бүү дамжуулаарай.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft таны худалдан авалтыг хараахан харуулахгүй байна. Хэдэн минутын дараа дахин оролдоно уу.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>Манай серверт холбогдож чадсангүй. Интернэт холболтоо шалгана уу.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>Түлхүүрийг одоогоор үүсгэж чадсангүй. Дараа дахин оролдоно уу.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>Түлхүүрийг хууллаа.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>Түлхүүрийг хуулж чадсангүй.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>Түлхүүр үүсгэхийн тулд MediaLoom таны Microsoft Store дахь худалдан авалтын баталгааг манай сервер рүү илгээнэ. Сервер үүнийг Microsoft-оор шалгаж, худалдан авалтын дугаарыг түлхүүртэй хамт хадгална. Таны нэр, имэйл хаяг, зураг, видеог илгээхгүй. Үргэлжлүүлэх үү?</value>
+  </data>
 </root>

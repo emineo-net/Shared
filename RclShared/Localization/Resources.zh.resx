@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>您的照片和视频在您的电脑上分析，无需云账户。</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>使用内置的 llama-server</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>视频工具：FFmpeg (ffmpeg.org)，LGPL 3.0。AI 引擎：llama.cpp (MIT)。</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom 会在您的照片和视频中查找人脸，并将相似的人脸归为一组，方便您再次找到某个人。这一切仅在此电脑上进行，人脸数据绝不会上传。</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>每个人物您只需命名一次。之后应用会建议姓名，或在确定时自动指定；您可以撤销。</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>使用人脸识别</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>您可以随时在设置的“人脸和人物”中更改此项。</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>在 Microsoft Store 中一次性付款</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>购买完整版</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>付款由 Microsoft 处理。完整版与您的 Microsoft 帐户绑定，也可在您的其他电脑上使用。</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>已经购买？恢复购买</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>谢谢！完整版已解锁。</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>无法连接 Microsoft Store，或其目前不提供完整版。请稍后重试。</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>购买未成功。未解锁任何内容。请稍后重试。</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>购买已恢复。完整版已解锁。</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>未找到与 Store 中已登录的 Microsoft 帐户对应的购买记录。</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>举报 AI 内容</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>哪里有误或不当？</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AI 模型生成的文字：</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>在照片和视频中查找人脸并将相似的归为一组，仅在此电脑上进行。关闭后，不会在新文件中查找人脸；目前已找到的人脸和姓名会保留在媒体库中。</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>已在 Microsoft Store 中购买。完整版与您的 Microsoft 帐户绑定，也可在您的其他电脑上使用。</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AI 建议的描述、标题和姓名可能有误。请举报不当内容。</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>人脸识别已在设置中关闭。</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>已分析：内容搜索已就绪</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android 应用的密钥</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>您的购买还可解锁 Android 版 MediaLoom 应用。请在此获取许可证密钥，并在该应用的 'License key' 栏中输入。您每次获得的都是同一个密钥。</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>获取密钥</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>许可证密钥</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>复制密钥</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>此密钥仅供您本人使用。请勿转交他人。</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoft 尚未显示您的购买记录。请几分钟后重试。</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>无法连接我们的服务器。请检查您的互联网连接。</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>目前无法创建密钥。请稍后重试。</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>已复制密钥。</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>无法复制密钥。</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>为创建密钥，MediaLoom 会将您在 Microsoft Store 的购买凭证发送到我们的服务器。服务器会向 Microsoft 核实，并将购买编号与密钥一起保存。不会发送您的姓名、电子邮件地址、照片和视频。是否继续？</value>
+  </data>
 </root>

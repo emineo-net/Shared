@@ -7021,4 +7021,109 @@
   <data name="Your photos and videos are analyzed on your PC, without a cloud account." xml:space="preserve">
     <value>Zure argazkiak eta bideoak zure PCan aztertzen dira, hodeiko konturik gabe.</value>
   </data>
+  <data name="Use built-in llama-server" xml:space="preserve">
+    <value>Erabili llama-server integratua</value>
+  </data>
+  <data name="Video tools: FFmpeg (ffmpeg.org), LGPL 3.0. AI engine: llama.cpp (MIT)." xml:space="preserve">
+    <value>Bideo tresnak: FFmpeg (ffmpeg.org), LGPL 3.0. AA motorra: llama.cpp (MIT).</value>
+  </data>
+  <data name="MediaLoom looks for faces in your photos and videos and groups similar ones, so that you can find a person again. This happens only on this PC, face data is never uploaded." xml:space="preserve">
+    <value>MediaLoom-ek aurpegiak bilatzen ditu zure argazki eta bideoetan, eta antzekoak multzokatzen ditu, pertsona bat berriro aurkitu ahal izan dezazun. Hori PC honetan bakarrik gertatzen da; aurpegien datuak ez dira inoiz igotzen.</value>
+  </data>
+  <data name="You name a person once. After that the app suggests names, or assigns them when it is sure; you can undo that." xml:space="preserve">
+    <value>Behin bakarrik izendatzen duzu pertsona bat. Ondoren, aplikazioak izenak proposatzen ditu, edo esleitu egiten ditu ziur dagoenean; hori desegin dezakezu.</value>
+  </data>
+  <data name="Use face recognition" xml:space="preserve">
+    <value>Erabili aurpegi-ezagutza</value>
+  </data>
+  <data name="You can change this at any time in the settings under 'Faces and persons'." xml:space="preserve">
+    <value>Edozein unetan alda dezakezu hau ezarpenetan, 'Aurpegiak eta pertsonak' atalean.</value>
+  </data>
+  <data name="One-time payment in the Microsoft Store" xml:space="preserve">
+    <value>Ordainketa bakarra Microsoft Store-n</value>
+  </data>
+  <data name="Buy the full version" xml:space="preserve">
+    <value>Erosi bertsio osoa</value>
+  </data>
+  <data name="Microsoft handles the payment. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft arduratzen da ordainketaz. Bertsio osoa zure Microsoft kontuari lotuta dago, eta zure beste PCetan ere badabil.</value>
+  </data>
+  <data name="Already bought? Restore purchase" xml:space="preserve">
+    <value>Erosi duzu dagoeneko? Berreskuratu erosketa</value>
+  </data>
+  <data name="Thank you! The full version is unlocked." xml:space="preserve">
+    <value>Eskerrik asko! Bertsio osoa desblokeatuta dago.</value>
+  </data>
+  <data name="The Microsoft Store cannot be reached or does not offer the full version right now. Please try again later." xml:space="preserve">
+    <value>Ezin da Microsoft Store atzitu, edo une honetan ez du bertsio osoa eskaintzen. Mesedez, saiatu berriro geroago.</value>
+  </data>
+  <data name="The purchase did not work. Nothing was unlocked. Please try again later." xml:space="preserve">
+    <value>Erosketak ez du funtzionatu. Ez da ezer desblokeatu. Mesedez, saiatu berriro geroago.</value>
+  </data>
+  <data name="Purchase restored. The full version is unlocked." xml:space="preserve">
+    <value>Erosketa berreskuratu da. Bertsio osoa desblokeatuta dago.</value>
+  </data>
+  <data name="No purchase was found for the Microsoft account that is signed in to the Store." xml:space="preserve">
+    <value>Ez da erosketarik aurkitu Store-n saioa hasita duen Microsoft konturako.</value>
+  </data>
+  <data name="Report AI content" xml:space="preserve">
+    <value>Jakinarazi AA edukia</value>
+  </data>
+  <data name="What is wrong or inappropriate?" xml:space="preserve">
+    <value>Zer da okerra edo desegokia?</value>
+  </data>
+  <data name="Text by the AI model:" xml:space="preserve">
+    <value>AA ereduaren testua:</value>
+  </data>
+  <data name="Looks for faces in photos and videos and groups similar ones, only on this PC. When it is off, new files are not searched for faces; faces and names found so far stay in the library." xml:space="preserve">
+    <value>Aurpegiak bilatzen ditu argazki eta bideoetan eta antzekoak multzokatzen ditu, PC honetan bakarrik. Desaktibatuta dagoenean, ez da aurpegirik bilatzen fitxategi berrietan; orain arte aurkitutako aurpegiak eta izenak liburutegian geratzen dira.</value>
+  </data>
+  <data name="Bought in the Microsoft Store. The full version belongs to your Microsoft account and also works on your other PCs." xml:space="preserve">
+    <value>Microsoft Store-n erosia. Bertsio osoa zure Microsoft kontuari lotuta dago, eta zure beste PCetan ere badabil.</value>
+  </data>
+  <data name="Descriptions, titles and names suggested by AI can be wrong. Please report inappropriate content." xml:space="preserve">
+    <value>AAk proposatutako deskribapenak, izenburuak eta izenak okerrak izan daitezke. Mesedez, jakinarazi eduki desegokia.</value>
+  </data>
+  <data name="Face recognition is turned off in the settings." xml:space="preserve">
+    <value>Aurpegi-ezagutza desaktibatuta dago ezarpenetan.</value>
+  </data>
+  <data name="Analyzed: the content search is ready" xml:space="preserve">
+    <value>Aztertua: eduki bilaketa prest dago</value>
+  </data>
+  <data name="Key for the Android app" xml:space="preserve">
+    <value>Android aplikaziorako gakoa</value>
+  </data>
+  <data name="Your purchase also unlocks the MediaLoom app for Android. Get your license key here and enter it there in the field 'License key'. You always get the same key." xml:space="preserve">
+    <value>Zure erosketak Androiderako MediaLoom aplikazioa ere desblokeatzen du. Lortu hemen zure lizentzia-gakoa eta sartu han, 'License key' eremuan. Beti gako bera jasotzen duzu.</value>
+  </data>
+  <data name="Get the key" xml:space="preserve">
+    <value>Lortu gakoa</value>
+  </data>
+  <data name="License key" xml:space="preserve">
+    <value>Lizentzia-gakoa</value>
+  </data>
+  <data name="Copy the key" xml:space="preserve">
+    <value>Kopiatu gakoa</value>
+  </data>
+  <data name="The key is meant only for you. Do not pass it on." xml:space="preserve">
+    <value>Gakoa zuretzat bakarrik da. Ez eman beste inori.</value>
+  </data>
+  <data name="Microsoft does not list your purchase yet. Please try again in a few minutes." xml:space="preserve">
+    <value>Microsoftek oraindik ez du zure erosketa erakusten. Mesedez, saiatu berriro minutu batzuk barru.</value>
+  </data>
+  <data name="Our server cannot be reached. Please check your internet connection." xml:space="preserve">
+    <value>Ezin da gure zerbitzaria atzitu. Mesedez, egiaztatu zure internet konexioa.</value>
+  </data>
+  <data name="The key could not be created right now. Please try again later." xml:space="preserve">
+    <value>Ezin izan da gakoa sortu une honetan. Mesedez, saiatu berriro geroago.</value>
+  </data>
+  <data name="The key was copied." xml:space="preserve">
+    <value>Gakoa kopiatu da.</value>
+  </data>
+  <data name="The key could not be copied." xml:space="preserve">
+    <value>Ezin izan da gakoa kopiatu.</value>
+  </data>
+  <data name="To create the key, MediaLoom sends a proof of your purchase from the Microsoft Store to our server. The server checks it with Microsoft and stores the purchase number with the key. Your name, email address, photos and videos are not sent. Continue?" xml:space="preserve">
+    <value>Gakoa sortzeko, MediaLoom-ek Microsoft Store-ko zure erosketaren egiaztagiri bat bidaltzen du gure zerbitzarira. Zerbitzariak Microsoftekin egiaztatzen du, eta erosketa-zenbakia gakoarekin batera gordetzen du. Zure izena, helbide elektronikoa, argazkiak eta bideoak ez dira bidaltzen. Jarraitu?</value>
+  </data>
 </root>
