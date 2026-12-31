@@ -106,6 +106,16 @@ public class LlmTierAdvisorTests
     }
 
     [Fact]
+    public void Evaluate_WithLittleRoomOnTheModelDrive_IgnoresTheEmptierDrive()
+    {
+        // Act
+        var result = LlmTierAdvisor.Evaluate(Pc(32, 500), freeDiskBytes: 2 * Gb);
+
+        // Assert
+        result.Local.Missing.Single().ToString().Should().Contain("disk space").And.Contain("2 GB");
+    }
+
+    [Fact]
     public void Evaluate_WithTooLittleRamAndDisk_RecommendsApiAndNamesBoth()
     {
         // Act

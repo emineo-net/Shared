@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store میں اس ایپ کی تمام اپ ڈیٹس</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} کو Microsoft Edge WebView2 Runtime درکار ہے، لیکن یہ اس PC پر انسٹال نہیں ہے۔ ڈاؤن لوڈ کا صفحہ کھولیں؟</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>آخری بیک اپ ناکام رہا: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} کی بحالی سے پہلے</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} پہلے سے مختلف ڈرائیو پر ہے۔ کچھ تبدیل نہیں کیا گیا۔ اگر آپ یہ ڈرائیو استعمال کریں تو جو فائلیں اس پر نہیں ہیں وہ اپنے ناموں، ستاروں اور البمز سمیت لائبریری سے نکل جائیں گی۔</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} میں {1} میں سے {0} فائلیں اب موجود نہیں۔ اگر آپ انہیں لائبریری سے ہٹائیں تو ان کے نام، ستارے اور البمز ضائع ہو جائیں گے۔</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>یہ ڈرائیو استعمال کریں</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>کیا اس فائل کا عنوان اور تفصیلات ہٹا دی جائیں، بشمول وہ جو آپ نے خود درج کیں؟ فائل خود باقی رہے گی۔</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>ایک اور ایپ مقامی AI ماڈل کو دوسری ترتیبات کے ساتھ استعمال کر رہی ہے۔ وہاں ماڈل روکیں یا وہ ایپ بند کریں، پھر دوبارہ کوشش کریں۔</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>اس مجموعے کی فائلیں '{0}' میں نہیں ملیں۔ وہ فولڈر منتخب کریں جہاں وہ اب ہیں۔</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>اب سے مجموعے کے لیے یہ فولڈر استعمال کریں: {0}؟ جانچی گئی {2} فائلوں میں سے {1} وہاں ملیں۔ کوئی فائل منتقل نہیں ہوتی۔ ستارے، ٹیگز، نام اور البمز برقرار رہتے ہیں؛ وہاں نہ ملنے والی فائلوں کے اندراجات اگلا اسکین ہٹا دیتا ہے۔</value>
+  </data>
 </root>

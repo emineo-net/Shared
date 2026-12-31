@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Alle opdaterings vir hierdie app in die Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} benodig die Microsoft Edge WebView2 Runtime, maar dit is nie op hierdie rekenaar geïnstalleer nie. Maak die aflaaibladsy oop?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Die laaste rugsteun het misluk: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Voor die herstel op {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} is op 'n ander skyf as voorheen. Niks is verander nie. As jy hierdie skyf gebruik, verlaat lêers wat daarop ontbreek die biblioteek saam met hul name, sterre en albums.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} van {1} lêers in {2} is weg. As jy hulle uit die biblioteek verwyder, gaan hul name, sterre en albums verlore.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Gebruik hierdie skyf</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Verwyder die titel en besonderhede wat vir hierdie lêer gestoor is, ook wat jy self ingevoer het? Die lêer self bly.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>'n Ander toep gebruik die plaaslike KI-model met ander instellings. Stop die model daar of maak daardie toep toe en probeer dan weer.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Die lêers van hierdie versameling is nie in '{0}' gevind nie. Kies die vouer waar hulle nou is.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Gebruik voortaan hierdie vouer vir die versameling: {0}? {1} van {2} nagegane lêers is daar gevind. Geen lêers word geskuif nie. Sterre, merkers, name en albums bly; inskrywings van lêers wat daar ontbreek, word deur die volgende skandering verwyder.</value>
+  </data>
 </root>

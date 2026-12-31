@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Visi šios programėlės naujinimai „Microsoft Store“</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} reikia Microsoft Edge WebView2 Runtime, bet jis šiame kompiuteryje neįdiegtas. Atverti atsisiuntimo puslapį?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Paskutinis atsarginis kopijavimas nepavyko: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Prieš atkūrimą {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} yra kitame diske nei anksčiau. Niekas nepakeista. Jei naudosite šį diską, failai, kurių jame nėra, bus pašalinti iš bibliotekos kartu su vardais, žvaigždutėmis ir albumais.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>Nebėra failų aplanke {2}: {0} iš {1}. Jei pašalinsite juos iš bibliotekos, jų vardai, žvaigždutės ir albumai bus prarasti.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Naudoti šį diską</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Pašalinti šio failo pavadinimą ir duomenis, taip pat tai, ką įvedėte patys? Pats failas liks.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Kita programa naudoja vietinį DI modelį su kitais nustatymais. Sustabdykite modelį ten arba uždarykite tą programą ir bandykite dar kartą.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Šio rinkinio failų nerasta '{0}'. Pasirinkite aplanką, kuriame jie yra dabar.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Nuo šiol rinkiniui naudoti šį aplanką: {0}? Ten rasta {1} iš {2} patikrintų failų. Failai neperkeliami. Žvaigždutės, žymos, vardai ir albumai lieka; ten trūkstamų failų įrašus pašalins kitas nuskaitymas.</value>
+  </data>
 </root>

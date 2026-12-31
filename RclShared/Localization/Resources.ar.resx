@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>جميع تحديثات هذا التطبيق في Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>يحتاج {0} إلى Microsoft Edge WebView2 Runtime، لكنه غير مثبّت على هذا الكمبيوتر. هل تريد فتح صفحة التنزيل؟</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>فشل آخر نسخ احتياطي: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>قبل الاستعادة في {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>يوجد {0} على محرك أقراص مختلف عن السابق. لم يتغير شيء. إذا استخدمت هذا المحرك، فستخرج الملفات غير الموجودة عليه من المكتبة مع أسمائها ونجومها وألبوماتها.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} من {1} من الملفات في {2} لم تعد موجودة. إذا أزلتها من المكتبة، فستفقد أسماءها ونجومها وألبوماتها.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>استخدام هذا المحرك</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>هل تريد إزالة عنوان هذا الملف وبياناته، بما في ذلك ما أدخلته بنفسك؟ يبقى الملف نفسه.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>يستخدم تطبيق آخر نموذج الذكاء الاصطناعي المحلي بإعدادات أخرى. أوقف النموذج هناك أو أغلق ذلك التطبيق، ثم حاول مرة أخرى.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>لم يُعثر على ملفات هذه المجموعة في '{0}'. اختر المجلد الذي توجد فيه الآن.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>هل تريد استخدام هذا المجلد للمجموعة من الآن فصاعدًا: {0}؟ عُثر هناك على {1} من أصل {2} من الملفات التي تم فحصها. لا يتم نقل أي ملفات. تبقى النجوم والوسوم والأسماء والألبومات؛ أما إدخالات الملفات غير الموجودة هناك فيزيلها الفحص التالي.</value>
+  </data>
 </root>

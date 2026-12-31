@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Alle opdateringer til denne app i Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} kræver Microsoft Edge WebView2 Runtime, men den er ikke installeret på denne pc. Vil du åbne downloadsiden?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Den seneste sikkerhedskopiering mislykkedes: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Før gendannelsen den {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} ligger på et andet drev end før. Intet er ændret. Hvis du bruger dette drev, forlader filer, der mangler på det, biblioteket sammen med deres navne, stjerner og album.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} af {1} filer i {2} er væk. Hvis du fjerner dem fra biblioteket, går deres navne, stjerner og album tabt.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Brug dette drev</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Vil du fjerne titlen og oplysningerne for denne fil, også det, du selv har indtastet? Selve filen bliver.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>En anden app bruger den lokale AI-model med andre indstillinger. Stop modellen der, eller luk appen, og prøv så igen.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Filerne i denne samling blev ikke fundet i '{0}'. Vælg den mappe, hvor de ligger nu.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Brug denne mappe til samlingen fra nu af: {0}? {1} af {2} kontrollerede filer blev fundet der. Ingen filer flyttes. Stjerner, tags, navne og albummer bliver; poster for filer, der mangler der, fjernes ved næste scanning.</value>
+  </data>
 </root>

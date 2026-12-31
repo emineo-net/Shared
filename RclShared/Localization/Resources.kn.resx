@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store ನಲ್ಲಿ ಈ ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ಅಪ್‌ಡೇಟ್‌ಗಳು</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} ಗೆ Microsoft Edge WebView2 Runtime ಅಗತ್ಯವಿದೆ, ಆದರೆ ಅದು ಈ PC ಯಲ್ಲಿ ಸ್ಥಾಪಿತವಾಗಿಲ್ಲ. ಡೌನ್‌ಲೋಡ್ ಪುಟವನ್ನು ತೆರೆಯಬೇಕೇ?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>ಕೊನೆಯ ಬ್ಯಾಕಪ್ ವಿಫಲವಾಯಿತು: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} ರ ಮರುಸ್ಥಾಪನೆಗೆ ಮೊದಲು</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} ಮೊದಲಿಗಿಂತ ಬೇರೆ ಡ್ರೈವ್‌ನಲ್ಲಿದೆ. ಏನನ್ನೂ ಬದಲಾಯಿಸಿಲ್ಲ. ನೀವು ಈ ಡ್ರೈವ್ ಬಳಸಿದರೆ, ಅದರಲ್ಲಿ ಇಲ್ಲದ ಫೈಲ್‌ಗಳು ಅವುಗಳ ಹೆಸರು, ನಕ್ಷತ್ರ ಮತ್ತು ಆಲ್ಬಮ್‌ಗಳೊಂದಿಗೆ ಲೈಬ್ರರಿಯಿಂದ ಹೊರಹೋಗುತ್ತವೆ.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} ನಲ್ಲಿ {1} ರಲ್ಲಿ {0} ಫೈಲ್‌ಗಳು ಈಗ ಇಲ್ಲ. ನೀವು ಅವುಗಳನ್ನು ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಿದರೆ, ಅವುಗಳ ಹೆಸರು, ನಕ್ಷತ್ರ ಮತ್ತು ಆಲ್ಬಮ್‌ಗಳು ಕಳೆದುಹೋಗುತ್ತವೆ.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>ಈ ಡ್ರೈವ್ ಬಳಸಿ</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>ಈ ಫೈಲ್‌ನ ಶೀರ್ಷಿಕೆ ಮತ್ತು ವಿವರಗಳನ್ನು, ನೀವೇ ನಮೂದಿಸಿದ್ದನ್ನೂ ಸೇರಿ, ತೆಗೆದುಹಾಕಬೇಕೆ? ಫೈಲ್ ಹಾಗೆಯೇ ಉಳಿಯುತ್ತದೆ.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>ಮತ್ತೊಂದು ಆ್ಯಪ್ ಸ್ಥಳೀಯ AI ಮಾದರಿಯನ್ನು ಬೇರೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳೊಂದಿಗೆ ಬಳಸುತ್ತಿದೆ. ಅಲ್ಲಿ ಮಾದರಿಯನ್ನು ನಿಲ್ಲಿಸಿ ಅಥವಾ ಆ ಆ್ಯಪ್ ಅನ್ನು ಮುಚ್ಚಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>ಈ ಸಂಗ್ರಹದ ಫೈಲ್‌ಗಳು '{0}' ನಲ್ಲಿ ಸಿಗಲಿಲ್ಲ. ಅವು ಈಗ ಇರುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>ಇನ್ನು ಮುಂದೆ ಸಂಗ್ರಹಕ್ಕೆ ಈ ಫೋಲ್ಡರ್ ಬಳಸಬೇಕೆ: {0}? ಪರಿಶೀಲಿಸಿದ {2} ಫೈಲ್‌ಗಳಲ್ಲಿ {1} ಅಲ್ಲಿ ಸಿಕ್ಕಿವೆ. ಯಾವುದೇ ಫೈಲ್ ಸರಿಸಲಾಗುವುದಿಲ್ಲ. ನಕ್ಷತ್ರಗಳು, ಟ್ಯಾಗ್‌ಗಳು, ಹೆಸರುಗಳು ಮತ್ತು ಆಲ್ಬಮ್‌ಗಳು ಉಳಿಯುತ್ತವೆ; ಅಲ್ಲಿ ಇಲ್ಲದ ಫೈಲ್‌ಗಳ ನಮೂದುಗಳನ್ನು ಮುಂದಿನ ಸ್ಕ್ಯಾನ್ ತೆಗೆದುಹಾಕುತ್ತದೆ.</value>
+  </data>
 </root>

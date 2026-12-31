@@ -61,12 +61,13 @@ public static class LlmTierAdvisor
     public const int LocalMinDiskGb = 5;
 
     /// <param name="cudaAvailable">See <see cref="LlamaBuildSelector.Select" />.</param>
-    public static LlmTierAssessment Evaluate(HardwareInfo hw, bool cudaAvailable = true)
+    /// <param name="freeDiskBytes">Room on the drive the model goes to; null = unknown, the emptiest drive counts.</param>
+    public static LlmTierAssessment Evaluate(HardwareInfo hw, bool cudaAvailable = true, long? freeDiskBytes = null)
     {
         ArgumentNullException.ThrowIfNull(hw);
 
-        var strata = EvaluateStrata(hw);
-        var local = EvaluateLocal(hw);
+        var strata = EvaluateStrata(hw, freeDiskBytes ?? hw.MaxFreeFixedDiskBytes);
+        var local = EvaluateLocal(hw, freeDiskBytes ?? hw.MaxFreeFixedDiskBytes);
         var recommended = strata.Fits ? LlmTier.Strata : local.Fits ? LlmTier.Local : LlmTier.Api;
         return new LlmTierAssessment(strata, local, recommended, LlamaBuildSelector.Select(hw, cudaAvailable));
     }
@@ -96,7 +97,7 @@ public static class LlmTierAdvisor
         return HardwareParsers.DetectVendor(null, name);
     }
 
-    private static TierFit EvaluateStrata(HardwareInfo hw)
+    private static TierFit EvaluateStrata(HardwareInfo hw, long freeDiskBytes)
     {
         var missing = new List<LlmText>();
 
@@ -111,15 +112,15 @@ public static class LlmTierAdvisor
         }
 
         AddRam(missing, hw, StrataMinRamGb);
-        AddDisk(missing, hw, StrataMinDiskGb);
+        AddDisk(missing, freeDiskBytes, StrataMinDiskGb);
         return new TierFit(missing.Count == 0, missing);
     }
 
-    private static TierFit EvaluateLocal(HardwareInfo hw)
+    private static TierFit EvaluateLocal(HardwareInfo hw, long freeDiskBytes)
     {
         var missing = new List<LlmText>();
         AddRam(missing, hw, LocalMinRamGb);
-        AddDisk(missing, hw, LocalMinDiskGb);
+        AddDisk(missing, freeDiskBytes, LocalMinDiskGb);
         return new TierFit(missing.Count == 0, missing);
     }
 
@@ -131,12 +132,12 @@ public static class LlmTierAdvisor
         }
     }
 
-    private static void AddDisk(List<LlmText> missing, HardwareInfo hw, int minGb)
+    private static void AddDisk(List<LlmText> missing, long freeBytes, int minGb)
     {
-        if (hw.MaxFreeFixedDiskBytes < minGb * Gb)
+        if (freeBytes < minGb * Gb)
         {
             missing.Add(LlmText.Of("Needs at least {0} GB free disk space (found {1:0.#} GB).", minGb,
-                hw.MaxFreeFixedDiskBytes / (double)Gb));
+                freeBytes / (double)Gb));
         }
     }
 }

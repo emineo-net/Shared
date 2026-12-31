@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store හි මෙම යෙදුමේ සියලු යාවත්කාලීන</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} සඳහා Microsoft Edge WebView2 Runtime අවශ්‍ය නමුත් එය මෙම පරිගණකයේ ස්ථාපනය කර නැත. බාගැනීම් පිටුව විවෘත කරන්නද?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>අවසන් උපස්ථය අසාර්ථක විය: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} ප්‍රතිසාධනයට පෙර</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} පෙරට වඩා වෙනස් ධාවකයක ඇත. කිසිවක් වෙනස් කර නැත. ඔබ මෙම ධාවකය භාවිත කළහොත්, එහි නැති ගොනු ඒවායේ නම්, තරු සහ ඇල්බම සමඟ පුස්තකාලයෙන් ඉවත් වේ.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} හි ගොනු {1} න් {0} ක් තවදුරටත් නැත. ඔබ ඒවා පුස්තකාලයෙන් ඉවත් කළහොත්, ඒවායේ නම්, තරු සහ ඇල්බම අහිමි වේ.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>මෙම ධාවකය භාවිත කරන්න</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>මෙම ගොනුවේ මාතෘකාව සහ විස්තර, ඔබ විසින්ම ඇතුළත් කළ දේ ද ඇතුළුව, ඉවත් කරන්නද? ගොනුව එලෙසම පවතී.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>වෙනත් යෙදුමක් දේශීය AI ආකෘතිය වෙනත් සැකසුම් සමඟ භාවිත කරයි. එහි ආකෘතිය නවත්වන්න හෝ එම යෙදුම වසන්න, පසුව නැවත උත්සාහ කරන්න.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>මෙම එකතුවේ ගොනු '{0}' තුළ හමු නොවීය. ඒවා දැන් ඇති ෆෝල්ඩරය තෝරන්න.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>මෙතැන් සිට එකතුව සඳහා මෙම ෆෝල්ඩරය භාවිත කරන්නද: {0}? පරීක්ෂා කළ ගොනු {2} න් {1} ක් එහි හමු විය. කිසිදු ගොනුවක් ගෙන නොයයි. තරු, ටැග, නම් සහ ඇල්බම පවතී; එහි නොමැති ගොනුවල ඇතුළත් කිරීම් ඊළඟ ස්කෑන් කිරීමෙන් ඉවත් වේ.</value>
+  </data>
 </root>

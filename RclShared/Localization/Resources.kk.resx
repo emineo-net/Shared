@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Осы қолданбаның Microsoft Store дүкеніндегі барлық жаңартулары</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} үшін Microsoft Edge WebView2 Runtime қажет, бірақ ол бұл компьютерде орнатылмаған. Жүктеп алу беті ашылсын ба?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Соңғы сақтық көшірме сәтсіз аяқталды: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Қалпына келтіруге дейін: {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} бұрынғыдан басқа дискіде. Ештеңе өзгертілмеді. Осы дискіні пайдалансаңыз, онда жоқ файлдар аттарымен, жұлдыздарымен және альбомдарымен бірге кітапханадан шығады.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} ішіндегі {1} файлдың {0} енді жоқ. Оларды кітапханадан алып тастасаңыз, аттары, жұлдыздары және альбомдары жоғалады.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Осы дискіні пайдалану</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Осы файлдың атауы мен деректерін, соның ішінде өзіңіз енгізгендерді алып тастау керек пе? Файлдың өзі қалады.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Басқа қолданба жергілікті ЖИ моделін басқа параметрлермен пайдаланып жатыр. Модельді сол жерде тоқтатыңыз немесе ол қолданбаны жауып, қайталап көріңіз.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Бұл жинақтың файлдары '{0}' ішінен табылмады. Олар қазір тұрған қалтаны таңдаңыз.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Енді жинақ үшін осы қалта пайдаланылсын ба: {0}? Тексерілген {2} файлдың {1} файлы сол жерден табылды. Файлдар жылжытылмайды. Жұлдыздар, тегтер, есімдер мен альбомдар қалады; онда жоқ файлдардың жазбаларын келесі сканерлеу алып тастайды.</value>
+  </data>
 </root>

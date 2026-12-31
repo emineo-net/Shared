@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Az alkalmazás összes frissítése a Microsoft Store-ban</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>A(z) {0} működéséhez Microsoft Edge WebView2 Runtime szükséges, de nincs telepítve ezen a számítógépen. Megnyitja a letöltési oldalt?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Az utolsó biztonsági mentés nem sikerült: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>A visszaállítás előtt: {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>A(z) {0} mappa most másik meghajtón van. Semmi sem változott. Ha ezt a meghajtót használja, a róla hiányzó fájlok a nevekkel, csillagokkal és albumokkal együtt kikerülnek a médiatárból.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{1} fájlból {0} már nincs meg itt: {2}. Ha eltávolítja őket a médiatárból, a nevek, csillagok és albumok elvesznek.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Meghajtó használata</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Eltávolítja a fájl címét és adatait, azt is, amit saját maga írt be? Maga a fájl megmarad.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Egy másik alkalmazás más beállításokkal használja a helyi MI-modellt. Állítsa le ott a modellt, vagy zárja be azt az alkalmazást, majd próbálja újra.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>A gyűjtemény fájljai nem találhatók itt: '{0}'. Válassza ki azt a mappát, ahol most vannak.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Mostantól ezt a mappát használja a gyűjteményhez: {0}? A(z) {2} ellenőrzött fájlból {1} található ott. A fájlok áthelyezése nem történik meg. A csillagok, címkék, nevek és albumok megmaradnak; az ott hiányzó fájlok bejegyzéseit a következő vizsgálat eltávolítja.</value>
+  </data>
 </root>

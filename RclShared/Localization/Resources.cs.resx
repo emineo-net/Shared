@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Všechny aktualizace této aplikace v Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} potřebuje Microsoft Edge WebView2 Runtime, ale v tomto počítači není nainstalován. Otevřít stránku ke stažení?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Poslední zálohování se nezdařilo: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Před obnovením {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} je na jiném disku než dříve. Nic se nezměnilo. Pokud použijete tento disk, soubory, které na něm chybí, zmizí z knihovny i se jmény, hvězdičkami a alby.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>Soubory v {2} už neexistují: {0} z {1}. Pokud je odeberete z knihovny, jejich jména, hvězdičky a alba se ztratí.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Použít tento disk</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Odebrat název a údaje tohoto souboru, včetně toho, co jste zadali sami? Samotný soubor zůstane.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Jiná aplikace používá místní model AI s jiným nastavením. Zastavte model tam nebo tuto aplikaci zavřete a zkuste to znovu.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Soubory této kolekce nebyly v '{0}' nalezeny. Vyberte složku, kde se nyní nacházejí.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Používat od nynějška pro kolekci tuto složku: {0}? Bylo tam nalezeno {1} z {2} kontrolovaných souborů. Žádné soubory se nepřesouvají. Hvězdičky, štítky, jména a alba zůstanou; záznamy souborů, které tam chybí, odstraní příští prohledání.</value>
+  </data>
 </root>

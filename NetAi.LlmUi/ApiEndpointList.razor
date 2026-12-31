@@ -34,8 +34,8 @@
                     }
                     else
                     {
-                        <button class="btn btn-sm btn-outline-primary" disabled="@(!e.IsComplete || _probing)" @onclick="() => ActivateAsync(e)">
-                            @if (_probing && _probingId == e.Id)
+                        <button class="btn btn-sm btn-outline-primary" disabled="@(!e.IsComplete || _probing || _probingId is not null)" @onclick="() => ActivateAsync(e)">
+                            @if (_probingId == e.Id)
                             {
                                 <span class="spinner-border spinner-border-sm"></span>
                             }
@@ -45,9 +45,17 @@
                     <button class="btn btn-sm btn-outline-secondary" title="@Loc["Edit"]" @onclick="() => Edit(e)">
                         <i class="bi bi-pencil"></i>
                     </button>
-                    <button class="btn btn-sm btn-outline-danger" title="@Loc["Delete"]" disabled="@isActive" @onclick="() => DeleteAsync(e)">
-                        <i class="bi bi-trash"></i>
-                    </button>
+                    @if (_deletingId == e.Id && !isActive)
+                    {
+                        <button class="btn btn-sm btn-danger" @onclick="() => DeleteAsync(e)">@Loc["Delete"]</button>
+                        <button class="btn btn-sm btn-outline-secondary" @onclick="() => _deletingId = null">@Loc["Cancel"]</button>
+                    }
+                    else
+                    {
+                        <button class="btn btn-sm btn-outline-danger" title="@Loc["Delete"]" disabled="@isActive" @onclick="() => _deletingId = e.Id">
+                            <i class="bi bi-trash"></i>
+                        </button>
+                    }
                 </li>
             }
         </ul>
@@ -155,7 +163,7 @@
             <div class="d-flex gap-2 justify-content-end mt-3 flex-wrap">
                 <button class="btn btn-outline-secondary" @onclick="Cancel">@Loc["Cancel"]</button>
                 <button class="btn btn-outline-primary" @onclick="() => SaveAsync(false)">@Loc["Save"]</button>
-                <button class="btn btn-primary" disabled="@_probing" @onclick="() => SaveAsync(true)">@Loc["Save and use"]</button>
+                <button class="btn btn-primary" disabled="@(_probing || _probingId is not null)" @onclick="() => SaveAsync(true)">@Loc["Save and use"]</button>
             </div>
         </div>
     }
@@ -186,7 +194,15 @@
     private ApiProbeStatus? _status;
     private string? _error;
     private bool _probing;
+
+    /// <summary>Counts the tests of the editor: closing or changing the entry makes a running one worthless.</summary>
+    private int _probe;
+
+    /// <summary>Saved entry being tested before it becomes active.</summary>
     private string? _probingId;
+
+    /// <summary>Entry whose deletion waits for the second click.</summary>
+    private string? _deletingId;
     private string? _listMessage;
     private bool _listOk;
 
@@ -221,6 +237,8 @@
         _models = [];
         _status = null;
         _error = null;
+        _probe++;
+        _probing = false;
     }
 
     private void Cancel()
@@ -259,35 +277,50 @@
         return string.IsNullOrWhiteSpace(_newKey) ? _draft?.GetKey() : _newKey.Trim();
     }
 
-    private async Task ProbeAsync()
+    /// <returns>True when the result belongs to what the editor still shows.</returns>
+    private async Task<bool> ProbeAsync()
     {
-        if (_draft is null)
+        if (_draft is not { } draft)
         {
-            return;
+            return false;
         }
 
         _error = null;
         if (!ApiUrl.IsValid(_draft.BaseUrl))
         {
             _error = Loc["Enter a valid URL (http:// or https://)."];
-            return;
+            return false;
         }
 
+        var (url, key, model) = (draft.BaseUrl, KeyForRequest(), draft.Model);
+        var probe = ++_probe;
         _probing = true;
+        ApiProbeResult result;
         try
         {
-            var result = await ApiProbe.ProbeAsync(_draft.BaseUrl, KeyForRequest(), _draft.Model);
-            _models = result.Models.ToList();
-            _status = result.Status;
-            if (string.IsNullOrWhiteSpace(_draft.Model) && _models.Count == 1)
-            {
-                _draft.Model = _models[0];
-            }
+            result = await ApiProbe.ProbeAsync(url, key, model);
         }
         finally
         {
-            _probing = false;
+            if (probe == _probe)
+            {
+                _probing = false;
+            }
         }
+
+        if (probe != _probe || draft != _draft || url != draft.BaseUrl || key != KeyForRequest() || model != draft.Model)
+        {
+            return false;
+        }
+
+        _models = result.Models.ToList();
+        _status = result.Status;
+        if (string.IsNullOrWhiteSpace(draft.Model) && _models.Count == 1)
+        {
+            draft.Model = _models[0];
+        }
+
+        return true;
     }
 
     private async Task SaveAsync(bool activate)
@@ -313,8 +346,7 @@
         // Only a working entry becomes active: otherwise the editor stays open with the reason
         if (activate)
         {
-            await ProbeAsync();
-            if (_draft is null || _status is not ApiProbeStatus.Ok)
+            if (!await ProbeAsync() || _status is not ApiProbeStatus.Ok)
             {
                 return;
             }
@@ -350,7 +382,6 @@
     private async Task ActivateAsync(ApiEndpoint endpoint)
     {
         _listMessage = null;
-        _probing = true;
         _probingId = endpoint.Id;
         ApiProbeResult result;
         try
@@ -359,8 +390,12 @@
         }
         finally
         {
-            _probing = false;
             _probingId = null;
+        }
+
+        if (!Endpoints.Contains(endpoint))
+        {
+            return; // deleted or changed during the test
         }
 
         if (result.Status != ApiProbeStatus.Ok)
@@ -380,6 +415,7 @@
             return;
         }
 
+        _deletingId = null;
         Endpoints.Remove(endpoint);
         await OnChanged.InvokeAsync();
     }

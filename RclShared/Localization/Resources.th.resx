@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>การอัปเดตทั้งหมดของแอปนี้ใน Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} ต้องใช้ Microsoft Edge WebView2 Runtime แต่ยังไม่ได้ติดตั้งบนพีซีเครื่องนี้ เปิดหน้าดาวน์โหลดหรือไม่</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>การสำรองข้อมูลครั้งล่าสุดล้มเหลว: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>ก่อนการกู้คืนเมื่อ {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} อยู่บนไดรฟ์อื่นที่ไม่ใช่ไดรฟ์เดิม ยังไม่มีการเปลี่ยนแปลงใด ๆ หากใช้ไดรฟ์นี้ ไฟล์ที่ไม่มีอยู่ในไดรฟ์จะถูกนำออกจากคลังพร้อมชื่อ ดาว และอัลบั้ม</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>ไฟล์ {0} จาก {1} ไฟล์ใน {2} หายไปแล้ว หากนำออกจากคลัง ชื่อ ดาว และอัลบั้มของไฟล์จะหายไป</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>ใช้ไดรฟ์นี้</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>นำชื่อเรื่องและข้อมูลของไฟล์นี้ออก รวมถึงสิ่งที่คุณป้อนเองหรือไม่ ตัวไฟล์จะยังอยู่</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>แอปอื่นกำลังใช้โมเดล AI ในเครื่องด้วยการตั้งค่าอื่น หยุดโมเดลที่นั่นหรือปิดแอปนั้น แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>ไม่พบไฟล์ของคอลเลกชันนี้ใน '{0}' เลือกโฟลเดอร์ที่ไฟล์อยู่ในตอนนี้</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>ใช้โฟลเดอร์นี้สำหรับคอลเลกชันตั้งแต่นี้ไปหรือไม่: {0} พบไฟล์ {1} จาก {2} ไฟล์ที่ตรวจสอบ ไม่มีการย้ายไฟล์ ดาว แท็ก ชื่อ และอัลบั้มยังคงอยู่ รายการของไฟล์ที่ไม่มีอยู่ที่นั่นจะถูกนำออกในการสแกนครั้งถัดไป</value>
+  </data>
 </root>

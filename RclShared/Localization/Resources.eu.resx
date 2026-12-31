@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Aplikazio honen eguneraketa guztiak Microsoft Store-n</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} aplikazioak Microsoft Edge WebView2 Runtime behar du, baina ez dago PC honetan instalatuta. Deskarga orria ireki?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Azken babeskopiak huts egin du: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Leheneratzearen aurretik: {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} lehen ez bezalako unitate batean dago. Ez da ezer aldatu. Unitate hau erabiltzen baduzu, bertan falta diren fitxategiak liburutegitik aterako dira, beren izen, izar eta albumekin.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} karpetako {1} fitxategitik {0} desagertu dira. Liburutegitik kentzen badituzu, haien izenak, izarrak eta albumak galduko dira.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Erabili unitate hau</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Fitxategi honen izenburua eta datuak kendu nahi dituzu, zuk zeuk sartutakoa barne? Fitxategia bera mantenduko da.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Beste aplikazio bat tokiko AA eredua erabiltzen ari da beste ezarpen batzuekin. Gelditu eredua han edo itxi aplikazio hori, eta saiatu berriro.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Bilduma honetako fitxategiak ez dira aurkitu hemen: '{0}'. Aukeratu orain dauden karpeta.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Karpeta hau erabili hemendik aurrera bildumarako: {0}? Egiaztatutako {2} fitxategietatik {1} aurkitu dira han. Ez da fitxategirik lekuz aldatzen. Izarrak, etiketak, izenak eta albumak mantentzen dira; han falta diren fitxategien sarrerak hurrengo eskaneatzeak kentzen ditu.</value>
+  </data>
 </root>

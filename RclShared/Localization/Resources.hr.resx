@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Sva ažuriranja ove aplikacije u trgovini Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} treba Microsoft Edge WebView2 Runtime, ali nije instaliran na ovom računalu. Otvoriti stranicu za preuzimanje?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Zadnja sigurnosna kopija nije uspjela: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Prije vraćanja {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} je na drugom pogonu nego prije. Ništa nije promijenjeno. Ako koristite ovaj pogon, datoteke kojih na njemu nema izlaze iz biblioteke zajedno s imenima, zvjezdicama i albumima.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>Nema više datoteka u {2}: {0} od {1}. Ako ih uklonite iz biblioteke, njihova imena, zvjezdice i albumi bit će izgubljeni.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Koristi ovaj pogon</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Ukloniti naslov i podatke ove datoteke, uključujući i ono što ste sami unijeli? Sama datoteka ostaje.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Druga aplikacija koristi lokalni model umjetne inteligencije s drugim postavkama. Zaustavite model ondje ili zatvorite tu aplikaciju pa pokušajte ponovno.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Datoteke ove zbirke nisu pronađene u '{0}'. Odaberite mapu u kojoj se sada nalaze.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Koristiti od sada ovu mapu za zbirku: {0}? Ondje je pronađeno {1} od {2} provjerenih datoteka. Datoteke se ne premještaju. Zvjezdice, oznake, imena i albumi ostaju; unose datoteka kojih ondje nema uklanja sljedeće skeniranje.</value>
+  </data>
 </root>

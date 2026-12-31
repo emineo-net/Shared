@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>በMicrosoft Store ውስጥ የዚህ መተግበሪያ ሁሉም ዝማኔዎች</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} Microsoft Edge WebView2 Runtime ያስፈልገዋል፣ ግን በዚህ ፒሲ ላይ አልተጫነም። የማውረጃ ገጹን ልክፈት?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>የመጨረሻው ምትኬ አልተሳካም፦ {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>ከ{0} መልሶ ማግኛ በፊት</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} ከበፊቱ በተለየ ድራይቭ ላይ ነው። ምንም አልተለወጠም። ይህን ድራይቭ ከተጠቀሙ፣ በላዩ ላይ የሌሉ ፋይሎች ከስሞቻቸው፣ ከኮከቦቻቸው እና ከአልበሞቻቸው ጋር ከቤተ-መጻሕፍቱ ይወጣሉ።</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>በ{2} ውስጥ ካሉት {1} ፋይሎች {0} ከእንግዲህ የሉም። ከቤተ-መጻሕፍቱ ካስወገዷቸው ስሞቻቸው፣ ኮከቦቻቸው እና አልበሞቻቸው ይጠፋሉ።</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>ይህን ድራይቭ ተጠቀም</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>የዚህን ፋይል ርዕስ እና ዝርዝሮች፣ እርስዎ ራስዎ ያስገቡትንም ጨምሮ፣ ይወገዱ? ፋይሉ ራሱ ይቆያል።</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>ሌላ መተግበሪያ አካባቢያዊውን የAI ሞዴል በሌላ ቅንብሮች እየተጠቀመ ነው። ሞዴሉን እዚያ ያቁሙ ወይም ያንን መተግበሪያ ይዝጉ፣ ከዚያ እንደገና ይሞክሩ።</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>የዚህ ስብስብ ፋይሎች በ'{0}' ውስጥ አልተገኙም። አሁን ያሉበትን አቃፊ ይምረጡ።</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>ከአሁን ጀምሮ ይህን አቃፊ ለስብስቡ ይጠቀሙ፦ {0}? ከተፈተሹት {2} ፋይሎች {1} እዚያ ተገኝተዋል። ምንም ፋይል አይንቀሳቀስም። ኮከቦች፣ መለያዎች፣ ስሞች እና አልበሞች ይቆያሉ፤ እዚያ የሌሉ ፋይሎች ግቤቶች በሚቀጥለው ቅኝት ይወገዳሉ።</value>
+  </data>
 </root>

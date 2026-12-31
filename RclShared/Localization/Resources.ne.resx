@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store मा यो एपका सबै अपडेट</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} लाई Microsoft Edge WebView2 Runtime चाहिन्छ, तर यो यस PC मा स्थापना गरिएको छैन। डाउनलोड पेज खोल्ने?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>पछिल्लो ब्याकअप असफल भयो: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} को पुनर्स्थापनाअघि</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} पहिलेभन्दा फरक ड्राइभमा छ। केही परिवर्तन गरिएको छैन। तपाईंले यो ड्राइभ प्रयोग गर्नुभयो भने, यसमा नभएका फाइलहरू तिनका नाम, तारा र एल्बमसहित लाइब्रेरीबाट हट्नेछन्।</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} मा {1} मध्ये {0} फाइलहरू अब छैनन्। तपाईंले तिनलाई लाइब्रेरीबाट हटाउनुभयो भने, तिनका नाम, तारा र एल्बम हराउनेछन्।</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>यो ड्राइभ प्रयोग गर्नुहोस्</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>यो फाइलको शीर्षक र विवरण हटाउने, तपाईं आफैंले राखेको समेत? फाइल आफैं रहिरहन्छ।</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>अर्को एपले स्थानीय AI मोडेल फरक सेटिङसहित प्रयोग गरिरहेको छ। त्यहाँ मोडेल रोक्नुहोस् वा त्यो एप बन्द गर्नुहोस्, अनि फेरि प्रयास गर्नुहोस्।</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>यो सङ्ग्रहका फाइलहरू '{0}' मा भेटिएनन्। ती अहिले भएको फोल्डर छान्नुहोस्।</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>अबदेखि सङ्ग्रहका लागि यो फोल्डर प्रयोग गर्ने: {0}? जाँचिएका {2} मध्ये {1} फाइल त्यहाँ भेटिए। कुनै फाइल सारिँदैन। तारा, ट्याग, नाम र एल्बम रहन्छन्; त्यहाँ नभएका फाइलका प्रविष्टि अर्को स्क्यानले हटाउँछ।</value>
+  </data>
 </root>

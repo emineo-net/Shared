@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Todas as actualizacións desta aplicación na Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} necesita Microsoft Edge WebView2 Runtime, pero non está instalado neste PC. Abrir a páxina de descarga?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>A última copia de seguranza fallou: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Antes da restauración do {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} está nunha unidade distinta que antes. Non se cambiou nada. Se usas esta unidade, os ficheiros que falten nela saen da biblioteca cos seus nomes, estrelas e álbums.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} de {1} ficheiros en {2} xa non están. Se os quitas da biblioteca, pérdense os seus nomes, estrelas e álbums.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Usar esta unidade</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Quitar o título e os datos deste ficheiro, incluído o que se introduciu á man? O ficheiro consérvase.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Outra aplicación usa o modelo de IA local con outros axustes. Deteña o modelo alí ou peche esa aplicación e ténteo de novo.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Non se atoparon os ficheiros desta colección en '{0}'. Escolla o cartafol onde están agora.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Usar desde agora este cartafol para a colección: {0}? Atopáronse alí {1} de {2} ficheiros comprobados. Non se move ningún ficheiro. As estrelas, etiquetas, nomes e álbums consérvanse; as entradas dos ficheiros que falten alí elimínanse na próxima análise.</value>
+  </data>
 </root>

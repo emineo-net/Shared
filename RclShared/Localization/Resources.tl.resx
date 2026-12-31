@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Lahat ng update ng app na ito sa Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>Kailangan ng {0} ang Microsoft Edge WebView2 Runtime, pero hindi ito naka-install sa PC na ito. Buksan ang pahina ng pag-download?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Nabigo ang huling backup: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Bago ang pag-restore noong {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>Nasa ibang drive na ang {0} kaysa dati. Walang binago. Kung gagamitin mo ang drive na ito, aalis sa library ang mga file na wala rito kasama ang kanilang mga pangalan, bituin at album.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>Wala na ang {0} sa {1} file sa {2}. Kung aalisin mo ang mga ito sa library, mawawala ang kanilang mga pangalan, bituin at album.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Gamitin ang drive na ito</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Alisin ang pamagat at mga detalye ng file na ito, pati ang mga inilagay mo mismo? Mananatili ang mismong file.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Ginagamit ng ibang app ang lokal na AI model na may ibang setting. Ihinto ang model doon o isara ang app na iyon, saka subukan ulit.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Hindi nakita ang mga file ng koleksiyong ito sa '{0}'. Piliin ang folder kung nasaan ang mga ito ngayon.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Gamitin ang folder na ito para sa koleksiyon mula ngayon: {0}? {1} sa {2} sinuring file ang nakita roon. Walang file na inililipat. Mananatili ang mga bituin, tag, pangalan at album; aalisin ng susunod na pag-scan ang mga entry ng file na wala roon.</value>
+  </data>
 </root>

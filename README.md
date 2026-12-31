@@ -7,7 +7,7 @@ Gemeinsame Bibliotheken (.NET 11) für LetterLoom (`NetAi.Vacancy`), `MediaLoom`
 |---|---|
 | `RclShared` | Razor Class Library: gemeinsame Komponenten, CSS und die zentrale `Resources.resx` |
 | `LocalizationCatalog` | Metadaten aller Locales, Plural- und Fallback-Logik |
-| `NetAi.LlmCore` | LLM-Angebot der Desktop-Apps ohne UI (`net11.0-windows`): Hardware-Erkennung, die drei Stufen (`LlmTierAdvisor`), Wahl des llama.cpp-Builds, gepinnte Downloads (`llm-downloads.json`), API-Einträge mit Anbieter-Vorlagen (`llm-providers.json`) und DPAPI-Key, Strata-CLI |
+| `NetAi.LlmCore` | LLM-Angebot der Desktop-Apps ohne UI (`net11.0-windows`): Hardware-Erkennung, die drei Stufen (`LlmTierAdvisor`), Wahl des llama.cpp-Builds, gepinnte Downloads (`llm-downloads.json`), API-Einträge mit Anbieter-Vorlagen (`llm-providers.json`) und DPAPI-Key, Strata-CLI, gemeinsame Nutzung eines laufenden Strata-Servers (`StrataSharing`) |
 | `NetAi.LlmCore.Tests` | xUnit-Tests für `NetAi.LlmCore` |
 | `NetAi.LlmUi` | Razor-Komponenten dazu: Stufen-Karten, Empfehlung, Liste der API-Einträge. Benutzt `Resources.resx` aus `RclShared` |
 

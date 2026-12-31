@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>ការធ្វើបច្ចុប្បន្នភាពទាំងអស់នៃកម្មវិធីនេះនៅក្នុង Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} ត្រូវការ Microsoft Edge WebView2 Runtime ប៉ុន្តែវាមិនបានដំឡើងនៅលើ PC នេះទេ។ បើកទំព័រទាញយកឬ?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>ការបម្រុងទុកចុងក្រោយបានបរាជ័យ៖ {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>មុនការស្ដារនៅ {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} ស្ថិតនៅលើដ្រាយផ្សេងពីមុន។ គ្មានអ្វីត្រូវបានផ្លាស់ប្ដូរទេ។ ប្រសិនបើអ្នកប្រើដ្រាយនេះ ឯកសារដែលមិនមាននៅលើវានឹងចេញពីបណ្ណាល័យ រួមជាមួយឈ្មោះ ផ្កាយ និងអាល់ប៊ុមរបស់វា។</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>ឯកសារ {0} ក្នុងចំណោម {1} នៅក្នុង {2} លែងមានទៀតហើយ។ ប្រសិនបើអ្នកដកវាចេញពីបណ្ណាល័យ ឈ្មោះ ផ្កាយ និងអាល់ប៊ុមរបស់វានឹងបាត់បង់។</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>ប្រើដ្រាយនេះ</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>ដកចំណងជើង និងព័ត៌មានរបស់ឯកសារនេះចេញ រួមទាំងអ្វីដែលអ្នកបានបញ្ចូលដោយខ្លួនឯងឬ? ឯកសារនៅដដែល។</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>កម្មវិធីផ្សេងទៀតកំពុងប្រើម៉ូដែល AI ក្នុងម៉ាស៊ីនជាមួយការកំណត់ផ្សេង។ បញ្ឈប់ម៉ូដែលនៅទីនោះ ឬបិទកម្មវិធីនោះ រួចព្យាយាមម្ដងទៀត។</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>រកមិនឃើញឯកសារនៃបណ្ដុំនេះក្នុង '{0}' ទេ។ ជ្រើសរើសថតដែលឯកសារនៅឥឡូវនេះ។</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>ប្រើថតនេះសម្រាប់បណ្ដុំចាប់ពីពេលនេះទៅឬ៖ {0}? បានរកឃើញឯកសារ {1} ក្នុងចំណោម {2} ដែលបានពិនិត្យនៅទីនោះ។ គ្មានឯកសារណាត្រូវបានផ្លាស់ទីទេ។ ផ្កាយ ស្លាក ឈ្មោះ និងអាល់ប៊ុមនៅដដែល។ ធាតុនៃឯកសារដែលបាត់នៅទីនោះនឹងត្រូវដកចេញដោយការស្កេនបន្ទាប់។</value>
+  </data>
 </root>

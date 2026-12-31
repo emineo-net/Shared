@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store でのこのアプリのすべてのアップデート</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} には Microsoft Edge WebView2 Runtime が必要ですが、この PC にはインストールされていません。ダウンロードページを開きますか？</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>前回のバックアップに失敗しました: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} の復元前</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} は以前とは別のドライブにあります。何も変更されていません。このドライブを使うと、ドライブにないファイルは名前、星、アルバムとともにライブラリから削除されます。</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} の {1} 件中 {0} 件のファイルが見つかりません。ライブラリから削除すると、名前、星、アルバムの情報も失われます。</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>このドライブを使う</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>このファイルのタイトルと情報を、ご自身で入力した内容も含めて削除しますか？ファイル自体は残ります。</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>別のアプリがローカル AI モデルを別の設定で使用しています。そのアプリでモデルを停止するか、アプリを閉じてから、もう一度お試しください。</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>このコレクションのファイルは '{0}' に見つかりませんでした。現在ファイルがあるフォルダーを選択してください。</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>今後このフォルダーをコレクションに使用しますか: {0}？ 確認した {2} 個のファイルのうち {1} 個が見つかりました。ファイルは移動されません。星、タグ、名前、アルバムは残ります。そこにないファイルの項目は次回のスキャンで削除されます。</value>
+  </data>
 </root>

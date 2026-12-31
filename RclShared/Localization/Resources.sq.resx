@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Të gjitha përditësimet e këtij aplikacioni në Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} ka nevojë për Microsoft Edge WebView2 Runtime, por nuk është i instaluar në këtë PC. Të hapet faqja e shkarkimit?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Kopja rezervë e fundit dështoi: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Para rikthimit më {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} është në një disk tjetër nga më parë. Asgjë nuk u ndryshua. Nëse përdorni këtë disk, skedarët që mungojnë në të dalin nga biblioteka me emrat, yjet dhe albumet e tyre.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} nga {1} skedarë në {2} nuk janë më. Nëse i hiqni nga biblioteka, emrat, yjet dhe albumet e tyre humbasin.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Përdor këtë disk</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Të hiqen titulli dhe të dhënat e këtij skedari, edhe ato që keni futur vetë? Vetë skedari mbetet.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Një aplikacion tjetër po përdor modelin lokal të IA-së me cilësime të tjera. Ndaleni modelin atje ose mbylleni atë aplikacion, pastaj provoni përsëri.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Skedarët e këtij koleksioni nuk u gjetën në '{0}'. Zgjidhni dosjen ku ndodhen tani.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Të përdoret kjo dosje për koleksionin tani e tutje: {0}? Atje u gjetën {1} nga {2} skedarë të kontrolluar. Asnjë skedar nuk zhvendoset. Yjet, etiketat, emrat dhe albumet mbeten; zërat e skedarëve që mungojnë atje hiqen nga skanimi i ardhshëm.</value>
+  </data>
 </root>

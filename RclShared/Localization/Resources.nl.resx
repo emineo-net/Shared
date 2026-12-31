@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Alle updates van deze app in de Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} heeft de Microsoft Edge WebView2 Runtime nodig, maar die is niet op deze pc geïnstalleerd. Downloadpagina openen?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>De laatste back-up is mislukt: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Vóór het herstel op {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} staat op een ander station dan voorheen. Er is niets gewijzigd. Als je dit station gebruikt, verdwijnen bestanden die er niet op staan uit de bibliotheek, met hun namen, sterren en albums.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0} van {1} bestanden in {2} zijn weg. Als je ze uit de bibliotheek verwijdert, gaan hun namen, sterren en albums verloren.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Dit station gebruiken</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>De titel en gegevens van dit bestand verwijderen, ook wat je zelf hebt ingevoerd? Het bestand zelf blijft bestaan.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Een andere app gebruikt het lokale AI-model met andere instellingen. Stop het model daar of sluit die app en probeer het opnieuw.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>De bestanden van deze verzameling zijn niet gevonden in '{0}'. Kies de map waar ze nu staan.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Deze map voortaan voor de verzameling gebruiken: {0}? {1} van {2} gecontroleerde bestanden zijn daar gevonden. Er worden geen bestanden verplaatst. Sterren, tags, namen en albums blijven; vermeldingen van bestanden die daar ontbreken, worden bij de volgende scan verwijderd.</value>
+  </data>
 </root>

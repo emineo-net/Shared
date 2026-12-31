@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>此應用程式在 Microsoft Store 中的所有更新</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} 需要 Microsoft Edge WebView2 Runtime，但此電腦尚未安裝。要開啟下載頁面嗎？</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>上次備份失敗：{0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} 還原之前</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} 現在位於與先前不同的磁碟機上。未做任何變更。如果使用此磁碟機，其中不存在的檔案將連同人名、星級和相簿一起從庫中移除。</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2} 中的 {1} 個檔案有 {0} 個已不存在。如果將其從庫中移除，它們的人名、星級和相簿將會遺失。</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>使用此磁碟機</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>要移除此檔案的標題和資訊（包括您自行輸入的內容）嗎？檔案本身會保留。</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>另一個應用程式正以其他設定使用本機 AI 模型。請在該處停止模型或關閉該應用程式，然後再試一次。</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>在「{0}」中找不到此收藏集的檔案。請選擇它們目前所在的資料夾。</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>從現在起將此資料夾用於該收藏集：{0}？已在其中找到 {2} 個受檢檔案中的 {1} 個。不會移動任何檔案。星級、標籤、姓名和相簿都會保留；其中缺少的檔案項目會在下次掃描時移除。</value>
+  </data>
 </root>

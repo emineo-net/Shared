@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Microsoft Store에서 제공되는 이 앱의 모든 업데이트</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0}에는 Microsoft Edge WebView2 Runtime이 필요하지만 이 PC에 설치되어 있지 않습니다. 다운로드 페이지를 여시겠습니까?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>마지막 백업에 실패했습니다: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>{0} 복원 이전</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} 폴더가 이전과 다른 드라이브에 있습니다. 변경된 것은 없습니다. 이 드라이브를 사용하면 드라이브에 없는 파일은 이름, 별점, 앨범과 함께 라이브러리에서 제거됩니다.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{2}의 파일 {1}개 중 {0}개가 없어졌습니다. 라이브러리에서 제거하면 이름, 별점, 앨범 정보가 사라집니다.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>이 드라이브 사용</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>직접 입력한 내용을 포함하여 이 파일의 제목과 정보를 제거할까요? 파일 자체는 유지됩니다.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>다른 앱이 로컬 AI 모델을 다른 설정으로 사용하고 있습니다. 그 앱에서 모델을 중지하거나 앱을 닫은 다음 다시 시도하세요.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>이 컬렉션의 파일을 '{0}'에서 찾을 수 없습니다. 파일이 지금 있는 폴더를 선택하세요.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>이제부터 컬렉션에 이 폴더를 사용할까요: {0}? 확인한 파일 {2}개 중 {1}개를 찾았습니다. 파일은 이동되지 않습니다. 별점, 태그, 이름, 앨범은 유지되며, 그곳에 없는 파일의 항목은 다음 스캔에서 제거됩니다.</value>
+  </data>
 </root>

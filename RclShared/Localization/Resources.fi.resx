@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Kaikki tämän sovelluksen päivitykset Microsoft Storessa</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} tarvitsee komponentin Microsoft Edge WebView2 Runtime, mutta sitä ei ole asennettu tähän tietokoneeseen. Avataanko lataussivu?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Viimeisin varmuuskopiointi epäonnistui: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Ennen palautusta {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} on eri asemalla kuin aiemmin. Mitään ei muutettu. Jos käytät tätä asemaa, siltä puuttuvat tiedostot poistuvat kirjastosta nimineen, tähtineen ja albumeineen.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>{0}/{1} tiedostoa kansiossa {2} on kadonnut. Jos poistat ne kirjastosta, niiden nimet, tähdet ja albumit menetetään.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Käytä tätä asemaa</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Poistetaanko tämän tiedoston nimi ja tiedot, myös itse syöttämäsi? Itse tiedosto säilyy.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Toinen sovellus käyttää paikallista tekoälymallia eri asetuksilla. Pysäytä malli siellä tai sulje sovellus ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Tämän kokoelman tiedostoja ei löytynyt kansiosta '{0}'. Valitse kansio, jossa ne nyt ovat.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Käytetäänkö kokoelmalle tästä lähtien tätä kansiota: {0}? Sieltä löytyi {1} tarkistetuista {2} tiedostosta. Tiedostoja ei siirretä. Tähdet, tunnisteet, nimet ja albumit säilyvät; sieltä puuttuvien tiedostojen merkinnät poistaa seuraava tarkistus.</value>
+  </data>
 </root>

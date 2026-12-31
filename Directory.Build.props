@@ -1,0 +1,6 @@
+<Project>
+	<!-- Release: no paths of the build PC (user name) in the libraries shipped with the apps -->
+	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
+		<PathMap>$(MSBuildThisFileDirectory)=/_/Shared/</PathMap>
+	</PropertyGroup>
+</Project>

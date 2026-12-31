@@ -7135,4 +7135,34 @@
   <data name="All updates to this app in the Microsoft Store" xml:space="preserve">
     <value>Visi šīs lietotnes atjauninājumi Microsoft Store</value>
   </data>
+  <data name="{0} needs the Microsoft Edge WebView2 Runtime, but it is not installed on this PC. Open the download page?" xml:space="preserve">
+    <value>{0} nepieciešams Microsoft Edge WebView2 Runtime, bet tas šajā datorā nav instalēts. Vai atvērt lejupielādes lapu?</value>
+  </data>
+  <data name="The last backup failed: {0}" xml:space="preserve">
+    <value>Pēdējā dublēšana neizdevās: {0}</value>
+  </data>
+  <data name="Before the restore on {0}" xml:space="preserve">
+    <value>Pirms atjaunošanas {0}</value>
+  </data>
+  <data name="{0} is on a different drive than before. Nothing was changed. If you use this drive, files missing on it leave the library with their names, stars and albums." xml:space="preserve">
+    <value>{0} atrodas citā diskā nekā iepriekš. Nekas nav mainīts. Ja izmantosiet šo disku, faili, kuru tajā nav, tiks noņemti no bibliotēkas kopā ar vārdiem, zvaigznēm un albumiem.</value>
+  </data>
+  <data name="{0} of {1} files in {2} are gone. If you remove them from the library, their names, stars and albums are lost." xml:space="preserve">
+    <value>Vairs nav failu mapē {2}: {0} no {1}. Ja noņemsiet tos no bibliotēkas, to vārdi, zvaigznes un albumi tiks zaudēti.</value>
+  </data>
+  <data name="Use this drive" xml:space="preserve">
+    <value>Izmantot šo disku</value>
+  </data>
+  <data name="Remove the title and details saved for this file, including what you entered yourself? The file itself stays." xml:space="preserve">
+    <value>Vai noņemt šī faila nosaukumu un datus, arī to, ko ievadījāt pats? Pats fails paliks.</value>
+  </data>
+  <data name="Another app is using the local AI model with other settings. Stop the model there or close that app, then try again." xml:space="preserve">
+    <value>Cita lietotne izmanto lokālo MI modeli ar citiem iestatījumiem. Apturiet modeli tur vai aizveriet šo lietotni un mēģiniet vēlreiz.</value>
+  </data>
+  <data name="The files of this collection were not found in '{0}'. Choose the folder where they are now." xml:space="preserve">
+    <value>Šīs kolekcijas faili netika atrasti '{0}'. Izvēlieties mapi, kurā tie atrodas tagad.</value>
+  </data>
+  <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
+    <value>Turpmāk izmantot kolekcijai šo mapi: {0}? Tur atrasti {1} no {2} pārbaudītajiem failiem. Faili netiek pārvietoti. Zvaigznes, birkas, vārdi un albumi paliek; tur trūkstošo failu ierakstus noņems nākamā skenēšana.</value>
+  </data>
 </root>
