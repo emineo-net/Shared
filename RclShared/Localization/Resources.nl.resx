@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Tegels</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fase 1 van 2: snelle analyse</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fase 2 van 2: diepgaande analyse</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} overgeslagen</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Zoeken mislukt: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Diepgaande analyse automatisch starten na de snelle analyse</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>De snelle analyse (namen, metadata, frames, gezichten) wordt na een scan altijd uitgevoerd, op deze pc. De diepgaande analyse vraagt het AI-model naar wat nog open is en herkent de video's, met een webzoekopdracht op basis van wat al bekend is (gebruikt je zoekquotum) en TMDb. Start deze anders met 'Diepgaande analyse starten' op de pagina Video's.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Wordt uitgevoerd in de diepgaande analyse, alleen voor wat na namen, metadata en frames nog open is, in hetzelfde verzoek als de herkenning. Verzendt bestandsnaam, mappen en gevonden feiten als tekst, geen afbeeldingen. Bij een onlinemodel worden namen van acteurs weggelaten.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Vereist een AI-model op deze pc dat afbeeldingen leest (zoals Inkling 2 Mini). Foto's gaan nooit naar een online model.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Elke foto één keer op de achtergrond aan het AI-model tonen</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Eén aanvraag per foto, nieuwste eerst: een korte beschrijving met trefwoorden voor de zoekfunctie, het soort foto waar de vaste regels niet beslissen, en gezichten die geen echte gezichten zijn (posters, beelden, schermen) worden verborgen. Wacht zolang de analyse van nieuwe bestanden loopt.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Deze map voortaan voor de verzameling gebruiken: {0}? {1} van {2} gecontroleerde bestanden zijn daar gevonden. Er worden geen bestanden verplaatst. Sterren, tags, namen en albums blijven; vermeldingen van bestanden die daar ontbreken, worden bij de volgende scan verwijderd.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(alle overige bestanden)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI-model: {0} bestanden, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} collecties toevoegen</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Afzonderlijk toegevoegd</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Op categorie</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Op locatie</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Kon niet worden gelezen: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Gezichten, zoeken in beelden en tekst: {0} bestanden, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Map met submappen</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Zeer kleine afbeeldingen overslaan (kleiner dan 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Laten waar ze zijn</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Nieuwe mappen zoeken</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Nieuwe mappen met veel bestanden gevonden: {0}. Er eigen collecties van maken?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Alle {0} collecties in '{1}' uit de bibliotheek verwijderen? Bestanden op de schijf worden niet aangeraakt; namen die aan gezichten zijn gegeven, sterren, tags en albumvermeldingen van deze bestanden gaan verloren.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Deze pc doorzoeken</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>De gratis versie bevat maximaal {0} collecties. Je kunt er nog {1} selecteren.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Deze map hoort bij de collectie {0}. De bestanden gaan met hun namen en sterren naar de nieuwe collectie. Albums voor de collectie {0} tonen daarna minder bestanden.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Deze map overlapt met de collectie {0}. Kies een andere.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Welke stations moeten worden doorzocht op foto's en video's? Alleen namen en mappen worden gelezen, er wordt niets gewijzigd.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows- en programmamappen zijn overgeslagen: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>ongeveer {0} dagen</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>ongeveer {0} uur</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>ongeveer {0} minuten</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>al toegevoegd</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>eerder overgeslagen</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>minder dan een minuut</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Grote mappen worden als collecties voorgesteld, alles daaronder hoort erbij. Open een map om van de submappen eigen collecties te maken.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Hoogstens zoveel collecties:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Eigen collectie</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Samenvoegen tot één collectie</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Elke submap als eigen collectie</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Software en projecten: {0} mappen</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Muziekalbums: {0} mappen</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Op de wachtlijst zetten</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analyse voltooid</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Deze collectie analyseren</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Nu op volle snelheid</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Het draait online, dat kan geld kosten.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Grote collecties worden pas geanalyseerd als u ze op de wachtlijst zet.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Omlaag</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Omhoog</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Video's herkennen</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Draait langzaam zolang u de pc gebruikt</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Kleine collecties en nieuwe bestanden eerst: {0} bestanden, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Kleine collecties worden vanzelf op de achtergrond geanalyseerd: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Open een collectie op de pagina 'Afbeeldingen' om te starten.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Wachtlijst</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Wacht tot niemand de pc gebruikt</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Wacht zolang een programma het scherm vult</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Wacht zolang de pc op de accu werkt</value>
   </data>
 </root>

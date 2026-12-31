@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>タイル</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>フェーズ 1/2: クイック分析</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>フェーズ 2/2: 詳細分析</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} 件スキップ</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>検索に失敗しました: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>クイック分析の後に詳細分析を自動で開始</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>クイック分析 (名前、メタデータ、フレーム、顔) は、スキャン後に必ずこの PC で実行されます。詳細分析は、未確定の項目について AI モデルに問い合わせ、既知の情報から組み立てたウェブ検索 (検索の利用枠を消費します) と TMDb を使って動画を認識します。自動で開始しない場合は、「動画」ページの '詳細分析を開始' で実行してください。</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>詳細分析の中で、名前、メタデータ、フレームで判定できなかったものだけを対象に、認識と同じリクエストで実行します。ファイル名、フォルダー名、判明した情報をテキストとして送信し、画像は送信しません。オンラインモデルの場合、出演者名は除外されます。</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>画像を読み取れる AI モデルがこの PC に必要です (Inkling 2 Mini など)。写真がオンラインのモデルに送られることはありません。</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>すべての写真をバックグラウンドで AI モデルに一度ずつ見せる</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>写真 1 枚につき 1 回のリクエスト、新しいものから: 検索用のキーワード付きの短い説明、固定ルールで決まらない場合の写真の種類、そして顔ではない顔 (ポスター、像、画面) は非表示になります。新しいファイルの分析中は待機します。</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>今後このフォルダーをコレクションに使用しますか: {0}？ 確認した {2} 個のファイルのうち {1} 個が見つかりました。ファイルは移動されません。星、タグ、名前、アルバムは残ります。そこにないファイルの項目は次回のスキャンで削除されます。</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>（残りのすべてのファイル）</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI モデル: {0} 個のファイル、{1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} 件のコレクションを追加</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>個別に追加したもの</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>カテゴリ別</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>場所別</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>読み取れませんでした: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>顔、画像検索、テキスト: {0} 個のファイル、{1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>サブフォルダーを含むフォルダー</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>非常に小さい画像を除外（20 KB 未満）</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>そのままにする</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>新しいフォルダーを探す</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>ファイルの多い新しいフォルダーが見つかりました: {0}。それぞれを独立したコレクションにしますか？</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>「{1}」の {0} 件のコレクションをすべてライブラリから削除しますか？ディスク上のファイルには影響しませんが、これらのファイルの顔に付けた名前、星、タグ、アルバムの登録は失われます。</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>この PC を検索</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>無料版で使えるコレクションは {0} 件までです。あと {1} 件選択できます。</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>このフォルダーはコレクション {0} の一部です。ファイルは名前と星を保ったまま新しいコレクションに移ります。その後、コレクション {0} のアルバムに表示されるファイルは少なくなります。</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>このフォルダーはコレクション {0} と重複しています。別のフォルダーを選択してください。</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>どのドライブで写真と動画を検索しますか？読み取るのは名前とフォルダーだけで、何も変更されません。</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows とプログラムのフォルダーを除外しました: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>約 {0} 日</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>約 {0} 時間</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>約 {0} 分</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>追加済み</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>以前に除外</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>1 分未満</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>大きいフォルダーがコレクションとして提案され、その下のすべてが含まれます。フォルダーを開くと、サブフォルダーを独立したコレクションにできます。</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>コレクションの最大数:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>独立したコレクション</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>1 つのコレクションにまとめる</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>サブフォルダーごとに独立したコレクションにする</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>ソフトウェアとプロジェクト: {0} 個のフォルダー</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>音楽アルバム: {0} 個のフォルダー</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>待機リストに追加</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>分析が完了しました</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>このコレクションを分析</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>今すぐ最高速で実行</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>オンラインで動作するため、料金がかかる場合があります。</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>大きなコレクションは、待機リストに追加したときだけ分析されます。</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>動画を認識</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>PC の使用中は低速で実行します</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>小さなコレクションと新しいファイルを先に処理: {0} 個のファイル、{1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>小さなコレクションはバックグラウンドで自動的に分析されます: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>開始するには、「画像」ページでコレクションを開いてください。</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>待機リスト</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>PC が使われなくなるまで待機します</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>プログラムが全画面表示の間は待機します</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>PC がバッテリー駆動の間は待機します</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Jubin</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fasa 1 daripada 2: analisis pantas</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fasa 2 daripada 2: analisis mendalam</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} dilangkau</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Carian gagal: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Mulakan analisis mendalam secara automatik selepas analisis pantas</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Analisis pantas (nama, metadata, bingkai, wajah) sentiasa berjalan selepas imbasan, pada PC ini. Analisis mendalam bertanya kepada model AI tentang perkara yang masih terbuka dan mengecam video, dengan carian web yang dibina daripada maklumat yang sudah diketahui (menggunakan kuota carian anda) serta TMDb. Jika tidak, mulakannya dengan 'Mulakan analisis mendalam' pada halaman Video.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Berjalan dalam analisis mendalam, hanya untuk perkara yang tidak diselesaikan oleh nama, metadata dan bingkai, dalam permintaan yang sama dengan pengecaman. Menghantar nama fail, folder dan fakta yang ditemui sebagai teks, tanpa gambar. Dengan model dalam talian, nama pelakon tidak disertakan.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Memerlukan model AI pada PC ini yang boleh membaca imej (seperti Inkling 2 Mini). Foto tidak pernah dihantar ke model dalam talian.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Tunjukkan setiap foto sekali kepada model AI di latar belakang</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Satu permintaan bagi setiap foto, terbaharu dahulu: huraian ringkas dengan kata kunci untuk carian, jenis foto apabila peraturan tetap tidak memutuskan, dan wajah yang bukan wajah sebenar (poster, patung, skrin) disembunyikan. Menunggu semasa analisis fail baharu sedang berjalan.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Gunakan folder ini untuk koleksi mulai sekarang: {0}? {1} daripada {2} fail yang disemak ditemukan di sana. Tiada fail dialihkan. Bintang, tag, nama dan album kekal; entri fail yang tiada di sana dialih keluar oleh imbasan seterusnya.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(semua fail yang selebihnya)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Model AI: {0} fail, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Tambah {0} koleksi</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Ditambah satu demi satu</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Mengikut kategori</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Mengikut lokasi</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Tidak dapat dibaca: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Wajah, carian imej dan teks: {0} fail, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Folder dengan subfolder</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Abaikan imej yang sangat kecil (di bawah 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Biarkan di tempat asal</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Cari folder baharu</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Folder baharu dengan banyak fail ditemui: {0}. Jadikan koleksi berasingan?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Alih keluar semua {0} koleksi dalam '{1}' daripada pustaka? Fail pada cakera tidak disentuh; nama yang diberikan kepada wajah, bintang, tag dan entri album bagi fail ini akan hilang.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Cari dalam PC ini</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Versi percuma memuatkan sehingga {0} koleksi. Anda boleh memilih {1} lagi.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Folder ini sebahagian daripada koleksi {0}. Failnya berpindah ke koleksi baharu, bersama nama dan bintangnya. Selepas itu, album bagi koleksi {0} menunjukkan lebih sedikit fail.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Folder ini bertindih dengan koleksi {0}. Pilih yang lain.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Pemacu manakah yang perlu dicari untuk foto dan video? Hanya nama dan folder dibaca, tiada apa-apa yang diubah.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Folder Windows dan program diabaikan: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>kira-kira {0} hari</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>kira-kira {0} jam</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>kira-kira {0} minit</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>sudah ditambah</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>diabaikan sebelum ini</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>kurang daripada satu minit</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Folder besar dicadangkan sebagai koleksi, dan semua di bawahnya termasuk di dalamnya. Buka folder untuk menjadikan subfoldernya koleksi berasingan.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Paling banyak bilangan koleksi ini:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Koleksi berasingan</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Gabungkan menjadi satu koleksi</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Setiap subfolder sebagai koleksi berasingan</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Perisian dan projek: {0} folder</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Album muzik: {0} folder</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Tambah ke senarai menunggu</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analisis selesai</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analisis koleksi ini</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Kelajuan penuh sekarang</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Model ini berjalan dalam talian, yang mungkin melibatkan kos.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Koleksi besar hanya dianalisis apabila anda meletakkannya dalam senarai menunggu.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Alih ke bawah</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Alih ke atas</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Kenal pasti video</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Berjalan perlahan semasa anda menggunakan PC</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Koleksi kecil dan fail baharu dahulu: {0} fail, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Koleksi kecil dianalisis dengan sendirinya di latar belakang: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Untuk bermula, buka koleksi di halaman "Imej".</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Senarai menunggu</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Menunggu sehingga tiada sesiapa menggunakan PC</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Menunggu semasa program memenuhi skrin</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Menunggu semasa PC menggunakan bateri</value>
   </data>
 </root>

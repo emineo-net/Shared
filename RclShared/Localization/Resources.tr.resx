@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Döşemeler</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Aşama 1/2: hızlı analiz</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Aşama 2/2: derin analiz</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} atlandı</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Arama başarısız oldu: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Hızlı analizden sonra derin analizi otomatik olarak başlat</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Hızlı analiz (adlar, meta veriler, kareler, yüzler) her taramadan sonra bu bilgisayarda çalışır. Derin analiz, hâlâ belirsiz olanları yapay zekâ modeline sorar ve videoları, zaten bilinenlerden oluşturulan bir web araması (arama kotanızı kullanır) ve TMDb ile tanır. Aksi takdirde Videolar sayfasındaki 'Derin analizi başlat' ile başlatın.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Derin analizde, yalnızca adların, meta verilerin ve karelerin belirsiz bıraktıkları için, tanımayla aynı istekte çalışır. Dosya adını, klasörleri ve bulunan bilgileri metin olarak gönderir, resim göndermez. Çevrimiçi modelde oyuncu adları gönderilmez.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Bu bilgisayarda görüntü okuyabilen bir yapay zekâ modeli gerekir (Inkling 2 Mini gibi). Fotoğraflar asla çevrimiçi bir modele gönderilmez.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Her fotoğrafı arka planda yapay zekâ modeline bir kez göster</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Fotoğraf başına bir istek, en yeniler önce: arama için anahtar sözcükler içeren kısa bir açıklama, sabit kuralların karar vermediği durumlarda fotoğraf türü; yüz olmayan yüzler (posterler, heykeller, ekranlar) ise gizlenir. Yeni dosyaların analizi sürerken bekler.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Koleksiyon için bundan sonra bu klasör kullanılsın mı: {0}? Denetlenen {2} dosyadan {1} tanesi orada bulundu. Hiçbir dosya taşınmaz. Yıldızlar, etiketler, adlar ve albümler kalır; orada eksik olan dosyaların kayıtlarını sonraki tarama kaldırır.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(kalan tüm dosyalar)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Yapay zeka modeli: {0} dosya, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} koleksiyon ekle</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Tek tek eklenenler</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Kategoriye göre</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Konuma göre</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Okunamadı: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Yüzler, görsel arama ve metin: {0} dosya, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Alt klasörleri olan klasör</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Çok küçük görselleri atla (20 KB altı)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Oldukları yerde bırak</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Yeni klasör ara</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Çok sayıda dosya içeren yeni klasörler bulundu: {0}. Ayrı koleksiyonlar olsunlar mı?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}' içindeki {0} koleksiyonun tümü kitaplıktan kaldırılsın mı? Diskteki dosyalara dokunulmaz; bu dosyaların yüzlerine verilen adlar, yıldızları, etiketleri ve albüm girişleri kaybolur.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Bu bilgisayarda ara</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Ücretsiz sürüm en fazla {0} koleksiyon içerir. {1} tane daha seçebilirsiniz.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Bu klasör {0} koleksiyonunun bir parçası. Dosyaları, adları ve yıldızlarıyla birlikte yeni koleksiyona geçer. {0} koleksiyonunun albümleri bundan sonra daha az dosya gösterir.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Bu klasör {0} koleksiyonuyla çakışıyor. Başka bir tane seçin.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Fotoğraf ve videolar hangi sürücülerde aransın? Yalnızca adlar ve klasörler okunur, hiçbir şey değiştirilmez.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows ve program klasörleri atlandı: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>yaklaşık {0} gün</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>yaklaşık {0} saat</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>yaklaşık {0} dakika</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>zaten eklendi</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>daha önce atlandı</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>bir dakikadan az</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Büyük klasörler koleksiyon olarak önerilir, altlarındaki her şey onlara aittir. Alt klasörlerini ayrı koleksiyonlar yapmak için bir klasörü açın.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>En fazla şu kadar koleksiyon:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Ayrı koleksiyon</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Tek koleksiyonda birleştir</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Her alt klasör ayrı bir koleksiyon</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Yazılım ve projeler: {0} klasör</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Müzik albümleri: {0} klasör</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Bekleme listesine ekle</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analiz tamamlandı</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Bu koleksiyonu analiz et</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Şimdi tam hız</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Çevrimiçi çalışır; bu ücretli olabilir.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Büyük koleksiyonlar yalnızca bekleme listesine eklediğinizde analiz edilir.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Videoları tanı</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Bilgisayarı kullandığınız sürece yavaş çalışır</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Önce küçük koleksiyonlar ve yeni dosyalar: {0} dosya, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Küçük koleksiyonlar arka planda kendiliğinden analiz edilir: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Başlatmak için "Resimler" sayfasında bir koleksiyon açın.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Bekleme listesi</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Kimse bilgisayarı kullanmayana kadar bekler</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Bir program ekranı kapladığı sürece bekler</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Bilgisayar pille çalıştığı sürece bekler</value>
   </data>
 </root>

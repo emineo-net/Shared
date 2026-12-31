@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>ไทล์</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>เฟส 1 จาก 2: การวิเคราะห์ด่วน</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>เฟส 2 จาก 2: การวิเคราะห์เชิงลึก</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>ข้าม {0} รายการ</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>ค้นหาไม่สำเร็จ: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>เริ่มการวิเคราะห์เชิงลึกโดยอัตโนมัติหลังการวิเคราะห์ด่วน</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>การวิเคราะห์ด่วน (ชื่อ ข้อมูลเมตา เฟรม ใบหน้า) ทำงานบนพีซีเครื่องนี้หลังการสแกนทุกครั้ง การวิเคราะห์เชิงลึกจะถามโมเดล AI เกี่ยวกับสิ่งที่ยังไม่ทราบและจดจำวิดีโอ พร้อมการค้นหาเว็บที่สร้างจากสิ่งที่รู้อยู่แล้ว (ใช้โควตาการค้นหาของคุณ) และ TMDb มิฉะนั้นให้เริ่มด้วย 'เริ่มการวิเคราะห์เชิงลึก' ในหน้าวิดีโอ</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>ทำงานในการวิเคราะห์เชิงลึก เฉพาะสิ่งที่ชื่อ ข้อมูลเมตา และเฟรมยังระบุไม่ได้ ในคำขอเดียวกับการจดจำ โดยส่งชื่อไฟล์ โฟลเดอร์ และข้อเท็จจริงที่พบเป็นข้อความ ไม่ส่งภาพ หากใช้โมเดลออนไลน์ จะไม่ส่งชื่อนักแสดง</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>ต้องมีโมเดล AI บนพีซีเครื่องนี้ที่อ่านภาพได้ (เช่น Inkling 2 Mini) ภาพถ่ายจะไม่ถูกส่งไปยังโมเดลออนไลน์เลย</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>แสดงภาพถ่ายแต่ละภาพให้โมเดล AI ดูหนึ่งครั้งในพื้นหลัง</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>หนึ่งคำขอต่อภาพถ่าย เริ่มจากภาพใหม่สุด: คำบรรยายสั้นพร้อมคำสำคัญสำหรับการค้นหา ประเภทของภาพในกรณีที่กฎตายตัวตัดสินไม่ได้ และใบหน้าที่ไม่ใช่ใบหน้าจริง (โปสเตอร์ รูปปั้น หน้าจอ) จะถูกซ่อน จะรอระหว่างที่การวิเคราะห์ไฟล์ใหม่กำลังทำงาน</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>ใช้โฟลเดอร์นี้สำหรับคอลเลกชันตั้งแต่นี้ไปหรือไม่: {0} พบไฟล์ {1} จาก {2} ไฟล์ที่ตรวจสอบ ไม่มีการย้ายไฟล์ ดาว แท็ก ชื่อ และอัลบั้มยังคงอยู่ รายการของไฟล์ที่ไม่มีอยู่ที่นั่นจะถูกนำออกในการสแกนครั้งถัดไป</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ไฟล์ที่เหลือทั้งหมด)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>โมเดล AI: {0} ไฟล์, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>เพิ่ม {0} คอลเลกชัน</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>เพิ่มทีละรายการ</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>ตามหมวดหมู่</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>ตามตำแหน่ง</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>อ่านไม่ได้: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>ใบหน้า การค้นหารูปภาพ และข้อความ: {0} ไฟล์, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>โฟลเดอร์ที่มีโฟลเดอร์ย่อย</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>ข้ามรูปภาพขนาดเล็กมาก (ต่ำกว่า 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>ปล่อยไว้ที่เดิม</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>ค้นหาโฟลเดอร์ใหม่</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>พบโฟลเดอร์ใหม่ที่มีไฟล์จำนวนมาก: {0} ต้องการทำเป็นคอลเลกชันแยกหรือไม่</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>ต้องการนำคอลเลกชันทั้ง {0} รายการใน '{1}' ออกจากคลังหรือไม่ ไฟล์บนดิสก์จะไม่ถูกแตะต้อง แต่ชื่อที่ตั้งให้ใบหน้า ดาว แท็ก และรายการในอัลบั้มของไฟล์เหล่านี้จะหายไป</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>ค้นหาในพีซีเครื่องนี้</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>เวอร์ชันฟรีมีคอลเลกชันได้สูงสุด {0} รายการ คุณเลือกเพิ่มได้อีก {1} รายการ</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>โฟลเดอร์นี้เป็นส่วนหนึ่งของคอลเลกชัน {0} ไฟล์ในโฟลเดอร์จะย้ายไปยังคอลเลกชันใหม่พร้อมชื่อและดาว จากนั้นอัลบั้มของคอลเลกชัน {0} จะแสดงไฟล์น้อยลง</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>โฟลเดอร์นี้ซ้อนทับกับคอลเลกชัน {0} โปรดเลือกโฟลเดอร์อื่น</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>ต้องการค้นหารูปภาพและวิดีโอในไดรฟ์ใด ระบบจะอ่านเฉพาะชื่อและโฟลเดอร์ ไม่มีการเปลี่ยนแปลงใด ๆ</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>ข้ามโฟลเดอร์ของ Windows และโปรแกรม: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>ประมาณ {0} วัน</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>ประมาณ {0} ชั่วโมง</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>ประมาณ {0} นาที</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>เพิ่มแล้ว</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>เคยข้ามไว้</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>น้อยกว่าหนึ่งนาที</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>ระบบจะแนะนำโฟลเดอร์ขนาดใหญ่เป็นคอลเลกชัน และทุกอย่างที่อยู่ข้างใต้จะรวมอยู่ด้วย เปิดโฟลเดอร์เพื่อทำให้โฟลเดอร์ย่อยเป็นคอลเลกชันแยก</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>จำนวนคอลเลกชันสูงสุด:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>คอลเลกชันแยก</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>รวมเป็นคอลเลกชันเดียว</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>แต่ละโฟลเดอร์ย่อยเป็นคอลเลกชันแยก</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>ซอฟต์แวร์และโปรเจกต์: {0} โฟลเดอร์</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>อัลบั้มเพลง: {0} โฟลเดอร์</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>เพิ่มในรายการรอ</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>การวิเคราะห์เสร็จแล้ว</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>วิเคราะห์คอลเลกชันนี้</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>เต็มความเร็วตอนนี้</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>โมเดลนี้ทำงานออนไลน์ ซึ่งอาจมีค่าใช้จ่าย</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>คอลเลกชันขนาดใหญ่จะถูกวิเคราะห์เมื่อคุณเพิ่มลงในรายการรอเท่านั้น</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>เลื่อนลง</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>เลื่อนขึ้น</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>จดจำวิดีโอ</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>ทำงานช้าลงขณะที่คุณใช้พีซี</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>คอลเลกชันขนาดเล็กและไฟล์ใหม่ก่อน: {0} ไฟล์, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>คอลเลกชันขนาดเล็กจะถูกวิเคราะห์เองในเบื้องหลัง: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>หากต้องการเริ่ม ให้เปิดคอลเลกชันในหน้า "รูปภาพ"</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>รายการรอ</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>รอจนกว่าจะไม่มีใครใช้พีซี</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>รอขณะที่มีโปรแกรมแสดงเต็มหน้าจอ</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>รอขณะที่พีซีใช้แบตเตอรี่</value>
   </data>
 </root>

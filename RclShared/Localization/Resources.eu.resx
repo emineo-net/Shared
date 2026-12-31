@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Lauzak</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>1. fasea / 2: analisi azkarra</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2. fasea / 2: analisi sakona</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} saltatuta</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Bilaketak huts egin du: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Hasi analisi sakona automatikoki analisi azkarraren ondoren</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Analisi azkarra (izenak, metadatuak, frameak, aurpegiak) beti exekutatzen da eskaneatu ondoren, PC honetan. Analisi sakonak AA ereduari galdetzen dio oraindik zehaztu gabe dagoenari buruz eta bideoak ezagutzen ditu, dagoeneko dakigunetik eraikitako web bilaketa batekin (zure bilaketa-kuota erabiltzen du) eta TMDb-rekin. Bestela, abiarazi 'Hasi analisi sakona' aukerarekin Bideoak orrian.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Analisi sakonean exekutatzen da, izenek, metadatuek eta frameek zehaztu gabe utzitakoarentzat soilik, ezagutzaren eskaera berean. Fitxategi-izena, karpetak eta aurkitutako datuak testu gisa bidaltzen ditu, irudirik gabe. Lineako eredu batekin, antzezleen izenak kanpoan uzten dira.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Irudiak irakurtzen dituen PC honetako AA eredu bat behar du (adibidez Inkling 2 Mini). Argazkiak ez dira inoiz lineako eredu batera bidaltzen.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Erakutsi argazki bakoitza behin AA ereduari atzeko planoan</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Eskaera bat argazki bakoitzeko, berrienak lehenik: deskribapen labur bat gako-hitzekin bilaketarako, argazki mota arau finkoek erabakitzen ez dutenean, eta aurpegiak ez diren aurpegiak (kartelak, estatuak, pantailak) ezkutatu egiten dira. Fitxategi berrien analisia abian den bitartean itxaroten du.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Karpeta hau erabili hemendik aurrera bildumarako: {0}? Egiaztatutako {2} fitxategietatik {1} aurkitu dira han. Ez da fitxategirik lekuz aldatzen. Izarrak, etiketak, izenak eta albumak mantentzen dira; han falta diren fitxategien sarrerak hurrengo eskaneatzeak kentzen ditu.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(gainerako fitxategi guztiak)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AA eredua: {0} fitxategi, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Gehitu {0} bilduma</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Banan-banan gehituak</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Kategoriaren arabera</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Kokalekuaren arabera</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Ezin izan da irakurri: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Aurpegiak, irudi-bilaketa eta testua: {0} fitxategi, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Azpikarpetak dituen karpeta</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Utzi kanpoan irudi oso txikiak (20 KB baino gutxiago)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Utzi dauden lekuan</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Bilatu karpeta berriak</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Fitxategi asko dituzten karpeta berriak aurkitu dira: {0}. Bilduma propio bihurtu?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}' kokalekuko {0} bildumak liburutegitik kendu? Diskoko fitxategiak ez dira ukitzen; fitxategi hauen aurpegiei emandako izenak, izarrak, etiketak eta albumetako sarrerak galdu egiten dira.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Bilatu PC honetan</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Doako bertsioak gehienez {0} bilduma ditu. Beste {1} hauta ditzakezu.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Karpeta hau {0} bildumaren parte da. Bertako fitxategiak bilduma berrira pasatzen dira, izen eta izarrekin. {0} bildumaren albumek fitxategi gutxiago erakutsiko dituzte gero.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Karpeta hau {0} bildumarekin gainjartzen da. Aukeratu beste bat.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Zein unitatetan bilatu behar dira argazkiak eta bideoak? Izenak eta karpetak bakarrik irakurtzen dira, ez da ezer aldatzen.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windowsen eta programen karpetak kanpoan utzi dira: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>{0} egun inguru</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>{0} ordu inguru</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>{0} minutu inguru</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>gehituta dago</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>lehenago kanpoan utzia</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>minutu bat baino gutxiago</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Karpeta handiak bilduma gisa proposatzen dira, eta barruan duten guztia haien parte da. Ireki karpeta bat bere azpikarpetak bilduma propio bihurtzeko.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Gehienez bilduma kopuru hau:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Bilduma propioa</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Bateratu bilduma bakarrean</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Azpikarpeta bakoitza bilduma propio gisa</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Softwarea eta proiektuak: {0} karpeta</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Musika-albumak: {0} karpeta</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Gehitu itxaron-zerrendara</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analisia amaitu da</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analizatu bilduma hau</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Abiadura osoan orain</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Sarean exekutatzen da, eta horrek dirua kosta dezake.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Bilduma handiak itxaron-zerrendan jartzen dituzunean bakarrik analizatzen dira.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Eraman behera</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Eraman gora</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Ezagutu bideoak</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Poliki dabil PCa erabiltzen duzun bitartean</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Lehenik bilduma txikiak eta fitxategi berriak: {0} fitxategi, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Bilduma txikiak berez analizatzen dira atzeko planoan: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Hasteko, ireki bilduma bat «Irudiak» orrian.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Itxaron-zerrenda</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Inork PCa erabiltzen ez duen arte zain</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Zain, programa batek pantaila osoa betetzen duen bitartean</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Zain, PCa bateriarekin dabilen bitartean</value>
   </data>
 </root>

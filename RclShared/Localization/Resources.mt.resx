@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Madum</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fażi 1 minn 2: analiżi ta' malajr</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fażi 2 minn 2: analiżi fil-fond</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} maqbuża</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>It-tiftix falla: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Ibda l-analiżi fil-fond awtomatikament wara l-analiżi ta' malajr</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>L-analiżi ta' malajr (ismijiet, metadata, frames, uċuħ) dejjem taħdem wara skan, fuq dan il-PC. L-analiżi fil-fond tistaqsi lill-mudell AI dwar dak li għadu miftuħ u tagħraf il-vidjows, b'tiftix fuq il-web mibni minn dak li diġà hu magħruf (juża l-kwota tat-tiftix tiegħek) u TMDb. Inkella ibdiha permezz ta' 'Ibda l-analiżi fil-fond' fil-paġna Vidjows.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Taħdem fl-analiżi fil-fond, biss għal dak li l-ismijiet, il-metadata u l-frames ħallew miftuħ, fl-istess talba bħall-għarfien. Tibgħat l-isem tal-fajl, il-folders u l-fatti misjuba bħala test, mhux ritratti. B'mudell online, l-ismijiet tal-atturi jitħallew barra.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Jeħtieġ mudell AI fuq dan il-PC li jaqra l-istampi (bħal Inkling 2 Mini). Ir-ritratti qatt ma jmorru għand mudell online.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Uri kull ritratt darba lill-mudell AI fl-isfond</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Talba waħda għal kull ritratt, l-aktar ġodda l-ewwel: deskrizzjoni qasira bi kliem ewlieni għat-tfittxija, it-tip ta' ritratt fejn ir-regoli fissi ma jiddeċidux, u l-uċuħ li mhumiex uċuħ (posters, statwi, skrins) jinħbew. Jistenna sakemm tkun għaddejja l-analiżi tal-fajls ġodda.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Tuża dan il-folder għall-kollezzjoni minn issa 'l quddiem: {0}? Instabu hemm {1} minn {2} fajls iċċekkjati. L-ebda fajl ma jiġi mċaqlaq. L-istilel, it-tags, l-ismijiet u l-albums jibqgħu; l-entrati ta' fajls li huma nieqsa hemm jitneħħew bl-iskennjar li jmiss.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(il-fajls l-oħra kollha)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Mudell AI: {0} fajls, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Żid {0} kollezzjonijiet</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Miżjuda waħda waħda</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Skont il-kategorija</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Skont il-post</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Ma setax jinqara: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Uċuħ, tiftix ta' stampi u test: {0} fajls, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Folder b'subfolders</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Ħalli barra stampi żgħar ħafna (taħt 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Ħallihom fejn huma</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Fittex folders ġodda</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Instabu folders ġodda b'ħafna fajls: {0}. Tagħmilhom kollezzjonijiet għalihom?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Tneħħi l-{0} kollezzjonijiet kollha fi '{1}' mil-librerija? Il-fajls fuq id-diska ma jintmessux; l-ismijiet mogħtija lill-uċuħ, l-istilel, it-tikketti u l-entrati tal-albums ta' dawn il-fajls jintilfu.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Fittex f'dan il-PC</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Il-verżjoni b'xejn iżżomm sa {0} kollezzjonijiet. Tista' tagħżel {1} oħra.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Dan il-folder huwa parti mill-kollezzjoni {0}. Il-fajls tiegħu jgħaddu għall-kollezzjoni l-ġdida, bl-ismijiet u l-istilel tagħhom. L-albums għall-kollezzjoni {0} imbagħad juru inqas fajls.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Dan il-folder jikkoinċidi mal-kollezzjoni {0}. Agħżel ieħor.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Liema drives għandhom jiġu mfittxija għal ritratti u vidjows? Jinqraw biss ismijiet u folders, ma jinbidel xejn.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Tħallew barra folders ta' Windows u tal-programmi: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>madwar {0} jiem</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>madwar {0} sigħat</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>madwar {0} minuti</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>diġà miżjud</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>imħolli barra qabel</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>inqas minn minuta</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Folders kbar jiġu ssuġġeriti bħala kollezzjonijiet, u kull ma hemm taħthom jagħmel parti minnhom. Iftaħ folder biex tagħmel is-subfolders tiegħu kollezzjonijiet għalihom.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>L-aktar dan in-numru ta' kollezzjonijiet:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Kollezzjoni għaliha</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Għaqqad f'kollezzjoni waħda</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Kull subfolder bħala kollezzjoni għaliha</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Softwer u proġetti: {0} folders</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Albums tal-mużika: {0} folders</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Żid mal-lista ta' stennija</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>L-analiżi lestiet</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analizza din il-kollezzjoni</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Veloċità sħiħa issa</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Jaħdem online, u dan jista' jiswa l-flus.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Il-kollezzjonijiet il-kbar jiġu analizzati biss meta tpoġġihom fuq il-lista ta' stennija.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Mexxi 'l isfel</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Mexxi 'l fuq</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Agħraf il-vidjows</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Taħdem bil-mod waqt li tuża l-PC</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>L-ewwel kollezzjonijiet żgħar u fajls ġodda: {0} fajls, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Il-kollezzjonijiet iż-żgħar jiġu analizzati waħedhom fl-isfond: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Biex tibda, iftaħ kollezzjoni fil-paġna 'Immaġnijiet'.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Lista ta' stennija</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Tistenna sakemm ħadd ma juża l-PC</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Tistenna waqt li programm jimla l-iskrin</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Tistenna waqt li l-PC jaħdem bil-batterija</value>
   </data>
 </root>

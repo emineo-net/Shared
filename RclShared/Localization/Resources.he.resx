@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>אריחים</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>שלב 1 מתוך 2: ניתוח מהיר</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>שלב 2 מתוך 2: ניתוח מעמיק</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} דולגו</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>החיפוש נכשל: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>התחלה אוטומטית של הניתוח המעמיק לאחר הניתוח המהיר</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>הניתוח המהיר (שמות, מטא-נתונים, פריימים, פנים) פועל תמיד לאחר סריקה, במחשב הזה. הניתוח המעמיק שואל את מודל ה-AI על מה שעדיין פתוח ומזהה את הסרטונים, עם חיפוש באינטרנט המבוסס על מה שכבר ידוע (מנצל את מכסת החיפוש שלך) ועם TMDb. אחרת אפשר להפעיל אותו באמצעות 'התחלת ניתוח מעמיק' בדף 'סרטונים'.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>פועל בניתוח המעמיק, רק עבור מה ששמות, מטא-נתונים ופריימים הותירו פתוח, באותה בקשה כמו הזיהוי. שולח את שם הקובץ, התיקיות והעובדות שנמצאו כטקסט, ללא תמונות. עם מודל מקוון, שמות השחקנים אינם נשלחים.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>נדרש מודל AI במחשב הזה שקורא תמונות (כמו Inkling 2 Mini). תמונות לעולם לא נשלחות למודל מקוון.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>להציג כל תמונה פעם אחת למודל ה-AI ברקע</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>בקשה אחת לכל תמונה, החדשות קודם: תיאור קצר עם מילות מפתח לחיפוש, סוג התמונה כשהכללים הקבועים לא מכריעים, ופנים שאינן פנים (כרזות, פסלים, מסכים) מוסתרות. ממתין כל עוד ניתוח הקבצים החדשים פועל.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>להשתמש מעכשיו בתיקייה הזו עבור האוסף: {0}? נמצאו שם {1} מתוך {2} קבצים שנבדקו. שום קובץ לא מועבר. הכוכבים, התגיות, השמות והאלבומים נשארים; רשומות של קבצים שחסרים שם יוסרו בסריקה הבאה.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(כל שאר הקבצים)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>מודל AI: {0} קבצים, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>הוספת {0} אוספים</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>נוספו אחד אחד</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>לפי קטגוריה</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>לפי מיקום</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>לא ניתן לקרוא: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>פנים, חיפוש תמונות וטקסט: {0} קבצים, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>תיקייה עם תיקיות משנה</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>דילוג על תמונות קטנות מאוד (מתחת ל-20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>להשאיר אותן במקומן</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>חיפוש תיקיות חדשות</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>נמצאו תיקיות חדשות עם הרבה קבצים: {0}. להפוך אותן לאוספים נפרדים?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>להסיר את כל {0} האוספים ב-'{1}' מהספרייה? הקבצים בדיסק לא ייפגעו; השמות שניתנו לפנים, הכוכבים, התגיות ורשומות האלבומים של קבצים אלה יאבדו.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>חיפוש במחשב זה</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>הגרסה החינמית מכילה עד {0} אוספים. אפשר לבחור עוד {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>התיקייה הזו היא חלק מהאוסף {0}. הקבצים שלה עוברים לאוסף החדש עם השמות והכוכבים. לאחר מכן אלבומים של האוסף {0} יציגו פחות קבצים.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>התיקייה הזו חופפת לאוסף {0}. יש לבחור תיקייה אחרת.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>באילו כוננים לחפש תמונות וסרטונים? נקראים רק שמות ותיקיות, שום דבר לא משתנה.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>המערכת דילגה על תיקיות של Windows ושל תוכנות: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>כ-{0} ימים</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>כ-{0} שעות</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>כ-{0} דקות</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>כבר נוספה</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>הושמטה בעבר</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>פחות מדקה</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>תיקיות גדולות מוצעות כאוספים, וכל מה שמתחתיהן שייך אליהן. יש לפתוח תיקייה כדי להפוך את תיקיות המשנה שלה לאוספים נפרדים.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>לכל היותר מספר אוספים זה:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>אוסף נפרד</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>איחוד לאוסף אחד</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>כל תיקיית משנה כאוסף נפרד</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>תוכנות ופרויקטים: {0} תיקיות</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>אלבומי מוזיקה: {0} תיקיות</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>הוספה לרשימת ההמתנה</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>הניתוח הסתיים</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>ניתוח האוסף הזה</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>מהירות מלאה עכשיו</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>הוא פועל באינטרנט, וזה עשוי לעלות כסף.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>אוספים גדולים מנותחים רק כשמוסיפים אותם לרשימת ההמתנה.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>העברה למטה</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>העברה למעלה</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>זיהוי סרטונים</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>פועל לאט בזמן השימוש במחשב</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>קודם אוספים קטנים וקבצים חדשים: {0} קבצים, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>אוספים קטנים מנותחים מעצמם ברקע: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>כדי להתחיל, יש לפתוח אוסף בדף "תמונות".</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>רשימת המתנה</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>ממתין עד שאף אחד לא משתמש במחשב</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ממתין כל עוד תוכנה ממלאת את המסך</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>ממתין כל עוד המחשב פועל על סוללה</value>
   </data>
 </root>

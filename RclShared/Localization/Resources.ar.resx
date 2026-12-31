@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>مربعات</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>المرحلة 1 من 2: تحليل سريع</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>المرحلة 2 من 2: تحليل عميق</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} تم تخطيه</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>فشل البحث: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>بدء التحليل العميق تلقائياً بعد التحليل السريع</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>يعمل التحليل السريع (الأسماء، البيانات الوصفية، الإطارات، الوجوه) دائماً بعد المسح، على هذا الجهاز. يسأل التحليل العميق نموذج الذكاء الاصطناعي عما لا يزال مفتوحاً ويتعرف على مقاطع الفيديو، مع بحث ويب مبني مما هو معروف بالفعل (يستخدم حصة البحث الخاصة بك) و TMDb. وإلا ابدأه بـ 'بدء التحليل العميق' في صفحة مقاطع الفيديو.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>يعمل في التحليل العميق، فقط لما تبقى الأسماء، البيانات الوصفية والإطارات مفتوحة، في نفس الطلب مثل التعرف. يرسل اسم الملف، المجلدات والحقائق المكتشفة كنص، بدون صور. مع نموذج عبر الإنترنت، يتم استبعاد أسماء المؤدين.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>يتطلب نموذج ذكاء اصطناعي على هذا الكمبيوتر يقرأ الصور (مثل Inkling 2 Mini). لا تُرسل الصور أبدًا إلى نموذج عبر الإنترنت.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>عرض كل صورة مرة واحدة على نموذج الذكاء الاصطناعي في الخلفية</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>طلب واحد لكل صورة، الأحدث أولًا: وصف قصير بكلمات رئيسية للبحث، ونوع الصورة حين لا تحسم القواعد الثابتة ذلك، وتُخفى الوجوه التي ليست وجوهًا (ملصقات، تماثيل، شاشات). ينتظر أثناء تشغيل تحليل الملفات الجديدة.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>هل تريد استخدام هذا المجلد للمجموعة من الآن فصاعدًا: {0}؟ عُثر هناك على {1} من أصل {2} من الملفات التي تم فحصها. لا يتم نقل أي ملفات. تبقى النجوم والوسوم والأسماء والألبومات؛ أما إدخالات الملفات غير الموجودة هناك فيزيلها الفحص التالي.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(جميع الملفات المتبقية)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>نموذج الذكاء الاصطناعي: {0} ملف، {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>إضافة {0} مجموعات</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>أُضيفت واحدة تلو الأخرى</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>حسب الفئة</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>حسب الموقع</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>تعذّرت القراءة: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>الوجوه والبحث في الصور والنص: {0} ملف، {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>مجلد مع مجلدات فرعية</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>تجاهل الصور الصغيرة جدًا (أقل من 20 كيلوبايت)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>اتركها في مكانها</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>البحث عن مجلدات جديدة</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>عُثر على مجلدات جديدة تحتوي على ملفات كثيرة: {0}. هل تريد جعلها مجموعات مستقلة؟</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>هل تريد إزالة جميع المجموعات ({0}) في '{1}' من المكتبة؟ لن تُمس الملفات على القرص؛ ستضيع الأسماء المعطاة للوجوه والنجوم والوسوم وإدخالات الألبومات لهذه الملفات.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>البحث في هذا الكمبيوتر</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>تتسع النسخة المجانية لما يصل إلى {0} مجموعات. يمكنك تحديد {1} أخرى.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>هذا المجلد جزء من المجموعة {0}. تنتقل ملفاته إلى المجموعة الجديدة مع أسمائها ونجومها. بعد ذلك تعرض ألبومات المجموعة {0} ملفات أقل.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>يتداخل هذا المجلد مع المجموعة {0}. اختر مجلدًا آخر.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>في أي محركات أقراص يجب البحث عن الصور ومقاطع الفيديو؟ تُقرأ الأسماء والمجلدات فقط، ولا يتغير أي شيء.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>تم تجاهل مجلدات Windows والبرامج: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>حوالي {0} يوم</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>حوالي {0} ساعة</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>حوالي {0} دقيقة</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>مضاف بالفعل</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>تم تجاهله سابقًا</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>أقل من دقيقة</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>تُقترح المجلدات الكبيرة كمجموعات، وكل ما بداخلها ينتمي إليها. افتح مجلدًا لجعل مجلداته الفرعية مجموعات مستقلة.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>هذا العدد من المجموعات كحد أقصى:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>مجموعة مستقلة</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>دمج في مجموعة واحدة</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>كل مجلد فرعي كمجموعة مستقلة</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>البرامج والمشاريع: {0} مجلد</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>ألبومات الموسيقى: {0} مجلد</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>إضافة إلى قائمة الانتظار</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>انتهى التحليل</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>تحليل هذه المجموعة</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>السرعة الكاملة الآن</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>يعمل عبر الإنترنت، وقد يكلّف ذلك مالًا.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>لا تُحلَّل المجموعات الكبيرة إلا عندما تضعها في قائمة الانتظار.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>نقل إلى أسفل</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>نقل إلى أعلى</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>التعرّف على مقاطع الفيديو</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>يعمل ببطء أثناء استخدامك للكمبيوتر</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>المجموعات الصغيرة والملفات الجديدة أولًا: {0} ملف، {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>تُحلَّل المجموعات الصغيرة تلقائيًا في الخلفية: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>للبدء، افتح مجموعة في صفحة «الصور».</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>قائمة الانتظار</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>ينتظر حتى لا يستخدم أحد الكمبيوتر</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ينتظر ما دام برنامج يملأ الشاشة</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>ينتظر ما دام الكمبيوتر يعمل بالبطارية</value>
   </data>
 </root>

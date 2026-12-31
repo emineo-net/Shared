@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Ruudukko</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Vaihe 1/2: pika-analyysi</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Vaihe 2/2: syväanalyysi</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} ohitettu</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Haku epäonnistui: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Aloita syväanalyysi automaattisesti pika-analyysin jälkeen</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Pika-analyysi (nimet, metatiedot, ruudut, kasvot) suoritetaan aina skannauksen jälkeen tällä tietokoneella. Syväanalyysi kysyy tekoälymallilta vielä avoimista asioista ja tunnistaa videot TMDb:n ja verkkohaun avulla; haku muodostetaan jo tiedossa olevista tiedoista (kuluttaa hakukiintiötäsi). Muuten käynnistä se Videot-sivun painikkeella 'Aloita syväanalyysi'.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Suoritetaan syväanalyysissa vain niistä asioista, jotka nimet, metatiedot ja ruudut jättivät avoimiksi, samassa pyynnössä kuin tunnistus. Lähettää tiedostonimen, kansiot ja löydetyt tiedot tekstinä, ei kuvia. Verkkomallia käytettäessä esiintyjien nimet jätetään pois.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Vaatii tällä tietokoneella kuvia lukevan tekoälymallin (esimerkiksi Inkling 2 Mini). Valokuvia ei koskaan lähetetä verkkomallille.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Näytä jokainen valokuva kerran tekoälymallille taustalla</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Yksi pyyntö valokuvaa kohden, uusimmat ensin: lyhyt kuvaus avainsanoineen hakua varten, kuvan tyyppi silloin, kun kiinteät säännöt eivät ratkaise, ja kasvot, jotka eivät ole kasvoja (julisteet, patsaat, näytöt), piilotetaan. Odottaa, kun uusien tiedostojen analyysi on käynnissä.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Käytetäänkö kokoelmalle tästä lähtien tätä kansiota: {0}? Sieltä löytyi {1} tarkistetuista {2} tiedostosta. Tiedostoja ei siirretä. Tähdet, tunnisteet, nimet ja albumit säilyvät; sieltä puuttuvien tiedostojen merkinnät poistaa seuraava tarkistus.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(kaikki muut tiedostot)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Tekoälymalli: {0} tiedostoa, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Lisää {0} kokoelmaa</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Yksitellen lisätyt</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Luokan mukaan</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Sijainnin mukaan</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Lukeminen ei onnistunut: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Kasvot, kuvahaku ja teksti: {0} tiedostoa, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Kansio alikansioineen</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Ohita hyvin pienet kuvat (alle 20 kt)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Jätä ne paikoilleen</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Etsi uusia kansioita</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Löytyi uusia kansioita, joissa on paljon tiedostoja: {0}. Tehdäänkö niistä omat kokoelmat?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Poistetaanko kaikki {0} kokoelmaa sijainnissa '{1}' kirjastosta? Levyllä oleviin tiedostoihin ei kosketa; näiden tiedostojen kasvoille annetut nimet, tähdet, tunnisteet ja albumimerkinnät menetetään.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Hae tästä tietokoneesta</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Ilmaisversioon mahtuu enintään {0} kokoelmaa. Voit valita vielä {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Tämä kansio kuuluu kokoelmaan {0}. Sen tiedostot siirtyvät nimineen ja tähtineen uuteen kokoelmaan. Kokoelman {0} albumeissa näkyy sen jälkeen vähemmän tiedostoja.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Tämä kansio on päällekkäinen kokoelman {0} kanssa. Valitse toinen.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Miltä asemilta valokuvia ja videoita haetaan? Vain nimet ja kansiot luetaan, mitään ei muuteta.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windowsin ja ohjelmien kansiot ohitettiin: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>noin {0} päivää</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>noin {0} tuntia</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>noin {0} minuuttia</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>jo lisätty</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>ohitettu aiemmin</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>alle minuutti</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Suuria kansioita ehdotetaan kokoelmiksi, ja kaikki niiden alla kuuluu niihin. Avaa kansio, jos haluat tehdä sen alikansioista omat kokoelmat.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Enintään näin monta kokoelmaa:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Oma kokoelma</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Yhdistä yhdeksi kokoelmaksi</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Jokainen alikansio omaksi kokoelmaksi</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Ohjelmistot ja projektit: {0} kansiota</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Musiikkialbumit: {0} kansiota</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Lisää odotuslistalle</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analyysi valmis</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analysoi tämä kokoelma</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Täysi nopeus nyt</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Se toimii verkossa, mikä voi maksaa.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Suuret kokoelmat analysoidaan vasta, kun lisäät ne odotuslistalle.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Siirrä alas</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Siirrä ylös</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Tunnista videot</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Toimii hitaasti, kun käytät tietokonetta</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Ensin pienet kokoelmat ja uudet tiedostot: {0} tiedostoa, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Pienet kokoelmat analysoidaan itsestään taustalla: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Aloita avaamalla kokoelma Kuvat-sivulla.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Odotuslista</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Odottaa, kunnes kukaan ei käytä tietokonetta</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Odottaa, kun ohjelma täyttää koko näytön</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Odottaa, kun tietokone toimii akulla</value>
   </data>
 </root>

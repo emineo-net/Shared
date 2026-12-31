@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>အကွက်များ</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>အဆင့် 2 ဆင့်အနက် 1- အမြန်ခွဲခြမ်းစိတ်ဖြာမှု</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>အဆင့် 2 ဆင့်အနက် 2- နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှု</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} ခု ကျော်ထားသည်</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>ရှာဖွေမှု မအောင်မြင်ပါ- {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>အမြန်ခွဲခြမ်းစိတ်ဖြာမှုပြီးနောက် နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှုကို အလိုအလျောက် စတင်ရန်</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>အမြန်ခွဲခြမ်းစိတ်ဖြာမှု (အမည်များ၊ မက်တာဒေတာ၊ ဖရိမ်များ၊ မျက်နှာများ) ကို စကင်ဖတ်ပြီးတိုင်း ဤ PC တွင် အမြဲ လုပ်ဆောင်သည်။ နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှုသည် မသတ်မှတ်ရသေးသည်များကို AI မော်ဒယ်အား မေးပြီး သိရှိပြီးသား အချက်များမှ တည်ဆောက်ထားသော ဝဘ်ရှာဖွေမှု (သင့်ရှာဖွေမှုခွဲတမ်းကို သုံးသည်) နှင့် TMDb ဖြင့် ဗီဒီယိုများကို သိရှိစေသည်။ မဟုတ်လျှင် ဗီဒီယိုများ စာမျက်နှာရှိ 'နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှု စတင်ရန်' ဖြင့် စတင်ပါ။</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>နက်ရှိုင်းသော ခွဲခြမ်းစိတ်ဖြာမှုတွင် လုပ်ဆောင်ပြီး အမည်များ၊ မက်တာဒေတာနှင့် ဖရိမ်များဖြင့် မဆုံးဖြတ်နိုင်သေးသည်များအတွက်သာ သိရှိမှုနှင့် တောင်းဆိုမှုတစ်ခုတည်းတွင် ဖြစ်သည်။ ဖိုင်အမည်၊ ဖိုင်တွဲများနှင့် တွေ့ရှိထားသော အချက်များကို စာသားအဖြစ် ပေးပို့ပြီး ပုံများ မပါဝင်ပါ။ အွန်လိုင်းမော်ဒယ်ဖြင့်ဆိုလျှင် သရုပ်ဆောင်အမည်များကို ချန်လှပ်ထားသည်။</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>ပုံများကို ဖတ်နိုင်သော AI မော်ဒယ် ဤ PC ပေါ်တွင် လိုအပ်ပါသည် (ဥပမာ Inkling 2 Mini)။ ဓာတ်ပုံများကို အွန်လိုင်းမော်ဒယ်ထံ ဘယ်တော့မှ မပို့ပါ။</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>ဓာတ်ပုံတစ်ပုံစီကို နောက်ခံတွင် AI မော်ဒယ်အား တစ်ကြိမ် ပြရန်</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ဓာတ်ပုံတစ်ပုံလျှင် တောင်းဆိုမှုတစ်ခု၊ အသစ်ဆုံးကို ဦးစွာ- ရှာဖွေမှုအတွက် သော့ချက်စကားလုံးများပါသော တိုတောင်းသည့် ဖော်ပြချက်၊ ပုံသေစည်းမျဉ်းများက မဆုံးဖြတ်နိုင်သည့်နေရာတွင် ဓာတ်ပုံအမျိုးအစား၊ အမှန်တကယ် မျက်နှာမဟုတ်သော မျက်နှာများ (ပိုစတာ၊ ရုပ်တု၊ မျက်နှာပြင်) ကို ဝှက်ထားပါသည်။ ဖိုင်အသစ်များ ခွဲခြမ်းစိတ်ဖြာနေစဉ် စောင့်ပါသည်။</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>ယခုမှစ၍ စုစည်းမှုအတွက် ဤဖိုင်တွဲကို သုံးမလား- {0}။ စစ်ဆေးထားသော ဖိုင် {2} ခုအနက် {1} ခုကို ထိုနေရာတွင် တွေ့သည်။ မည်သည့်ဖိုင်ကိုမျှ မရွှေ့ပါ။ ကြယ်များ၊ တဂ်များ၊ အမည်များနှင့် အယ်လ်ဘမ်များ ကျန်ရှိမည်။ ထိုနေရာတွင် မရှိသောဖိုင်များ၏ မှတ်တမ်းများကို နောက်စကင်န်က ဖယ်ရှားမည်။</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ကျန်ဖိုင်များ အားလုံး)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI မော်ဒယ်- ဖိုင် {0} ခု၊ {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>စုစည်းမှု {0} ခု ထည့်ရန်</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>တစ်ခုချင်း ထည့်ထားသည်များ</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>အမျိုးအစားအလိုက်</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>တည်နေရာအလိုက်</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>ဖတ်၍မရပါ- {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>မျက်နှာများ၊ ပုံရှာဖွေမှုနှင့် စာသား- ဖိုင် {0} ခု၊ {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>ဖိုင်တွဲခွဲများပါသော ဖိုင်တွဲ</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>အလွန်သေးသော ပုံများကို ချန်ထားရန် (20 KB အောက်)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>ရှိသည့်နေရာတွင် ထားရန်</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>ဖိုင်တွဲအသစ်များ ရှာရန်</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>ဖိုင်များစွာပါသော ဖိုင်တွဲအသစ်များ တွေ့ရှိသည်- {0}။ ၎င်းတို့ကို သီးခြားစုစည်းမှုများ လုပ်မလား။</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}' ရှိ စုစည်းမှု {0} ခုလုံးကို လိုက်ဘရီမှ ဖယ်ရှားမလား။ ဒစ်ခ်ပေါ်ရှိ ဖိုင်များကို မထိပါ၊ ဤဖိုင်များ၏ မျက်နှာများအား ပေးထားသော အမည်များ၊ ကြယ်များ၊ တဂ်များနှင့် အယ်လ်ဘမ်စာရင်းများ ပျောက်ပါမည်။</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>ဤကွန်ပျူတာတွင် ရှာရန်</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>အခမဲ့ဗားရှင်းတွင် စုစည်းမှု {0} ခုအထိ ထားနိုင်သည်။ နောက်ထပ် {1} ခု ရွေးနိုင်သည်။</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>ဤဖိုင်တွဲသည် စုစည်းမှု {0} ၏ အစိတ်အပိုင်း ဖြစ်သည်။ ၎င်း၏ဖိုင်များသည် အမည်များ၊ ကြယ်များနှင့်အတူ စုစည်းမှုအသစ်သို့ ရွှေ့သွားမည်။ ထို့နောက် စုစည်းမှု {0} ၏ အယ်လ်ဘမ်များတွင် ဖိုင်နည်းသွားမည်။</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>ဤဖိုင်တွဲသည် စုစည်းမှု {0} နှင့် ထပ်နေသည်။ အခြားတစ်ခု ရွေးပါ။</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>ဓာတ်ပုံနှင့် ဗီဒီယိုများကို မည်သည့်ဒရိုက်များတွင် ရှာမလဲ။ အမည်များနှင့် ဖိုင်တွဲများကိုသာ ဖတ်ပြီး ဘာမျှ မပြောင်းလဲပါ။</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows နှင့် ပရိုဂရမ် ဖိုင်တွဲများကို ချန်ထားသည်- {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>{0} ရက်ခန့်</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>{0} နာရီခန့်</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>{0} မိနစ်ခန့်</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>ထည့်ပြီးသား</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>ယခင်က ချန်ထားသည်</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>တစ်မိနစ်အောက်</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>ဖိုင်တွဲကြီးများကို စုစည်းမှုများအဖြစ် အကြံပြုပြီး ၎င်းတို့အောက်ရှိ အရာအားလုံး ပါဝင်သည်။ ဖိုင်တွဲခွဲများကို သီးခြားစုစည်းမှုများ လုပ်ရန် ဖိုင်တွဲကို ဖွင့်ပါ။</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>အများဆုံး စုစည်းမှုအရေအတွက်-</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>သီးခြားစုစည်းမှု</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>စုစည်းမှုတစ်ခုအဖြစ် ပေါင်းရန်</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>ဖိုင်တွဲခွဲတစ်ခုစီကို သီးခြားစုစည်းမှုအဖြစ်</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>ဆော့ဖ်ဝဲနှင့် ပရောဂျက်များ- ဖိုင်တွဲ {0} ခု</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>သီချင်းအယ်လ်ဘမ်များ- ဖိုင်တွဲ {0} ခု</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>စောင့်ဆိုင်းစာရင်းသို့ ထည့်ရန်</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>ခွဲခြမ်းစိတ်ဖြာမှု ပြီးပါပြီ</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>ဤစုစည်းမှုကို ခွဲခြမ်းစိတ်ဖြာရန်</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>ယခု အပြည့်အဝ အမြန်နှုန်းဖြင့်</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>၎င်းသည် အွန်လိုင်းတွင် လုပ်ဆောင်သဖြင့် ငွေကုန်ကျနိုင်သည်။</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>စုစည်းမှုကြီးများကို စောင့်ဆိုင်းစာရင်းသို့ ထည့်မှသာ ခွဲခြမ်းစိတ်ဖြာပါသည်။</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>အောက်သို့ ရွှေ့ရန်</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>အပေါ်သို့ ရွှေ့ရန်</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>ဗီဒီယိုများကို မှတ်မိစေရန်</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>သင် ကွန်ပျူတာ အသုံးပြုနေစဉ် နှေးကွေးစွာ လုပ်ဆောင်သည်</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>စုစည်းမှုငယ်များနှင့် ဖိုင်အသစ်များ ဦးစွာ- ဖိုင် {0} ခု၊ {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>စုစည်းမှုငယ်များကို နောက်ခံတွင် အလိုအလျောက် ခွဲခြမ်းစိတ်ဖြာပါသည်- {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>စတင်ရန် "ပုံများ" စာမျက်နှာတွင် စုစည်းမှုတစ်ခုကို ဖွင့်ပါ။</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>စောင့်ဆိုင်းစာရင်း</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>မည်သူမျှ ကွန်ပျူတာ အသုံးမပြုသည်အထိ စောင့်သည်</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ပရိုဂရမ်တစ်ခု မျက်နှာပြင်အပြည့် ဖွင့်ထားစဉ် စောင့်သည်</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>ကွန်ပျူတာ ဘက်ထရီဖြင့် လုပ်ဆောင်နေစဉ် စောင့်သည်</value>
   </data>
 </root>

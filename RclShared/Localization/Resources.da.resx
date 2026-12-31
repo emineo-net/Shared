@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Fliser</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fase 1 af 2: hurtiganalyse</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fase 2 af 2: dybdeanalyse</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} sprunget over</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Søgningen mislykkedes: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Start dybdeanalysen automatisk efter hurtiganalysen</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Hurtiganalysen (navne, metadata, enkeltbilleder, ansigter) kører altid efter en scanning, på denne pc. Dybdeanalysen spørger AI-modellen om det, der stadig er uafklaret, og genkender videoerne med en websøgning baseret på det, der allerede vides (bruger af din søgekvote), og TMDb. Ellers kan du starte den med 'Start dybdeanalyse' på siden Videoer.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Kører i dybdeanalysen, kun for det, som navne, metadata og enkeltbilleder ikke har afklaret, i samme anmodning som genkendelsen. Sender filnavn, mapper og fundne fakta som tekst, ingen billeder. Med en onlinemodel udelades navne på medvirkende.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Kræver en AI-model på denne pc, der kan læse billeder (f.eks. Inkling 2 Mini). Fotos sendes aldrig til en onlinemodel.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Vis hvert foto én gang til AI-modellen i baggrunden</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Én forespørgsel pr. foto, nyeste først: en kort beskrivelse med nøgleord til søgningen, typen af foto, hvor de faste regler ikke afgør det, og ansigter, der ikke er ansigter (plakater, statuer, skærme), skjules. Venter, mens analysen af nye filer kører.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Brug denne mappe til samlingen fra nu af: {0}? {1} af {2} kontrollerede filer blev fundet der. Ingen filer flyttes. Stjerner, tags, navne og albummer bliver; poster for filer, der mangler der, fjernes ved næste scanning.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(alle øvrige filer)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI-model: {0} filer, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Tilføj {0} samlinger</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Tilføjet enkeltvis</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Efter kategori</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Efter placering</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Kunne ikke læses: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Ansigter, billedsøgning og tekst: {0} filer, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Mappe med undermapper</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Udelad meget små billeder (under 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Lad dem blive, hvor de er</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Søg efter nye mapper</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Der blev fundet nye mapper med mange filer: {0}. Skal de være egne samlinger?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Vil du fjerne alle {0} samlinger i '{1}' fra biblioteket? Filer på disken røres ikke; navne givet til ansigter, stjerner, tags og albumposter for disse filer går tabt.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Gennemsøg denne pc</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Gratisversionen rummer op til {0} samlinger. Du kan vælge {1} mere.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Denne mappe hører til samlingen {0}. Dens filer flyttes til den nye samling med navne og stjerner. Album for samlingen {0} viser derefter færre filer.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Denne mappe overlapper med samlingen {0}. Vælg en anden.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Hvilke drev skal gennemsøges for fotos og videoer? Kun navne og mapper læses, intet ændres.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows- og programmapper blev udeladt: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>ca. {0} dage</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>ca. {0} timer</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>ca. {0} minutter</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>allerede tilføjet</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>udeladt tidligere</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>under et minut</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Store mapper foreslås som samlinger, og alt under dem hører med. Åbn en mappe for at gøre dens undermapper til egne samlinger.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Højst så mange samlinger:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Egen samling</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Saml i én samling</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Hver undermappe som egen samling</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Software og projekter: {0} mapper</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Musikalbum: {0} mapper</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Føj til ventelisten</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analysen er færdig</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analysér denne samling</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Fuld hastighed nu</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Den kører online, hvilket kan koste penge.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Store samlinger analyseres først, når du sætter dem på ventelisten.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Flyt ned</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Flyt op</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Genkend videoer</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Kører langsomt, mens du bruger pc'en</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Små samlinger og nye filer først: {0} filer, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Små samlinger analyseres automatisk i baggrunden: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Åbn en samling på siden 'Billeder' for at starte.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Venteliste</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Venter, til ingen bruger pc'en</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Venter, mens et program fylder skærmen</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Venter, mens pc'en kører på batteri</value>
   </data>
 </root>

@@ -4195,12 +4195,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Pllakat</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Faza 1 nga 2: analizë e shpejtë</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Faza 2 nga 2: analizë e thellë</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} të anashkaluara</value>
 	</data>
@@ -4635,12 +4629,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Kërkimi dështoi: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Filloni analizën e thellë automatikisht pas analizës së shpejtë</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Analiza e shpejtë (emrat, meta-të dhënat, kuadret, fytyrat) ekzekutohet gjithmonë pas një skanimi, në këtë PC. Analiza e thellë pyet modelin AI për atë që është ende e hapur dhe njeh videot, me një kërkim web të ndërtuar nga ajo që dihet tashmë (përdor kuotën tuaj të kërkimit) dhe TMDb. Përndryshe nisni atë me 'Filloni analizën e thellë' në faqen Videot.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Ekzekutohet në analizën e thellë, vetëm për atë që emrat, meta-të dhënat dhe kuadret lanë të hapura, në të njëjtën kërkesë si njohja. Dërgon emrin e skedarit, dosjet dhe faktet e gjetura si tekst, pa figura. Me një model online, emrat e aktorëve lihen jashtë.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Kërkon një model AI në këtë PC që lexon imazhe (si Inkling 2 Mini). Fotot nuk dërgohen kurrë te një model online.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Trego çdo foto një herë te modeli AI në sfond</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Një kërkesë për çdo foto, më të rejat së pari: një përshkrim i shkurtër me fjalë kyçe për kërkimin, lloji i fotos kur rregullat fikse nuk vendosin, dhe fytyrat që nuk janë fytyra (postera, statuja, ekrane) fshihen. Pret ndërsa po kryhet analiza e skedarëve të rinj.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Të përdoret kjo dosje për koleksionin tani e tutje: {0}? Atje u gjetën {1} nga {2} skedarë të kontrolluar. Asnjë skedar nuk zhvendoset. Yjet, etiketat, emrat dhe albumet mbeten; zërat e skedarëve që mungojnë atje hiqen nga skanimi i ardhshëm.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(të gjithë skedarët e tjerë)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Modeli i IA-së: {0} skedarë, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Shto {0} koleksione</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Të shtuara një nga një</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Sipas kategorisë</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Sipas vendndodhjes</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Nuk u lexua dot: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Fytyrat, kërkimi i imazheve dhe teksti: {0} skedarë, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Dosje me nëndosje</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Lër jashtë imazhet shumë të vogla (nën 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Lëri aty ku janë</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Kërko dosje të reja</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>U gjetën dosje të reja me shumë skedarë: {0}. T'i bëjmë koleksione më vete?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Të hiqen të {0} koleksionet në '{1}' nga biblioteka? Skedarët në disk nuk preken; emrat e dhënë fytyrave, yjet, etiketat dhe hyrjet në albume të këtyre skedarëve humbasin.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Kërko në këtë PC</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Versioni falas mban deri në {0} koleksione. Mund të zgjidhni edhe {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Kjo dosje është pjesë e koleksionit {0}. Skedarët e saj kalojnë në koleksionin e ri, me emrat dhe yjet e tyre. Albumet për koleksionin {0} pastaj shfaqin më pak skedarë.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Kjo dosje mbivendoset me koleksionin {0}. Zgjidhni një tjetër.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Në cilat disqe duhet të kërkohen foto dhe video? Lexohen vetëm emrat dhe dosjet, nuk ndryshohet asgjë.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>U lanë jashtë dosjet e Windows dhe të programeve: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>rreth {0} ditë</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>rreth {0} orë</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>rreth {0} minuta</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>e shtuar tashmë</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>e lënë jashtë më parë</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>më pak se një minutë</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Dosjet e mëdha propozohen si koleksione dhe gjithçka poshtë tyre u përket atyre. Hapni një dosje për t'i bërë nëndosjet e saj koleksione më vete.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Më së shumti kaq koleksione:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Koleksion më vete</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Bashko në një koleksion</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Çdo nëndosje si koleksion më vete</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Softuer dhe projekte: {0} dosje</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Albume muzikore: {0} dosje</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Shto në listën e pritjes</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analiza përfundoi</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analizo këtë koleksion</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Shpejtësi e plotë tani</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Punon në internet, gjë që mund të kushtojë para.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Koleksionet e mëdha analizohen vetëm kur i vendosni në listën e pritjes.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Lëviz poshtë</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Lëviz lart</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Njih videot</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Punon ngadalë ndërsa përdorni kompjuterin</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Së pari koleksionet e vogla dhe skedarët e rinj: {0} skedarë, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Koleksionet e vogla analizohen vetë në sfond: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Për ta nisur, hapni një koleksion në faqen «Imazhet».</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Lista e pritjes</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Pret derisa askush të mos përdorë kompjuterin</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Pret ndërsa një program mbush ekranin</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Pret ndërsa kompjuteri punon me bateri</value>
   </data>
 </root>

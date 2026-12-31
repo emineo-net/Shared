@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Plitkalar</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>2 bosqichdan 1-si: tezkor tahlil</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2 bosqichdan 2-si: chuqur tahlil</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} ta oʻtkazib yuborildi</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Qidirib boʻlmadi: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Tezkor tahlildan keyin chuqur tahlilni avtomatik boshlash</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Tezkor tahlil (nomlar, metamaʼlumotlar, kadrlar, yuzlar) skanerlashdan keyin doim shu kompyuterda bajariladi. Chuqur tahlil hali aniqlanmagan narsalarni AI modelidan soʻraydi va videolarni allaqachon maʼlum boʻlgan narsalardan tuzilgan veb-qidiruv (qidiruv kvotangizdan sarflanadi) va TMDb yordamida taniydi. Aks holda uni Videolar sahifasidagi 'Chuqur tahlilni boshlash' bilan ishga tushiring.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Chuqur tahlil vaqtida ishlaydi, faqat nomlar, metamaʼlumotlar va kadrlar aniqlab bera olmagan narsalar uchun, tanib olish bilan bitta soʻrovda. Fayl nomi, jildlar va topilgan faktlarni matn sifatida yuboradi, rasmlarni emas. Onlayn model ishlatilganda ijrochilar ismlari yuborilmaydi.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Bu kompyuterda rasmlarni oʻqiy oladigan AI modeli kerak (masalan, Inkling 2 Mini). Fotolar hech qachon onlayn modelga yuborilmaydi.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Har bir fotoni fonda AI modeliga bir marta koʻrsatish</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Har bir foto uchun bitta soʻrov, eng yangilari birinchi: qidiruv uchun kalit soʻzli qisqa tavsif, qatʼiy qoidalar hal qilmaydigan holda foto turi, yuz boʻlmagan yuzlar (plakatlar, haykallar, ekranlar) esa yashiriladi. Yangi fayllar tahlili davom etayotganda kutadi.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Bundan buyon to‘plam uchun shu jilddan foydalanilsinmi: {0}? Tekshirilgan {2} ta fayldan {1} tasi u yerda topildi. Hech qanday fayl ko‘chirilmaydi. Yulduzlar, teglar, ismlar va albomlar qoladi; u yerda yo‘q fayllar yozuvlarini keyingi skanerlash olib tashlaydi.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(qolgan barcha fayllar)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>SI modeli: {0} ta fayl, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} ta toʻplam qoʻshish</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Birma-bir qoʻshilganlar</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Turkum boʻyicha</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Joylashuv boʻyicha</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Oʻqib boʻlmadi: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Yuzlar, rasm qidiruvi va matn: {0} ta fayl, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Ichki jildlari bor jild</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Juda kichik rasmlarni tashlab ketish (20 KB dan kichik)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Joyida qoldirish</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Yangi jildlarni qidirish</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Koʻp faylli yangi jildlar topildi: {0}. Ular alohida toʻplam boʻlsinmi?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}' ichidagi barcha {0} ta toʻplam kutubxonadan olib tashlansinmi? Diskdagi fayllarga tegilmaydi; bu fayllardagi yuzlarga berilgan ismlar, yulduzlar, teglar va albom yozuvlari yoʻqoladi.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Shu kompyuterdan qidirish</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Bepul versiyaga {0} tagacha toʻplam sigʻadi. Yana {1} tasini tanlashingiz mumkin.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Bu jild {0} toʻplamining bir qismi. Undagi fayllar ismlari va yulduzlari bilan yangi toʻplamga oʻtadi. Shundan soʻng {0} toʻplami albomlarida kamroq fayl koʻrinadi.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Bu jild {0} toʻplami bilan ustma-ust tushadi. Boshqasini tanlang.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Surat va videolar qaysi disklardan qidirilsin? Faqat nomlar va jildlar oʻqiladi, hech narsa oʻzgartirilmaydi.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows va dastur jildlari tashlab ketildi: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>taxminan {0} kun</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>taxminan {0} soat</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>taxminan {0} daqiqa</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>allaqachon qoʻshilgan</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>avval tashlab ketilgan</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>bir daqiqadan kam</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Katta jildlar toʻplam sifatida taklif qilinadi, ularning ichidagi hamma narsa ularga tegishli. Ichki jildlarini alohida toʻplam qilish uchun jildni oching.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Koʻpi bilan shuncha toʻplam:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Alohida toʻplam</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Bitta toʻplamga birlashtirish</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Har bir ichki jild alohida toʻplam sifatida</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Dasturlar va loyihalar: {0} ta jild</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Musiqa albomlari: {0} ta jild</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Kutish roʻyxatiga qoʻshish</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Tahlil yakunlandi</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Bu toʻplamni tahlil qilish</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Hozir toʻliq tezlikda</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>U onlayn ishlaydi, bu pul talab qilishi mumkin.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Katta toʻplamlar faqat kutish roʻyxatiga qoʻshganingizda tahlil qilinadi.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Pastga surish</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Yuqoriga surish</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Videolarni aniqlash</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Kompyuterdan foydalanayotganingizda sekin ishlaydi</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Avval kichik toʻplamlar va yangi fayllar: {0} ta fayl, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Kichik toʻplamlar fonda oʻz-oʻzidan tahlil qilinadi: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Boshlash uchun “Rasmlar” sahifasida toʻplamni oching.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Kutish roʻyxati</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Kompyuterdan hech kim foydalanmaguncha kutadi</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Dastur butun ekranni egallab turganda kutadi</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Kompyuter batareyada ishlayotganda kutadi</value>
   </data>
 </root>

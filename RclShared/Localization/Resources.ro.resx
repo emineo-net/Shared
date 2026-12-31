@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Dale</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Faza 1 din 2: analiza rapidă</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Faza 2 din 2: analiza aprofundată</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>Omise: {0}</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Căutarea a eșuat: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Pornește automat analiza aprofundată după analiza rapidă</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Analiza rapidă (nume, metadate, cadre, fețe) rulează întotdeauna după o scanare, pe acest PC. Analiza aprofundată întreabă modelul AI despre ce a rămas nedeterminat și recunoaște videoclipurile, cu o căutare web construită din ce se știe deja (consumă din cota de căutare) și TMDb. Altfel, porniți-o cu „Începe analiza aprofundată” pe pagina Videoclipuri.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Rulează în analiza aprofundată, doar pentru ce a rămas nedeterminat după nume, metadate și cadre, în aceeași solicitare cu recunoașterea. Trimite numele fișierului, folderele și faptele găsite ca text, fără imagini. Cu un model online, numele interpreților sunt omise.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Necesită un model AI pe acest PC care citește imagini (de exemplu Inkling 2 Mini). Fotografiile nu ajung niciodată la un model online.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Arătați fiecare fotografie o dată modelului AI, în fundal</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>O cerere pentru fiecare fotografie, cele mai noi mai întâi: o scurtă descriere cu cuvinte cheie pentru căutare, tipul fotografiei acolo unde regulile fixe nu decid, iar fețele care nu sunt fețe (afișe, statui, ecrane) sunt ascunse. Așteaptă cât timp rulează analiza fișierelor noi.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Folosiți de acum înainte acest folder pentru colecție: {0}? Acolo au fost găsite {1} din {2} fișiere verificate. Nu se mută niciun fișier. Stelele, etichetele, numele și albumele rămân; intrările fișierelor care lipsesc de acolo sunt eliminate la următoarea scanare.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(toate fișierele rămase)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Model AI: {0} fișiere, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Adăugați {0} colecții</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Adăugate una câte una</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>După categorie</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>După locație</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Nu s-a putut citi: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Fețe, căutare de imagini și text: {0} fișiere, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Folder cu subfoldere</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Omiteți imaginile foarte mici (sub 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Lăsați-le unde sunt</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Căutați foldere noi</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>S-au găsit foldere noi cu multe fișiere: {0}. Le transformați în colecții proprii?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Eliminați toate cele {0} colecții din '{1}' din bibliotecă? Fișierele de pe disc nu sunt atinse; numele date fețelor, stelele, etichetele și intrările din albume ale acestor fișiere se pierd.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Căutați pe acest PC</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Versiunea gratuită conține până la {0} colecții. Mai puteți selecta {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Acest folder face parte din colecția {0}. Fișierele sale trec în noua colecție, cu numele și stelele lor. Albumele colecției {0} vor afișa apoi mai puține fișiere.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Acest folder se suprapune cu colecția {0}. Alegeți altul.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>În ce unități se caută fotografii și videoclipuri? Se citesc doar nume și foldere, nu se modifică nimic.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Folderele Windows și ale programelor au fost omise: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>circa {0} zile</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>circa {0} ore</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>circa {0} minute</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>deja adăugat</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>omis anterior</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>mai puțin de un minut</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Folderele mari sunt propuse drept colecții, iar tot ce conțin le aparține. Deschideți un folder pentru a face din subfolderele sale colecții proprii.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Cel mult atâtea colecții:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Colecție proprie</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Combinați într-o singură colecție</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Fiecare subfolder ca o colecție proprie</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Software și proiecte: {0} foldere</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Albume muzicale: {0} foldere</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Adăugați la lista de așteptare</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analiza s-a încheiat</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analizați această colecție</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Viteză maximă acum</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Rulează online, ceea ce poate costa bani.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Colecțiile mari sunt analizate doar când le puneți pe lista de așteptare.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Mutați în jos</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Mutați în sus</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Recunoașteți videoclipurile</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Rulează încet cât timp folosiți PC-ul</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Întâi colecțiile mici și fișierele noi: {0} fișiere, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Colecțiile mici sunt analizate de la sine în fundal: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Pentru a începe, deschideți o colecție pe pagina „Imagini”.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Listă de așteptare</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Așteaptă până când nimeni nu folosește PC-ul</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Așteaptă cât timp un program ocupă tot ecranul</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Așteaptă cât timp PC-ul funcționează pe baterie</value>
   </data>
 </root>

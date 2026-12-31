@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Tíleanna</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Céim 1 de 2: anailís thapa</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Céim 2 de 2: anailís dhomhain</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} scipeáilte</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Theip ar an gcuardach: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Tosaigh an anailís dhomhain go huathoibríoch tar éis na hanailíse tapa</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Ritheann an anailís thapa (ainmneacha, meiteashonraí, frámaí, aghaidheanna) i gcónaí tar éis scanta, ar an ríomhaire seo. Cuireann an anailís dhomhain ceist ar an tsamhail AI faoina bhfuil oscailte fós agus aithníonn sí na físeáin, le cuardach gréasáin tógtha as a bhfuil ar eolas cheana (úsáideann sí do chuóta cuardaigh) agus TMDb. Murach sin tosaigh í le 'Tosaigh an anailís dhomhain' ar an leathanach Físeáin.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Ritheann sé san anailís dhomhain, agus ní bhaineann sé ach leis an méid a d'fhág ainmneacha, meiteashonraí agus frámaí oscailte, san iarratas céanna leis an aithint. Seolann sé ainm comhaid, fillteáin agus fíricí aimsithe mar théacs, gan pictiúir. Le samhail ar líne, fágtar ainmneacha taibheoirí ar lár.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Teastaíonn samhail AI ar an ríomhaire seo a léann íomhánna (mar shampla Inkling 2 Mini). Ní théann grianghraif chuig samhail ar líne riamh.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Taispeáin gach grianghraf don tsamhail AI uair amháin sa chúlra</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Iarratas amháin in aghaidh an ghrianghraif, na cinn is nuaí ar dtús: cur síos gearr le heochairfhocail don chuardach, an cineál grianghraif nuair nach gcinneann na rialacha seasta é, agus folaítear aghaidheanna nach aghaidheanna iad (póstaeir, dealbha, scáileáin). Fanann sé fad atá anailís na gcomhad nua ar siúl.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>An fillteán seo a úsáid don bhailiúchán as seo amach: {0}? Aimsíodh {1} as {2} comhad seiceáilte ann. Ní bhogtar aon chomhad. Fanann réaltaí, clibeanna, ainmneacha agus albaim; baintear iontrálacha na gcomhad atá ar iarraidh ansin leis an gcéad scanadh eile.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(gach comhad eile)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Samhail AI: {0} comhad, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Cuir {0} bailiúchán leis</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Curtha leis ceann ar cheann</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>De réir catagóire</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>De réir suímh</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Níorbh fhéidir a léamh: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Aghaidheanna, cuardach íomhánna agus téacs: {0} comhad, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Fillteán le fofhillteáin</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Fág íomhánna an-bheag ar lár (faoi bhun 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Fág san áit a bhfuil siad</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Cuardaigh fillteáin nua</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Aimsíodh fillteáin nua ina bhfuil go leor comhad: {0}. An ndéanfar bailiúcháin ar leith díobh?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>An bhfuil tú ag iarraidh gach ceann de na {0} bailiúchán in '{1}' a bhaint den leabharlann? Ní dhéantar teagmháil le comhaid ar an diosca; caillfear ainmneacha a tugadh d'aghaidheanna, réaltaí, clibeanna agus iontrálacha albaim na gcomhad seo.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Cuardaigh an ríomhaire seo</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Tá spás do suas le {0} bailiúchán sa leagan saor in aisce. Is féidir leat {1} eile a roghnú.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Tá an fillteán seo mar chuid den bhailiúchán {0}. Bogann a chomhaid chuig an mbailiúchán nua, lena n-ainmneacha agus a réaltaí. Taispeánann albaim don bhailiúchán {0} níos lú comhad ansin.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Forluíonn an fillteán seo leis an mbailiúchán {0}. Roghnaigh ceann eile.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Cé na tiomántáin ar cheart grianghraif agus físeáin a chuardach orthu? Ní léitear ach ainmneacha agus fillteáin, ní athraítear aon rud.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Fágadh fillteáin Windows agus fillteáin clár ar lár: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>thart ar {0} lá</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>thart ar {0} uair an chloig</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>thart ar {0} nóiméad</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>curtha leis cheana</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>fágtha ar lár roimhe seo</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>níos lú ná nóiméad</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Moltar fillteáin mhóra mar bhailiúcháin, agus baineann gach rud fúthu leo. Oscail fillteán chun bailiúcháin ar leith a dhéanamh dá fhofhillteáin.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>An líon seo bailiúchán ar a mhéad:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Bailiúchán ar leith</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Cuir le chéile in aon bhailiúchán amháin</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Gach fofhillteán mar bhailiúchán ar leith</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Bogearraí agus tionscadail: {0} fillteán</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Albaim cheoil: {0} fillteán</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Cuir leis an liosta feithimh</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Anailís críochnaithe</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Déan anailís ar an mbailiúchán seo</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Lánluas anois</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Ritheann sé ar líne, agus d'fhéadfadh costas a bheith air sin.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Ní dhéantar anailís ar bhailiúcháin mhóra ach nuair a chuireann tú ar an liosta feithimh iad.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Bog síos</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Bog suas</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Aithin físeáin</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Ritheann go mall fad a úsáideann tú an ríomhaire</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Bailiúcháin bheaga agus comhaid nua ar dtús: {0} comhad, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Déantar anailís ar bhailiúcháin bheaga uathu féin sa chúlra: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Chun tosú, oscail bailiúchán ar an leathanach 'Íomhánna'.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Liosta feithimh</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Ag fanacht go dtí nach bhfuil aon duine ag úsáid an ríomhaire</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Ag fanacht fad a líonann ríomhchlár an scáileán</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Ag fanacht fad atá an ríomhaire ag rith ar cheallra</value>
   </data>
 </root>

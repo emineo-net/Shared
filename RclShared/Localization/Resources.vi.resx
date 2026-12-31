@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Ô</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Giai đoạn 1 / 2: phân tích nhanh</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Giai đoạn 2 / 2: phân tích sâu</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} bị bỏ qua</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Tìm kiếm thất bại: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Tự động bắt đầu phân tích sâu sau phân tích nhanh</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Phân tích nhanh (tên, siêu dữ liệu, khung hình, khuôn mặt) luôn chạy sau khi quét, trên PC này. Phân tích sâu hỏi mô hình AI về những gì còn chưa rõ và nhận dạng video, với tìm kiếm web được tạo từ những gì đã biết (dùng hạn mức tìm kiếm của bạn) và TMDb. Nếu không, hãy bắt đầu bằng 'Bắt đầu phân tích sâu' trên trang Video.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Chạy trong phân tích sâu, chỉ cho những gì tên, siêu dữ liệu và khung hình chưa xác định được, trong cùng yêu cầu với việc nhận dạng. Gửi tên tệp, thư mục và các thông tin tìm được dưới dạng văn bản, không gửi hình ảnh. Với mô hình trực tuyến, tên diễn viên được lược bỏ.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Cần một mô hình AI trên PC này có thể đọc hình ảnh (như Inkling 2 Mini). Ảnh không bao giờ được gửi tới mô hình trực tuyến.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Cho mô hình AI xem mỗi ảnh một lần ở chế độ nền</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Một yêu cầu cho mỗi ảnh, mới nhất trước: một mô tả ngắn kèm từ khóa để tìm kiếm, loại ảnh khi các quy tắc cố định không quyết định được, và các khuôn mặt không phải là khuôn mặt thật (áp phích, tượng, màn hình) sẽ bị ẩn. Chờ trong khi phân tích tệp mới đang chạy.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Dùng thư mục này cho bộ sưu tập từ bây giờ: {0}? Đã tìm thấy {1} trong {2} tệp được kiểm tra ở đó. Không có tệp nào bị di chuyển. Sao, thẻ, tên và album được giữ lại; mục của các tệp không có ở đó sẽ bị gỡ trong lần quét tiếp theo.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(tất cả các tệp còn lại)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Mô hình AI: {0} tệp, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Thêm {0} bộ sưu tập</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Được thêm từng cái một</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Theo danh mục</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Theo vị trí</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Không thể đọc: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Khuôn mặt, tìm kiếm hình ảnh và văn bản: {0} tệp, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Thư mục có thư mục con</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Bỏ qua các hình rất nhỏ (dưới 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Để nguyên tại chỗ</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Tìm thư mục mới</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Đã tìm thấy thư mục mới có nhiều tệp: {0}. Tạo chúng thành bộ sưu tập riêng?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Xóa tất cả {0} bộ sưu tập trong '{1}' khỏi thư viện? Các tệp trên ổ đĩa không bị động đến; tên đã đặt cho khuôn mặt, sao, thẻ và mục album của các tệp này sẽ bị mất.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Tìm trên máy tính này</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Phiên bản miễn phí chứa tối đa {0} bộ sưu tập. Bạn có thể chọn thêm {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Thư mục này thuộc bộ sưu tập {0}. Các tệp của nó sẽ chuyển sang bộ sưu tập mới, cùng với tên và sao. Sau đó, các album của bộ sưu tập {0} sẽ hiển thị ít tệp hơn.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Thư mục này trùng lặp với bộ sưu tập {0}. Hãy chọn thư mục khác.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Cần tìm ảnh và video trên những ổ đĩa nào? Chỉ đọc tên và thư mục, không thay đổi gì.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Đã bỏ qua các thư mục Windows và chương trình: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>khoảng {0} ngày</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>khoảng {0} giờ</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>khoảng {0} phút</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>đã thêm</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>đã bỏ qua trước đây</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>chưa đến một phút</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Các thư mục lớn được đề xuất làm bộ sưu tập, mọi thứ bên dưới đều thuộc về chúng. Mở một thư mục để tạo các thư mục con thành bộ sưu tập riêng.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Tối đa số bộ sưu tập này:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Bộ sưu tập riêng</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Gộp thành một bộ sưu tập</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Mỗi thư mục con là một bộ sưu tập riêng</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Phần mềm và dự án: {0} thư mục</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Album nhạc: {0} thư mục</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Thêm vào danh sách chờ</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Đã phân tích xong</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Phân tích bộ sưu tập này</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Chạy hết tốc độ ngay</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Mô hình chạy trực tuyến nên có thể tốn tiền.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Bộ sưu tập lớn chỉ được phân tích khi bạn đưa vào danh sách chờ.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Chuyển xuống</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Chuyển lên</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Nhận dạng video</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Chạy chậm khi bạn đang dùng máy tính</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Bộ sưu tập nhỏ và tệp mới trước: {0} tệp, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Bộ sưu tập nhỏ được tự động phân tích trong nền: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Để bắt đầu, hãy mở một bộ sưu tập trên trang "Ảnh".</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Danh sách chờ</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Chờ đến khi không ai dùng máy tính</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Chờ khi có chương trình chiếm toàn màn hình</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Chờ khi máy tính chạy bằng pin</value>
   </data>
 </root>

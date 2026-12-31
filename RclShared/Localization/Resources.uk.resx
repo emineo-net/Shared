@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Плитки</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Фаза 1 з 2: швидкий аналіз</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Фаза 2 з 2: глибокий аналіз</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>Пропущено: {0}</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Помилка пошуку: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Автоматично починати глибокий аналіз після швидкого</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Швидкий аналіз (імена, метадані, кадри, обличчя) завжди виконується після сканування на цьому ПК. Глибокий аналіз запитує модель ШІ про те, що ще не визначено, і розпізнає відео за допомогою вебпошуку на основі вже відомих даних (використовує вашу квоту пошуку) та TMDb. Інакше запустіть його кнопкою «Почати глибокий аналіз» на сторінці «Відео».</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Виконується під час глибокого аналізу лише для того, що не вдалося визначити за іменами, метаданими та кадрами, у тому самому запиті, що й розпізнавання. Надсилає ім’я файлу, папки та знайдені факти як текст, без зображень. Якщо використовується онлайн-модель, імена виконавців не надсилаються.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Потрібна модель ШІ на цьому ПК, яка читає зображення (наприклад, Inkling 2 Mini). Фото ніколи не надсилаються до онлайн-моделі.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Показувати кожне фото моделі ШІ один раз у фоновому режимі</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Один запит на фото, спочатку найновіші: короткий опис із ключовими словами для пошуку, тип фото там, де фіксовані правила не вирішують, а обличчя, які не є обличчями (плакати, статуї, екрани), приховуються. Чекає, поки триває аналіз нових файлів.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Використовувати відтепер для колекції цю папку: {0}? Там знайдено файлів: {1} із {2} перевірених. Файли не переміщуються. Зірки, теги, імена й альбоми зберігаються; записи файлів, яких там немає, вилучить наступне сканування.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(усі інші файли)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Модель ШІ: {0} файлів, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Додати колекції: {0}</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Додані по одній</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>За категоріями</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>За розташуванням</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Не вдалося прочитати: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Обличчя, пошук за зображеннями й текст: {0} файлів, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Папка з вкладеними папками</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Пропускати дуже малі зображення (менше 20 КБ)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Залишити на місці</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Шукати нові папки</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Знайдено нові папки з великою кількістю файлів: {0}. Зробити їх окремими колекціями?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Вилучити всі колекції ({0}) у «{1}» з бібліотеки? Файли на диску не змінюються; імена облич, зірки, теги й записи в альбомах для цих файлів буде втрачено.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Шукати на цьому комп'ютері</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Безкоштовна версія вміщує до {0} колекцій. Можна вибрати ще {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Ця папка входить до колекції {0}. Її файли перейдуть до нової колекції разом з іменами та зірками. Після цього в альбомах колекції {0} буде менше файлів.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Ця папка перетинається з колекцією {0}. Виберіть іншу.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>На яких дисках шукати фото й відео? Читаються лише імена та папки, нічого не змінюється.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Пропущено папки Windows і програм: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>близько {0} дн.</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>близько {0} год</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>близько {0} хв</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>уже додано</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>пропущено раніше</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>менше хвилини</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Великі папки пропонуються як колекції, увесь їхній вміст входить до них. Відкрийте папку, щоб зробити її вкладені папки окремими колекціями.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Колекцій не більше, ніж:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Окрема колекція</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Об'єднати в одну колекцію</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Кожна вкладена папка як окрема колекція</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Програми та проєкти, папок: {0}</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Музичні альбоми, папок: {0}</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Додати до списку очікування</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Аналіз завершено</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Аналізувати цю колекцію</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Повна швидкість зараз</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Вона працює онлайн, це може коштувати грошей.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Великі колекції аналізуються лише тоді, коли ви додаєте їх до списку очікування.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Перемістити вниз</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Перемістити вгору</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Розпізнавання відео</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Працює повільно, поки ви користуєтеся ПК</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Спочатку невеликі колекції та нові файли: {0} файлів, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Невеликі колекції аналізуються самі у фоновому режимі: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Щоб почати, відкрийте колекцію на сторінці «Зображення».</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Список очікування</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Чекає, доки ПК ніхто не користуватиметься</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Чекає, поки програма займає весь екран</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Чекає, поки ПК працює від батареї</value>
   </data>
 </root>

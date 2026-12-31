@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>타일</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>2단계 중 1단계: 빠른 분석</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2단계 중 2단계: 심층 분석</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0}개 건너뜀</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>검색 실패: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>빠른 분석 후 심층 분석 자동 시작</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>빠른 분석(이름, 메타데이터, 프레임, 얼굴)은 스캔 후 항상 이 PC에서 실행됩니다. 심층 분석은 아직 미정인 항목을 AI 모델에 묻고, 이미 알려진 정보로 만든 웹 검색(검색 할당량 사용)과 TMDb로 동영상을 인식합니다. 그렇지 않으면 동영상 페이지의 '심층 분석 시작'으로 시작하세요.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>이름, 메타데이터, 프레임으로 정해지지 않은 항목에 대해서만 인식과 같은 요청으로 심층 분석에서 실행됩니다. 파일 이름, 폴더, 찾은 정보를 텍스트로 보내며 사진은 보내지 않습니다. 온라인 모델에는 출연자 이름을 제외합니다.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>이 PC에 이미지를 읽을 수 있는 AI 모델이 필요합니다(예: Inkling 2 Mini). 사진은 절대 온라인 모델로 전송되지 않습니다.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>백그라운드에서 모든 사진을 AI 모델에 한 번씩 보여 주기</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>사진당 요청 1회, 최신 사진부터: 검색용 키워드가 포함된 짧은 설명, 고정 규칙으로 결정되지 않는 경우의 사진 종류, 그리고 실제 얼굴이 아닌 얼굴(포스터, 조각상, 화면)은 숨겨집니다. 새 파일 분석이 진행되는 동안에는 기다립니다.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>이제부터 컬렉션에 이 폴더를 사용할까요: {0}? 확인한 파일 {2}개 중 {1}개를 찾았습니다. 파일은 이동되지 않습니다. 별점, 태그, 이름, 앨범은 유지되며, 그곳에 없는 파일의 항목은 다음 스캔에서 제거됩니다.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(나머지 모든 파일)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI 모델: 파일 {0}개, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>컬렉션 {0}개 추가</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>개별로 추가한 항목</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>범주별</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>위치별</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>읽을 수 없음: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>얼굴, 이미지 검색, 텍스트: 파일 {0}개, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>하위 폴더가 있는 폴더</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>아주 작은 이미지 제외(20KB 미만)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>그대로 두기</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>새 폴더 찾기</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>파일이 많은 새 폴더를 찾았습니다: {0}. 별도의 컬렉션으로 만들까요?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}'의 컬렉션 {0}개를 모두 라이브러리에서 제거하시겠습니까? 디스크의 파일은 그대로이지만, 이 파일들의 얼굴 이름, 별점, 태그, 앨범 항목은 사라집니다.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>이 PC 검색</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>무료 버전에는 컬렉션을 {0}개까지 담을 수 있습니다. {1}개 더 선택할 수 있습니다.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>이 폴더는 컬렉션 {0}에 속해 있습니다. 파일은 이름과 별점을 유지한 채 새 컬렉션으로 이동합니다. 이후 컬렉션 {0}의 앨범에는 더 적은 파일이 표시됩니다.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>이 폴더는 컬렉션 {0}과(와) 겹칩니다. 다른 폴더를 선택하세요.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>어느 드라이브에서 사진과 동영상을 검색할까요? 이름과 폴더만 읽으며 아무것도 변경하지 않습니다.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows 및 프로그램 폴더를 제외했습니다: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>약 {0}일</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>약 {0}시간</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>약 {0}분</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>이미 추가됨</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>이전에 제외됨</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>1분 미만</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>큰 폴더가 컬렉션으로 제안되며 그 아래의 모든 항목이 포함됩니다. 폴더를 열어 하위 폴더를 별도의 컬렉션으로 만들 수 있습니다.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>최대 컬렉션 수:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>별도의 컬렉션</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>하나의 컬렉션으로 합치기</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>하위 폴더마다 별도의 컬렉션으로</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>소프트웨어 및 프로젝트: 폴더 {0}개</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>음악 앨범: 폴더 {0}개</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>대기 목록에 추가</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>분석 완료</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>이 컬렉션 분석</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>지금 최고 속도로</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>온라인에서 실행되므로 비용이 들 수 있습니다.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>큰 컬렉션은 대기 목록에 추가해야만 분석됩니다.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>아래로 이동</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>위로 이동</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>동영상 인식</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>PC를 사용하는 동안 느리게 실행됩니다</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>작은 컬렉션과 새 파일 먼저: 파일 {0}개, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>작은 컬렉션은 백그라운드에서 자동으로 분석됩니다: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>시작하려면 '이미지' 페이지에서 컬렉션을 여세요.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>대기 목록</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>아무도 PC를 사용하지 않을 때까지 기다립니다</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>프로그램이 전체 화면인 동안 기다립니다</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>PC가 배터리로 작동하는 동안 기다립니다</value>
   </data>
 </root>

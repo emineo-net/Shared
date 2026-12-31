@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>ടൈലുകൾ</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>2-ൽ ഘട്ടം 1: ദ്രുത വിശകലനം</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2-ൽ ഘട്ടം 2: ആഴത്തിലുള്ള വിശകലനം</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} ഒഴിവാക്കി</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>തിരയൽ പരാജയപ്പെട്ടു: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>ദ്രുത വിശകലനത്തിന് ശേഷം ആഴത്തിലുള്ള വിശകലനം സ്വയം ആരംഭിക്കുക</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>ദ്രുത വിശകലനം (പേരുകൾ, മെറ്റാഡാറ്റ, ഫ്രെയിമുകൾ, മുഖങ്ങൾ) സ്കാനിന് ശേഷം എപ്പോഴും ഈ PC-യിൽ നടക്കുന്നു. ആഴത്തിലുള്ള വിശകലനം ഇനിയും തുറന്നിരിക്കുന്നവയെക്കുറിച്ച് AI മോഡലിനോട് ചോദിക്കുകയും, ഇതിനകം അറിയാവുന്നവയിൽ നിന്ന് രൂപപ്പെടുത്തിയ വെബ് തിരയലും (നിങ്ങളുടെ തിരയൽ ക്വാട്ട ഉപയോഗിക്കുന്നു) TMDb-യും ഉപയോഗിച്ച് വീഡിയോകൾ തിരിച്ചറിയുകയും ചെയ്യുന്നു. അല്ലെങ്കിൽ വീഡിയോകൾ പേജിലെ 'ആഴത്തിലുള്ള വിശകലനം ആരംഭിക്കുക' ഉപയോഗിച്ച് ആരംഭിക്കുക.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>ആഴത്തിലുള്ള വിശകലനത്തിൽ, പേരുകളും മെറ്റാഡാറ്റയും ഫ്രെയിമുകളും തീരുമാനിക്കാത്തവയ്ക്ക് മാത്രം, തിരിച്ചറിയലിന്റെ അതേ അഭ്യർത്ഥനയിൽ പ്രവർത്തിക്കുന്നു. ഫയൽ പേര്, ഫോൾഡറുകൾ, കണ്ടെത്തിയ വസ്തുതകൾ എന്നിവ ടെക്സ്റ്റായി അയയ്ക്കുന്നു, ചിത്രങ്ങളില്ല. ഓൺലൈൻ മോഡലാണെങ്കിൽ അഭിനേതാക്കളുടെ പേരുകൾ ഒഴിവാക്കും.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>ഈ PC-യിൽ ചിത്രങ്ങൾ വായിക്കുന്ന AI മോഡൽ ആവശ്യമാണ് (ഉദാ. Inkling 2 Mini). ഫോട്ടോകൾ ഒരിക്കലും ഓൺലൈൻ മോഡലിലേക്ക് അയയ്ക്കില്ല.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>ഓരോ ഫോട്ടോയും പശ്ചാത്തലത്തിൽ AI മോഡലിനെ ഒരിക്കൽ കാണിക്കുക</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ഓരോ ഫോട്ടോയ്ക്കും ഒരു അഭ്യർത്ഥന, പുതിയവ ആദ്യം: തിരയലിനായി കീവേഡുകളുള്ള ചെറിയ വിവരണം, നിശ്ചിത നിയമങ്ങൾ തീരുമാനിക്കാത്തിടത്ത് ഫോട്ടോയുടെ തരം, കൂടാതെ മുഖങ്ങളല്ലാത്ത മുഖങ്ങൾ (പോസ്റ്ററുകൾ, പ്രതിമകൾ, സ്ക്രീനുകൾ) മറയ്ക്കപ്പെടും. പുതിയ ഫയലുകളുടെ വിശകലനം നടക്കുമ്പോൾ കാത്തിരിക്കും.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>ഇനി മുതൽ ശേഖരത്തിന് ഈ ഫോൾഡർ ഉപയോഗിക്കണോ: {0}? പരിശോധിച്ച {2} ഫയലുകളിൽ {1} എണ്ണം അവിടെ കണ്ടെത്തി. ഫയലുകളൊന്നും നീക്കുന്നില്ല. നക്ഷത്രങ്ങൾ, ടാഗുകൾ, പേരുകൾ, ആൽബങ്ങൾ എന്നിവ നിലനിൽക്കും; അവിടെ ഇല്ലാത്ത ഫയലുകളുടെ എൻട്രികൾ അടുത്ത സ്കാൻ നീക്കം ചെയ്യും.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ബാക്കിയുള്ള എല്ലാ ഫയലുകളും)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI മോഡൽ: {0} ഫയലുകൾ, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} ശേഖരങ്ങൾ ചേർക്കുക</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>ഓരോന്നായി ചേർത്തവ</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>വിഭാഗമനുസരിച്ച്</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>സ്ഥാനമനുസരിച്ച്</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>വായിക്കാനായില്ല: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>മുഖങ്ങൾ, ചിത്ര തിരയൽ, വാചകം: {0} ഫയലുകൾ, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>ഉപഫോൾഡറുകളുള്ള ഫോൾഡർ</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>വളരെ ചെറിയ ചിത്രങ്ങൾ ഒഴിവാക്കുക (20 KB-യിൽ താഴെ)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>ഉള്ളിടത്ത് തന്നെ വിടുക</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>പുതിയ ഫോൾഡറുകൾ തിരയുക</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>ധാരാളം ഫയലുകളുള്ള പുതിയ ഫോൾഡറുകൾ കണ്ടെത്തി: {0}. അവയെ പ്രത്യേക ശേഖരങ്ങളാക്കണോ?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>"{1}"-ലെ {0} ശേഖരങ്ങളും ലൈബ്രറിയിൽ നിന്ന് നീക്കം ചെയ്യണോ? ഡിസ്കിലെ ഫയലുകൾ തൊടില്ല; ഈ ഫയലുകളിലെ മുഖങ്ങൾക്ക് നൽകിയ പേരുകൾ, നക്ഷത്രങ്ങൾ, ടാഗുകൾ, ആൽബം എൻട്രികൾ എന്നിവ നഷ്ടപ്പെടും.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>ഈ കമ്പ്യൂട്ടറിൽ തിരയുക</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>സൗജന്യ പതിപ്പിൽ {0} ശേഖരങ്ങൾ വരെ സൂക്ഷിക്കാം. നിങ്ങൾക്ക് {1} എണ്ണം കൂടി തിരഞ്ഞെടുക്കാം.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>ഈ ഫോൾഡർ {0} എന്ന ശേഖരത്തിന്റെ ഭാഗമാണ്. ഇതിലെ ഫയലുകൾ പേരുകളും നക്ഷത്രങ്ങളും സഹിതം പുതിയ ശേഖരത്തിലേക്ക് മാറും. അതിനുശേഷം {0} എന്ന ശേഖരത്തിന്റെ ആൽബങ്ങൾ കുറച്ച് ഫയലുകളേ കാണിക്കൂ.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>ഈ ഫോൾഡർ {0} എന്ന ശേഖരവുമായി ഓവർലാപ്പ് ചെയ്യുന്നു. മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>ഏത് ഡ്രൈവുകളിലാണ് ഫോട്ടോകളും വീഡിയോകളും തിരയേണ്ടത്? പേരുകളും ഫോൾഡറുകളും മാത്രമേ വായിക്കൂ, ഒന്നും മാറ്റില്ല.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows, പ്രോഗ്രാം ഫോൾഡറുകൾ ഒഴിവാക്കി: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>ഏകദേശം {0} ദിവസം</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>ഏകദേശം {0} മണിക്കൂർ</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>ഏകദേശം {0} മിനിറ്റ്</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>ഇതിനകം ചേർത്തു</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>മുമ്പ് ഒഴിവാക്കിയത്</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>ഒരു മിനിറ്റിൽ താഴെ</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>വലിയ ഫോൾഡറുകൾ ശേഖരങ്ങളായി നിർദ്ദേശിക്കുന്നു, അവയ്ക്ക് താഴെയുള്ളതെല്ലാം അവയുടെ ഭാഗമാണ്. ഉപഫോൾഡറുകളെ പ്രത്യേക ശേഖരങ്ങളാക്കാൻ ഒരു ഫോൾഡർ തുറക്കുക.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>പരമാവധി ഇത്രയും ശേഖരങ്ങൾ:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>പ്രത്യേക ശേഖരം</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>ഒരു ശേഖരമായി കൂട്ടിച്ചേർക്കുക</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>ഓരോ ഉപഫോൾഡറും പ്രത്യേക ശേഖരമായി</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>സോഫ്റ്റ്‌വെയറും പ്രോജക്റ്റുകളും: {0} ഫോൾഡറുകൾ</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>സംഗീത ആൽബങ്ങൾ: {0} ഫോൾഡറുകൾ</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>കാത്തിരിപ്പ് പട്ടികയിൽ ചേർക്കുക</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>വിശകലനം പൂർത്തിയായി</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>ഈ ശേഖരം വിശകലനം ചെയ്യുക</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>ഇപ്പോൾ പൂർണ്ണ വേഗത</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>ഇത് ഓൺലൈനിൽ പ്രവർത്തിക്കുന്നു, അതിന് പണച്ചെലവ് വരാം.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>വലിയ ശേഖരങ്ങൾ കാത്തിരിപ്പ് പട്ടികയിൽ ചേർക്കുമ്പോൾ മാത്രമേ വിശകലനം ചെയ്യൂ.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>താഴേക്ക് നീക്കുക</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>മുകളിലേക്ക് നീക്കുക</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>വീഡിയോകൾ തിരിച്ചറിയുക</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>നിങ്ങൾ കമ്പ്യൂട്ടർ ഉപയോഗിക്കുമ്പോൾ പതുക്കെ പ്രവർത്തിക്കുന്നു</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>ആദ്യം ചെറിയ ശേഖരങ്ങളും പുതിയ ഫയലുകളും: {0} ഫയലുകൾ, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>ചെറിയ ശേഖരങ്ങൾ പശ്ചാത്തലത്തിൽ തനിയെ വിശകലനം ചെയ്യപ്പെടുന്നു: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>ആരംഭിക്കാൻ "ചിത്രങ്ങൾ" പേജിൽ ഒരു ശേഖരം തുറക്കുക.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>കാത്തിരിപ്പ് പട്ടിക</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>ആരും കമ്പ്യൂട്ടർ ഉപയോഗിക്കാത്തതുവരെ കാത്തിരിക്കുന്നു</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ഒരു പ്രോഗ്രാം സ്ക്രീൻ നിറഞ്ഞിരിക്കുന്നിടത്തോളം കാത്തിരിക്കുന്നു</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>കമ്പ്യൂട്ടർ ബാറ്ററിയിൽ പ്രവർത്തിക്കുന്നിടത്തോളം കാത്തിരിക്കുന്നു</value>
   </data>
 </root>

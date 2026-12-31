@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>平铺</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>第 1 阶段（共 2 个）：快速分析</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>第 2 阶段（共 2 个）：深度分析</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>跳过 {0} 个</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>搜索失败：{0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>快速分析后自动开始深度分析</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>快速分析（名称、元数据、画面、人脸）始终在扫描后于此电脑上运行。深度分析会就仍未确定的内容询问 AI 模型并识别视频，同时使用根据已知信息进行的网页搜索（会消耗您的搜索配额）和 TMDb。否则请在“视频”页面点击“开始深度分析”来启动。</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>在深度分析中运行，仅针对根据名称、元数据和画面仍无法确定的内容，并与识别使用同一个请求。以文本形式发送文件名、文件夹和已找到的信息，不发送图片。使用在线模型时，会省略演员姓名。</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>需要这台电脑上能读取图像的 AI 模型（例如 Inkling 2 Mini）。照片绝不会发送到在线模型。</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>在后台将每张照片向 AI 模型展示一次</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>每张照片一次请求，最新的优先：一段带关键词的简短描述供搜索使用；在固定规则无法判断时给出照片类型；并隐藏并非真实人脸的人脸（海报、雕像、屏幕）。在分析新文件期间会等待。</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>从现在起将此文件夹用于该收藏集：{0}？已在其中找到 {2} 个受检文件中的 {1} 个。不会移动任何文件。星级、标签、姓名和相册都会保留；其中缺少的文件的条目将在下次扫描时移除。</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>（所有其余文件）</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI 模型：{0} 个文件，{1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>添加 {0} 个收藏集</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>逐个添加的</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>按类别</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>按位置</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>无法读取：{0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>人脸、图像搜索和文字：{0} 个文件，{1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>包含子文件夹的文件夹</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>忽略非常小的图片（小于 20 KB）</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>保留在原处</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>查找新文件夹</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>发现包含许多文件的新文件夹：{0}。要将它们设为单独的收藏集吗？</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>要从媒体库中移除“{1}”中的全部 {0} 个收藏集吗？磁盘上的文件不受影响；这些文件的人脸名称、星级、标签和相册条目将会丢失。</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>搜索此电脑</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>免费版最多可包含 {0} 个收藏集。您还可以选择 {1} 个。</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>此文件夹属于收藏集 {0}。其中的文件将连同名称和星级移到新的收藏集。之后，收藏集 {0} 的相册会显示较少的文件。</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>此文件夹与收藏集 {0} 重叠。请选择其他文件夹。</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>要在哪些驱动器中搜索照片和视频？仅读取名称和文件夹，不会更改任何内容。</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>已忽略 Windows 和程序文件夹：{0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>约 {0} 天</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>约 {0} 小时</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>约 {0} 分钟</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>已添加</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>之前已忽略</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>不到一分钟</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>较大的文件夹会被建议为收藏集，其下的所有内容都归入其中。打开文件夹可将其子文件夹设为单独的收藏集。</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>收藏集数量上限：</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>单独的收藏集</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>合并为一个收藏集</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>每个子文件夹作为单独的收藏集</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>软件和项目：{0} 个文件夹</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>音乐专辑：{0} 个文件夹</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>加入等待列表</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>分析已完成</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>分析此收藏集</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>立即全速运行</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>它在线运行，可能会产生费用。</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>大型收藏集只有在您加入等待列表后才会分析。</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>识别视频</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>您使用电脑时减速运行</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>先处理小型收藏集和新文件：{0} 个文件，{1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>小型收藏集会在后台自动分析：{0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>要开始，请在“图片”页面打开一个收藏集。</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>等待列表</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>等到无人使用电脑时再运行</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>有程序全屏显示时暂停等待</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>电脑使用电池时暂停等待</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Dlaždice</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fáze 1 ze 2: rychlá analýza</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fáze 2 ze 2: hloubková analýza</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>Přeskočeno: {0}</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Hledání se nezdařilo: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Po rychlé analýze automaticky spustit hloubkovou analýzu</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Rychlá analýza (názvy, metadata, snímky, obličeje) běží vždy po prohledání, na tomto počítači. Hloubková analýza se zeptá modelu AI na to, co je stále otevřené, a rozpozná videa pomocí webového hledání sestaveného z již známých údajů (čerpá vaši kvótu hledání) a TMDb. Jinak ji spusťte pomocí 'Spustit hloubkovou analýzu' na stránce Videa.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Běží v rámci hloubkové analýzy, jen pro to, co názvy, metadata a snímky nerozhodly, ve stejném požadavku jako rozpoznávání. Odesílá název souboru, složky a zjištěné údaje jako text, žádné obrázky. U online modelu se jména účinkujících vynechají.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Vyžaduje model AI na tomto PC, který čte obrázky (například Inkling 2 Mini). Fotky se nikdy neposílají online modelu.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Ukázat každou fotku jednou modelu AI na pozadí</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Jeden požadavek na fotku, nejnovější první: krátký popis s klíčovými slovy pro hledání, druh fotky tam, kde pevná pravidla nerozhodnou, a obličeje, které nejsou obličeji (plakáty, sochy, obrazovky), se skryjí. Čeká, dokud běží analýza nových souborů.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Používat od nynějška pro kolekci tuto složku: {0}? Bylo tam nalezeno {1} z {2} kontrolovaných souborů. Žádné soubory se nepřesouvají. Hvězdičky, štítky, jména a alba zůstanou; záznamy souborů, které tam chybí, odstraní příští prohledání.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(všechny zbývající soubory)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Model AI: {0} souborů, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Přidat kolekce: {0}</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Přidané jednotlivě</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Podle kategorie</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Podle umístění</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Nelze přečíst: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Obličeje, vyhledávání obrázků a text: {0} souborů, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Složka s podsložkami</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Vynechat velmi malé obrázky (pod 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Nechat je, kde jsou</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Hledat nové složky</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Byly nalezeny nové složky s mnoha soubory: {0}. Mají se stát samostatnými kolekcemi?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Odebrat všechny kolekce ({0}) v „{1}“ z knihovny? Soubory na disku zůstanou nedotčené; jména přiřazená obličejům, hvězdičky, štítky a položky alb těchto souborů se ztratí.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Prohledat tento počítač</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Bezplatná verze pojme až {0} kolekcí. Můžete vybrat ještě {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Tato složka je součástí kolekce {0}. Její soubory přejdou se jmény a hvězdičkami do nové kolekce. Alba kolekce {0} pak zobrazují méně souborů.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Tato složka se překrývá s kolekcí {0}. Vyberte jinou.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Na kterých discích se mají hledat fotky a videa? Čtou se jen názvy a složky, nic se nemění.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Složky Windows a programů byly vynechány: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>asi {0} dnů</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>asi {0} hodin</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>asi {0} minut</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>už přidáno</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>dříve vynecháno</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>méně než minuta</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Velké složky se navrhují jako kolekce a vše pod nimi k nim patří. Otevřete složku a udělejte z jejích podsložek samostatné kolekce.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Nejvýše tolik kolekcí:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Samostatná kolekce</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Sloučit do jedné kolekce</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Každá podsložka jako samostatná kolekce</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Software a projekty, složek: {0}</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Hudební alba, složek: {0}</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Přidat na čekací seznam</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Analýza dokončena</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analyzovat tuto kolekci</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Plná rychlost hned</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Běží online, což může stát peníze.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Velké kolekce se analyzují, až když je přidáte na čekací seznam.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Posunout dolů</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Posunout nahoru</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Rozpoznat videa</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Běží pomalu, když používáte počítač</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Nejdříve malé kolekce a nové soubory: {0} souborů, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Malé kolekce se analyzují samy na pozadí: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Chcete-li začít, otevřete kolekci na stránce „Obrázky“.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Čekací seznam</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Čeká, až počítač nebude nikdo používat</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Čeká, dokud program zabírá celou obrazovku</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Čeká, dokud počítač běží na baterii</value>
   </data>
 </root>

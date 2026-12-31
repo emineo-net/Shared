@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Плочки</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Фаза 1 од 2: брза анализа</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Фаза 2 од 2: длабинска анализа</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} прескокнати</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Пребарувањето не успеа: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Започни ја длабинската анализа автоматски по брзата</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Брзата анализа (имиња, метаподатоци, кадри, лица) секогаш се извршува по скенирање, на овој компјутер. Длабинската анализа го прашува AI моделот за она што сè уште е отворено и ги препознава видеата, со веб пребарување составено од веќе познатото (ја троши вашата квота за пребарување) и TMDb. Инаку стартувајте ја со „Започни длабинска анализа“ на страницата Видеа.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Се извршува во длабинската анализа, само за она што имињата, метаподатоците и кадрите го оставиле отворено, во истото барање како препознавањето. Испраќа име на датотека, папки и пронајдени факти како текст, без слики. Кај онлајн модел имињата на изведувачите се изоставуваат.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Потребен е AI модел на овој компјутер што чита слики (на пример Inkling 2 Mini). Фотографиите никогаш не се праќаат до онлајн модел.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Покажи ја секоја фотографија еднаш на AI моделот во позадина</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Едно барање по фотографија, најновите прво: краток опис со клучни зборови за пребарувањето, видот на фотографијата таму каде што фиксните правила не одлучуваат, а лицата што не се лица (постери, статуи, екрани) се скриваат. Чека додека трае анализата на новите датотеки.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Да се користи отсега оваа папка за збирката: {0}? Таму се најдени {1} од {2} проверени датотеки. Не се преместуваат датотеки. Ѕвездите, ознаките, имињата и албумите остануваат; записите на датотеките што недостигаат таму ги отстранува следното скенирање.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(сите останати датотеки)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Модел на ВИ: {0} датотеки, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Додај {0} колекции</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Додадени една по една</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>По категорија</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>По локација</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Не можеше да се прочита: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Лица, пребарување слики и текст: {0} датотеки, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Папка со потпапки</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Изостави многу мали слики (под 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Остави ги каде што се</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Барај нови папки</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Најдени се нови папки со многу датотеки: {0}. Да станат посебни колекции?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Да се отстранат сите {0} колекции во „{1}“ од библиотеката? Датотеките на дискот не се допираат; имињата дадени на лицата, ѕвездите, ознаките и записите во албуми на овие датотеки се губат.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Пребарај го овој компјутер</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Бесплатната верзија собира до {0} колекции. Можете да изберете уште {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Оваа папка е дел од колекцијата {0}. Нејзините датотеки преминуваат во новата колекција, со имињата и ѕвездите. Албумите за колекцијата {0} потоа прикажуваат помалку датотеки.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Оваа папка се преклопува со колекцијата {0}. Изберете друга.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>На кои дискови да се бараат фотографии и видеа? Се читаат само имиња и папки, ништо не се менува.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Изоставени се папки на Windows и на програми: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>околу {0} дена</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>околу {0} часа</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>околу {0} минути</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>веќе додадена</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>претходно изоставена</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>помалку од минута</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Големите папки се предлагаат како колекции и сѐ под нив им припаѓа. Отворете папка за да ги направите нејзините потпапки посебни колекции.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Најмногу олку колекции:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Посебна колекција</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Спои во една колекција</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Секоја потпапка како посебна колекција</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Софтвер и проекти: {0} папки</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Музички албуми: {0} папки</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Додај во листата на чекање</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Анализата заврши</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Анализирај ја оваа колекција</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Полна брзина сега</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Работи онлајн, што може да чини пари.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Големите колекции се анализираат само кога ќе ги ставите на листата на чекање.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Помести надолу</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Помести нагоре</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Препознај видеа</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Работи бавно додека го користите компјутерот</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Прво малите колекции и новите датотеки: {0} датотеки, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Малите колекции се анализираат сами во заднина: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>За да започнете, отворете колекција на страницата „Слики“.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Листа на чекање</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Чека додека никој не го користи компјутерот</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Чека додека програма го исполнува екранот</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Чека додека компјутерот работи на батерија</value>
   </data>
 </root>

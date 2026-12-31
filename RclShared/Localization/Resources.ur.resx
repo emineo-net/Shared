@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>ٹائلز</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>مرحلہ 1 از 2: فوری تجزیہ</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>مرحلہ 2 از 2: گہرا تجزیہ</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} چھوڑے گئے</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>تلاش ناکام: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>فوری تجزیے کے بعد گہرا تجزیہ خودکار طور پر شروع کریں</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>فوری تجزیہ (نام، میٹا ڈیٹا، فریمز، چہرے) ہر اسکین کے بعد اسی PC پر چلتا ہے۔ گہرا تجزیہ باقی باتوں کے بارے میں AI ماڈل سے پوچھتا ہے اور ویڈیوز پہچانتا ہے، پہلے سے معلوم باتوں سے بنی ویب تلاش (آپ کا تلاش کا کوٹہ استعمال ہوتا ہے) اور TMDb کے ساتھ۔ ورنہ اسے ویڈیوز کے صفحے پر 'گہرا تجزیہ شروع کریں' سے شروع کریں۔</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>گہرے تجزیے میں چلتا ہے، صرف ان باتوں کے لیے جو نام، میٹا ڈیٹا اور فریمز سے طے نہ ہوئیں، اور پہچان والی ہی درخواست میں۔ فائل کا نام، فولڈرز اور ملنے والے حقائق متن کی صورت میں بھیجتا ہے، کوئی تصویر نہیں۔ آن لائن ماڈل کے ساتھ فنکاروں کے نام شامل نہیں کیے جاتے۔</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>اس PC پر تصاویر پڑھنے والا AI ماڈل درکار ہے (جیسے Inkling 2 Mini)۔ تصاویر کبھی آن لائن ماڈل کو نہیں بھیجی جاتیں۔</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>ہر تصویر پس منظر میں AI ماڈل کو ایک بار دکھائیں</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ہر تصویر کے لیے ایک درخواست، نئی پہلے: تلاش کے لیے کلیدی الفاظ کے ساتھ مختصر تفصیل، تصویر کی قسم جہاں مقررہ اصول فیصلہ نہیں کرتے، اور وہ چہرے جو چہرے نہیں ہیں (پوسٹر، مجسمے، اسکرینیں) چھپا دیے جاتے ہیں۔ نئی فائلوں کا تجزیہ چلنے تک انتظار کرتا ہے۔</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>اب سے مجموعے کے لیے یہ فولڈر استعمال کریں: {0}؟ جانچی گئی {2} فائلوں میں سے {1} وہاں ملیں۔ کوئی فائل منتقل نہیں ہوتی۔ ستارے، ٹیگز، نام اور البمز برقرار رہتے ہیں؛ وہاں نہ ملنے والی فائلوں کے اندراجات اگلا اسکین ہٹا دیتا ہے۔</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(باقی تمام فائلیں)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI ماڈل: {0} فائلیں، {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} مجموعے شامل کریں</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>ایک ایک کر کے شامل کیے گئے</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>زمرے کے لحاظ سے</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>مقام کے لحاظ سے</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>پڑھا نہیں جا سکا: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>چہرے، تصویری تلاش اور متن: {0} فائلیں، {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>ذیلی فولڈرز والا فولڈر</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>بہت چھوٹی تصاویر چھوڑ دیں (20 KB سے کم)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>جہاں ہیں وہیں رہنے دیں</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>نئے فولڈرز تلاش کریں</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>بہت سی فائلوں والے نئے فولڈرز ملے: {0}۔ کیا انہیں الگ مجموعے بنایا جائے؟</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>'{1}' کے تمام {0} مجموعوں کو لائبریری سے ہٹائیں؟ ڈسک پر موجود فائلوں کو نہیں چھیڑا جاتا؛ ان فائلوں کے چہروں کو دیے گئے نام، ستارے، ٹیگز اور البم اندراجات ختم ہو جائیں گے۔</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>اس کمپیوٹر میں تلاش کریں</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>مفت ورژن میں {0} تک مجموعے آ سکتے ہیں۔ آپ مزید {1} منتخب کر سکتے ہیں۔</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>یہ فولڈر مجموعے {0} کا حصہ ہے۔ اس کی فائلیں اپنے ناموں اور ستاروں کے ساتھ نئے مجموعے میں چلی جائیں گی۔ اس کے بعد مجموعے {0} کے البمز کم فائلیں دکھائیں گے۔</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>یہ فولڈر مجموعے {0} سے متداخل ہے۔ کوئی دوسرا منتخب کریں۔</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>تصاویر اور ویڈیوز کن ڈرائیوز میں تلاش کی جائیں؟ صرف نام اور فولڈرز پڑھے جاتے ہیں، کچھ تبدیل نہیں ہوتا۔</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows اور پروگراموں کے فولڈرز چھوڑ دیے گئے: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>تقریباً {0} دن</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>تقریباً {0} گھنٹے</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>تقریباً {0} منٹ</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>پہلے سے شامل</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>پہلے چھوڑا گیا</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>ایک منٹ سے کم</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>بڑے فولڈرز مجموعوں کے طور پر تجویز کیے جاتے ہیں، اور ان کے نیچے سب کچھ انہی کا حصہ ہے۔ ذیلی فولڈرز کو الگ مجموعے بنانے کے لیے فولڈر کھولیں۔</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>زیادہ سے زیادہ اتنے مجموعے:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>الگ مجموعہ</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>ایک مجموعے میں ملائیں</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>ہر ذیلی فولڈر الگ مجموعے کے طور پر</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>سافٹ ویئر اور پروجیکٹس: {0} فولڈرز</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>موسیقی کے البمز: {0} فولڈرز</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>انتظار کی فہرست میں شامل کریں</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>تجزیہ مکمل</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>اس مجموعے کا تجزیہ کریں</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>ابھی پوری رفتار</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>یہ آن لائن چلتا ہے، جس پر رقم خرچ ہو سکتی ہے۔</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>بڑے مجموعوں کا تجزیہ صرف تب ہوتا ہے جب آپ انہیں انتظار کی فہرست میں رکھیں۔</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>نیچے لے جائیں</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>اوپر لے جائیں</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>ویڈیوز پہچانیں</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>جب تک آپ کمپیوٹر استعمال کر رہے ہیں، آہستہ چلتا ہے</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>پہلے چھوٹے مجموعے اور نئی فائلیں: {0} فائلیں، {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>چھوٹے مجموعوں کا تجزیہ پس منظر میں خود بخود ہوتا ہے: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>شروع کرنے کے لیے صفحہ ”تصاویر“ پر کوئی مجموعہ کھولیں۔</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>انتظار کی فہرست</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>انتظار کرتا ہے جب تک کوئی کمپیوٹر استعمال کر رہا ہو</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>انتظار کرتا ہے جب تک کوئی پروگرام پوری اسکرین پر ہو</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>انتظار کرتا ہے جب تک کمپیوٹر بیٹری پر چل رہا ہو</value>
   </data>
 </root>

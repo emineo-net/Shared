@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>ටයිල්</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>2න් 1 අදියර: ඉක්මන් විශ්ලේෂණය</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2න් 2 අදියර: ගැඹුරු විශ්ලේෂණය</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0}ක් මඟ හැරිණි</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>සෙවුම අසාර්ථක විය: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>ඉක්මන් විශ්ලේෂණයෙන් පසු ගැඹුරු විශ්ලේෂණය ස්වයංක්‍රීයව අරඹන්න</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>ඉක්මන් විශ්ලේෂණය (නම්, පාරදත්ත, රාමු, මුහුණු) සෑම ස්කෑන් කිරීමකින් පසු මෙම PC එකේ සැමවිටම ධාවනය වේ. ගැඹුරු විශ්ලේෂණය තවම විවෘතව ඇති දේ ගැන AI ආකෘතියෙන් විමසා, දැනටමත් දන්නා දේවලින් සැකසූ වෙබ් සෙවුමක් (ඔබේ සෙවුම් කෝටාව භාවිත කරයි) සහ TMDb සමඟ වීඩියෝ හඳුනාගනී. නැතිනම් වීඩියෝ පිටුවේ 'ගැඹුරු විශ්ලේෂණය අරඹන්න' සමඟ එය අරඹන්න.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>ගැඹුරු විශ්ලේෂණයේදී ධාවනය වේ, නම්, පාරදත්ත සහ රාමු විවෘතව තැබූ දේ සඳහා පමණි, හඳුනාගැනීමේ ඉල්ලීමේම. ගොනු නාමය, ෆෝල්ඩර සහ සොයාගත් කරුණු පෙළ ලෙස යවයි, පින්තූර නැත. මාර්ගගත ආකෘතියක් සමඟ රංගන ශිල්පී නම් ඉවත් කෙරේ.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>මෙම PC එකේ රූප කියවන AI ආකෘතියක් අවශ්‍යයි (උදා. Inkling 2 Mini). ඡායාරූප කිසිවිටෙක මාර්ගගත ආකෘතියකට නොයවයි.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>සෑම ඡායාරූපයක්ම පසුබිමේ AI ආකෘතියට එක් වරක් පෙන්වන්න</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ඡායාරූපයකට එක් ඉල්ලීමක්, අලුත්ම ඒවා මුලින්: සෙවුම සඳහා මූල පද සහිත කෙටි විස්තරයක්, ස්ථිර නීති තීරණය නොකරන තැන ඡායාරූපයේ වර්ගය, සහ මුහුණු නොවන මුහුණු (පෝස්ටර්, පිළිම, තිර) සඟවනු ලැබේ. නව ගොනු විශ්ලේෂණය සිදුවන අතරතුර රැඳී සිටී.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>මෙතැන් සිට එකතුව සඳහා මෙම ෆෝල්ඩරය භාවිත කරන්නද: {0}? පරීක්ෂා කළ ගොනු {2} න් {1} ක් එහි හමු විය. කිසිදු ගොනුවක් ගෙන නොයයි. තරු, ටැග, නම් සහ ඇල්බම පවතී; එහි නොමැති ගොනුවල ඇතුළත් කිරීම් ඊළඟ ස්කෑන් කිරීමෙන් ඉවත් වේ.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ඉතිරි සියලු ගොනු)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI ආකෘතිය: ගොනු {0}, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>එකතු {0} ක් එක් කරන්න</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>එකින් එක එක් කළ ඒවා</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>කාණ්ඩය අනුව</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>ස්ථානය අනුව</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>කියවිය නොහැකි විය: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>මුහුණු, රූප සෙවීම සහ පෙළ: ගොනු {0}, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>උප ෆෝල්ඩර සහිත ෆෝල්ඩරය</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>ඉතා කුඩා රූප මඟ හරින්න (20 KB ට අඩු)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>ඒවා ඇති තැනම තබන්න</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>නව ෆෝල්ඩර සොයන්න</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>බොහෝ ගොනු සහිත නව ෆෝල්ඩර හමු විය: {0}. ඒවා වෙනම එකතු කරන්නද?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>"{1}" හි එකතු {0} ම පුස්තකාලයෙන් ඉවත් කරන්නද? තැටියේ ගොනු ස්පර්ශ නොකෙරේ; මෙම ගොනුවල මුහුණුවලට දුන් නම්, තරු, ටැග් සහ ඇල්බම ඇතුළත් කිරීම් අහිමි වේ.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>මෙම පරිගණකයේ සොයන්න</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>නොමිලේ අනුවාදයේ එකතු {0} ක් දක්වා තැබිය හැක. ඔබට තව {1} ක් තේරිය හැක.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>මෙම ෆෝල්ඩරය {0} එකතුවේ කොටසකි. එහි ගොනු නම් සහ තරු සමඟ නව එකතුවට යයි. ඉන්පසු {0} එකතුවේ ඇල්බම අඩු ගොනු ප්‍රමාණයක් පෙන්වයි.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>මෙම ෆෝල්ඩරය {0} එකතුව සමඟ අතිච්ඡාදනය වේ. වෙනත් එකක් තෝරන්න.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>ඡායාරූප සහ වීඩියෝ සෙවිය යුත්තේ කුමන ධාවකවලද? නම් සහ ෆෝල්ඩර පමණක් කියවනු ලැබේ, කිසිවක් වෙනස් නොකෙරේ.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows සහ වැඩසටහන් ෆෝල්ඩර මඟ හරින ලදී: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>දින {0} ක් පමණ</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>පැය {0} ක් පමණ</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>මිනිත්තු {0} ක් පමණ</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>දැනටමත් එක් කර ඇත</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>පෙර මඟ හරින ලදී</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>මිනිත්තුවකට අඩු</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>විශාල ෆෝල්ඩර එකතු ලෙස යෝජනා කෙරේ, ඒවාට යටින් ඇති සියල්ල ඒවාට අයත් වේ. උප ෆෝල්ඩර වෙනම එකතු බවට පත් කිරීමට ෆෝල්ඩරයක් විවෘත කරන්න.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>උපරිම වශයෙන් මෙපමණ එකතු:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>වෙනම එකතුවක්</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>එක් එකතුවකට ඒකාබද්ධ කරන්න</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>සෑම උප ෆෝල්ඩරයක්ම වෙනම එකතුවක් ලෙස</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>මෘදුකාංග සහ ව්‍යාපෘති: ෆෝල්ඩර {0}</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>සංගීත ඇල්බම: ෆෝල්ඩර {0}</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>පොරොත්තු ලැයිස්තුවට එක් කරන්න</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>විශ්ලේෂණය අවසන්</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>මෙම එකතුව විශ්ලේෂණය කරන්න</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>දැන් සම්පූර්ණ වේගයෙන්</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>එය මාර්ගගතව ක්‍රියා කරයි, ඒ සඳහා මුදල් වැය විය හැක.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>විශාල එකතු විශ්ලේෂණය වන්නේ ඔබ ඒවා පොරොත්තු ලැයිස්තුවට එක් කළ විට පමණි.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>පහළට ගෙන යන්න</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>ඉහළට ගෙන යන්න</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>වීඩියෝ හඳුනා ගන්න</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>ඔබ පරිගණකය භාවිත කරන විට සෙමින් ක්‍රියා කරයි</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>පළමුව කුඩා එකතු සහ නව ගොනු: ගොනු {0}, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>කුඩා එකතු පසුබිමේ ඉබේම විශ්ලේෂණය වේ: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>ආරම්භ කිරීමට "පින්තූර" පිටුවේ එකතුවක් විවෘත කරන්න.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>පොරොත්තු ලැයිස්තුව</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>කිසිවෙකු පරිගණකය භාවිත නොකරන තෙක් රැඳී සිටී</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>වැඩසටහනක් තිරය පුරා ඇති තෙක් රැඳී සිටී</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>පරිගණකය බැටරියෙන් ක්‍රියා කරන තෙක් රැඳී සිටී</value>
   </data>
 </root>

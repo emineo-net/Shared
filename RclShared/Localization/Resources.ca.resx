@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Mosaic</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Fase 1 de 2: anàlisi ràpida</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Fase 2 de 2: anàlisi profunda</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} omesos</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>La cerca ha fallat: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Inicia l'anàlisi profunda automàticament després de l'anàlisi ràpida</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>L'anàlisi ràpida (noms, metadades, fotogrames, cares) s'executa sempre després d'un escaneig, en aquest PC. L'anàlisi profunda pregunta al model d'IA sobre el que encara està obert i reconeix els vídeos, amb una cerca web creada a partir del que ja se sap (consumeix la vostra quota de cerca) i TMDb. Si no, inicieu-la amb «Inicia l'anàlisi profunda» a la pàgina Vídeos.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>S'executa durant l'anàlisi profunda, només per a allò que els noms, les metadades i els fotogrames han deixat obert, en la mateixa sol·licitud que el reconeixement. Envia el nom del fitxer, les carpetes i les dades trobades com a text, sense imatges. Amb un model en línia s'ometen els noms dels intèrprets.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Cal un model d'IA en aquest PC que llegeixi imatges (com Inkling 2 Mini). Les fotos mai no s'envien a un model en línia.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Mostra cada foto una vegada al model d'IA en segon pla</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Una petició per foto, primer les més noves: una descripció breu amb paraules clau per a la cerca, el tipus de foto quan les regles fixes no ho decideixen, i s'amaguen les cares que no ho són (pòsters, estàtues, pantalles). Espera mentre s'executa l'anàlisi dels fitxers nous.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Voleu utilitzar aquesta carpeta per a la col·lecció a partir d'ara: {0}? S'hi han trobat {1} de {2} fitxers comprovats. No es mou cap fitxer. Les estrelles, etiquetes, noms i àlbums es conserven; les entrades dels fitxers que hi falten s'eliminaran en la propera anàlisi.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(tots els fitxers restants)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Model d'IA: {0} fitxers, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Afegeix {0} col·leccions</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Afegides una per una</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Per categoria</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Per ubicació</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>No s'ha pogut llegir: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Cares, cerca d'imatges i text: {0} fitxers, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Carpeta amb subcarpetes</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Omet les imatges molt petites (menys de 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Deixa-les on són</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Cerca carpetes noves</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>S'han trobat carpetes noves amb molts fitxers: {0}. Voleu convertir-les en col·leccions pròpies?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Voleu treure totes les {0} col·leccions de '{1}' de la biblioteca? Els fitxers del disc no es toquen; es perden els noms posats a les cares, les estrelles, les etiquetes i les entrades d'àlbum d'aquests fitxers.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Cerca en aquest PC</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>La versió gratuïta admet fins a {0} col·leccions. En podeu seleccionar {1} més.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Aquesta carpeta forma part de la col·lecció {0}. Els seus fitxers passen a la col·lecció nova, amb els noms i les estrelles. Els àlbums de la col·lecció {0} mostraran després menys fitxers.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Aquesta carpeta se superposa amb la col·lecció {0}. Trieu-ne una altra.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>En quines unitats voleu cercar fotos i vídeos? Només es llegeixen noms i carpetes, no es canvia res.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>S'han omès les carpetes del Windows i dels programes: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>uns {0} dies</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>unes {0} hores</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>uns {0} minuts</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>ja afegida</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>omesa abans</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>menys d'un minut</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Les carpetes grans es proposen com a col·leccions i tot el que contenen en forma part. Obriu una carpeta per convertir les seves subcarpetes en col·leccions pròpies.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Com a màxim aquest nombre de col·leccions:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Col·lecció pròpia</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Combina en una sola col·lecció</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Cada subcarpeta com a col·lecció pròpia</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Programari i projectes: {0} carpetes</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Àlbums de música: {0} carpetes</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Afegeix a la llista d'espera</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Anàlisi finalitzada</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Analitza aquesta col·lecció</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>A tota velocitat ara</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Funciona en línia, cosa que pot costar diners.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Les col·leccions grans només s'analitzen quan les poseu a la llista d'espera.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Mou avall</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Mou amunt</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Reconeix els vídeos</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Funciona a poc a poc mentre feu servir el PC</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Primer les col·leccions petites i els fitxers nous: {0} fitxers, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Les col·leccions petites s'analitzen soles en segon pla: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Per començar, obriu una col·lecció a la pàgina «Imatges».</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Llista d'espera</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Espera fins que ningú faci servir el PC</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Espera mentre un programa ocupa tota la pantalla</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Espera mentre el PC funciona amb bateria</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>டைல்கள்</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>கட்டம் 1 / 2: விரைவுப் பகுப்பாய்வு</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>கட்டம் 2 / 2: ஆழமான பகுப்பாய்வு</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} தவிர்க்கப்பட்டன</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>தேடல் தோல்வியடைந்தது: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>விரைவுப் பகுப்பாய்வுக்குப் பிறகு ஆழமான பகுப்பாய்வைத் தானாகத் தொடங்கு</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>விரைவுப் பகுப்பாய்வு (பெயர்கள், மீத்தரவு, ஃபிரேம்கள், முகங்கள்) ஒவ்வொரு ஸ்கேனுக்குப் பிறகும் இந்தக் கணினியில் எப்போதும் இயங்கும். ஆழமான பகுப்பாய்வு இன்னும் தீர்மானிக்கப்படாதவற்றைப் பற்றி AI மாதிரியிடம் கேட்டு, ஏற்கனவே தெரிந்தவற்றிலிருந்து உருவாக்கிய இணையத் தேடலுடனும் (உங்கள் தேடல் ஒதுக்கீட்டைப் பயன்படுத்தும்) TMDb உடனும் வீடியோக்களை அடையாளம் காணும். இல்லையெனில் வீடியோக்கள் பக்கத்தில் 'ஆழமான பகுப்பாய்வைத் தொடங்கு' மூலம் தொடங்கவும்.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>ஆழமான பகுப்பாய்வில், அடையாளம் காணும் அதே கோரிக்கையில் இயங்கும், பெயர்கள், மீத்தரவு, ஃபிரேம்கள் மூலம் தீர்மானிக்க முடியாதவற்றுக்கு மட்டும். கோப்புப் பெயர், கோப்புறைகள், கண்டறிந்த தகவல்கள் ஆகியவற்றை உரையாக அனுப்பும், படங்களை அனுப்பாது. ஆன்லைன் மாதிரியுடன், கலைஞர்களின் பெயர்கள் விடப்படும்.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>இந்த PC-யில் படங்களைப் படிக்கும் AI மாதிரி தேவை (எ.கா. Inkling 2 Mini). புகைப்படங்கள் ஒருபோதும் ஆன்லைன் மாதிரிக்கு அனுப்பப்படாது.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>ஒவ்வொரு புகைப்படத்தையும் பின்னணியில் AI மாதிரிக்கு ஒருமுறை காட்டு</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ஒரு புகைப்படத்துக்கு ஒரு கோரிக்கை, புதியவை முதலில்: தேடலுக்கான முக்கியச் சொற்களுடன் சுருக்கமான விவரம், நிலையான விதிகள் முடிவு செய்யாத இடத்தில் புகைப்பட வகை, உண்மையில் முகம் அல்லாத முகங்கள் (சுவரொட்டிகள், சிலைகள், திரைகள்) மறைக்கப்படும். புதிய கோப்புகளின் பகுப்பாய்வு நடக்கும் வரை காத்திருக்கும்.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>இனி தொகுப்புக்கு இந்தக் கோப்புறையைப் பயன்படுத்தவா: {0}? சரிபார்த்த {2} கோப்புகளில் {1} அங்கு கிடைத்தன. எந்தக் கோப்பும் நகர்த்தப்படாது. நட்சத்திரங்கள், குறிச்சொற்கள், பெயர்கள், ஆல்பங்கள் அப்படியே இருக்கும்; அங்கு இல்லாத கோப்புகளின் பதிவுகளை அடுத்த ஸ்கேன் நீக்கும்.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(மீதமுள்ள எல்லாக் கோப்புகளும்)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI மாதிரி: {0} கோப்புகள், {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} தொகுப்புகளைச் சேர்</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>ஒவ்வொன்றாகச் சேர்க்கப்பட்டவை</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>வகைப்படி</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>இடத்தின்படி</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>படிக்க முடியவில்லை: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>முகங்கள், படத் தேடல், உரை: {0} கோப்புகள், {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>துணைக் கோப்புறைகள் உள்ள கோப்புறை</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>மிகச் சிறிய படங்களைத் தவிர் (20 KB க்குக் கீழ்)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>இருக்கும் இடத்திலேயே விடு</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>புதிய கோப்புறைகளைத் தேடு</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>பல கோப்புகள் உள்ள புதிய கோப்புறைகள் கண்டறியப்பட்டன: {0}. அவற்றைத் தனித் தொகுப்புகளாக்கவா?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>"{1}" இல் உள்ள {0} தொகுப்புகள் அனைத்தையும் நூலகத்திலிருந்து அகற்றவா? வட்டிலுள்ள கோப்புகள் தொடப்படாது; இந்தக் கோப்புகளின் முகங்களுக்கு வழங்கிய பெயர்கள், நட்சத்திரங்கள், குறிச்சொற்கள், ஆல்பப் பதிவுகள் இழக்கப்படும்.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>இந்தக் கணினியில் தேடு</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>இலவசப் பதிப்பில் {0} தொகுப்புகள் வரை இருக்கலாம். இன்னும் {1} தேர்ந்தெடுக்கலாம்.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>இந்தக் கோப்புறை {0} தொகுப்பின் பகுதி. இதன் கோப்புகள் பெயர்கள், நட்சத்திரங்களுடன் புதிய தொகுப்புக்கு நகரும். அதன் பிறகு {0} தொகுப்பின் ஆல்பங்கள் குறைவான கோப்புகளைக் காட்டும்.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>இந்தக் கோப்புறை {0} தொகுப்புடன் மேற்பொருந்துகிறது. வேறொன்றைத் தேர்ந்தெடுக்கவும்.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>எந்த இயக்ககங்களில் படங்களையும் வீடியோக்களையும் தேட வேண்டும்? பெயர்களும் கோப்புறைகளும் மட்டுமே படிக்கப்படும், எதுவும் மாற்றப்படாது.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows மற்றும் நிரல் கோப்புறைகள் தவிர்க்கப்பட்டன: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>சுமார் {0} நாட்கள்</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>சுமார் {0} மணிநேரம்</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>சுமார் {0} நிமிடங்கள்</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>ஏற்கனவே சேர்க்கப்பட்டது</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>முன்பு தவிர்க்கப்பட்டது</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>ஒரு நிமிடத்திற்கும் குறைவு</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>பெரிய கோப்புறைகள் தொகுப்புகளாகப் பரிந்துரைக்கப்படும், அவற்றின் கீழுள்ள அனைத்தும் அவற்றைச் சேர்ந்தவை. துணைக் கோப்புறைகளைத் தனித் தொகுப்புகளாக்க ஒரு கோப்புறையைத் திறக்கவும்.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>அதிகபட்சம் இத்தனை தொகுப்புகள்:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>தனித் தொகுப்பு</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>ஒரே தொகுப்பாக இணை</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>ஒவ்வொரு துணைக் கோப்புறையும் தனித் தொகுப்பாக</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>மென்பொருள், திட்டங்கள்: {0} கோப்புறைகள்</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>இசை ஆல்பங்கள்: {0} கோப்புறைகள்</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>காத்திருப்புப் பட்டியலில் சேர்</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>பகுப்பாய்வு முடிந்தது</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>இந்தத் தொகுப்பைப் பகுப்பாய்வு செய்</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>இப்போது முழு வேகம்</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>இது ஆன்லைனில் இயங்குகிறது, இதற்குப் பணம் செலவாகலாம்.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>பெரிய தொகுப்புகள் அவற்றைக் காத்திருப்புப் பட்டியலில் சேர்த்தால் மட்டுமே பகுப்பாய்வு செய்யப்படும்.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>கீழே நகர்த்து</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>மேலே நகர்த்து</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>வீடியோக்களை அடையாளம் காண்</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>நீங்கள் கணினியைப் பயன்படுத்தும்போது மெதுவாக இயங்கும்</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>முதலில் சிறிய தொகுப்புகளும் புதிய கோப்புகளும்: {0} கோப்புகள், {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>சிறிய தொகுப்புகள் பின்னணியில் தானாகவே பகுப்பாய்வு செய்யப்படும்: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>தொடங்க, "படங்கள்" பக்கத்தில் ஒரு தொகுப்பைத் திறக்கவும்.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>காத்திருப்புப் பட்டியல்</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>யாரும் கணினியைப் பயன்படுத்தாத வரை காத்திருக்கும்</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ஒரு நிரல் முழுத் திரையில் இருக்கும் வரை காத்திருக்கும்</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>கணினி பேட்டரியில் இயங்கும் வரை காத்திருக்கும்</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Flísar</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Áfangi 1 af 2: flýtigreining</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Áfangi 2 af 2: djúpgreining</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} sleppt</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Leit mistókst: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Hefja djúpgreiningu sjálfkrafa eftir flýtigreiningu</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Flýtigreiningin (heiti, lýsigögn, rammar, andlit) keyrir alltaf eftir skönnun, á þessari tölvu. Djúpgreiningin spyr gervigreindarlíkanið um það sem enn er óljóst og ber kennsl á myndböndin, með vefleit sem byggist á því sem þegar er vitað (notar leitarkvótann þinn) og TMDb. Annars skaltu ræsa hana með 'Hefja djúpgreiningu' á síðunni Myndbönd.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Keyrir í djúpgreiningunni, aðeins fyrir það sem heiti, lýsigögn og rammar skildu eftir óljóst, í sömu beiðni og greiningin. Sendir skráarheiti, möppur og fundnar staðreyndir sem texta, engar myndir. Með líkani á netinu er nöfnum flytjenda sleppt.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Krefst gervigreindarlíkans á þessari tölvu sem les myndir (t.d. Inkling 2 Mini). Myndir eru aldrei sendar í netlíkan.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Sýna gervigreindarlíkaninu hverja mynd einu sinni í bakgrunni</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Ein beiðni á hverja mynd, nýjustu fyrst: stutt lýsing með lykilorðum fyrir leitina, tegund myndar þar sem föstu reglurnar ráða ekki, og andlit sem eru ekki andlit (veggspjöld, styttur, skjáir) eru falin. Bíður meðan greining nýrra skráa er í gangi.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Nota þessa möppu fyrir safnið héðan í frá: {0}? {1} af {2} athuguðum skrám fundust þar. Engar skrár eru færðar. Stjörnur, merki, nöfn og albúm haldast; færslur skráa sem vantar þar eru fjarlægðar við næstu skönnun.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(allar aðrar skrár)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Gervigreindarlíkan: {0} skrár, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Bæta við {0} söfnum</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Bætt við einu í einu</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Eftir flokki</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Eftir staðsetningu</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Ekki tókst að lesa: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Andlit, myndaleit og texti: {0} skrár, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Mappa með undirmöppum</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Sleppa mjög litlum myndum (undir 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Láta þær vera þar sem þær eru</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Leita að nýjum möppum</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Nýjar möppur með mörgum skrám fundust: {0}. Eiga þær að verða sjálfstæð söfn?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Fjarlægja öll {0} söfnin í '{1}' úr myndasafninu? Skrár á diskinum eru ekki snertar; nöfn sem andlitum voru gefin, stjörnur, merki og albúmfærslur þessara skráa glatast.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Leita á þessari tölvu</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Ókeypis útgáfan rúmar allt að {0} söfn. Þú getur valið {1} í viðbót.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Þessi mappa er hluti af safninu {0}. Skrárnar færast í nýja safnið með nöfnum og stjörnum. Albúm fyrir safnið {0} sýna þá færri skrár.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Þessi mappa skarast við safnið {0}. Veldu aðra.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Á hvaða drifum á að leita að myndum og myndböndum? Aðeins nöfn og möppur eru lesin, engu er breytt.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows- og forritamöppum var sleppt: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>um {0} dagar</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>um {0} klukkustundir</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>um {0} mínútur</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>þegar bætt við</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>sleppt áður</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>innan við mínúta</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Stungið er upp á stórum möppum sem söfnum og allt undir þeim fylgir með. Opnaðu möppu til að gera undirmöppur hennar að eigin söfnum.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Í mesta lagi svona mörg söfn:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Eigið safn</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Sameina í eitt safn</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Hver undirmappa sem eigið safn</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Hugbúnaður og verkefni: {0} möppur</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Tónlistarplötur: {0} möppur</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Setja á biðlista</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Greiningu lokið</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Greina þetta safn</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Fullur hraði núna</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Það keyrir á netinu, sem getur kostað peninga.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Stór söfn eru aðeins greind þegar þú setur þau á biðlistann.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Færa niður</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Færa upp</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Greina myndbönd</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Keyrir hægt á meðan þú notar tölvuna</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Lítil söfn og nýjar skrár fyrst: {0} skrár, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Lítil söfn eru greind sjálfkrafa í bakgrunni: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Opnaðu safn á síðunni „Myndir“ til að byrja.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Biðlisti</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Bíður þar til enginn notar tölvuna</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Bíður á meðan forrit fyllir skjáinn</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Bíður á meðan tölvan gengur fyrir rafhlöðu</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Mga tile</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>Phase 1 ng 2: mabilis na pagsusuri</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>Phase 2 ng 2: malalim na pagsusuri</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} nilaktawan</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Nabigo ang paghahanap: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Awtomatikong simulan ang malalim na pagsusuri pagkatapos ng mabilis na pagsusuri</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Laging tumatakbo ang mabilis na pagsusuri (mga pangalan, metadata, frame, mukha) pagkatapos ng pag-scan, sa PC na ito. Tinatanong ng malalim na pagsusuri ang AI model tungkol sa hindi pa tiyak at kinikilala ang mga video, gamit ang TMDb at ang paghahanap sa web na binuo mula sa alam na (gumagamit ng iyong quota sa paghahanap). Kung hindi, simulan ito gamit ang 'Simulan ang malalim na pagsusuri' sa page na Mga Video.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Tumatakbo sa malalim na pagsusuri, para lang sa hindi natukoy mula sa mga pangalan, metadata, at frame, sa parehong request ng pagkilala. Ipinapadala bilang text ang pangalan ng file, mga folder, at mga nakitang impormasyon, walang larawan. Sa online na modelo, hindi isinasama ang mga pangalan ng performer.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Kailangan ng AI model sa PC na ito na nakakabasa ng larawan (gaya ng Inkling 2 Mini). Hindi kailanman ipinapadala ang mga larawan sa online na model.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Ipakita ang bawat larawan nang isang beses sa AI model sa background</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Isang request bawat larawan, pinakabago muna: maikling paglalarawan na may mga keyword para sa paghahanap, ang uri ng larawan kapag hindi nakapagpasya ang mga nakapirming panuntunan, at itinatago ang mga mukhang hindi talaga mukha (poster, estatwa, screen). Naghihintay habang tumatakbo ang pagsusuri ng mga bagong file.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Gamitin ang folder na ito para sa koleksiyon mula ngayon: {0}? {1} sa {2} sinuring file ang nakita roon. Walang file na inililipat. Mananatili ang mga bituin, tag, pangalan at album; aalisin ng susunod na pag-scan ang mga entry ng file na wala roon.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(lahat ng natitirang file)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>Modelo ng AI: {0} file, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>Magdagdag ng {0} koleksyon</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Idinagdag nang isa-isa</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Ayon sa kategorya</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Ayon sa lokasyon</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Hindi mabasa: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Mga mukha, paghahanap ng larawan at teksto: {0} file, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Folder na may mga subfolder</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Laktawan ang napakaliliit na larawan (mas mababa sa 20 KB)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Hayaan sila sa kinalalagyan nila</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Maghanap ng mga bagong folder</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>May nakitang mga bagong folder na maraming file: {0}. Gawing sariling koleksyon ang mga ito?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Alisin ang lahat ng {0} koleksyon sa '{1}' mula sa library? Hindi gagalawin ang mga file sa disk; mawawala ang mga pangalang ibinigay sa mga mukha, bituin, tag at entry sa album ng mga file na ito.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Maghanap sa PC na ito</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Hanggang {0} koleksyon ang kasya sa libreng bersyon. Makakapili ka pa ng {1}.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Bahagi ng koleksyong {0} ang folder na ito. Lilipat ang mga file nito sa bagong koleksyon, kasama ang mga pangalan at bituin. Pagkatapos nito, mas kaunting file ang ipapakita ng mga album para sa koleksyong {0}.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Nagsasapawan ang folder na ito at ang koleksyong {0}. Pumili ng iba.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Sa aling mga drive dapat maghanap ng mga larawan at video? Mga pangalan at folder lang ang binabasa, walang binabago.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Nilaktawan ang mga folder ng Windows at ng mga program: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>mga {0} araw</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>mga {0} oras</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>mga {0} minuto</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>naidagdag na</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>nilaktawan dati</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>wala pang isang minuto</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Iminumungkahi bilang koleksyon ang malalaking folder, at kasama roon ang lahat ng nasa ilalim ng mga ito. Magbukas ng folder para gawing sariling koleksyon ang mga subfolder nito.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Hanggang ganito karaming koleksyon:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Sariling koleksyon</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Pagsamahin sa iisang koleksyon</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Bawat subfolder bilang sariling koleksyon</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Software at mga proyekto: {0} folder</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Mga album ng musika: {0} folder</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Idagdag sa listahan ng naghihintay</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Tapos na ang pagsusuri</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Suriin ang koleksyong ito</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Buong bilis ngayon</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Tumatakbo ito online, na maaaring may bayad.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Sinusuri lang ang malalaking koleksyon kapag inilagay mo ang mga ito sa listahan ng naghihintay.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Ilipat pababa</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Ilipat pataas</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Kilalanin ang mga video</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Mabagal na tumatakbo habang ginagamit mo ang PC</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Una ang maliliit na koleksyon at mga bagong file: {0} file, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Kusang sinusuri sa background ang maliliit na koleksyon: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Para magsimula, magbukas ng koleksyon sa pahinang "Mga Larawan".</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Listahan ng naghihintay</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Naghihintay hanggang walang gumagamit ng PC</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Naghihintay habang may program na sumasakop sa buong screen</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Naghihintay habang gumagamit ng baterya ang PC</value>
   </data>
 </root>

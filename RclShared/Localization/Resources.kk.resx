@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Тақташалар</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>2 кезеңнің 1-і: жылдам талдау</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2 кезеңнің 2-і: терең талдау</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} өткізіп жіберілді</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>Іздеу сәтсіз аяқталды: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>Жылдам талдаудан кейін терең талдауды автоматты бастау</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>Жылдам талдау (атаулар, метадеректер, кадрлар, беттер) сканерлеуден кейін әрқашан осы компьютерде орындалады. Терең талдау әлі белгісіз нәрселер туралы ЖИ моделінен сұрайды және белгілі мәліметтерден құрылған веб-іздеумен (іздеу квотаңызды жұмсайды) және TMDb көмегімен бейнелерді таниды. Әйтпесе Бейнелер бетінде 'Терең талдауды бастау' арқылы іске қосыңыз.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>Терең талдауда, тек атаулар, метадеректер мен кадрлар шеше алмағанға, тану сұрауымен бірге орындалады. Файл атауы, қалталар мен табылған деректер мәтін ретінде жіберіледі, суретсіз. Онлайн модельде орындаушы есімдері қосылмайды.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Осы компьютерде суреттерді оқи алатын ЖИ моделі қажет (мысалы, Inkling 2 Mini). Фотолар ешқашан онлайн модельге жіберілмейді.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Әр фотоны фонда ЖИ моделіне бір рет көрсету</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Әр фотоға бір сұраныс, ең жаңалары бірінші: іздеуге арналған кілт сөздері бар қысқа сипаттама, тұрақты ережелер шешпейтін жағдайда фото түрі, ал бет емес беттер (плакаттар, мүсіндер, экрандар) жасырылады. Жаңа файлдарды талдау жүріп жатқанда күтеді.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Енді жинақ үшін осы қалта пайдаланылсын ба: {0}? Тексерілген {2} файлдың {1} файлы сол жерден табылды. Файлдар жылжытылмайды. Жұлдыздар, тегтер, есімдер мен альбомдар қалады; онда жоқ файлдардың жазбаларын келесі сканерлеу алып тастайды.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(қалған барлық файлдар)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>ЖИ моделі: {0} файл, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} жинақ қосу</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Бір-бірлеп қосылғандар</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Санат бойынша</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Орналасуы бойынша</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Оқу мүмкін болмады: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Беттер, сурет іздеу және мәтін: {0} файл, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Ішкі қалталары бар қалта</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Өте кішкентай суреттерді өткізіп жіберу (20 КБ-тан аз)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Орнында қалдыру</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Жаңа қалталарды іздеу</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Көп файлы бар жаңа қалталар табылды: {0}. Олар жеке жинақ болсын ба?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>«{1}» ішіндегі барлық {0} жинақ кітапханадан алынсын ба? Дискідегі файлдарға тиіспейді; осы файлдардағы беттерге берілген аттар, жұлдыздар, тегтер және альбом жазбалары жоғалады.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Осы компьютерден іздеу</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Тегін нұсқаға {0} жинаққа дейін сыяды. Тағы {1} таңдай аласыз.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Бұл қалта {0} жинағының бөлігі. Оның файлдары аттары және жұлдыздарымен жаңа жинаққа өтеді. Содан кейін {0} жинағының альбомдарында файл азырақ көрінеді.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Бұл қалта {0} жинағымен қабаттасады. Басқасын таңдаңыз.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Фото мен видеоны қай дискілерден іздеу керек? Тек атаулар мен қалталар оқылады, ештеңе өзгертілмейді.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows және бағдарлама қалталары өткізіп жіберілді: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>шамамен {0} күн</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>шамамен {0} сағат</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>шамамен {0} минут</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>қосылып қойған</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>бұрын өткізіп жіберілген</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>бір минуттан аз</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>Үлкен қалталар жинақ ретінде ұсынылады, олардың ішіндегінің бәрі соларға жатады. Ішкі қалталарын жеке жинақ ету үшін қалтаны ашыңыз.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Жинақ саны ең көбі:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Жеке жинақ</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Бір жинаққа біріктіру</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Әр ішкі қалта жеке жинақ ретінде</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Бағдарламалар мен жобалар: {0} қалта</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Музыка альбомдары: {0} қалта</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Күту тізіміне қосу</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Талдау аяқталды</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>Осы жинақты талдау</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Қазір толық жылдамдық</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Ол онлайн жұмыс істейді, бұл ақша тұруы мүмкін.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>Үлкен жинақтар күту тізіміне қосқанда ғана талданады.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Төмен жылжыту</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Жоғары жылжыту</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Бейнелерді тану</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Компьютерді пайдаланып жатқанда баяу жұмыс істейді</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Алдымен шағын жинақтар мен жаңа файлдар: {0} файл, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>Шағын жинақтар фонда өздігінен талданады: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Бастау үшін «Суреттер» бетінде жинақты ашыңыз.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Күту тізімі</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Компьютерді ешкім пайдаланбағанша күтеді</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Бағдарлама бүкіл экранды алып тұрғанда күтеді</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Компьютер батареямен жұмыс істегенде күтеді</value>
   </data>
 </root>

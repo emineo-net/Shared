@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
     <value>ንጣፎች</value>
   </data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-    <value>ምዕራፍ 1 ከ2፦ ፈጣን ትንተና</value>
-  </data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-    <value>ምዕራፍ 2 ከ2፦ ጥልቅ ትንተና</value>
-  </data>
   <data name="{0} skipped" xml:space="preserve">
     <value>{0} ተዘልለዋል</value>
   </data>
@@ -4638,12 +4632,6 @@
   </data>
   <data name="Search failed: {0}" xml:space="preserve">
     <value>ፍለጋው አልተሳካም፦ {0}</value>
-  </data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-    <value>ከፈጣን ትንተናው በኋላ ጥልቅ ትንተናውን በራስ-ሰር ጀምር</value>
-  </data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-    <value>ፈጣን ትንተናው (ስሞች፣ ሜታዳታ፣ ፍሬሞች፣ ፊቶች) ከቅኝት በኋላ ሁልጊዜ በዚህ ፒሲ ላይ ይሠራል። ጥልቅ ትንተናው ገና ክፍት ስለሆነው የAI ሞዴሉን ይጠይቃል፣ ቪዲዮዎቹንም ይለያል፣ አስቀድሞ ከሚታወቀው ከተሠራ የድር ፍለጋ (የፍለጋ ኮታዎን ይጠቀማል) እና ከTMDb ጋር። አለበለዚያ በቪዲዮዎች ገጽ ላይ በ'ጥልቅ ትንተና ጀምር' ያስጀምሩት።</value>
   </data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
     <value>በጥልቅ ትንተናው ውስጥ ይሠራል፣ ስሞች፣ ሜታዳታና ፍሬሞች ክፍት ለተዉት ብቻ፣ ከመለየቱ ጋር በአንድ ጥያቄ። የፋይል ስም፣ አቃፊዎችና የተገኙ እውነታዎችን እንደ ጽሑፍ ይልካል፣ ምስሎችን አይልክም። በመስመር ላይ ሞዴል ሲሆን የተዋናዮች ስሞች አይካተቱም።</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>በዚህ ኮምፒውተር ላይ ምስሎችን የሚያነብ የAI ሞዴል ያስፈልጋል (እንደ Inkling 2 Mini)። ፎቶዎች በፍጹም ወደ የመስመር ላይ ሞዴል አይላኩም።</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>እያንዳንዱን ፎቶ ከበስተጀርባ ለAI ሞዴሉ አንድ ጊዜ አሳይ</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ለእያንዳንዱ ፎቶ አንድ ጥያቄ፣ አዲሶቹ መጀመሪያ፦ ለፍለጋ ቁልፍ ቃላት ያሉት አጭር መግለጫ፣ ቋሚ ደንቦቹ በማይወስኑበት ቦታ የፎቶው ዓይነት፣ እና እውነተኛ ፊት ያልሆኑ ፊቶች (ፖስተሮች፣ ሐውልቶች፣ ማያ ገጾች) ይደበቃሉ። የአዳዲስ ፋይሎች ትንተና እየሄደ ሳለ ይጠብቃል።</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>ከአሁን ጀምሮ ይህን አቃፊ ለስብስቡ ይጠቀሙ፦ {0}? ከተፈተሹት {2} ፋይሎች {1} እዚያ ተገኝተዋል። ምንም ፋይል አይንቀሳቀስም። ኮከቦች፣ መለያዎች፣ ስሞች እና አልበሞች ይቆያሉ፤ እዚያ የሌሉ ፋይሎች ግቤቶች በሚቀጥለው ቅኝት ይወገዳሉ።</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ሁሉም ቀሪ ፋይሎች)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>የAI ሞዴል፦ {0} ፋይሎች፣ {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} ስብስቦችን ያክሉ</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>አንድ በአንድ የታከሉ</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>በምድብ</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>በቦታ</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>ማንበብ አልተቻለም፦ {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>ፊቶች፣ የምስል ፍለጋ እና ጽሑፍ፦ {0} ፋይሎች፣ {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>ንዑስ አቃፊዎች ያሉት አቃፊ</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>በጣም ትናንሽ ምስሎችን ይዝለሉ (ከ20 KB በታች)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>ባሉበት ይተዉዋቸው</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>አዲስ አቃፊዎችን ይፈልጉ</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>ብዙ ፋይሎች ያሏቸው አዲስ አቃፊዎች ተገኝተዋል፦ {0}። የራሳቸው ስብስቦች ይሁኑ?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>በ'{1}' ውስጥ ያሉት ሁሉም {0} ስብስቦች ከቤተ መጻሕፍቱ ይወገዱ? በዲስኩ ላይ ያሉት ፋይሎች አይነኩም፤ ለፊቶች የተሰጡ ስሞች፣ ኮከቦች፣ መለያዎችና የእነዚህ ፋይሎች የአልበም ግቤቶች ይጠፋሉ።</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>በዚህ ኮምፒውተር ውስጥ ይፈልጉ</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>ነጻው ስሪት እስከ {0} ስብስቦች ይይዛል። ተጨማሪ {1} መምረጥ ይችላሉ።</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>ይህ አቃፊ የስብስብ {0} አካል ነው። ፋይሎቹ ከስሞቻቸውና ከኮከቦቻቸው ጋር ወደ አዲሱ ስብስብ ይሄዳሉ። ከዚያ በኋላ የስብስብ {0} አልበሞች ያነሱ ፋይሎችን ያሳያሉ።</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>ይህ አቃፊ ከስብስብ {0} ጋር ይደራረባል። ሌላ ይምረጡ።</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>ፎቶዎችና ቪዲዮዎች በየትኞቹ ድራይቮች ይፈለጉ? ስሞችና አቃፊዎች ብቻ ይነበባሉ፣ ምንም አይቀየርም።</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>የWindows እና የፕሮግራም አቃፊዎች ተዘልለዋል፦ {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>ወደ {0} ቀናት</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>ወደ {0} ሰዓታት</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>ወደ {0} ደቂቃዎች</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>አስቀድሞ ታክሏል</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>ከዚህ በፊት የተዘለለ</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>ከአንድ ደቂቃ በታች</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>ትላልቅ አቃፊዎች እንደ ስብስብ ይጠቆማሉ፣ በውስጣቸው ያለው ሁሉ የእነሱ አካል ነው። ንዑስ አቃፊዎቹን የራሳቸው ስብስቦች ለማድረግ አቃፊ ይክፈቱ።</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>ቢበዛ ይህን ያህል ስብስቦች፦</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>የራሱ ስብስብ</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>ወደ አንድ ስብስብ ያጣምሩ</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>እያንዳንዱ ንዑስ አቃፊ እንደ የራሱ ስብስብ</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>ሶፍትዌር እና ፕሮጀክቶች፦ {0} አቃፊዎች</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>የሙዚቃ አልበሞች፦ {0} አቃፊዎች</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>ወደ ተጠባባቂ ዝርዝር አክል</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>ትንተናው ተጠናቋል</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>ይህን ስብስብ ተንትን</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>አሁን በሙሉ ፍጥነት</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>በመስመር ላይ ይሰራል፣ ይህም ገንዘብ ሊያስወጣ ይችላል።</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>ትላልቅ ስብስቦች የሚተነተኑት ወደ ተጠባባቂ ዝርዝር ሲያስገቧቸው ብቻ ነው።</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>ወደ ታች አንቀሳቅስ</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>ወደ ላይ አንቀሳቅስ</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>ቪዲዮዎችን ለይ</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>ኮምፒውተሩን ሲጠቀሙ በዝግታ ይሰራል</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>መጀመሪያ ትናንሽ ስብስቦች እና አዲስ ፋይሎች፦ {0} ፋይሎች፣ {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>ትናንሽ ስብስቦች ከበስተጀርባ በራሳቸው ይተነተናሉ፦ {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>ለመጀመር በ"ምስሎች" ገጽ ላይ ስብስብ ይክፈቱ።</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>ተጠባባቂ ዝርዝር</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>ኮምፒውተሩን ማንም እስከማይጠቀምበት ድረስ ይጠብቃል</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ፕሮግራም ሙሉ ማያ ገጹን እስከያዘ ድረስ ይጠብቃል</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>ኮምፒውተሩ በባትሪ እስከሚሰራ ድረስ ይጠብቃል</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>ფილები</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>ფაზა 1 / 2: სწრაფი ანალიზი</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>ფაზა 2 / 2: სიღრმისეული ანალიზი</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>გამოტოვებულია {0}</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>ძებნა ვერ მოხერხდა: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>სიღრმისეული ანალიზის ავტომატური დაწყება სწრაფი ანალიზის შემდეგ</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>სწრაფი ანალიზი (სახელები, მეტამონაცემები, კადრები, სახეები) სკანირების შემდეგ ყოველთვის ამ კომპიუტერზე სრულდება. სიღრმისეული ანალიზი AI მოდელს ეკითხება იმას, რაც ჯერ ღიაა, და ამოიცნობს ვიდეოებს უკვე ცნობილ მონაცემებზე აგებული ვებძებნით (იყენებს თქვენს ძებნის კვოტას) და TMDb-ით. სხვა შემთხვევაში გაუშვით ის ღილაკით „სიღრმისეული ანალიზის დაწყება“ გვერდზე „ვიდეოები“.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>მუშაობს სიღრმისეული ანალიზისას, მხოლოდ იმისთვის, რაც სახელებმა, მეტამონაცემებმა და კადრებმა ღიად დატოვა, ამოცნობასთან ერთად ერთ მოთხოვნაში. აგზავნის ფაილის სახელს, საქაღალდეებსა და ნაპოვნ ფაქტებს ტექსტად, სურათების გარეშე. ონლაინ მოდელის შემთხვევაში შემსრულებლების სახელები არ იგზავნება.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>საჭიროა ამ კომპიუტერზე სურათების წამკითხველი AI მოდელი (მაგალითად, Inkling 2 Mini). ფოტოები არასოდეს იგზავნება ონლაინ მოდელთან.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>თითოეული ფოტოს ერთხელ ჩვენება AI მოდელისთვის ფონურ რეჟიმში</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>ერთი მოთხოვნა თითო ფოტოზე, ჯერ უახლესები: მოკლე აღწერა საკვანძო სიტყვებით ძიებისთვის, ფოტოს ტიპი იქ, სადაც ფიქსირებული წესები ვერ წყვეტს, ხოლო სახეები, რომლებიც სახეები არ არის (პლაკატები, ქანდაკებები, ეკრანები), იმალება. ელოდება, სანამ ახალი ფაილების ანალიზი მიმდინარეობს.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>გამოვიყენოთ ეს საქაღალდე კოლექციისთვის ამიერიდან: {0}? იქ ნაპოვნია შემოწმებული {2} ფაილიდან {1}. ფაილები არ გადაადგილდება. ვარსკვლავები, ტეგები, სახელები და ალბომები რჩება; იქ არარსებული ფაილების ჩანაწერებს შემდეგი სკანირება წაშლის.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(ყველა დანარჩენი ფაილი)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI მოდელი: {0} ფაილი, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} კოლექციის დამატება</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>სათითაოდ დამატებული</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>კატეგორიის მიხედვით</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>მდებარეობის მიხედვით</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>ვერ წავიკითხეთ: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>სახეები, სურათების ძიება და ტექსტი: {0} ფაილი, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>საქაღალდე ქვესაქაღალდეებით</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>ძალიან პატარა სურათების გამოტოვება (20 KB-ზე ნაკლები)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>დარჩეს იქ, სადაც არის</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>ახალი საქაღალდეების ძიება</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>ნაპოვნია ახალი საქაღალდეები ბევრი ფაილით: {0}. ვაქციოთ ისინი ცალკე კოლექციებად?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>ამოიშალოს „{1}“-ის ყველა ({0}) კოლექცია ბიბლიოთეკიდან? დისკზე არსებულ ფაილებს არაფერი ემართება; ამ ფაილების სახეებისთვის მინიჭებული სახელები, ვარსკვლავები, ტეგები და ალბომის ჩანაწერები დაიკარგება.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>ძიება ამ კომპიუტერში</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>უფასო ვერსია {0} კოლექციამდე იტევს. შეგიძლიათ კიდევ {1} აირჩიოთ.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>ეს საქაღალდე კოლექციის {0} ნაწილია. მისი ფაილები სახელებითა და ვარსკვლავებით ახალ კოლექციაში გადადის. კოლექციის {0} ალბომები შემდეგ ნაკლებ ფაილს აჩვენებს.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>ეს საქაღალდე კოლექციას {0} კვეთს. აირჩიეთ სხვა.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>რომელ დისკებზე მოვძებნოთ ფოტოები და ვიდეოები? იკითხება მხოლოდ სახელები და საქაღალდეები, არაფერი იცვლება.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Windows-ისა და პროგრამების საქაღალდეები გამოტოვებულია: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>დაახლოებით {0} დღე</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>დაახლოებით {0} საათი</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>დაახლოებით {0} წუთი</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>უკვე დამატებულია</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>ადრე გამოტოვებული</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>წუთზე ნაკლები</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>დიდი საქაღალდეები კოლექციებად არის შემოთავაზებული და ყველაფერი, რაც მათშია, მათ ეკუთვნის. გახსენით საქაღალდე, რომ მისი ქვესაქაღალდეები ცალკე კოლექციებად აქციოთ.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>არაუმეტეს ამდენი კოლექცია:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>ცალკე კოლექცია</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>ერთ კოლექციად გაერთიანება</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>ყოველი ქვესაქაღალდე ცალკე კოლექციად</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>პროგრამები და პროექტები: {0} საქაღალდე</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>მუსიკალური ალბომები: {0} საქაღალდე</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>მოლოდინის სიაში დამატება</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>ანალიზი დასრულდა</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>ამ კოლექციის ანალიზი</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>სრული სიჩქარით ახლა</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>ის ონლაინ მუშაობს, რაც შეიძლება ფასიანი იყოს.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>დიდი კოლექციები მხოლოდ მაშინ გაანალიზდება, როცა მათ მოლოდინის სიაში დაამატებთ.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>ქვემოთ გადატანა</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>ზემოთ გადატანა</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>ვიდეოების ამოცნობა</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>ნელა მუშაობს, სანამ კომპიუტერს იყენებთ</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>ჯერ პატარა კოლექციები და ახალი ფაილები: {0} ფაილი, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>პატარა კოლექციები თავისით ანალიზდება ფონურად: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>დასაწყებად გახსენით კოლექცია გვერდზე „სურათები“.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>მოლოდინის სია</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>ელოდება, სანამ კომპიუტერს აღარავინ იყენებს</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>ელოდება, სანამ პროგრამას მთელი ეკრანი უკავია</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>ელოდება, სანამ კომპიუტერი ბატარეაზე მუშაობს</value>
   </data>
 </root>

@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>圖塊</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>階段 1/2：快速分析</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>階段 2/2：深度分析</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} 已跳過</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>搜尋失敗：{0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>快速分析後自動開始深度分析</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>快速分析（名稱、元數據、幀、人臉）始終在掃描後在此 PC 上運行。深度分析詢問 AI 模型關於仍為開放的內容並識別影片，基於已知內容構建網路搜尋（使用您的搜尋配額）和 TMDb。否則在「影片」頁面上使用「開始深度分析」啟動。</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>在深度分析中運行，僅針對名稱、元數據和幀仍為開放的內容，與識別在同一請求中。將檔案名、資料夾和發現的事實作為文字發送，無圖片。使用線上模型時，演員姓名被省略。</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>需要這台電腦上能讀取影像的 AI 模型（例如 Inkling 2 Mini）。相片絕不會傳送到線上模型。</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>在背景將每張相片向 AI 模型顯示一次</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>每張相片一次要求，最新的優先：一段含關鍵字的簡短描述供搜尋使用；在固定規則無法判斷時提供相片類型；並隱藏並非真實人臉的人臉（海報、雕像、螢幕）。分析新檔案期間會等待。</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>從現在起將此資料夾用於該收藏集：{0}？已在其中找到 {2} 個受檢檔案中的 {1} 個。不會移動任何檔案。星級、標籤、姓名和相簿都會保留；其中缺少的檔案項目會在下次掃描時移除。</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>（所有其餘檔案）</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>AI 模型：{0} 個檔案，{1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>新增 {0} 個收藏</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>逐一新增的</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>依類別</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>依位置</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>無法讀取：{0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>人臉、圖片搜尋和文字：{0} 個檔案，{1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>包含子資料夾的資料夾</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>略過非常小的圖片（小於 20 KB）</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>保留在原處</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>尋找新資料夾</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>找到包含許多檔案的新資料夾：{0}。要將它們設為獨立的收藏嗎？</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>要從庫中移除「{1}」中的全部 {0} 個收藏嗎？磁碟上的檔案不受影響；這些檔案的人臉名稱、星級、標籤和相簿項目將會遺失。</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>搜尋這台電腦</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>免費版最多可包含 {0} 個收藏。您還可以選取 {1} 個。</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>此資料夾屬於收藏 {0}。其中的檔案會連同名稱和星級移到新的收藏。之後，收藏 {0} 的相簿會顯示較少的檔案。</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>此資料夾與收藏 {0} 重疊。請選擇其他資料夾。</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>要在哪些磁碟機中搜尋相片和影片？僅讀取名稱和資料夾，不會變更任何內容。</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>已略過 Windows 和程式資料夾：{0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>約 {0} 天</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>約 {0} 小時</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>約 {0} 分鐘</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>已新增</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>先前已略過</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>不到一分鐘</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>較大的資料夾會被建議為收藏，其下的所有內容都歸入其中。開啟資料夾可將其子資料夾設為獨立的收藏。</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>收藏數量上限：</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>獨立的收藏</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>合併為一個收藏</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>每個子資料夾作為獨立的收藏</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>軟體和專案：{0} 個資料夾</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>音樂專輯：{0} 個資料夾</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>加入等候清單</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>分析完成</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>分析此收藏</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>立即全速執行</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>它在線上執行，可能會產生費用。</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>大型收藏只有在您加入等候清單後才會分析。</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>辨識影片</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>您使用電腦時減速執行</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>先處理小型收藏和新檔案：{0} 個檔案，{1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>小型收藏會在背景自動分析：{0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>若要開始，請在「圖片」頁面開啟一個收藏。</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>等候清單</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>等到沒有人使用電腦時再執行</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>有程式全螢幕顯示時暫停等候</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>電腦使用電池時暫停等候</value>
   </data>
 </root>

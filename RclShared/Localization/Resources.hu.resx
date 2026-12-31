@@ -4198,12 +4198,6 @@
   <data name="Tiles" xml:space="preserve">
 		<value>Csempék</value>
 	</data>
-  <data name="Phase 1 of 2: quick analysis" xml:space="preserve">
-		<value>1. fázis / 2: gyors elemzés</value>
-	</data>
-  <data name="Phase 2 of 2: deep analysis" xml:space="preserve">
-		<value>2. fázis / 2: mélyelemzés</value>
-	</data>
   <data name="{0} skipped" xml:space="preserve">
 		<value>{0} kihagyva</value>
 	</data>
@@ -4638,12 +4632,6 @@
 	</data>
   <data name="Search failed: {0}" xml:space="preserve">
 		<value>A keresés nem sikerült: {0}</value>
-	</data>
-  <data name="Start the deep analysis automatically after the quick analysis" xml:space="preserve">
-		<value>A mélyelemzés automatikus indítása a gyors elemzés után</value>
-	</data>
-  <data name="The quick analysis (names, metadata, frames, faces) always runs after a scan, on this PC. The deep analysis asks the AI model about what is still open and recognizes the videos, with a web search built from what is already known (uses your search quota) and TMDb. Otherwise start it with 'Start deep analysis' on the Videos page." xml:space="preserve">
-		<value>A gyors elemzés (nevek, metaadatok, képkockák, arcok) beolvasás után mindig lefut, ezen a számítógépen. A mélyelemzés az AI-modellt kérdezi a még nyitott adatokról, és felismeri a videókat a már ismert adatokból összeállított webes kereséssel (ez a keresési keretét használja) és a TMDb segítségével. Egyébként a 'Mélyelemzés indítása' gombbal indíthatja el a Videók oldalon.</value>
 	</data>
   <data name="Runs in the deep analysis, only for what names, metadata and frames left open, in the same request as the recognition. Sends file name, folders and found facts as text, no pictures. With an online model, performer names are left out." xml:space="preserve">
 		<value>A mélyelemzés során fut, csak arra vonatkozóan, amit a nevek, a metaadatok és a képkockák nyitva hagytak, a felismeréssel azonos kérésben. A fájlnevet, a mappákat és a talált tényeket szövegként küldi el, képeket nem. Online modell esetén az előadók nevét kihagyja.</value>
@@ -6895,9 +6883,6 @@
   <data name="Needs an AI model on this PC that reads images (such as Inkling 2 Mini). Photos never go to an online model." xml:space="preserve">
     <value>Képeket olvasni képes AI-modell kell ezen a számítógépen (például Inkling 2 Mini). A fotók soha nem kerülnek online modellhez.</value>
   </data>
-  <data name="Show every photo once to the AI model in the background" xml:space="preserve">
-    <value>Minden fotó egyszeri megmutatása az AI-modellnek a háttérben</value>
-  </data>
   <data name="One request per photo, newest first: a short description with keywords for the search, the kind of photo where the fixed rules do not decide, and faces that are none (posters, statues, screens) are hidden. Waits while the analysis of new files runs." xml:space="preserve">
     <value>Fotónként egy kérés, a legújabbak elöl: rövid leírás kulcsszavakkal a kereséshez, a fotó típusa, ahol a rögzített szabályok nem döntenek, és az arcok, amelyek nem arcok (plakátok, szobrok, képernyők), elrejtésre kerülnek. Vár, amíg az új fájlok elemzése fut.</value>
   </data>
@@ -7164,5 +7149,155 @@
   </data>
   <data name="Use this folder for the collection from now on: {0}? {1} of {2} checked files were found there. No files are moved. Stars, tags, names and albums stay; entries of files missing there are removed by the next scan." xml:space="preserve">
     <value>Mostantól ezt a mappát használja a gyűjteményhez: {0}? A(z) {2} ellenőrzött fájlból {1} található ott. A fájlok áthelyezése nem történik meg. A csillagok, címkék, nevek és albumok megmaradnak; az ott hiányzó fájlok bejegyzéseit a következő vizsgálat eltávolítja.</value>
+  </data>
+  <data name="(all remaining files)" xml:space="preserve">
+    <value>(az összes többi fájl)</value>
+  </data>
+  <data name="AI model: {0} files, {1}" xml:space="preserve">
+    <value>MI-modell: {0} fájl, {1}</value>
+  </data>
+  <data name="Add {0} collections" xml:space="preserve">
+    <value>{0} gyűjtemény hozzáadása</value>
+  </data>
+  <data name="Added one by one" xml:space="preserve">
+    <value>Egyenként hozzáadva</value>
+  </data>
+  <data name="By category" xml:space="preserve">
+    <value>Kategória szerint</value>
+  </data>
+  <data name="By location" xml:space="preserve">
+    <value>Hely szerint</value>
+  </data>
+  <data name="Could not be read: {0}" xml:space="preserve">
+    <value>Nem olvasható: {0}</value>
+  </data>
+  <data name="Faces, image search and text: {0} files, {1}" xml:space="preserve">
+    <value>Arcok, képkeresés és szöveg: {0} fájl, {1}</value>
+  </data>
+  <data name="Folder with subfolders" xml:space="preserve">
+    <value>Mappa almappákkal</value>
+  </data>
+  <data name="Leave out very small images (under 20 KB)" xml:space="preserve">
+    <value>Nagyon kis képek kihagyása (20 KB alatt)</value>
+  </data>
+  <data name="Leave them where they are" xml:space="preserve">
+    <value>Maradjanak a helyükön</value>
+  </data>
+  <data name="Look for new folders" xml:space="preserve">
+    <value>Új mappák keresése</value>
+  </data>
+  <data name="New folders with many files were found: {0}. Make them collections of their own?" xml:space="preserve">
+    <value>Új, sok fájlt tartalmazó mappák: {0}. Legyenek önálló gyűjtemények?</value>
+  </data>
+  <data name="Remove all {0} collections in '{1}' from the library? Files on disk are not touched; names given to faces, stars, tags and album entries of these files are lost." xml:space="preserve">
+    <value>Eltávolítja a médiatárból mind a(z) {0} gyűjteményt innen: '{1}'? A lemezen lévő fájlokhoz nem nyúl; ezeknek a fájloknak az arcokhoz adott nevei, csillagai, címkéi és albumbejegyzései elvesznek.</value>
+  </data>
+  <data name="Search this PC" xml:space="preserve">
+    <value>Keresés ezen a számítógépen</value>
+  </data>
+  <data name="The free version holds up to {0} collections. You can select {1} more." xml:space="preserve">
+    <value>Az ingyenes verzió legfeljebb {0} gyűjteményt tartalmazhat. Még {1} választható ki.</value>
+  </data>
+  <data name="This folder is part of the collection {0}. Its files move to the new collection, with their names and stars. Albums for the collection {0} then show fewer files." xml:space="preserve">
+    <value>Ez a mappa a következő gyűjtemény része: {0}. Fájljai a nevekkel és csillagokkal együtt az új gyűjteménybe kerülnek. A(z) {0} gyűjtemény albumai ezután kevesebb fájlt mutatnak.</value>
+  </data>
+  <data name="This folder overlaps with the collection {0}. Choose another one." xml:space="preserve">
+    <value>Ez a mappa átfedésben van a következő gyűjteménnyel: {0}. Válasszon másikat.</value>
+  </data>
+  <data name="Which drives should be searched for photos and videos? Only names and folders are read, nothing is changed." xml:space="preserve">
+    <value>Mely meghajtókon keressünk fotókat és videókat? Csak a neveket és mappákat olvassuk, semmi sem változik.</value>
+  </data>
+  <data name="Windows and program folders were left out: {0}" xml:space="preserve">
+    <value>Kihagyott Windows- és programmappák: {0}</value>
+  </data>
+  <data name="about {0} days" xml:space="preserve">
+    <value>kb. {0} nap</value>
+  </data>
+  <data name="about {0} hours" xml:space="preserve">
+    <value>kb. {0} óra</value>
+  </data>
+  <data name="about {0} minutes" xml:space="preserve">
+    <value>kb. {0} perc</value>
+  </data>
+  <data name="already added" xml:space="preserve">
+    <value>már hozzáadva</value>
+  </data>
+  <data name="left out before" xml:space="preserve">
+    <value>korábban kihagyva</value>
+  </data>
+  <data name="less than a minute" xml:space="preserve">
+    <value>kevesebb mint egy perc</value>
+  </data>
+  <data name="Large folders are suggested as collections, everything below belongs to them. Open a folder to make its subfolders collections of their own." xml:space="preserve">
+    <value>A nagy mappák gyűjteményként jelennek meg a javaslatok között, és minden alattuk lévő hozzájuk tartozik. Nyisson meg egy mappát, ha az almappáiból önálló gyűjteményeket szeretne.</value>
+  </data>
+  <data name="At most this many collections:" xml:space="preserve">
+    <value>Legfeljebb ennyi gyűjtemény:</value>
+  </data>
+  <data name="Collection of its own" xml:space="preserve">
+    <value>Önálló gyűjtemény</value>
+  </data>
+  <data name="Combine into one collection" xml:space="preserve">
+    <value>Egyesítés egy gyűjteménybe</value>
+  </data>
+  <data name="Each subfolder as its own collection" xml:space="preserve">
+    <value>Minden almappa önálló gyűjtemény</value>
+  </data>
+  <data name="Software and projects: {0} folders" xml:space="preserve">
+    <value>Szoftverek és projektek: {0} mappa</value>
+  </data>
+  <data name="Music albums: {0} folders" xml:space="preserve">
+    <value>Zenei albumok: {0} mappa</value>
+  </data>
+  <data name="Add to the waiting list" xml:space="preserve">
+    <value>Felvétel a várólistára</value>
+  </data>
+  <data name="Analysis finished" xml:space="preserve">
+    <value>Az elemzés befejeződött</value>
+  </data>
+  <data name="Analyze this collection" xml:space="preserve">
+    <value>A gyűjtemény elemzése</value>
+  </data>
+  <data name="Full speed now" xml:space="preserve">
+    <value>Teljes sebesség most</value>
+  </data>
+  <data name="It runs online, which can cost money." xml:space="preserve">
+    <value>Online fut, ami pénzbe kerülhet.</value>
+  </data>
+  <data name="Large collections are only analyzed when you put them on the waiting list." xml:space="preserve">
+    <value>A nagy gyűjtemények elemzése csak akkor indul el, ha felveszi őket a várólistára.</value>
+  </data>
+  <data name="Move down" xml:space="preserve">
+    <value>Mozgatás le</value>
+  </data>
+  <data name="Move up" xml:space="preserve">
+    <value>Mozgatás fel</value>
+  </data>
+  <data name="Recognize videos" xml:space="preserve">
+    <value>Videók felismerése</value>
+  </data>
+  <data name="Runs slowly while you use the PC" xml:space="preserve">
+    <value>Lassan fut, amíg a számítógépet használja</value>
+  </data>
+  <data name="Small collections and new files first: {0} files, {1}" xml:space="preserve">
+    <value>Először a kis gyűjtemények és az új fájlok: {0} fájl, {1}</value>
+  </data>
+  <data name="Small collections are analyzed by themselves in the background: {0}" xml:space="preserve">
+    <value>A kis gyűjtemények elemzése magától zajlik a háttérben: {0}</value>
+  </data>
+  <data name="To start it, open a collection on the Images page." xml:space="preserve">
+    <value>Az indításhoz nyisson meg egy gyűjteményt a „Képek” oldalon.</value>
+  </data>
+  <data name="Waiting list" xml:space="preserve">
+    <value>Várólista</value>
+  </data>
+  <data name="Waits until nobody uses the PC" xml:space="preserve">
+    <value>Vár, amíg senki sem használja a számítógépet</value>
+  </data>
+  <data name="Waits while a program fills the screen" xml:space="preserve">
+    <value>Vár, amíg egy program kitölti a képernyőt</value>
+  </data>
+  <data name="Waits while the PC runs on battery" xml:space="preserve">
+    <value>Vár, amíg a számítógép akkumulátorról működik</value>
   </data>
 </root>
