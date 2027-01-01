@@ -7289,4 +7289,10 @@ value   : The object must be serialized into a byte array
   <data name="Waits while the PC runs on battery" xml:space="preserve">
     <value>Ждет, пока ПК работает от батареи</value>
   </data>
+  <data name="Your PC has little to do right now. Should the analysis use its full power? Time needed: {0}" xml:space="preserve">
+    <value>Ваш ПК сейчас мало загружен. Использовать для анализа всю его мощность? Потребуется времени: {0}</value>
+  </data>
+  <data name="Other programs can get slower meanwhile. You can switch it off at any time." xml:space="preserve">
+    <value>Другие программы при этом могут работать медленнее. Это можно отключить в любой момент.</value>
+  </data>
 </root>

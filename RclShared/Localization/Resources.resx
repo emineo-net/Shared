@@ -7470,4 +7470,12 @@
     <value>Waits while the PC runs on battery</value>
     <comment>it = the background analysis</comment>
   </data>
+  <data name="Your PC has little to do right now. Should the analysis use its full power? Time needed: {0}" xml:space="preserve">
+    <value>Your PC has little to do right now. Should the analysis use its full power? Time needed: {0}</value>
+    <comment>analysis = background analysis of photos and videos; {0} = e.g. about 3 hours</comment>
+  </data>
+  <data name="Other programs can get slower meanwhile. You can switch it off at any time." xml:space="preserve">
+    <value>Other programs can get slower meanwhile. You can switch it off at any time.</value>
+    <comment>it = full speed of the background analysis</comment>
+  </data>
 </root>

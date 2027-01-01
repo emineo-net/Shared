@@ -7300,4 +7300,10 @@
   <data name="Waits while the PC runs on battery" xml:space="preserve">
     <value>PC가 배터리로 작동하는 동안 기다립니다</value>
   </data>
+  <data name="Your PC has little to do right now. Should the analysis use its full power? Time needed: {0}" xml:space="preserve">
+    <value>지금 PC에 여유가 있습니다. 분석에 PC의 전체 성능을 사용할까요? 필요한 시간: {0}</value>
+  </data>
+  <data name="Other programs can get slower meanwhile. You can switch it off at any time." xml:space="preserve">
+    <value>그동안 다른 프로그램이 느려질 수 있습니다. 언제든지 끌 수 있습니다.</value>
+  </data>
 </root>
