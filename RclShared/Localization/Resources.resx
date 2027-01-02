@@ -7478,4 +7478,32 @@
     <value>Other programs can get slower meanwhile. You can switch it off at any time.</value>
     <comment>it = full speed of the background analysis</comment>
   </data>
+  <data name="{0} of {1} collections" xml:space="preserve">
+    <value>{0} of {1} collections</value>
+    <comment>Button on the Images and Videos pages; {0} = shown, {1} = all</comment>
+  </data>
+  <data name="Choose which collections are shown" xml:space="preserve">
+    <value>Choose which collections are shown</value>
+  </data>
+  <data name="Search collections" xml:space="preserve">
+    <value>Search collections</value>
+    <comment>Placeholder of a search field</comment>
+  </data>
+  <data name="Select none" xml:space="preserve">
+    <value>Select none</value>
+    <comment>Opposite of Select all, for a list of collections</comment>
+  </data>
+  <data name="Only" xml:space="preserve">
+    <value>Only</value>
+    <comment>Small button next to a collection: show only this one</comment>
+  </data>
+  <data name="No collection is selected." xml:space="preserve">
+    <value>No collection is selected.</value>
+  </data>
+  <data name="Jump to a month" xml:space="preserve">
+    <value>Jump to a month</value>
+  </data>
+  <data name="An album holds the files of one collection or of all. This one takes the files of all collections." xml:space="preserve">
+    <value>An album holds the files of one collection or of all. This one takes the files of all collections.</value>
+  </data>
 </root>

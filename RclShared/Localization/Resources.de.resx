@@ -7306,4 +7306,32 @@
   <data name="Other programs can get slower meanwhile. You can switch it off at any time." xml:space="preserve">
     <value>Andere Programme können dabei langsamer werden. Sie können das jederzeit wieder ausschalten.</value>
   </data>
+  <data name="{0} of {1} collections" xml:space="preserve">
+    <value>{0} von {1} Sammlungen</value>
+    <comment>Button on the Images and Videos pages; {0} = shown, {1} = all</comment>
+  </data>
+  <data name="Choose which collections are shown" xml:space="preserve">
+    <value>Auswählen, welche Sammlungen angezeigt werden</value>
+  </data>
+  <data name="Search collections" xml:space="preserve">
+    <value>Sammlungen suchen</value>
+    <comment>Placeholder of a search field</comment>
+  </data>
+  <data name="Select none" xml:space="preserve">
+    <value>Keine auswählen</value>
+    <comment>Opposite of Select all, for a list of collections</comment>
+  </data>
+  <data name="Only" xml:space="preserve">
+    <value>Nur diese</value>
+    <comment>Small button next to a collection: show only this one</comment>
+  </data>
+  <data name="No collection is selected." xml:space="preserve">
+    <value>Keine Sammlung ausgewählt.</value>
+  </data>
+  <data name="Jump to a month" xml:space="preserve">
+    <value>Zu einem Monat springen</value>
+  </data>
+  <data name="An album holds the files of one collection or of all. This one takes the files of all collections." xml:space="preserve">
+    <value>Ein Album enthält die Dateien einer Sammlung oder aller Sammlungen. Dieses nimmt die Dateien aller Sammlungen.</value>
+  </data>
 </root>
